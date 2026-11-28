@@ -1,0 +1,82 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "agent-claude",
+      "2": "agent-claude",
+      "3": "agent-claude"
+    },
+    "thinking": {
+      "1": false,
+      "2": false,
+      "3": false
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/code-snapshot-3/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/run-stage1/stage1.txt",
+    "stage2_from": "docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/run-stage2-mended/stage2.json",
+    "stage3_from": "docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/run-final/stage3.pass2b.txt"
+  },
+  "stages": {
+    "stage2": {
+      "units": 922,
+      "asked": 922,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "model",
+      "model_departures": 619,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 922,
+      "recorded": true,
+      "edit_passes": 0,
+      "edit_calls": 0,
+      "judge_calls": 0,
+      "reasks": 0,
+      "converged": false,
+      "oscillation": 0,
+      "backstop": false,
+      "fallback": 0,
+      "seconds": 0,
+      "warnings": 165,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    }
+  },
+  "total": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "tokens": 0,
+    "seconds": 0,
+    "thinking_chars": 0,
+    "finish": {}
+  },
+  "seconds": 7.35,
+  "units": 922,
+  "model_calls": 0,
+  "thinking_overruns": 0
+}

@@ -21,8 +21,9 @@ On the clock it ran from 06:44 to 12:20, of which 08:00 to 11:11 was the session
 
 | file | what it is |
 | :--- | :--- |
-| `english.judged.md` | **the translation to read**: every sentence as Stage 3 left it, before kavi's line-finishing conventions, laid out as a page with the edition's verse numbers |
-| `run-final/english.md`, `run-final/interlinear.md` | the pages as kavi builds them (the last step damages them: see "The last step" below) |
+| `run-mended/english.md`, `run-mended/interlinear.md` | **the pages as kavi builds them now**, after the mend of the line-finishing conventions (the author, 2026-11-28: "Yes, mend them"; `checks/mend/README.md`) and of the gloss line (2026-11-29); built with no model call by `rebuild-mended.sh` from the code of `code-snapshot-4/` |
+| `english.judged.md` | every sentence as Stage 3 left it, before the conventions (each term in English throughout), laid out as a page with the edition's verse numbers |
+| `run-final/english.md`, `run-final/interlinear.md` | the pages as they were before the mend (the last step damaged them: see "The last step" below) |
 | `run-stage2/interlinear.md` | lines 1 to 3 with the lexicon's first candidate on line 2, for comparison with `run-final/interlinear.md`, which has the model's choice |
 | `run-final/stage3.pass2b.txt`, `stage3.json`, `stage3.passes.json`, `report.md` | Stage 3's lines, each edit's decision, kavi's own report |
 
@@ -56,7 +57,9 @@ of names gives ("the Śāstṛ" 17.31 and 25.10, "the lokanāthas" 18.11, "deva"
   compounds cut wrongly (`vedanādīni` as veda + nādin, `karmavadhādayaḥ`, `pratyayamayaṃ` as a verb, `antādyāḥ`).
 - **A fault in the glosses of line 3:** the gloss of `hetu` reads "primary primary primary cause" 43 times. The step that replaces a forbidden alternative
   ("cause", for hetu) by the ruled rendering ("primary cause") also replaces it inside the rendering, and does so once at Stage 2 and again when the recorded
-  file is read (`Translator._apply_tokens`).
+  file is read (`Translator._apply_tokens`). Mended on 2026-11-28. Nineteen more glosses were damaged by the same step in another way ("existent existent
+  together" for `sahabhāva`, "by primary cause and primary causes" for `pratyayahetubhiḥ`); they were found by the review before the commit and mended on
+  2026-11-29: line 3 of `run-mended/interlinear.md` now has each of them as the model wrote it (`checks/mend/gloss-changes.md`).
 
 ## Stage 3
 
@@ -85,12 +88,19 @@ of names gives ("the Śāstṛ" 17.31 and 25.10, "the lokanāthas" 18.11, "deva"
 - **I stopped Stage 3 after its second pass.** By the code's count (`--stage3-passes` 3 means up to four edit passes) two more passes could have followed.
   The live run was stopped at its eighteenth call and the pages were built from the recorded seventeen. A third pass can still be run from the record.
 
-## The last step: kavi's line-finishing conventions damage the page
+## The last step: kavi's line-finishing conventions damaged the page (mended the same day)
 
-After Stage 3, `Translator._finish_line` and the first-use pass change 555 of the 922 sentences. `english.judged.md` has the text before them.
+**Mended on 2026-11-28 at the author's word ("Yes, mend them").** `checks/mend/README.md` has each fault with the rule that mends it and the checks; the
+pages rebuilt with the mended code and no model call are `run-mended/`. In them the conventions change 551 sentences, every change a house form (a
+rendering wrapped as `term` (rendering) at its first use, or written as the bare Sanskrit term after it): none of the faults listed below is left, the
+gloss of `hetu` reads "primary cause", and the Heart's recorded runs and its delivered page come out byte for byte as before. On 2026-11-29 the gloss
+line was mended in the same way (nineteen glosses of line 3; the English page did not change) and the pages rebuilt once more; the build of 2026-11-28 is
+kept in `checks/mend/before-gloss-mend/`. What follows is the state before the mend, kept as found.
+
+After Stage 3, `Translator._finish_line` and the first-use pass changed 555 of the 922 sentences. `english.judged.md` has the text before them.
 
 - By the house convention as the code has it, a glossary term is `term` (gloss) at its first use (87 sentences) and the **bare Sanskrit word** afterwards
-  (408 sentences): "When svabhāva is abhāva, whence will there be extrinsic svabhāva?" (15.3), "That which is pratītyasamutpāda we declare to be śūnyatā"
+  (about 460 sentences): "When svabhāva is abhāva, whence will there be extrinsic svabhāva?" (15.3), "That which is pratītyasamutpāda we declare to be śūnyatā"
   (24.18), "When avidyā has ceased, there is no coming to be of saṃskāras" (26.11). In a text with about a hundred ruled terms the English page is half
   Sanskrit. Which form a term takes after its first use is a ruling of yours that is still open.
 - Plain faults, about thirty sentences by the patterns I counted:
@@ -117,11 +127,15 @@ Mended (general rules, tested, scanned or replayed; `checks/README.md`): the edi
 compound can end in; an obscure name's vocative against a well-known nominative; an edit's ground named as the text writes a fused word; a sentence's copied
 words looked for from the place of the sentence before (two clauses stood twice on the page: 23.6a after 23.5, 24.30b after 24.30a).
 
-Found and not mended:
+Mended afterwards, at the author's word (`checks/mend/README.md`):
 
 1. The line-finishing conventions (above): a forbidden alternative replaced although it renders another ruled word of the same sentence; a source word
    replaced by a gloss with its case word; a term's rendering inside another term's.
-2. `_apply_tokens` replaces an alternative inside the ruled rendering itself ("primary primary primary cause").
+2. `_apply_tokens` replaces an alternative inside the ruled rendering itself ("primary primary primary cause"), beside the rendering where that already
+   stands ("existent existent together") and where it is another member's ruled rendering ("primary cause and primary causes").
+
+Found and not mended:
+
 3. Stage 3's check "genitive written as the subject" fires on sentences that already write "of …"; the checks for a pasted meaning and a meaning said
    twice put back right mends.
 4. A sentence with an unanswerable problem line is asked again in every pass, and each pass of an agent run sends the whole text five times.
@@ -132,6 +146,7 @@ Five places in the source file look like slips (`checks/README.md`, the last tab
 
 ## What I would check first
 
-1. `english.judged.md` against your own page of the text, a chapter you know well (2, 15, 24 or 25).
-2. `run-final/interlinear.md` beside `run-stage2/interlinear.md` for the same verses: which line 2 is right.
-3. The form of a term after its first use, on `run-final/english.md`.
+1. `run-mended/english.md` against your own page of the text, a chapter you know well (2, 15, 24 or 25), with `english.judged.md` beside it where the
+   Sanskrit terms get in the way.
+2. `run-mended/interlinear.md` beside `run-stage2/interlinear.md` for the same verses: which line 2 is right.
+3. The form of a term after its first use, on `run-mended/english.md`: it is the bare Sanskrit term, in about 460 of the 922 sentences here (458 before the mend and 461 after, counted by a list of 57 terms; my first count of 408 used a shorter list).

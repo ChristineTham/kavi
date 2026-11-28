@@ -245,6 +245,10 @@ def test_a_term_already_rendered_keeps_its_neighbours_english():
         # a hetu written 'cause' where no pratyaya stands is still mended
         fixed, _ = lint(an[1:], "He taught the cause.", glossary, alternatives=alts, glossed={"hetu"}, term_counts={"hetu": 1})
         assert fixed == "He taught the hetu.", fixed
+        # the 'cause' of 'primary cause' is hetu's English and no rendering of pratyaya: a pratyaya written 'condition' beside it still gives way
+        fixed, _ = lint(an, "The primary cause and the condition.", glossary, alternatives=alts, glossed={"hetu", "pratyaya"}, term_counts={"pratyaya": 1, "hetu": 1})
+        assert fixed == "The hetu and the pratyaya.", fixed
+        assert _rendered("the primary cause", "pratyaya", "cause", ["primary cause"]) == 0 and _rendered("a cause, a primary cause", "pratyaya", "cause", ["primary cause"]) == 1
         # 15.3: svabhāva, abhāva, parabhāva, each a ruled term of its own; all met before, so each is the bare word (the house form after the first use)
         an = [Analysis(surface="svabhāvasya", key="svabhāvasya", headwords=[hw(3, "svabhāva", "intrinsic nature", "sva + bhāva", ["masc gen sg"])]),
               Analysis(surface="abhāve", key="abhāve", headwords=[hw(4, "abhāva", "non-existent", "na + bhāva", ["masc loc sg"])]),

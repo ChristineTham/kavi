@@ -39,7 +39,7 @@ from .interlinear import (
     _clean_quotes, _conventional, _shown_meaning, mend_spelling,
 )
 from .language import ENCLITICS, LANGUAGE, PRONOUNS, SANDHI_MARKS, junction_marked, particles, pronoun_english, senses, set_language
-from .lint import PARTICLE_ENGLISH, Finding, lint, HONORIFICS, HONORIFIC_MEANINGS, _clean_dict_gloss, _inside, _protected, gloss_once, term_key
+from .lint import PARTICLE_ENGLISH, Finding, lint, HONORIFICS, HONORIFIC_MEANINGS, _clean_dict_gloss, _inside, _protected, gloss_once, renderings, term_key
 from .models import ModelPool, Reply, clear_metal_cache
 from .ollama import thinking_sampling
 from . import stage1, stage3
@@ -382,6 +382,15 @@ def _keys(word: str) -> set[str]:
     return {k.replace("ṁ", "ṃ") for k in address_keys(word)}
 
 
+def give_way(text: str, alternative: str, rendering: str, beside: list[str] | tuple = ()) -> str:
+    """A forbidden alternative of a glossary term replaced by the term's ruled rendering, wherever it stands as a word; not inside the rendering where
+    that already stands (hetu: primary cause | cause: the 'cause' of 'primary cause' is no alternative, and a gloss read back from a kept file would
+    grow a 'primary' each time), nor inside the rendering of another term the same word stands for (``beside``)."""
+    held = [(m.start(), m.end()) for ph in (rendering, *beside) if ph for m in re.finditer(r"\b" + re.escape(ph) + r"s?\b", text, re.I)]
+    return re.sub(r"\b" + re.escape(alternative) + r"s?\b",
+                  lambda m: m.group(0) if any(a <= m.start() and m.end() <= b for a, b in held) else rendering, text, flags=re.I)
+
+
 def clean_ticks(text: str, allowed: set[str]) -> str:
     """Backticks are for a glossary term and for a describing word of address, and for nothing else: the English of any other
     word stands alone (a model told that technical terms keep the source word writes it round every word that looks like one)."""
@@ -431,6 +440,8 @@ def fold_source_words(text: str, tokens: list[Token], allowed: set[str]) -> str:
         if _keys(t.surface) & allowed or t.gloss.lower() == t.surface.lower():
             continue
         for form in _forms_of(t):
+            if _keys(form) & allowed:
+                continue                                    # the term itself, as the house form writes it after its first use (gantṛ), is no word left over
             m = re.search(rf"(?<![\w`])(?:`{re.escape(form)}`|{re.escape(form)})(?!\w)(?!\s*\()", text)
             if m is None:
                 continue
@@ -729,10 +740,18 @@ class Translator:
             if self._names_capitalised:                  # a name is told from an ordinary word by its capital only where the text writes one
                 t.chosen = self._unname(t, t.chosen)
             terms = token_terms(t, glossary) if t.gloss else set()
+            ruled = {s: glossary[s] for s in terms if glossary.get(s)}        # the ruled terms this word stands for (its own, a compound's members)
             for stem, alts in alternatives.items():
-                if stem in terms:
-                    for alt in sorted(alts, key=len, reverse=True):
-                        t.gloss = re.sub(r"\b" + re.escape(alt) + r"s?\b", glossary[stem], t.gloss, flags=re.I)
+                render = ruled.get(stem)
+                if not render:
+                    continue
+                beside = [g for s, g in ruled.items() if s != stem]            # another member's ruled rendering is that member's (hetu beside pratyaya: "causes and primary causes")
+                if renderings(t.gloss, render, beside):
+                    continue                             # the gloss has the term as ruled: what else it says is its other members' English (sahabhāva "being existent together")
+                taken = {g.lower() for g in beside}
+                for alt in sorted(alts, key=len, reverse=True):
+                    if alt.lower() not in taken:
+                        t.gloss = give_way(t.gloss, alt, render, beside)
             for stem in terms:                           # the term itself left in the gloss as the source word (mantra, Prajñāpāramitā): its rendering
                 render = glossary.get(stem)
                 word = modern(stem)
@@ -816,7 +835,9 @@ class Translator:
 
     def _prepare_forms(self, units: list[Unit]) -> None:
         """What each unit may carry in backticks and which glossary terms it holds: the describing words of address of the whole text,
-        and the glossary's terms of the unit (an adverbial use and an honorific left out)."""
+        and the glossary's terms of the unit (an adverbial use and an honorific left out). A word counts by the reading in force: the one Stage 2
+        chose once it has chosen, the lexicon's first before (``stage2`` prepares the forms before it asks and again when the choices are made:
+        gantur chosen as gantṛ where the lexicon's first is gantu makes gantṛ a term of the unit)."""
         glossary = self.s.glossary_map
         active = [u for u in units if not u.kept_source and u.source.strip()]
         for u in active:
@@ -829,23 +850,26 @@ class Translator:
             for u in chunk:
                 stems = {s for s in terms_of(u.tokens, glossary) if glossary.get(s) and s not in HONORIFICS and not adverb_only(s, u.tokens, glossary)}
                 u.terms = {s: glossary[s] for s in stems}
-                heads = [tok.first.headword.stem for tok in u.tokens if tok.first is not None and tok.first.headword is not None]
+                words = [(tok, tok.parse.headword) for tok in u.tokens]      # each word with its headword by the reading in force (none for punctuation or an unread word)
+                heads = [head.stem for _, head in words if head is not None]
                 u.core = set(heads) & stems
                 u.rests = {privative_rest(h) for h in heads} & stems
                 u.members = set()
-                for tok in u.tokens:
-                    head = tok.first.headword if tok.first is not None else None
+                for tok, head in words:
                     if head is not None and head.kind not in ("name", "honorific") and head.stem.lower() not in HONORIFICS and head.pos not in VERB_POS:
                         u.members |= (token_terms(tok, glossary) - {head.stem}) & stems
                 u.members -= u.core | u.rests
                 forms: set[str] = set()
-                for tok in u.tokens:
-                    own = tok.first.headword.stem if tok.first is not None and tok.first.headword is not None else None
+                left: set[str] = set()                           # a term the glossary leaves to the context (dharma:): where the translation keeps the word, it stands
+                for tok, head in words:
+                    own = head.stem if head is not None else None
                     for s in token_terms(tok, glossary) & stems:
                         forms |= _keys(s)                        # the term itself, wherever it stands as a member of a compound
                         if s == own:
                             forms |= _keys(tok.surface)          # and the word that is the term, in its form
-                u.allowed = keys | forms
+                    if own is not None and own in glossary and not glossary[own]:
+                        left |= _keys(own) | _keys(tok.surface)
+                u.allowed = keys | forms | left
                 u.address = keys - forms                   # a word that is a glossary term of the unit (a term's vocative) is governed by the term rules
 
     @staticmethod
@@ -1145,6 +1169,7 @@ class Translator:
                 self._stage2_apply(u, *found.get(u.number, ({}, {})), stats)
         elif todo:
             self._stage2_ask(todo, whole_source, stats)
+        self._prepare_forms(units)                       # again, from the readings chosen: the terms of a unit are those of its words as they are now read
         stats["seconds"] = round(time.time() - t0, 2)
         self.runlog.keep_json("stage2.json", self.stage2_record(active))
         self.runlog.stage("stage2", **stats)
@@ -1393,6 +1418,22 @@ class Translator:
         self.stage2(units, whole, answers_from=read(stage2_from))        # the recorded answers are applied; no model is asked
         return stage3.prompts(self, units, read(stage1_from).strip(), whole, ctx, read(stage3_baselines) if stage3_baselines else None)
 
+    @staticmethod
+    def _term_counts(unit: Unit, glossary: dict[str, str]) -> dict[str, int]:
+        """How many words of a unit stand for each ruled term of the glossary. A word that is itself a ruled term (by the reading in force) stands
+        for that term alone (abhāva is not also a bhāva, nor svabhāva); any other word stands for the ruled terms among its members (``token_terms``:
+        the longest run of members first). The checker needs the number: a term that already stands as ruled as often as the unit has it is
+        rendered, and its alternatives found beside it render other words (1.3: four `pratyaya` (causes), one of them the `hetu` (primary cause))."""
+        counts: dict[str, int] = {}
+        for t in unit.tokens:
+            if t.punct:
+                continue
+            head = t.parse.headword
+            own = head.stem.replace("ṁ", "ṃ") if head is not None else ""
+            for s in ([own] if glossary.get(own) else [s for s in token_terms(t, glossary) if glossary.get(s)]):
+                counts[s] = counts.get(s, 0) + 1
+        return counts
+
     def _finish_line(self, unit: Unit, text: str) -> str:
         """The house conventions on a unit's English line (Stage 3): the checker's mends, a mantra's form, the first-use gloss,
         the placeholders, and the form rules; sets the unit's ``translation`` and its checker findings."""
@@ -1400,8 +1441,9 @@ class Translator:
         if unit.title:                                   # a title is the free translation's, as it stands: no glossary mends, no first-use wrapping, no mantra form
             fixed, findings = text, []
         else:
-            fixed, findings = lint(unit.analyses, text, self.s.glossary_map, alternatives=self.s.glossary_alternatives,
-                                   glossed=self._glossed, exempt={term_key(k) for k in unit.address})
+            glossary = self.s.glossary_map
+            fixed, findings = lint(unit.analyses, text, glossary, alternatives=self.s.glossary_alternatives,
+                                   glossed=self._glossed, exempt={term_key(k) for k in unit.address}, term_counts=self._term_counts(unit, glossary))
             fixed = format_mantra(unit.source, fixed)
         fixed = self._fit_placeholders(unit, self._gloss_once(fixed, {term_key(k) for k in unit.address}))
         unit.current = unit.translation = australian(modern(self._clean_forms(unit, fixed)))

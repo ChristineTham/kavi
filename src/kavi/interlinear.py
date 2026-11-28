@@ -27,7 +27,7 @@ from pathlib import Path
 from .dpd import DPD, Analysis, Headword, VERB_POS, normalise, parse_words
 from .grammar import to_symbol
 from .language import LANGUAGE, PRONOUNS, SANDHI_MARKS, particles, plain_sandhi, senses
-from .lint import _clean_dict_gloss
+from .lint import _clean_dict_gloss, fold_runs
 from .segment import PH_RE, split_sentences
 
 NIGGAHITA = str.maketrans({"ṃ": "ṁ"})
@@ -348,13 +348,7 @@ def token_terms(t: "Token", keys=None) -> set[str]:
                     runs.append(members)
     if keys:
         for run in runs:
-            for i in range(len(run) - 1):
-                for j in range(len(run), i + 1, -1):     # the longest run of members first: sva + bhāva + śūnya -> svabhāva
-                    joined = "".join(run[i:j]).replace("ṁ", "ṃ")
-                    if joined in keys:
-                        out.add(joined)
-                        out.difference_update(run[i:j])  # its parts are inside it
-                        break
+            fold_runs(out, run, lambda s: k if (k := s.replace("ṁ", "ṃ")) in keys else None)
     return {x.replace("ṁ", "ṃ") for x in out}
 
 

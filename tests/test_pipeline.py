@@ -1177,3 +1177,65 @@ def test_a_compound_gloss_with_no_relating_word_is_asked_again_in_one_short_call
     tr2._apply_tokens(v, {}, {1: "knowledge exhaustion"})
     tr2._mend_compounds([v], {"1.1": ({}, {1: "knowledge exhaustion"})}, stats2)
     assert v.tokens[0].gloss == "knowledge exhaustion" and stats2["compound_changed"] == 0
+
+
+def test_an_alternative_inside_the_rendering_is_no_alternative():
+    """hetu: primary cause | cause. The gloss 'primary cause' holds the forbidden word 'cause' as part of the ruling itself; a gloss read back from a
+    kept Stage 2 file would grow a 'primary' with every reading."""
+    from kavi.pipeline import give_way
+    assert give_way("primary cause", "cause", "primary cause") == "primary cause"
+    once = give_way("the cause of it", "cause", "primary cause")
+    assert once == "the primary cause of it" and give_way(once, "cause", "primary cause") == once          # read back, it does not grow
+    assert give_way("a root cause", "root cause", "primary cause") == "a primary cause"
+    assert give_way("a primary cause and a cause", "cause", "primary cause") == "a primary cause and a primary cause"
+    assert give_way("aggregates", "aggregate", "collection") == "collection"                     # as before: the rendering as the glossary writes it
+    assert give_way("great elements and elements", "element", "component", ["great element"]) == "great elements and component"    # not inside another term's rendering
+
+
+@needs_sanskrit
+def test_a_word_gloss_that_follows_the_glossary_is_left_as_the_model_wrote_it(sa, tmp_path):
+    """bhāva: existent | being; hetu: primary cause | cause; pratyaya: cause | condition. A gloss that has a member's ruled rendering keeps its other
+    words (sahabhāva "being existent together" was made "existent existent together"), and one member's rendering is no forbidden alternative of
+    another (pratyayahetu "causes and primary causes" was made "primary cause and primary causes"). The 'cause' of 'primary cause' does not render
+    pratyaya, so a forbidden word beside it still gives way."""
+    tr, _ = build(sa, tmp_path)
+
+    def glossed(line: str, *glosses: str) -> list[str]:
+        u = _unit(sa, line)
+        tr._apply_tokens(u, {}, dict(enumerate(glosses, 1)))
+        return [t.gloss for t in u.tokens if not t.punct]
+
+    assert glossed("sahabhāvaḥ pratyayahetubhiḥ", "being existent together", "by causes and primary causes") == ["being existent together", "by causes and primary causes"]
+    assert glossed("hetupratyayanirmuktaṃ", "freed from primary cause and causes") == ["freed from primary cause and causes"]
+    assert glossed("hetupratyayanirmuktaṃ", "freed from primary causes and conditions") == ["freed from primary causes and cause"]
+    assert glossed("hetuḥ pratyayaḥ", "a cause", "condition") == ["a primary cause", "cause"]              # as before: a forbidden word alone gives way
+
+
+def test_a_ruled_term_in_its_house_form_is_no_source_word_left_over():
+    """After its first use a Sanskrit term stands bare (a gantṛ, without gamana). The step that folds a source word a model left beside its English
+    must not take that bare term for one and paste the word's gloss, with its case word, in its place ("there is a of a goer without gamana")."""
+    from types import SimpleNamespace as NS
+    from kavi.pipeline import _keys, fold_source_words
+    tok = NS(punct=False, surface="gantur", gloss="of a goer", first=None, chosen=NS(lemma="gantṛ"))
+    line = "that there is a gantṛ without gamana, since he wants gamana for a gantṛ."
+    assert fold_source_words(line, [tok], _keys("gantṛ")) == line
+
+
+@needs_sanskrit
+def test_the_conventions_leave_a_sentence_that_follows_the_glossary_sound(sa, tmp_path):
+    """The line-finishing step on sentences of the Mūlamadhyamakakārikā's first chapter. Two ruled terms in one sentence, one's rendering inside the
+    other's (pratyaya: cause; hetu: primary cause): each keeps its own English ("four primary causes: the hetu, the object-primary cause" before). A
+    term the glossary leaves to the context (dharma:) stands where the translation keeps the word ("when a in a phenomenon is without" before)."""
+    def finished(line: str, english: str) -> str:
+        tr, _ = build(sa, tmp_path)                          # a new translator: no term has had its first use
+        u = _unit(sa, line)
+        tr._prepare_forms([u])
+        return tr._finish_line(u, english)
+
+    out = finished("catvāraḥ pratyayā hetur ārambaṇam anantaram", "There are four causes: the primary cause, the object-support, the immediately preceding one.")
+    assert "four causes" in out and "`hetu` (primary cause)" in out and "object-support" in out and "primary causes" not in out
+    kept = "Now, when a dharma is without an object-support, whence an object-support again?"
+    assert finished("anārambaṇe dharme kuta ārambaṇaṃ punaḥ", kept) == kept
+    out = finished("hetuś ca pratyayaś ca", "The primary cause and the condition.")       # the 'cause' of 'primary cause' is no rendering of pratyaya
+    assert "condition" not in out and "pratyaya" in out and "hetu" in out
+

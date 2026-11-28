@@ -114,3 +114,43 @@ Decided for Stage 3:
 
 A note for whoever edits `commands.sh`: it was edited at 11:20 while the Stage 2 branch was still running from it; when that branch ended, the shell read on
 from the changed file and reported a syntax error (exit 2). The Stage 2 run itself had ended with exit 0 (`exchange-stage2/DONE`).
+
+### 16:12 to 17:00: the line-finishing conventions mended, the pages rebuilt
+
+The author's answer to the question put at 12:40 ("Mend the line-finishing conventions and rebuild the pages, with no new model call?"): **"Yes, mend
+them"**. Then: "I hit my usage limit while you were working, but it has reset now. Please continue from where you left off." Nothing of the mend had been
+begun before the limit (no file had changed since 12:27).
+
+| time | what |
+| :--- | :--- |
+| 16:12 | the working tree checked: no file changed since 12:27 by this or another session |
+| 16:15 to 16:30 | each damaged sentence traced to its rule (`checks/mend/README.md`); the checker and the gloss step mended; 245 tests |
+| 16:35 | the Heart's three recorded Stage 3 runs and the Heart page delivered on 2026-11-23 rebuilt from their records: all the same |
+| 16:40 | first rebuild of this text (`rebuild-mended.sh`): Stage 2 again from its thirteen recorded replies, then the pages from the judged lines; the tally of every change the conventions make (`checks/conventions_changes.py`) showed two more kinds of damage ("a of a goer", "other than a and a non-goer") |
+| 16:45 to 16:55 | their cause mended (a ruled term in its house form taken for a leftover source word; a unit's terms made from the lexicon's first reading before Stage 2 chose); 246 tests; the Heart's replays and delivered page the same again; second and third rebuild |
+| 17:00 | `run-mended/` read: every change of the conventions is a house form; no insertion, deletion, doubled word or stranded article in the 922 lines |
+
+### 2026-11-28, 12:30, and 2026-11-29, 07:53: the author's two commits
+
+`de363fb` (2026-11-28 12:30, pushed) holds the redesign, the run folders and everything of this run up to its first report. `57fe4ab` (2026-11-29 07:53,
+pushed: "fix(lint): restrict kulaputra untranslated rule to vocatives only") holds, with another session's change, the checker's part of the mend
+(`src/kavi/lint.py`, `tests/test_lint.py`). The pipeline's part and this folder's later files were still uncommitted.
+
+### 2026-11-29, 07:56 to 08:45: "Commit the working tree changes with a sensible message."
+
+The author's words. A commit of source is preceded by the `simplify` skill (the repository's rule), so:
+
+| time | what |
+| :--- | :--- |
+| 07:56 | the working tree looked at: `main` level with `origin/main` at `57fe4ab`; uncommitted `src/kavi/pipeline.py`, `tests/test_pipeline.py`, the build log and this folder's files |
+| 07:58 to 08:16 | the `simplify` pass: four reviewing subagents on the mend's diff (`checks/mend/simplify/`: the diff and the four reports, which came back at 08:07, 08:10, 08:10 and 08:16) |
+| 08:16 | the altitude review found the mend incomplete: line 3 still had damaged glosses ("existent existent together" 11 times, "primary cause and primary causes"), because the gloss step has its own way through the glossary and had only one of the checker's rules |
+| 08:20 to 08:29 | the gloss line mended (a gloss that has the term as ruled keeps its other words; one member's rendering is no alternative of another; a rendering is not counted inside another term's longer rendering) and the reviews' other findings applied (`checks/mend/README.md`); 249 tests (`checks/tests/suite-6.txt`) |
+| 08:30 | the Heart's three recorded Stage 3 runs (18 files of 18 the same) and the Heart page delivered on 2026-11-23 (five files byte for byte) through the new code |
+| 08:32 | this text's Stage 2 rebuilt from its record: 29 glosses changed, ten of them wrongly ("being existent together" as the gloss of `sadbhūtaḥ`, `mahāmuniḥ` …): the code now asks eleven compound glosses again where the live run asked 21, and the recorded reply numbers its answers by the list of 21 |
+| 08:35 | `checks/answer_stage2_by_word.py`: each recorded answer to the word it was given for; every other call checked to be the recorded call word for word. Rebuilt: 19 glosses change, each to what the model wrote (`checks/mend/gloss-changes.md`); `english.md` and `stage3.txt` the same |
+| 08:36 | the build of 2026-11-28 set aside whole (`checks/mend/before-gloss-mend/`); the code pinned (`code-snapshot-4/`); `rebuild-mended.sh` run: `run-stage2-mended/` and `run-mended/` |
+| 08:37 to 08:45 | the records corrected (`checks/mend/README.md`: the wrong reason given for 1.3's "four causes" on 2026-11-28; what is left); the commit |
+
+Not done, and the author's to say: a push; the form of a term after its first use and of its first use in the plural; Stage 3's misfiring checks; the
+lexicon's gaps; a third edit pass; any delivery.

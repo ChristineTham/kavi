@@ -1,0 +1,327 @@
+### PART 1: uncommitted (git diff HEAD) -- src/kavi/pipeline.py and tests/test_pipeline.py
+diff --git a/src/kavi/pipeline.py b/src/kavi/pipeline.py
+index b771d1e..60b6a89 100644
+--- a/src/kavi/pipeline.py
++++ b/src/kavi/pipeline.py
+@@ -382,6 +382,15 @@ def _keys(word: str) -> set[str]:
+     return {k.replace("ṁ", "ṃ") for k in address_keys(word)}
+ 
+ 
++def give_way(text: str, alternative: str, rendering: str) -> str:
++    """A forbidden alternative of a glossary term replaced by the term's ruled rendering, wherever it stands as a word; not inside the rendering where
++    that already stands (hetu: primary cause | cause: the 'cause' of 'primary cause' is no alternative, and a gloss read back from a kept file would
++    grow a 'primary' each time)."""
++    held = [(m.start(), m.end()) for m in re.finditer(r"\b" + re.escape(rendering) + r"s?\b", text, re.I)] if rendering else []
++    return re.sub(r"\b" + re.escape(alternative) + r"s?\b",
++                  lambda m: m.group(0) if any(a <= m.start() and m.end() <= b for a, b in held) else rendering, text, flags=re.I)
++
++
+ def clean_ticks(text: str, allowed: set[str]) -> str:
+     """Backticks are for a glossary term and for a describing word of address, and for nothing else: the English of any other
+     word stands alone (a model told that technical terms keep the source word writes it round every word that looks like one)."""
+@@ -431,6 +440,8 @@ def fold_source_words(text: str, tokens: list[Token], allowed: set[str]) -> str:
+         if _keys(t.surface) & allowed or t.gloss.lower() == t.surface.lower():
+             continue
+         for form in _forms_of(t):
++            if _keys(form) & allowed:
++                continue                                    # the term itself, as the house form writes it after its first use (gantṛ), is no word left over
+             m = re.search(rf"(?<![\w`])(?:`{re.escape(form)}`|{re.escape(form)})(?!\w)(?!\s*\()", text)
+             if m is None:
+                 continue
+@@ -732,7 +743,7 @@ class Translator:
+             for stem, alts in alternatives.items():
+                 if stem in terms:
+                     for alt in sorted(alts, key=len, reverse=True):
+-                        t.gloss = re.sub(r"\b" + re.escape(alt) + r"s?\b", glossary[stem], t.gloss, flags=re.I)
++                        t.gloss = give_way(t.gloss, alt, glossary[stem])
+             for stem in terms:                           # the term itself left in the gloss as the source word (mantra, Prajñāpāramitā): its rendering
+                 render = glossary.get(stem)
+                 word = modern(stem)
+@@ -816,8 +827,11 @@ class Translator:
+ 
+     def _prepare_forms(self, units: list[Unit]) -> None:
+         """What each unit may carry in backticks and which glossary terms it holds: the describing words of address of the whole text,
+-        and the glossary's terms of the unit (an adverbial use and an honorific left out)."""
++        and the glossary's terms of the unit (an adverbial use and an honorific left out). A word counts by the reading in force: the one Stage 2
++        chose once it has chosen, the lexicon's first before (``stage2`` prepares the forms before it asks and again when the choices are made:
++        gantur chosen as gantṛ where the lexicon's first is gantu makes gantṛ a term of the unit)."""
+         glossary = self.s.glossary_map
++        head_of = lambda tok: next((p.headword for p in (tok.chosen, tok.first) if p is not None and p.headword is not None), None)
+         active = [u for u in units if not u.kept_source and u.source.strip()]
+         for u in active:
+             if not u.tokens:
+@@ -829,23 +843,26 @@ class Translator:
+             for u in chunk:
+                 stems = {s for s in terms_of(u.tokens, glossary) if glossary.get(s) and s not in HONORIFICS and not adverb_only(s, u.tokens, glossary)}
+                 u.terms = {s: glossary[s] for s in stems}
+-                heads = [tok.first.headword.stem for tok in u.tokens if tok.first is not None and tok.first.headword is not None]
++                heads = [head_of(tok).stem for tok in u.tokens if head_of(tok) is not None]
+                 u.core = set(heads) & stems
+                 u.rests = {privative_rest(h) for h in heads} & stems
+                 u.members = set()
+                 for tok in u.tokens:
+-                    head = tok.first.headword if tok.first is not None else None
++                    head = head_of(tok)
+                     if head is not None and head.kind not in ("name", "honorific") and head.stem.lower() not in HONORIFICS and head.pos not in VERB_POS:
+                         u.members |= (token_terms(tok, glossary) - {head.stem}) & stems
+                 u.members -= u.core | u.rests
+                 forms: set[str] = set()
++                left: set[str] = set()                           # a term the glossary leaves to the context (dharma:): where the translation keeps the word, it stands
+                 for tok in u.tokens:
+-                    own = tok.first.headword.stem if tok.first is not None and tok.first.headword is not None else None
++                    own = head_of(tok).stem if head_of(tok) is not None else None
+                     for s in token_terms(tok, glossary) & stems:
+                         forms |= _keys(s)                        # the term itself, wherever it stands as a member of a compound
+                         if s == own:
+                             forms |= _keys(tok.surface)          # and the word that is the term, in its form
+-                u.allowed = keys | forms
++                    if own is not None and own in glossary and not glossary[own]:
++                        left |= _keys(own) | _keys(tok.surface)
++                u.allowed = keys | forms | left
+                 u.address = keys - forms                   # a word that is a glossary term of the unit (a term's vocative) is governed by the term rules
+ 
+     @staticmethod
+@@ -1145,6 +1162,7 @@ class Translator:
+                 self._stage2_apply(u, *found.get(u.number, ({}, {})), stats)
+         elif todo:
+             self._stage2_ask(todo, whole_source, stats)
++        self._prepare_forms(units)                       # again, from the readings chosen: the terms of a unit are those of its words as they are now read
+         stats["seconds"] = round(time.time() - t0, 2)
+         self.runlog.keep_json("stage2.json", self.stage2_record(active))
+         self.runlog.stage("stage2", **stats)
+@@ -1393,6 +1411,22 @@ class Translator:
+         self.stage2(units, whole, answers_from=read(stage2_from))        # the recorded answers are applied; no model is asked
+         return stage3.prompts(self, units, read(stage1_from).strip(), whole, ctx, read(stage3_baselines) if stage3_baselines else None)
+ 
++    def _term_counts(self, unit: Unit) -> dict[str, int]:
++        """How many words of a unit stand for each ruled term of the glossary. A word that is itself a ruled term stands for that term alone (abhāva
++        is not also a bhāva, nor svabhāva); any other word stands for the ruled terms among its members (``token_terms``: the longest run of members
++        first). The checker needs the number: a term that already stands as ruled as often as the unit has it is rendered, and its alternatives found
++        beside it render other words (1.3: four `pratyaya` (causes), one of them the `hetu` (primary cause))."""
++        glossary = self.s.glossary_map
++        counts: dict[str, int] = {}
++        for t in unit.tokens:
++            if t.punct:
++                continue
++            heads = [p.headword.stem.replace("ṁ", "ṃ") for p in (t.chosen, t.first) if p is not None and p.headword is not None]
++            own = {s for s in heads if glossary.get(s)}
++            for s in own or {s for s in token_terms(t, glossary) if glossary.get(s)}:
++                counts[s] = counts.get(s, 0) + 1
++        return counts
++
+     def _finish_line(self, unit: Unit, text: str) -> str:
+         """The house conventions on a unit's English line (Stage 3): the checker's mends, a mantra's form, the first-use gloss,
+         the placeholders, and the form rules; sets the unit's ``translation`` and its checker findings."""
+@@ -1401,7 +1435,7 @@ class Translator:
+             fixed, findings = text, []
+         else:
+             fixed, findings = lint(unit.analyses, text, self.s.glossary_map, alternatives=self.s.glossary_alternatives,
+-                                   glossed=self._glossed, exempt={term_key(k) for k in unit.address})
++                                   glossed=self._glossed, exempt={term_key(k) for k in unit.address}, term_counts=self._term_counts(unit))
+             fixed = format_mantra(unit.source, fixed)
+         fixed = self._fit_placeholders(unit, self._gloss_once(fixed, {term_key(k) for k in unit.address}))
+         unit.current = unit.translation = australian(modern(self._clean_forms(unit, fixed)))
+diff --git a/tests/test_pipeline.py b/tests/test_pipeline.py
+index bf071d5..0d540fb 100644
+--- a/tests/test_pipeline.py
++++ b/tests/test_pipeline.py
+@@ -1177,3 +1177,28 @@ def test_a_compound_gloss_with_no_relating_word_is_asked_again_in_one_short_call
+     tr2._apply_tokens(v, {}, {1: "knowledge exhaustion"})
+     tr2._mend_compounds([v], {"1.1": ({}, {1: "knowledge exhaustion"})}, stats2)
+     assert v.tokens[0].gloss == "knowledge exhaustion" and stats2["compound_changed"] == 0
++
++
++def test_an_alternative_inside_the_rendering_is_no_alternative():
++    """hetu: primary cause | cause. The gloss 'primary cause' holds the forbidden word 'cause' as part of the ruling itself; a gloss read back from a
++    kept Stage 2 file would grow a 'primary' with every reading."""
++    from kavi.pipeline import give_way
++    assert give_way("primary cause", "cause", "primary cause") == "primary cause"
++    assert give_way(give_way("primary cause", "cause", "primary cause"), "cause", "primary cause") == "primary cause"
++    assert give_way("the cause of it", "cause", "primary cause") == "the primary cause of it"
++    assert give_way("a root cause", "root cause", "primary cause") == "a primary cause"
++    assert give_way("a primary cause and a cause", "cause", "primary cause") == "a primary cause and a primary cause"
++    assert give_way("aggregates", "aggregate", "collection") == "collection"                     # as before: the rendering as the glossary writes it
++
++
++def test_a_ruled_term_in_its_house_form_is_no_source_word_left_over():
++    """After its first use a Sanskrit term stands bare (a gantṛ, without gamana). The step that folds a source word a model left beside its English
++    must not take that bare term for one and paste the word's gloss, with its case word, in its place ("there is a of a goer without gamana")."""
++    from types import SimpleNamespace as NS
++    from kavi.pipeline import _keys, fold_source_words
++    tok = NS(punct=False, surface="gantur", gloss="of a goer", first=None, chosen=NS(lemma="gantṛ"))
++    line = "that there is a gantṛ without gamana, since he wants gamana for a gantṛ."
++    assert fold_source_words(line, [tok], _keys("gantṛ")) == line
++    assert fold_source_words("when a dharma is without an object-support", [NS(punct=False, surface="dharme", gloss="in a phenomenon", first=None, chosen=NS(lemma="dharma"))],
++                             _keys("dharma") | _keys("dharme")) == "when a dharma is without an object-support"   # a term the glossary leaves to the context: the kept word stands
++
+
+### PART 2: the same mend's changes to src/kavi/lint.py (already committed in 57fe4ab together with an unrelated change; shown as a plain diff of the file before the mend against the file after it)
+--- a/src/kavi/lint.py (before the mend)
++++ b/src/kavi/lint.py (after the mend)
+@@ -257,9 +257,12 @@
+ 
+ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | None = None,
+          apply: bool = True, alternatives: dict[str, list[str]] | None = None,
+-         glossed: set[str] | None = None, exempt: frozenset[str] | set[str] = frozenset()) -> tuple[str, list[Finding]]:
++         glossed: set[str] | None = None, exempt: frozenset[str] | set[str] = frozenset(),
++         term_counts: dict[str, int] | None = None) -> tuple[str, list[Finding]]:
+     """Check ``translation`` against the word analyses; return (possibly amended translation, findings). ``exempt`` holds the term keys
+-    of the describing words of address, which keep their `word` (English) form wherever they stand."""
++    of the describing words of address, which keep their `word` (English) form wherever they stand. ``term_counts`` says how many words of
++    the sentence stand for each ruled term (the caller counts them from the sentence's words): with it, a term that already stands as
++    ruled as often as the sentence has it is rendered, and an alternative or a dictionary meaning found beside it renders another word."""
+     text = translation
+     findings: list[Finding] = []
+     seen: set[str] = set()
+@@ -280,15 +283,20 @@
+     present: set[str] = set()
+     for a in analyses:
+         for h in a.headwords[:1]:
+-            present.add(h.stem)
+-            present.update(m for m in (h.compound_construction or "").split(" + ") if m)
+-            present.update(m.strip() for m in (h.construction or "").split(" + ") if m.strip())
++            present |= _headword_terms(h, glossary)
++    if term_counts is not None:
++        present = {s for s in present if not glossary.get(s)} | set(term_counts)
++    ruled = {s: glossary[s] for s in present if glossary.get(s) and not (is_sa and s in HONORIFICS)}
+     for stem, gloss in glossary.items():
+         if is_sa and stem in HONORIFICS:
+             continue
+         if gloss and stem in present:
+-            others = [v for v in alternatives.get(stem, []) if v.lower() != gloss.lower()]
+-            hit = _replace_english(text, _plural_variants(others), gloss, apply, every=True, keep_article=True, plural_aware=True, skip_phrase=gloss)
++            if term_counts is not None and _rendered(text, stem, gloss) >= term_counts.get(stem, 0):
++                continue                               # hetu stands as 'primary cause' already: the 'causes' beside it are the pratyayas
++            beside = [g for s, g in ruled.items() if s != stem]                    # another term's rendering in this sentence is that term's English
++            taken = {g.lower() for g in beside}
++            others = [v for v in alternatives.get(stem, []) if v.lower() != gloss.lower() and v.lower() not in taken]
++            hit = _replace_english(text, _plural_variants(others), gloss, apply, every=True, keep_article=True, plural_aware=True, skip_phrases=[gloss] + beside)
+             if hit:
+                 text, phrase = hit
+                 findings.append(Finding(stem, f"glossary term rendered as '{phrase}'",
+@@ -428,12 +436,22 @@
+                                             f"write it as `{form}` ({gloss}) on its first occurrence, then '{gloss}'"))
+             else:
+                 # Sanskrit technical terms: untranslated on subsequent encounters, `word` (gloss) on first encounter
+-                raw_vars = _plural_variants(([gloss] if gloss else []) + (alternatives.get(gstem, []) if alternatives else []) + english_variants(h))
++                is_ruled = bool(glossary.get(gstem))
++                if not is_ruled and gloss not in HOUSE_GLOSSES:
++                    continue                           # a word the glossary does not rule on keeps the translation's English: the dictionary's first meaning is no ruling
++                if is_ruled and term_counts is not None and gstem not in term_counts:
++                    continue                           # the word stands for a longer ruled term here (bhāva in svabhāva): that term's ruling holds
++                rendered = is_ruled and term_counts is not None and _rendered(text, gstem, gloss) >= term_counts[gstem]
++                # the term's own rendering is always the term's; a forbidden alternative only while the term is not yet rendered as often as it stands; the
++                # dictionary's meanings ('nature', 'existing', 'being' for svabhāva and bhāva) only for a house term the glossary has no line for
++                loose = [] if rendered else ((alternatives.get(gstem, []) if alternatives else []) if is_ruled else english_variants(h))
++                raw_vars = _plural_variants(([gloss] if gloss else []) + loose)
+                 skip_forms = {form.lower(), gstem.lower(), surface.lower(), form.lower() + "s", gstem.lower() + "s"}
+-                others = {glossary[x].lower() for x in present if x != gstem and glossary.get(x)}      # another term's rendering is not this term's variant
++                beside = [glossary[x] for x in present if x != gstem and glossary.get(x)]
++                others = {g.lower() for g in beside}                                                   # another term's rendering is not this term's variant
+                 variants = [v for v in raw_vars if v.lower() not in skip_forms and v.lower() not in others]
+                 if gstem not in glossed and gloss:
+-                    hit = _replace_english(text, variants, f"`{form}` ({gloss})", apply, keep_article=True, plural_aware=True)
++                    hit = _replace_english(text, variants, f"`{form}` ({gloss})", apply, keep_article=True, plural_aware=True, skip_phrases=beside)
+                     if hit:
+                         text, phrase = hit
+                         glossed.add(gstem)
+@@ -451,7 +469,7 @@
+                             glossed.add(gstem)
+                 else:
+                     # Subsequent encounters: replace any English variants with bare untranslated form
+-                    hit = _replace_english(text, variants, form, apply, every=True, keep_article=True, plural_aware=True)
++                    hit = _replace_english(text, variants, form, apply, every=True, keep_article=True, plural_aware=True, skip_phrases=beside)
+                     if hit:
+                         text, phrase = hit
+                         findings.append(Finding(surface, f"technical term rendered in English as '{phrase}'",
+@@ -531,6 +549,38 @@
+ OF_BASE_RE = re.compile(r"\b(?:of|from) ([a-zāīūṃṅñṭḍṇḷ]+)")
+ 
+ 
++HOUSE_GLOSSES = {"discourse", "awakening-being", "great being", "the Awakened One", "suchness"}      # the renderings lint itself gives sūtra, bodhisattva, mahāsattva, buddha, tathatā
++
++
++def _headword_terms(h: Headword, glossary: dict[str, str]) -> set[str]:
++    """The stems a word stands for: its own and its compound members. A word that is itself a ruled term stands for that term alone, and members
++    that together spell a ruled term are that term (sva + bhāva: svabhāva): the ruling for bhāva is not forced on 'intrinsic nature', nor on the
++    'non-existent' of abhāva."""
++    if glossary.get(h.stem):
++        return {h.stem}
++    out = {h.stem}
++    for cons in (h.compound_construction, h.construction):
++        run = [m.strip() for m in (cons or "").split(" + ") if m.strip()]
++        out.update(run)
++        for i in range(len(run) - 1):
++            for j in range(len(run), i + 1, -1):                 # the longest run of members first
++                joined = "".join(run[i:j])
++                if glossary.get(joined):
++                    out.add(joined)
++                    out.difference_update(run[i:j])
++                    break
++    return out
++
++
++def _rendered(text: str, stem: str, gloss: str) -> int:
++    """How often a ruled term stands in the English as ruled: its rendering (the plural too; not as the second half of a hyphened word, the
++    'existent' of 'non-existent') or the term itself, bare or in a `term` (gloss) span."""
++    plain = TERM_SPAN_RE.sub(lambda m: m.group(1), text)
++    body = r"[\s-]+".join(re.escape(w) for w in gloss.split())
++    n = len(re.findall(r"(?<![\w-])" + body + r"(?:e?s)?(?![\w])", plain, re.I)) if body else 0
++    return n + len(re.findall(r"(?<![\w-])`?" + re.escape(stem) + r"s?`?(?![\w])", plain, re.I))
++
++
+ def _glossary_stem(h: Headword, glossary: dict[str, str]) -> str:
+     """The stem form that this headword matches in the glossary: its own, or the base lemma of an irregular-form entry
+     ("masc, nom pl of khandha" for khandhā) when that is the glossary's term."""
+@@ -614,14 +664,18 @@
+ 
+ def _replace_english(text: str, phrases: list[str], replacement: str | None, apply: bool, every: bool = False,
+                      gloss_for: str | None = None, keep_article: bool = False,
+-                     plural_aware: bool = False, skip_phrase: str | None = None) -> tuple[str, str] | None:
++                     plural_aware: bool = False, skip_phrase: str | None = None, skip_phrases: list[str] | tuple = ()) -> tuple[str, str] | None:
+     """Find the first of ``phrases`` in ``text`` (with an optional article or vocative 'O ') and replace it — every
+-    occurrence for names and honorifics, the first only for a technical term, which becomes `word` (matched phrase)."""
++    occurrence for names and honorifics, the first only for a technical term, which becomes `word` (matched phrase). Nothing is replaced
++    inside a ``skip_phrase`` (the rendering itself, or another term's rendering that stands in the sentence: the 'nature' of 'extrinsic
++    nature' is not svabhāva's), nor as the second half of a hyphened word (the 'existent' of 'non-existent', the 'support' of 'object-support')."""
++    held = [ph for ph in ([skip_phrase] if skip_phrase else []) + list(skip_phrases) if ph]
++
+     def _all_protected(s: str) -> list[tuple[int, int]]:
+         out = _protected(s)
+-        if skip_phrase:
+-            sp_body = r"[\s-]+".join(re.escape(w) for w in skip_phrase.split())
+-            sp_right = r"\b" if skip_phrase[-1].isalnum() else ""
++        for ph in held:
++            sp_body = r"[\s-]+".join(re.escape(w) for w in ph.split())
++            sp_right = r"\b" if ph[-1].isalnum() else ""
+             out += [(mm.start(), mm.end()) for mm in re.finditer(r"\b" + sp_body + r"s?" + sp_right, s, re.I)]
+         return out
+ 
+@@ -629,6 +683,11 @@
+     lowered = {p.lower() for p in phrases}
+     first: str | None = None
+ 
++    def core_start(mm: re.Match) -> int:
++        """Where the phrase itself begins, after an article: 'a cause' inside 'a primary cause' begins at 'cause'."""
++        pref = PREFIX_ONLY_RE.match(mm.group(0))
++        return mm.start() + (len(pref.group(1)) if pref else 0)
++
+     def noun_use(phrase: str, mm: re.Match) -> bool:
+         """The glossary's English "being" is the noun (a being, every being), not the participle ("being endowed", "not being")."""
+         if phrase.lower() != "being":
+@@ -641,12 +700,12 @@
+         # "name and form" also matches "name-and-form"
+         body = r"[\s-]+".join(re.escape(w) for w in phrase.split())
+         right = r"\b" if phrase and phrase[-1].isalnum() else ""
+-        pat = re.compile(ARTICLE_RE + r"\b" + body + right, re.I)
+-        m = next((mm for mm in pat.finditer(text) if not _inside(mm.start(), spans) and noun_use(phrase, mm)), None)
++        pat = re.compile(ARTICLE_RE + r"(?<![\w-])" + body + right, re.I)
++        m = next((mm for mm in pat.finditer(text) if not _inside(core_start(mm), spans) and noun_use(phrase, mm)), None)
+         if m:
+             if apply:
+                 def sub(mm: re.Match, phrase=phrase) -> str:
+-                    if _inside(mm.start(), spans) or not noun_use(phrase, mm):
++                    if _inside(core_start(mm), spans) or not noun_use(phrase, mm):
+                         return mm.group(0)                    # never edit inside an existing `term` (gloss)
+                     pref_m = PREFIX_ONLY_RE.match(mm.group(0))
+                     pref = pref_m.group(1) if pref_m else ""

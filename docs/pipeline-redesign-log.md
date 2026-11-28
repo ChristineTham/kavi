@@ -191,3 +191,15 @@ Also made in this loop: 19 lexicon changes (`lexicon/change-1.md` to `change-6.m
   every marked word as its parts): a marked word is cut at its marks and a word without a mark is never cut. With them, two rules of the lexicon: a compound's last member ranked by a reading a compound can end in (`darśanādi` as darśana + ādi),
   and a name's bare vocative giving way to a far better-known nominative (`pakṣo` as pakṣa). The scan of the author's Heart, Diamond and MMK pages: 3 improvements, 0 regressions (`docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/checks/`);
   240 tests pass. Not committed.
+- **2026-11-28, the Mūlamadhyamakakārikā by `kavi-translate`** (Ye Shaoyong's edition; `docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/reading.md`): 922 units, 31 model calls, 5.4 million subagent tokens. On the way: `stage3.grounds`
+  takes the word as the text writes it (`Token.src`), and `stage3.own_words` looks for a sentence's copied words from the place of the sentence before (a clause the translation repeats stood twice on the page).
+- **2026-11-28, the line-finishing conventions mended** (the author: "Yes, mend them"; `…/checks/mend/README.md`): `pipeline.give_way`, `Translator._term_counts`, `lint(term_counts=…)` with `_headword_terms`, `_rendered` and
+  `skip_phrases`, `fold_source_words` and `_prepare_forms` by the reading in force. The house form (the bare Sanskrit term after its first use) is unchanged. 246 tests; the Heart's recorded runs and its delivered page byte for
+  byte the same; the Mūlamadhyamakakārikā pages rebuilt from the record with no model call.
+- **2026-11-29, the mend completed and committed** (the author: "Commit the working tree changes with a sensible message."): the `simplify` pass before the commit
+  found the gloss line (`Translator._apply_tokens`) still damaging nineteen glosses of that text ("existent existent together", "primary cause and primary causes"): it now
+  has the checker's rules (`lint.renderings`: a gloss that has the term as ruled keeps its other words; one member's ruled rendering is no alternative of another, `give_way(…, beside)`),
+  and a rendering is not counted inside another term's longer rendering (the "cause" of "primary cause"). From the reviews: one `fold_runs` for lint and the tokeniser, the reading
+  in force as `Token.parse`, the checker's ruled-term loops written once, `HOUSE_GLOSSES` and the dead `skip_phrase` gone. 249 tests; the Heart's recorded runs and its delivered page
+  byte for byte the same; the Mūlamadhyamakakārikā's English page the same and nineteen gloss lines of its interlinear page as the model wrote them. A replay of a recorded Stage 2
+  through changed code must give each compound-gloss answer to its own word (`…/checks/answer_stage2_by_word.py`): the question lists other words when the first glosses change.

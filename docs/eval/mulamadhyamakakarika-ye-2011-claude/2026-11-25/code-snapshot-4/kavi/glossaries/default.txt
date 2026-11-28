@@ -1,0 +1,133 @@
+# Default glossary: Pāḷi technical terms kept in Pāḷi with an English gloss on first use,
+# in the form `term` (gloss). Lines are "stem: gloss | other renderings that must give way to the gloss";
+# a leading # is a comment.
+# The equivalents follow Chris Tham's translations at https://christham.net/buddhavacana/.
+paṭiccasamuppāda: contingent coarising | dependent origination, dependent arising, dependent co-arising, conditioned arising, causal origination, contingent co-arising
+paṭiccasamuppanna: contingently coarisen | dependently arisen, dependently originated, dependently co-arisen, contingently co-arisen
+# paccaya is "cause", never "condition" (the author, 2026-10-26): avijjāpaccayā saṅkhārā "with ignorance as cause, mental constructions [arise]"
+paccaya: cause | condition, requisite, basis, support
+avijjā: ignorance | not knowing, unknowing, delusion
+saṅkhāra: mental construction | volitional formation, mental fabrication, mental formation, volitional activity
+viññāṇa: consciousness
+nāmarūpa: phenomenal objects | name and form, mind and body, mentality-materiality, name-and-form
+saḷāyatana: the six sense bases | six sense fields, six sense spheres, sixfold sense base, six senses
+phassa: contact
+vedanā: feeling | sensation
+taṇhā: craving | thirst, desire
+upādāna: fuel | clinging, grasping, attachment   # Gombrich, What the Buddha Thought (2009), "Everything is burning"
+bhava: existence | becoming, being, state of being
+# in the chain of paṭiccasamuppāda (the author, 2026-10-27, textbook chapter 3 and Bonus 19): upādāna is "fuel for existence: the will to live",
+# bhava "existence (of a false perception of an eternal independent \"self\" (atta))", short form "existence (constructed self)", jāti "the birth (of suffering)";
+# this reading of bhava belongs to that chain alone; kāmabhava is "existence in the realm of sensual desire" (15A3/2.3.6 Paṭhamabhavasutta), not "desire for becoming"
+kāmabhava: existence in the realm of sensual desire | sensual existence, desire for becoming, desire for existence
+jāti: birth
+# in the liberation formula (akuppā me vimutti, ayamantimā jāti, natthi dāni punabbhavo; khīṇā jāti) jāti and punabbhava are
+# the birth and the appearing again of suffering, not a birth into future lives (the author, 2026-10-26): the translation adds "(of suffering)"
+punabbhava: appearing again | rebirth, renewed existence, future life, future existence, re-becoming, being born again
+ponobbhavika: leading to renewed existence | leading to rebirth, conducive to repeated becoming, leading to renewed becoming
+bhavataṇhā: craving for existence | craving for becoming, craving to be, craving for continued existence
+vibhavataṇhā: craving for non-existence | craving for non-becoming, craving for annihilation, craving to end existence
+jarāmaraṇa: ageing and death | aging and death, old age and death, old-age-and-death, decay and death   # Australian spelling (the author, 2026-10-27)
+dukkha: suffering
+domanassa: displeasure
+upāyāsa: despair
+dukkhakkhandha: mass of suffering
+nirodha: cessation
+samudaya: origin
+nibbāna: extinguishment
+niṭṭhānibbāna: ultimate extinguishment (of suffering) | ultimate extinguishment
+# an entry with no gloss marks a term whose rendering depends on context: the checker leaves it to the translator
+dhamma:    # principle, characteristic or phenomena by context (teaching, doctrine in some)
+kamma: action
+khandha: collection | aggregate, heap   # Gombrich, What the Buddha Thought (2009), "Everything is burning"
+upādānakkhandha: collection of fuel | aggregate of clinging, aggregate of grasping, aggregate of attachment   # Gombrich, What the Buddha Thought (2009), "Everything is burning"
+jhāna: mental disposition | meditative absorption, absorption, contemplative state, meditation, trance   # the author, 2026-10-27: not an absorption
+samādhi: focus | concentration
+paññā: wisdom
+sīla: virtue
+sati: awareness | mindfulness
+āsava: defilement
+kilesa: defilement
+nīvaraṇa: hindrance
+bojjhaṅga: factor of awakening
+# "enlightenment" is avoided throughout: overloaded with spiritualism (the author, 2026-10-26)
+bodhi: awakening | enlightenment
+sambodhi: full awakening | enlightenment, supreme enlightenment, complete awakening
+sammāsambodhi: perfect awakening | perfect understanding, perfect enlightenment, supreme perfect enlightenment, full enlightenment
+abhiññā: experiential understanding | direct knowledge, higher knowledge, special knowledge, supernormal knowledge, superknowledge
+indriya: faculty
+magga: path
+sacca: truth
+ariyasacca: realisation | noble truth, pure truth   # things to be realised: tidipa.github.io/Khandhaka/1.6#the-four-realisations
+anicca: impermanent
+# atta is not just "self" but the eternal, permanent self independent of the body, the Ātman of Hinduism, which the Buddha
+# repudiates: our sense of self is impermanent and constructed, with no independent existence (the author, 2026-10-26; chapter 7's note)
+atta: self | soul, spirit, essence, ego
+anattā: not-self | non-self, no-self, impersonal, without self, selfless
+saṃsāra: cycle of rebirth
+mettā: goodwill | friendliness, benevolence, loving-kindness   # DPD
+karuṇā: compassion | sympathy, kindness, pity   # DPD
+muditā: happiness for others | appreciation, sympathetic joy, gladness   # DPD
+upekkhā: equanimity | mental balance, mental poise, non-reactivity   # DPD
+sotāpanna: stream-enterer
+arahant: liberated one | perfected one, awakened being, worthy one
+tathāgata: thus-gone one
+sabbaññu: All Knowing | omniscient, the omniscient one
+sabbaññū: All Knowing | omniscient, the omniscient one
+citta: mind
+cetasika: mental factor
+saññā: apperception | perception, recognition
+āyatana: sense base
+
+# the eightfold path, as the author's Pali Buddhist Texts chapter renders it; ariyo aṭṭhaṅgiko maggo in full is "the path of the
+# liberated in eight parts", shortened to "eightfold path" (the author, 2026-10-27): ariya in that phrase is "the liberated"
+sammādiṭṭhi: right view
+sammāsaṅkappa: right resolve | right intention, right thought
+sammāvācā: right speech
+sammākammanta: right action | right conduct
+sammāājīva: right livelihood | right way of living
+sammāvāyāma: right effort
+sammāsati: right awareness | right mindfulness
+sammāsamādhi: right focus | right concentration
+rūpa: form | materiality
+# renderings confirmed in the textbook read-through of 2026-10-26
+ariya: liberated | noble, pure, holy   # the author's ruling of 2026-10-29: ariya is always "liberated"
+ariyasāvaka: disciple of the liberated | awakened disciple, noble disciple, pure disciple
+abhisambuddha: fully awakened | fully realised, fully enlightened, full understanding
+brahmacariya: the optimal life | the pure life, the holy life, the spiritual life, celibacy
+dhātu: component | element
+ādesanā: mind reading | telepathy, mind-reading
+puthujjana: an ordinary person | a common worldling, a worldling
+pahīna: given up | abandoned
+# nibbidā/nibbindati: "disenchanted" (the author, 2026-11-01); "gives up" was the earlier gloss
+nibbindati: is disenchanted | gives up, becomes dispassionate, is disgusted, becomes disillusioned
+nibbidā: disenchantment | giving up, revulsion, disillusionment, dis-enchantment, disgust
+# the author's rulings of 2026-10-27 (textbook bonus chapter)
+samaṇa: wanderer | ascetic, recluse, contemplative, mendicant
+# paribbājaka is "renunciant", never "wanderer", which is samaṇa's word (the author, 2026-11-01)
+paribbājaka: renunciant | wanderer, wandering ascetic, mendicant, itinerant ascetic
+samaṇabrāhmaṇa: religious practitioners | ascetics and brahmins, recluses and brahmins
+uddhaccakukkucca: restlessness and remorse | restlessness and uneasiness, agitation and anxiety, restlessness and worry
+sampajānakārī: acting with clear comprehension | attentive to, fully aware
+vepulla: maturity | expansion, full development
+# the author's rulings of 2026-11-01 (the tidipa Khandhaka pilot, section 1.5)
+saddhā: confidence | faith, conviction, trust, belief
+anacchariya: natural | wonderful, marvellous, spontaneous, astonishing   # anacchariyā gāthāyo "natural verses"; the DPD's "natural; spontaneous", not the commentarial "more wonderful"
+vihiṃsasaññī: perceiving it as troublesome | with an apperception of trouble, perceiving trouble   # the one phrase where saññā is "perceiving", by the author's ruling
+# verse epithets stay as vocatives with the gloss in parentheses, not translated: Sumedha (The Sage), Samantacakkhu (The All-Seeing One),
+# Vīra (The Brave), Vijitasaṅgāma (Victorious in War), Satthavāha (Caravan Leader), Aṇaṇa (Free of Obligation), `vimala` (Stainless One)
+# the report's other points, accepted by the author the same day (2026-11-01)
+ālaya: attachment | craving, desire, clinging, reliance   # anālaya in the third realisation is "non-attachment"
+idappaccayatā: specific causality | specific conditionality, conditionality, this/that conditionality
+amata: deathless | immortal, immortality, deathless state, nectar, ambrosia
+buddhacakkhu: Buddha-eye | eye of a Buddha, Buddha's eye, eye of complete understanding
+# Rulings of 2026-11-01 (the author, on the Khandhaka sections' reports)
+arahatta: liberated state | arahantship, arahatship, state of a liberated one, awakened state, enlightenment, perfection
+dhammacakkhu: Dhamma Eye | insight into the dhamma, eye of Dhamma, Dhamma eye, vision of the Dhamma, eye of truth
+jaṭila: matted hair ascetic | matted-hair ascetic, dreadlocked ascetic, fire-worshipping ascetic, fire ascetic
+# upasampadā: "higher ordination" in the Vinaya; "taking up" where the context is not ordination (the author, 2026-11-01)
+upasampadā: higher ordination | full ordination, acceptance, admission
+# assāsaka: "wish" or "aspiration" (the author, 2026-11-01); the DPD's "consolation" gives way
+assāsaka: aspiration | wish, consolation, comfort, solace
+kisakovadāna: instructor of the kisaka (an ascetic movement) | instructor of the lean, thin instructor, called the Emaciated
+pacchāsamaṇa: attendant monk | attendant wanderer, accompanying monk, junior monk, attendant
