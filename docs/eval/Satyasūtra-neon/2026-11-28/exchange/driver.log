@@ -1,0 +1,14 @@
+== /Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/s/Satyasūtra.md
+stage 1: 4 block(s) [0.1…3.4]
+   call 001 stage1: answered after 99 s, 1063 characters
+stage 2: 7 unit(s) [0.1…3.4]
+   call 002 stage2: answered after 130 s, 11114 characters
+stage 3: the free translation's own words for 7 sentence(s) [0.1…3.4]
+   call 003 stage3.copy: answered after 43 s, 1089 characters
+stage 3: edit pass 1, 5 sentence(s) [0.1…3.4]
+   call 004 stage3: answered after 108 s, 1342 characters
+   call 005 stage3.judge: answered after 51 s, 26 characters
+stage 3: edit pass 2, 1 sentence(s) [0.1…3.4]
+   call 006 stage3: answered after 94 s, 973 characters
+   -> docs/eval/Satyasūtra-neon/2026-11-28/run/out.md
+   7 segments, 6 model calls, 527s; the run's files: docs/eval/Satyasūtra-neon/2026-11-28/run

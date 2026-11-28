@@ -1,0 +1,8 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+using gemma4:26b-mlx through Ollama at http://127.0.0.1:11434, context 262144 tokens …
+stage 3: draft 21 sentence(s) [0.1…10.1]
+stage 3: refine 1 sentence(s) [0.1…10.1]
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage3/gemma-26b/D3/i1/run/out.md
+   21 segments, 3 model calls, 1360s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage3/gemma-26b/D3/i1/run
+[timed] stage 3 D3 i1 run (draft + check-driven refine passes + judge; thinking on): 1360.1 s, exit 0
+exit 0

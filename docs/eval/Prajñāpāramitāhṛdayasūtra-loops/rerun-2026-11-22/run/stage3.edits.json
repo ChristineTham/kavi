@@ -1,0 +1,74 @@
+[
+  {
+    "n": "3.1",
+    "word": "vyavalokayati",
+    "issue": "meaning",
+    "fault": "vyavalokayati means 'examines' + sma (past); the translation says 'looked back and saw that the five collections are empty of intrinsic nature,' rendering paśyati and its object from 3.2 in this sentence",
+    "sentence": "Ārya Avalokiteśvara Bodhisattva, practising the practice of the profound perfection of wisdom, examined.",
+    "pass": 1,
+    "ground": "`vyavalokayati` (vyavalokayati (singular, present, 3rd person) — examines)",
+    "status": "applied",
+    "find": "looked back and saw that",
+    "replace": "examined.",
+    "words_replaced": 5,
+    "judged": "reverted"
+  },
+  {
+    "n": "3.2",
+    "word": "skandhāḥ",
+    "issue": "grammar",
+    "fault": "skandhāḥ is nominative plural and per the Check is a sentence by itself ('there are …'); tān is the accusative object of paśyati; the free translation has no sentence for this one",
+    "sentence": "There are five collections, and he sees them as empty of intrinsic nature.",
+    "pass": 1,
+    "ground": "`skandhāḥ` (skandha (masculine, nominative, plural) — collections)",
+    "status": "written",
+    "judged": "kept"
+  },
+  {
+    "n": "9.1",
+    "word": "tasmāt",
+    "issue": "grammar",
+    "fault": "the free translation has no sentence for this one; the analysis requires jñātavyaḥ 'to be known', the list of incantations, sarvaduḥkhapraśamanaḥ rendered per the Check as 'having the pacifying of all dissatisfaction', satyam 'truth' and amithyatvāt 'from non-falsity', and prajñāpāramitāyām ukto mantraḥ 'the incantation spoken in the perfection of wisdom'",
+    "sentence": "Therefore one should know the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the unequalled incantation, having the pacifying of all dissatisfaction, being truth, free from falsity, the incantation spoken in the perfection of wisdom.",
+    "pass": 1,
+    "ground": "`tasmāt` (tasmāt (indeclinable) — therefore)",
+    "status": "written",
+    "judged": "kept"
+  },
+  {
+    "n": "9.2",
+    "word": "tadyathā",
+    "issue": "meaning",
+    "fault": "tadyathā means 'namely' not 'It is thus—'; pāragate per rule 3 is 'gone to the other shore' not 'gone beyond'; pārasaṃgate per rule 3 is 'fully gone to the other shore' not 'gone completely beyond'; the free translation has no sentence for this one",
+    "sentence": "Namely— `gate` (gone), `gate` (gone), `pāragate` (gone to the other shore), `pārasaṃgate` (fully gone to the other shore), `bodhi` (awakening). Hail!",
+    "pass": 1,
+    "ground": "`tadyathā` (tadyathā (indeclinable, compound of tad + yathā) — namely)",
+    "status": "written",
+    "judged": "kept"
+  },
+  {
+    "n": "10.1",
+    "word": "iti",
+    "issue": "grammar",
+    "fault": "the free translation has no sentence for this one; the analysis gives iti 'thus', prajñāpāramitāhṛdayasūtraṃ 'Heart Sūtra of the Perfection of Wisdom', samāptam 'completed'",
+    "sentence": "Thus the Heart Sūtra of the Perfection of Wisdom is completed.",
+    "pass": 1,
+    "ground": "`iti` (iti (indeclinable) — thus)",
+    "status": "written",
+    "judged": "kept"
+  },
+  {
+    "n": "3.1",
+    "word": "vyavalokayati",
+    "issue": "meaning",
+    "fault": "The analysis glosses vyavalokayati as 'examines' (with sma making it past: 'examined'); the translation says 'looked back and saw', adding 'looked back' which no word of the analysis supports and using 'saw' instead of 'examined'",
+    "sentence": "Ārya Avalokiteśvara Bodhisattva, practising the practice of the profound perfection of wisdom, examined that",
+    "pass": 2,
+    "ground": "`vyavalokayati` (vyavalokayati (singular, present, 3rd person) — examines)",
+    "status": "applied",
+    "find": "looked back and saw",
+    "replace": "examined",
+    "words_replaced": 4,
+    "judged": "reverted"
+  }
+]

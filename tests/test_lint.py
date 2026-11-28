@@ -49,10 +49,12 @@ def test_tense_and_heading(dpd):
     fixed, findings = lint(an, "At one time the Blessed One was living among the Kurus.", s.glossary_map)
     assert "lives among" in fixed and "the Bhagavā lives" in fixed
     an2 = analyse_text(dpd, "Paṭiccasamuppāda")
-    fixed2, _ = lint(an2, "Dependent Origination (Paṭiccasamuppāda)", s.glossary_map)
-    assert fixed2 == "`Paṭiccasamuppāda` (Dependent Origination)"
+    fixed2, _ = lint(an2, "Contingent Coarising (Paṭiccasamuppāda)", s.glossary_map)
+    assert fixed2 == "`Paṭiccasamuppāda` (Contingent Coarising)"
+    older, _ = lint(an2, "Dependent Origination (Paṭiccasamuppāda)", s.glossary_map)                # a rendering the glossary has ruled out gives way to the ruling (the author, 2026-11-24)
+    assert older == "`Paṭiccasamuppāda` (contingent coarising)"
     fixed3, _ = lint(an2, "2.1 Paṭiccasamuppāda", s.glossary_map)
-    assert fixed3 == "2.1 `Paṭiccasamuppāda` (dependent origination)"
+    assert fixed3 == "2.1 `Paṭiccasamuppāda` (contingent coarising)"
     an3 = analyse_text(dpd, "Etassa dhammassa ananubodhā saṃsāraṃ nātivattati.")
     fixed4, _ = lint(an3, "Through non-comprehension of this teaching it does not transcend the cycle of rebirth.", s.glossary_map)
     assert "this teaching" in fixed4 and "`saṃsāraṃ` (cycle of rebirth)" in fixed4      # dhamma is left to the translator
@@ -61,7 +63,7 @@ def test_tense_and_heading(dpd):
 def test_italic_pali_duplicates(dpd):
     an = analyse_text(dpd, "Gambhīro cāyaṃ paṭiccasamuppādo. Saṃsāraṃ nātivattati.")
     fixed, _ = lint(an, "How deep this dependent origination (*paṭiccasamuppāda*) is. It does not transcend the cycle of rebirth (*saṃsāra*).", s.glossary_map)
-    assert "`paṭiccasamuppādo` (dependent origination)" in fixed and "(*paṭiccasamuppāda*)" not in fixed
+    assert "`paṭiccasamuppādo` (contingent coarising)" in fixed and "(*paṭiccasamuppāda*)" not in fixed       # the older rendering gives way to the glossary's
     assert "`saṃsāraṃ` (cycle of rebirth)" in fixed and "(*saṃsāra*)" not in fixed
 
 
@@ -91,9 +93,9 @@ def test_glossary_gloss_replaces_other_renderings(dpd):
 def test_no_edit_inside_term_span_and_alternatives(dpd):
     alts = {"saṅkhāra": ["mental fabrication"], "nāmarūpa": ["name and form"]}
     an = analyse_text(dpd, "Katamo paṭiccasamuppādo? Saṅkhāranirodhā viññāṇanirodho; nāmarūpanirodhā saḷāyatananirodho. Evametassa samudayo hoti.")
-    draft = "What is `paṭiccasamuppādo` (dependent origination)? With the cessation of mental fabrications, consciousness ends; with the cessation of name-and-form, the six sense bases end. Such is the origin of this."
+    draft = "What is `paṭiccasamuppādo` (contingent coarising)? With the cessation of mental fabrications, consciousness ends; with the cessation of name-and-form, the six sense bases end. Such is the origin of this."
     fixed, _ = lint(an, draft, s.glossary_map, alternatives=alts)
-    assert "(dependent origination)" in fixed and "`samudayo`" not in fixed.split("?")[0]
+    assert "(contingent coarising)" in fixed and "`samudayo`" not in fixed.split("?")[0]
     assert "mental fabrications" not in fixed and "mental constructions" in fixed
     assert "name-and-form" not in fixed and "phenomenal objects" in fixed
 
@@ -193,3 +195,23 @@ def test_every_alternative_gives_way_and_alms_is_no_plural():
     an = [Analysis(surface="paccayo", key="paccayo", headwords=[h])]
     fixed, _ = lint(an, "A requisite arises from a condition.", {"paccaya": "cause"}, alternatives={"paccaya": ["condition", "requisite"]}, glossed={"paccaya"})
     assert "condition" not in fixed and "requisite" not in fixed
+
+
+def test_glossary_alternative_substring_and_article_agreement():
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        h = Headword(1, "hetu", "hetu", "masc", "", "primary cause", "", "", "", "", "", "", "", parses=["masc acc sg"])
+        an = [Analysis(surface="hetuṃ", key="hetuṃ", headwords=[h])]
+        fixed, _ = lint(an, "Whatever arises from a primary cause, he declared their primary cause.",
+                        {"hetu": "primary cause"}, alternatives={"hetu": ["cause", "reason", "root cause"]})
+        assert "primary primary" not in fixed
+        assert "primary `hetu`" not in fixed
+        assert "`hetu` (primary cause)" in fixed
+
+        b = Headword(2, "bodhi", "bodhi", "fem", "", "awakening", "", "", "", "", "", "", "", parses=["fem acc sg"])
+        an2 = [Analysis(surface="bodhiṃ", key="bodhiṃ", headwords=[b])]
+        fixed2, _ = lint(an2, "Having made an awakening tree.", {"bodhi": "awakening"}, alternatives={"bodhi": ["enlightenment"]})
+        assert "a `bodhi` (awakening) tree" in fixed2
+        assert "an `bodhi`" not in fixed2
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())

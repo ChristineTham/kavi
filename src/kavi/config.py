@@ -60,14 +60,6 @@ def memory_tier() -> str:
     return "128GB"
 
 
-def _default_release_translator() -> bool:
-    """On machines with >= 90 GB RAM (128GB tier), keep both models resident for 0s turnaround."""
-    env = os.environ.get("KAVI_RELEASE_TRANSLATOR")
-    if env is not None:
-        return env.lower() not in ("0", "false", "no")
-    return system_ram_gb() < 90
-
-
 def _default_sqlite_cache_kb() -> int:
     """Tune SQLite cache size by memory tier: 32MB for 32GB, 64MB for 64GB, 256MB for 128GB."""
     tier = memory_tier()
@@ -94,32 +86,61 @@ _GLOSSARY_CACHE: dict = {}
 @dataclass
 class Settings:
     data_dir: Path = field(default_factory=_data_dir)
-    model: str = field(default_factory=default_model)
-    translate_model: str = ""
-    eval_model: str = ""
-    max_rounds: int = 5            # review/revise rounds per batch (0 = translate only)
-    max_tokens: int = 2048         # generation cap per model call
-    eval_batch_words: int = 400    # paragraphs are reviewed together up to this many Pāḷi words
-    thinking: bool = False         # let the instruction-tuned model think before it answers
-    release_translator: bool = field(default_factory=_default_release_translator)  # True on <=64GB, False on 128GB
+    model: str = field(default_factory=default_model)   # the model of every stage, unless a stage names its own
+    # The three stages (plan section 2.2): the widest context, a model and a thinking level for each, and no fixed batches.
+    model1: str = ""               # the model of Stage 1, 2 and 3; "" = $KAVI_STAGE<n>_MODEL, else `model`
+    model2: str = ""
+    model3: str = ""
+    think1: bool | str = True      # thinking per stage: on or off, or a level name the model knows (qwen3.8: low, medium, xhigh)
+    think2: bool | str = True
+    think3: bool | str = True
+    context_tokens: int = 0        # the context window each request asks for; 0 = the model's own maximum, read from the server
+    max_output_tokens: int = 0     # a hard cap on one reply; 0 = none (each call asks for its work, its thinking and a margin)
+    thinking_headroom: int = 16384 # tokens a thinking call may spend thinking, on top of its reply (the loops tune it)
+    stage3_align: bool = False     # Stage 3 also asks, word by word, which words of the analysis the sentence has no English for, and shows each as a problem (measured: it finds
+    #                                them; tried in one run: the mends it prompts are not yet safe, so it is off unless asked for: --stage3-align)
+    stage3_passes: int = 3         # the backstop on Stage 3's refine passes (reported if hit; 0 = the draft alone): D1 gained nearly all in pass 1 and the loop ends when no unit improves
+    plain_terms: bool = False      # True: no first-use `term` (gloss) wrapping in Stage 3's English
+    stage1_off: tuple[str, ...] = ()   # Stage 1 prompt sections switched off (stage1.SECTIONS names them)
     sqlite_cache_kb: int = field(default_factory=_default_sqlite_cache_kb)
-    metal_cache_interval: int = 10 # clear Metal cache every N segments during generation
-    context_segments: int = 2      # preceding segments shown to the translate model, for consistent formulas
-    temperature: float = 0.0
+    temperature: float = 0.0       # decoding of a call that does not think: greedy
+    thinking_sampling: bool = True # a call that thinks is sampled as its model's makers say (ollama.thinking_sampling); False: greedy as well
+    seed: int = 20261114           # the sampling seed: the same prompt and seed give the same answer, so a run can be repeated
+    parse_policy: str = "auto"     # who decides the reading (parse) of a word in Stage 2: "lexicon", the dictionary's first candidate always (the model writes the glosses; its number is
+                                   # recorded and counted); "words", the first candidate unless the model's number names another WORD (stem or cut); "model", the number the model gave;
+                                   # "auto": lexicon for Sanskrit (measured on the Heart Sūtra over six iterations: the model's number was never right against the first candidate and
+                                   # three times in four wrong where it named another word), model for Pāḷi (not yet measured)
+    compound_check: bool = True    # Stage 2 (Sanskrit): the compound words whose gloss shows no word relating their members (knowledge exhaustion) are asked again once, in a short call about those words alone
     cache_dir: Path = HOME / ".cache" / "kavi"
     lang: str = "pi"               # "pi" Pāli (the Digital Pāḷi Dictionary) or "sa" Sanskrit (vidyut and the Cologne dictionaries)
     glossary: Path | None = Path(__file__).with_name("glossaries") / "default.txt"   # "term: gloss" lines; None disables
 
     def __post_init__(self) -> None:
-        if not self.translate_model:
-            self.translate_model = os.environ.get("KAVI_TRANSLATE_MODEL", self.model)
-        if not self.eval_model:
-            self.eval_model = os.environ.get("KAVI_EVAL_MODEL", self.model)
+        for stage in (1, 2, 3):                # one model per stage, by default the one model of the run
+            if not getattr(self, f"model{stage}"):
+                setattr(self, f"model{stage}", os.environ.get(f"KAVI_STAGE{stage}_MODEL", self.model))
         self.name_models()
 
     def name_models(self) -> None:
-        """One spelling per model, so that two roles naming the same model are seen to share it."""
-        self.translate_model, self.eval_model = ollama.canonical(self.translate_model), ollama.canonical(self.eval_model)
+        """One spelling per model, so that two stages naming the same model are seen to share it."""
+        for stage in (1, 2, 3):
+            setattr(self, f"model{stage}", ollama.canonical(getattr(self, f"model{stage}")))
+
+    def model_for(self, stage: int) -> str:
+        """The model that runs Stage 1, 2 or 3."""
+        return getattr(self, f"model{stage}")
+
+    def parse_policy_for(self) -> str:
+        """The policy in force: the setting, or for "auto" the language's own (Sanskrit: the lexicon's order decides the form for local models, while agent-* frontier models choose their own parse; Pāḷi: the model's number)."""
+        if self.parse_policy == "auto":
+            if self.lang == "sa" and not str(self.model_for(2)).startswith("agent-"):
+                return "lexicon"
+            return "model"
+        return self.parse_policy
+
+    def think_for(self, stage: int) -> bool | str:
+        """Thinking for Stage 1, 2 or 3: on or off, or a level name."""
+        return getattr(self, f"think{stage}")
 
     def use_language(self, lang: str) -> None:
         """Switch the language; the default glossary follows it unless one was given."""
@@ -184,8 +205,9 @@ class Settings:
     def decon_json(self) -> Path:
         return self.data_dir / "deconstructor_output.json"
 
-    def check(self, all_languages: bool = False) -> list[str]:
-        """Human-readable list of what is missing."""
+    def check(self, all_languages: bool = False, models: bool = True, stages: tuple[int, ...] = (1, 2, 3)) -> list[str]:
+        """Human-readable list of what is missing: the language's data and, unless ``models`` is off, the model of each of ``stages``
+        (a run that reads a stage from its recorded file needs no model for it)."""
         problems = []
         langs = ["pi", "sa"] if all_languages else [self.lang]
         if "sa" in langs:
@@ -202,11 +224,12 @@ class Settings:
                 problems.append(f"deconstructor_output.json not found in {self.data_dir} (optional: sandhi splitting "
                                 "then relies on the lookup table and Kaccāyana heuristics alone)")
         checked: set[str] = set()
-        for label, path in (("translate model", self.translate_model), ("review model", self.eval_model)):
+        for stage in stages if models else ():
+            path = self.model_for(stage)
             if not path or path in checked:
                 continue
             checked.add(path)
             why = model_problem(path)
             if why:
-                problems.append(f"{label}: {why}")
+                problems.append(f"stage {stage} model: {why}")
         return problems

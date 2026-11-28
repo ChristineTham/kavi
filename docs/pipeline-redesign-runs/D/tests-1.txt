@@ -1,0 +1,42 @@
+.................FF.....                                                 [100%]
+=================================== FAILURES ===================================
+_ test_a_unit_the_model_missed_is_asked_for_again_and_one_it_never_writes_falls_back_to_its_glosses _
+
+dpd = <kavi.dpd.DPD object at 0x106de5b20>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-156/test_a_unit_the_model_missed_i0')
+
+    def test_a_unit_the_model_missed_is_asked_for_again_and_one_it_never_writes_falls_back_to_its_glosses(dpd, tmp_path):
+        only = {k: v for k, v in DRAFT.items() if k != "2.1"}
+        model = s3_model(draft=lambda prompt: numbered({"2.1": DRAFT["2.1"]}) if "Write only these numbered sentences" in prompt else numbered(only))
+        tr, units = staged(dpd, tmp_path, model, stage3_passes=0)
+        result = stage3.run(tr, units, FREE)
+        assert len(model.calls) == 2 and result.stats["reasks"] == 1 and "Write only these numbered sentences: 2.1." in model.calls[1][0][-1]["content"]
+        assert result.lines["2.1"].startswith("At one time")
+        never = s3_model(draft=lambda prompt: numbered(only))
+        tr2, units2 = staged(dpd, tmp_path / "b", never, stage3_passes=0)
+        result2 = stage3.run(tr2, units2, FREE)
+        assert result2.stats["fallback"] == 1 and units2[1].rejected and "glosses stand" in units2[1].rejected[0]
+>       assert "g1" in result2.lines["2.1"]
+E       AssertionError: assert 'g1' in 'G1 g2 Bhagavā Kuru g5'
+
+tests/test_stages.py:334: AssertionError
+____________ test_the_checks_are_warnings_and_none_triggers_a_retry ____________
+
+dpd = <kavi.dpd.DPD object at 0x106de5b20>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-156/test_the_checks_are_warnings_a0')
+
+    def test_the_checks_are_warnings_and_none_triggers_a_retry(dpd, tmp_path):
+        bad = dict(DRAFT, **{"3.1": "Atha kho āyasmā ānando bhagavantaṃ etadavoca.", "1.1": "A [nominative singular] line."})
+        model = s3_model(draft=numbered(bad))
+        tr, units = staged(dpd, tmp_path, model, stage3_passes=0)
+        result = stage3.run(tr, units, FREE)
+        assert len(model.calls) == 1                                           # the faults were found, not retried
+>       assert any("copies the source" in w for w in result.warnings["3.1"])
+E       assert False
+E        +  where False = any(<generator object test_the_checks_are_warnings_and_none_triggers_a_retry.<locals>.<genexpr> at 0x106dcd630>)
+
+tests/test_stages.py:343: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_stages.py::test_a_unit_the_model_missed_is_asked_for_again_and_one_it_never_writes_falls_back_to_its_glosses
+FAILED tests/test_stages.py::test_the_checks_are_warnings_and_none_triggers_a_retry
+2 failed, 22 passed in 0.33s

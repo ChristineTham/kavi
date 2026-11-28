@@ -1,0 +1,864 @@
+{
+ "lang": "sa",
+ "pages": {
+  "heart.mdx": {
+   "units": {
+    "1.1": {
+     "source": "āryāvalokiteśvaro bodhisatvo gambhīrāṃ prajñāpāramitācaryāṃ caramāṇo vyavalokayati sma pañcaskandhāṃs tāṃś ca svabhāvaśūnyān paśyati sma",
+     "author": [
+      "🚹⨀①(āryāvalokiteśvara)",
+      "🚹⨀①(bodhisattva)",
+      "🚺⨀②(gambhīra)",
+      "🚺⨀②🆎(prajñā+pāramitā+caryā)",
+      "🚹⨀①🔽(māna)(caramāṇa)",
+      "🟢⨀🤟▶️(vyavalokayati)",
+      "⏏️(sma)",
+      "🚹⨂②🆎(pañca+skandha)",
+      "*️⃣🤟🚹⨂②(tad)",
+      "⏏️(ca)",
+      "🚹⨂②🆎(sva+bhāva+śūnya)",
+      "🟢⨀🤟▶️(paśyati)",
+      "⏏️(sma)"
+     ],
+     "kavi": [
+      {
+       "surface": "āryāvalokiteśvaro",
+       "first": "🚹⨀①(āryāvalokiteśvara)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "bodhisatvo",
+       "first": "🚹⨀①(bodhisattva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "gambhīrāṃ",
+       "first": "🚺⨀②(gambhīra)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "prajñāpāramitācaryāṃ",
+       "first": "🚺⨀②🆎(prajñā+pāramitā+caryā)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "caramāṇo",
+       "first": "🚹⨀①🔽(māna)(caramāṇa)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "vyavalokayati",
+       "first": "🟢⨀🤟▶️(vyavalokayati)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "sma",
+       "first": "⏏️(sma)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "pañcaskandhāṃs",
+       "first": "🚹⨂②🆎(pañca+skandha)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "tāṃś",
+       "first": "*️⃣🤟🚹⨂②(tad)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "ca",
+       "first": "⏏️(ca)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "svabhāvaśūnyān",
+       "first": "🚹⨂②🆎(sva+bhāva+śūnya)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "paśyati",
+       "first": "🟢⨀🤟▶️(paśyati)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "sma",
+       "first": "⏏️(sma)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": true
+    },
+    "2.1": {
+     "source": "iha śāriputra rūpam eva śūnyatā śūnyataiva rūpaṃ rūpān na pṛthak śūnyatā śūnyatāyā na pṛthag rūpaṃ",
+     "author": [
+      "⏏️(iha)",
+      "🚹⨀⓪(śāriputra)",
+      "🚻⨀①(rūpa)",
+      "⏏️(eva)",
+      "🚺⨀①(śūnyatā)",
+      "🚺⨀①(śūnyatā)",
+      "⏏️(eva)",
+      "🚻⨀①(rūpa)",
+      "🚻⨀⑤(rūpa)",
+      "⏏️(na)",
+      "⏏️(pṛthak)",
+      "🚺⨀①(śūnyatā)",
+      "🚺⨀⑤(śūnyatā)",
+      "⏏️(na)",
+      "⏏️(pṛthak)",
+      "🚻⨀①(rūpa)"
+     ],
+     "kavi": [
+      {
+       "surface": "iha",
+       "first": "⏏️(iha)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "śāriputra",
+       "first": "🚹⨀①(śāriputra)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "rūpam",
+       "first": "🚻⨀①(rūpa)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "eva",
+       "first": "⏏️(eva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "śūnyatā",
+       "first": "🚺⨀①(śūnyatā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "śūnyatā",
+       "first": "🚺⨀①(śūnyatā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "eva",
+       "first": "⏏️(eva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "rūpaṃ",
+       "first": "🚻⨀①(rūpa)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "rūpān",
+       "first": "🚹⨂②(rūpa)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "pṛthak",
+       "first": "⏏️(pṛthak)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "śūnyatā",
+       "first": "🚺⨀①(śūnyatā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "śūnyatāyā",
+       "first": "🚺⨀⑤(śūnyatā)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "pṛthag",
+       "first": "⏏️(pṛthak)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "rūpaṃ",
+       "first": "🚻⨀①(rūpa)",
+       "n_candidates": 3
+      }
+     ],
+     "aligned": true
+    },
+    "2.2": {
+     "source": "evam eva vedanā-saṃjñā-saṃskāra-vijñānaṃ",
+     "author": [
+      "⏏️(evam)",
+      "⏏️(eva)",
+      "🚻⨀①🆎(vedanā+saṃjñā+saṃskāra+vijñāna)"
+     ],
+     "kavi": [
+      {
+       "surface": "evam",
+       "first": "⏏️(evam)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "eva",
+       "first": "⏏️(eva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "vedanā-saṃjñā-saṃskāra-vijñānaṃ",
+       "first": "🚻⨀①🆎(vedanā+saṃjñā+saṃskāra+vijñāna)",
+       "n_candidates": 3
+      }
+     ],
+     "aligned": true
+    },
+    "3.1": {
+     "source": "iha śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā avimalā anūnā aparipūrṇāḥ",
+     "author": [
+      "⏏️(iha)",
+      "🚹⨀⓪(śāriputra)",
+      "🚹⨂①🆎(sarva+dharma)",
+      "🚹⨂①🆎(śūnyatā+lakṣaṇa)",
+      "🚹⨂①🔽(ta)🆎(na+utpanna)",
+      "🚹⨂①🔽(ta)🆎(na+niruddha)",
+      "🚹⨂①🆎(na+mala)",
+      "🚹⨂①🆎(na+vimala)",
+      "🚹⨂①🆎(na+ūna)",
+      "🚹⨂①🔽(ta)🆎(na+paripūrṇa)"
+     ],
+     "kavi": [
+      {
+       "surface": "iha",
+       "first": "⏏️(iha)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "śāriputra",
+       "first": "🚹⨀①(śāriputra)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "sarvadharmāḥ",
+       "first": "🚹⨂①🆎(sarva+dharma)",
+       "n_candidates": 5
+      },
+      {
+       "surface": "śūnyatālakṣaṇā",
+       "first": "🚺⨀①🆎(śūnyatā+lakṣaṇa)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "anutpannā",
+       "first": "🚺⨀①🔽(ta)🆎(na+utpanna)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "aniruddhā",
+       "first": "🚺⨀①🔽(ta)🆎(na+niruddha)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "amalā",
+       "first": "🚺⨀①🆎(na+mala)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "avimalā",
+       "first": "🚻⨀③🆎(na+vimalā)",
+       "n_candidates": 7
+      },
+      {
+       "surface": "anūnā",
+       "first": "🚺⨀①🆎(na+ūna)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "aparipūrṇāḥ",
+       "first": "🚹⨂①🆎(na+paripūrṇa)",
+       "n_candidates": 5
+      }
+     ],
+     "aligned": true
+    },
+    "4.1": {
+     "source": "tasmāc chāriputra śūnyatāyāṃ na rūpaṃ na vedanā na saṃjñā na saṃskārāḥ na vijñānaṃ, na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ na cakṣurdhātur yāvan na manovijñānadhātur nāvidyā nāvidyākṣayo yāvan na jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkha-samudaya-nirodha-mārgā na jñānaṃ na prāptiḥ",
+     "author": [
+      "⏏️(tasmāt)",
+      "🚹⨀⓪(śāriputra)",
+      "🚺⨀⑦(śūnyatā)",
+      "⏏️(na)",
+      "🚻⨀①(rūpa)",
+      "⏏️(na)",
+      "🚺⨀①(vedanā)",
+      "⏏️(na)",
+      "🚺⨀①(saṃjñā)",
+      "⏏️(na)",
+      "🚹⨂①(saṃskāra)",
+      "⏏️(na)",
+      "🚻⨀①(vijñāna)",
+      "⏏️(na)",
+      "🚻⨂①🆎(cakṣus+śrotra+ghrāṇa+jihvā+kāya+manas)",
+      "⏏️(na)",
+      "🚹⨂①🆎(rūpa+śabda+gandha+rasa+spraṣṭavya+dharma)",
+      "⏏️(na)",
+      "🚹⨀①🆎(cakṣus+dhātu)",
+      "⏏️(yāvat)",
+      "⏏️(na)",
+      "🚹⨀①🆎(manas+vijñāna+dhātu)",
+      "⏏️(na)",
+      "🚺⨀①(avidyā)",
+      "⏏️(na)",
+      "🚹⨀①🆎(avidyā+kṣaya)",
+      "⏏️(yāvat)",
+      "⏏️(na)",
+      "🚻⨀①🆎(jarā+maraṇa)",
+      "⏏️(na)",
+      "🚹⨀①🆎(jarā+maraṇa+kṣaya)",
+      "⏏️(na)",
+      "🚹⨂①🆎(duḥkha+samudaya+nirodha+mārga)",
+      "⏏️(na)",
+      "🚻⨀①(jñāna)",
+      "⏏️(na)",
+      "🚺⨀①(prāpti)"
+     ],
+     "kavi": [
+      {
+       "surface": "tasmāc",
+       "first": "⏏️(tasmāt)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "chāriputra",
+       "first": "🚹⨀①(śāriputra)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "śūnyatāyāṃ",
+       "first": "🚺⨀⑦(śūnyatā)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "rūpaṃ",
+       "first": "🚻⨀①(rūpa)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "vedanā",
+       "first": "🚺⨀①(vedanā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "saṃjñā",
+       "first": "🚺⨀①(saṃjñā)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "saṃskārāḥ",
+       "first": "🚹⨂①(saṃskāra)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "vijñānaṃ",
+       "first": "🚻⨀①(vijñāna)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "cakṣuḥ",
+       "first": "🟢⨂🤟🔄(kṣāyati)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "śrotra",
+       "first": "🚻⨀⓪(śrotra)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "ghrāṇa",
+       "first": "🚹⨀①🔽(ta)(ghrāṇa)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "jihvā",
+       "first": "🚺⨀①(jihva)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "kāya",
+       "first": "🚹⨀①(kāya)",
+       "n_candidates": 7
+      },
+      {
+       "surface": "manāṃsi",
+       "first": "🚻⨂①(manas)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ",
+       "first": "🚹⨂①🆎(rūpa+śabda+gandha+rasa+spraṣṭavya+dharma)",
+       "n_candidates": 5
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "cakṣurdhātur",
+       "first": "🚹⨀①🆎(cakṣus+dhātu)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "yāvan",
+       "first": "⏏️(yāvat)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "manovijñānadhātur",
+       "first": "🚹⨀①🆎(manas+vijñāna+dhātu)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "avidyā",
+       "first": "🚺⨀①(avidyā)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "avidyākṣayo",
+       "first": "🚹⨀①🆎(avidyā+kṣaya)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "yāvan",
+       "first": "⏏️(yāvat)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "jarāmaraṇaṃ",
+       "first": "🚻⨀①🆎(jarā+maraṇa)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "jarāmaraṇakṣayo",
+       "first": "🚹⨂①🆎(jarā+na+mara+nakṣi)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "duḥkha-samudaya-nirodha-mārgā",
+       "first": "🚹⨀①🆎(duḥkha+samudaya+nirodha+mārga)",
+       "n_candidates": 8
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "jñānaṃ",
+       "first": "🚻⨀①(jñāna)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "na",
+       "first": "⏏️(na)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "prāptiḥ",
+       "first": "🚺⨀①(prāpti)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": false
+    },
+    "5.1": {
+     "source": "tasmāc chāriputra aprāptitvād bodhisatvaḥ prajñāpāramitām āśritya viharaty acittāvaraṇaś cittāvaraṇanāstitvād atrasto viparyāsātikrānto niṣṭhanirvāṇaḥ",
+     "author": [
+      "⏏️(tasmāt)",
+      "🚹⨀⓪(śāriputra)",
+      "🚻⨀⑤🔽(tva)🆎(na+prāpti)",
+      "🚹⨀①(bodhisattva)",
+      "🚺⨀②🆎(prajñā+pāramitā)",
+      "🔽(ya)(āśrayati)",
+      "🟢⨀🤟▶️(viharati)",
+      "🚹⨀①🆎(na+citta+āvaraṇa)",
+      "🚻⨀⑤🔽(tva)🆎(citta+āvaraṇa+nāstitva)",
+      "🚹⨀①🔽(ta)🆎(na+trasta)",
+      "🚹⨀①🆎(viparyāsa+atikrānta)",
+      "🚹⨀①🆎(niṣṭhā+nirvāṇa)"
+     ],
+     "kavi": [
+      {
+       "surface": "tasmāc",
+       "first": "⏏️(tasmāt)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "chāriputra",
+       "first": "🚹⨀①(śāriputra)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "aprāptitvād",
+       "first": "🚻⨀⑤🔽(tva)🆎(na+prāpti)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "bodhisatvaḥ",
+       "first": "🚹⨀①(bodhisattva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "prajñāpāramitām",
+       "first": "🚺⨀②🆎(prajñā+pāramitā)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "āśritya",
+       "first": "🔽(ya)(āśrayati)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "viharaty",
+       "first": "🟢⨀🤟▶️(viharati)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "acittāvaraṇaś",
+       "first": "🚹⨀①🆎(na+citta+āvaraṇa)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "cittāvaraṇana",
+       "first": "🚻⨀①🆎(citta+avara+nanā)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "astitvād",
+       "first": "🚻⨀⑤🔽(tva)(astitva)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "atrasto",
+       "first": "🚹⨀①🔽(ta)🆎(na+trasta)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "viparyāsātikrānto",
+       "first": "🚹⨀①🔽(ta)🆎(viparyāsa+atikrānta)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "niṣṭhanirvāṇaḥ",
+       "first": "🚹⨀①🆎(niṣṭha+nirvāṇa)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": false
+    },
+    "5.2": {
+     "source": "tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitām āśritya anuttarāṃ samyaksambodhim abhisambuddhāḥ",
+     "author": [
+      "🚹⨂①🆎(tri+adhvan+vyavasthita)",
+      "🚹⨂①🆎(sarva+buddha)",
+      "🚺⨀②🆎(prajñā+pāramitā)",
+      "🔽(ya)(āśrayati)",
+      "🚺⨀②🆎(na+uttara)",
+      "🚺⨀②🆎(samyak+sambodhi)",
+      "🚹⨂①🔽(ta)(abhisambuddha)"
+     ],
+     "kavi": [
+      {
+       "surface": "tryadhvavyavasthitāḥ",
+       "first": "🚹⨂①🔽(ta)🆎(tryadhva+vyavasthita)",
+       "n_candidates": 5
+      },
+      {
+       "surface": "sarvabuddhāḥ",
+       "first": "🚹⨂①🆎(sarva+buddha)",
+       "n_candidates": 5
+      },
+      {
+       "surface": "prajñāpāramitām",
+       "first": "🚺⨀②🆎(prajñā+pāramitā)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "āśritya",
+       "first": "🔽(ya)(āśrayati)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "anuttarāṃ",
+       "first": "🚺⨀②🆎(na+uttara)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "samyaksambodhim",
+       "first": "🚺⨀②🆎(samyak+sambodhi)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "abhisambuddhāḥ",
+       "first": "🚹⨂①(abhisambuddha)",
+       "n_candidates": 5
+      }
+     ],
+     "aligned": true
+    },
+    "6.1": {
+     "source": "tasmāj jñātavyaḥ prajñāpāramitā mahāmantro mahāvidyāmantro ‘nuttaramantro ‘samasamamantraḥ sarvaduḥkhapraśamanaḥ satyam amithyātvāt",
+     "author": [
+      "⏏️(tasmāt)",
+      "🚹⨀①🔽(tavya)(jñātavya)",
+      "🚺⨀①🆎(prajñā+pāramitā)",
+      "🚹⨀①🆎(mahā+mantra)",
+      "🚹⨀①🆎(mahā+vidyā+mantra)",
+      "🚹⨀①🆎(na+uttara+mantra)",
+      "🚹⨀①🆎(na+sama+sama+mantra)",
+      "🚹⨀①🆎(sarva+duḥkha+praśamana)",
+      "🚻⨀①(satya)",
+      "🚻⨀⑤🔽(tva)🆎(na+mithyātva)"
+     ],
+     "kavi": [
+      {
+       "surface": "tasmāj",
+       "first": "⏏️(tasmāt)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "jñātavyaḥ",
+       "first": "🚹⨀①🔽(tavya)(jñātavya)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "prajñāpāramitā",
+       "first": "🚺⨀①🆎(prajñā+pāramitā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "mahāmantro",
+       "first": "🚹⨀①🆎(mahā+mantra)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "mahāvidyāmantro",
+       "first": "🚹⨀①🆎(mahā+vidyā+mantra)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "anuttaramantro",
+       "first": "🚹⨀①🆎(na+uttara+mantra)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "asamasamamantraḥ",
+       "first": "🚹⨀①🆎(na+sama+sama+mantra)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "sarvaduḥkhapraśamanaḥ",
+       "first": "🚹⨀①🆎(sarva+duḥkha+praśamana)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "satyam",
+       "first": "🚻⨀①(satya)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "amithyātvāt",
+       "first": "🚻⨀⑤🔽(tva)🆎(na+mithyā)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": true
+    },
+    "7.1": {
+     "source": "prajñāpāramitāyām ukto mantraḥ tadyathā",
+     "author": [
+      "🚺⨀⑦🆎(prajñā+pāramitā)",
+      "🚹⨀①🔽(ta)(ukta)",
+      "🚹⨀①(mantra)",
+      "⏏️🆎(tad+yathā)"
+     ],
+     "kavi": [
+      {
+       "surface": "prajñāpāramitāyām",
+       "first": "🚺⨀⑦🆎(prajñā+pāramitā)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "ukto",
+       "first": "🚹⨀①🔽(ta)(ukta)",
+       "n_candidates": 2
+      },
+      {
+       "surface": "mantraḥ",
+       "first": "🚹⨀①(mantra)",
+       "n_candidates": 6
+      },
+      {
+       "surface": "tadyathā",
+       "first": "⏏️🆎(tad+yathā)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": true
+    },
+    "7.2": {
+     "source": "gate gate pāragate pārasaṃgate bodhi svāhā",
+     "author": [
+      "🚺⨀⓪🔽(ta)(gata)",
+      "🚺⨀⓪🔽(ta)(gata)",
+      "🚺⨀⓪🆎(pāra+gata)",
+      "🚺⨀⓪🆎(pāra+saṃgata)",
+      "🚺⨀⓪(bodhi)",
+      "⏏️(svāhā)"
+     ],
+     "kavi": [
+      {
+       "surface": "gate",
+       "first": "🚹⨀⑦🔽(ta)(gata)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "gate",
+       "first": "🚹⨀⑦🔽(ta)(gata)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "pāragate",
+       "first": "🚹⨀⑦🆎(pāra+gata)",
+       "n_candidates": 10
+      },
+      {
+       "surface": "pārasaṃgate",
+       "first": "🚹⨀⑦🔽(ta)🆎(pāra+saṃgata)",
+       "n_candidates": 9
+      },
+      {
+       "surface": "bodhi",
+       "first": "🚺⨀⓪(bodhi)",
+       "n_candidates": 5
+      },
+      {
+       "surface": "svāhā",
+       "first": "⏏️(svāhā)",
+       "n_candidates": 1
+      }
+     ],
+     "aligned": true
+    },
+    "8.1": {
+     "source": "iti prajñāpāramitāhṛdayaṃ samāptam",
+     "author": [
+      "⏏️(iti)",
+      "🚻⨀①🆎(prajñā+pāramitā+hṛdaya)",
+      "🚻⨀①🔽(ta)(samāpta)"
+     ],
+     "kavi": [
+      {
+       "surface": "iti",
+       "first": "⏏️(iti)",
+       "n_candidates": 1
+      },
+      {
+       "surface": "prajñāpāramitā",
+       "first": "🚺⨀①🆎(prajñā+pāramitā)",
+       "n_candidates": 4
+      },
+      {
+       "surface": "ahṛdayaṃ",
+       "first": "🚻⨀①🆎(na+hṛdaya)",
+       "n_candidates": 3
+      },
+      {
+       "surface": "samāptam",
+       "first": "🚻⨀①🔽(ta)(samāpta)",
+       "n_candidates": 3
+      }
+     ],
+     "aligned": false
+    }
+   },
+   "summary": {
+    "units": 11,
+    "aligned_units": 8,
+    "aligned_words": 69,
+    "first_candidate_matches_author": 52
+   }
+  }
+ }
+}

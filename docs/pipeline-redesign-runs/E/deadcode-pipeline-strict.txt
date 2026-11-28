@@ -1,0 +1,23 @@
+   55-55       1 lines  Progress
+   59-65       7 lines  Round
+   60-60       1 lines  Round.issues
+   61-61       1 lines  Round.before
+   62-62       1 lines  Round.after
+   64-64       1 lines  Round.lint_before
+   65-65       1 lines  Round.lint_after
+   83-83       1 lines  Unit.rounds
+   86-86       1 lines  Unit.refused
+  121-123      3 lines  Unit.first_pass
+  187-188      2 lines  Result.table
+  237-237      1 lines  THINKING_HEADROOM
+  326-328      3 lines  echoed_lines
+  531-569     39 lines  is_strictly_better
+  597-617     21 lines  Translator.__init__
+  627-638     12 lines  Translator._remember
+  650-651      2 lines  Translator.analyse
+  903-909      7 lines  Translator._term_list
+  973-996     24 lines  Translator._revise_one
+ 1000-1089    90 lines  Translator.review_batch
+ 1118-1135    18 lines  Translator._parse_numbered_translations
+ 1324-1473   150 lines  Translator._contextual_macro_pass
+-- 22 dead definitions, 387 lines of 1878

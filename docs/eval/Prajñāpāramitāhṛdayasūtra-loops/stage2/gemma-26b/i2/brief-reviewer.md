@@ -1,0 +1,12 @@
+Iteration 2 of the Stage 2 loop is ready for the same review, in the same form and with the same counting as iteration 1 (the same 10 slot tokens set aside, the same classes PARSE / GLOSS / CONV / LEXICON, the same verdict classes).
+
+What is different: NOTHING in the code, the prompt or the lexicon. The only difference from iteration 1 is that thinking was ON for Stage 2 (sampled as the model's makers say, a fixed seed), to measure what thinking does by itself. The prompt text is the same (the file is saved again as i2/prompt.txt).
+
+Files (all under /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage2/gemma-26b/i2/): run/report.md and run/stage2.json (the model's lines 2 and 3 and its answers), run/calls.jsonl (the one call; its `thinking` field holds the model's thinking text, 25,970 characters), prompt.txt, disagreements.md (the comparison script's list against the reference lines). Numbers I measured: 1 call, 645 s (iteration 1: 3 calls, 223 s), 15,068 output tokens, finish stop, no re-ask, 0 words unanswered (iteration 1: 2), and the model's `parse` is 1 for 136 of 139 words again (2 words answered 2, one answered 5).
+
+Please write /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage2/gemma-26b/i2/review.md in the same order as your first report (VERDICT with the word rates, DISAGREEMENTS, REFERENCE ERRORS, CHANGES, MODEL NOTES, STOP?), and for every word you graded in iteration 1, say whether it is better, the same or worse now. Answer in particular:
+1. What did thinking change in the choice of parse? Does the thinking text name the right form (for example a vocative, an agreement with a plural noun) and the JSON still say 1? Say how often, with examples, and what you think the cause is (the number is not mapped from the form).
+2. What did thinking change in the glosses (GLOSS and CONV counts and kinds), and in the words unanswered?
+3. Is thinking worth three times the time for Stage 2 on this evidence, with the prompt and code as they are?
+4. Only changes that are new and not already in your first report; for those already there, say whether this run changes their value or order.
+Edit nothing in the repository except that one file; do not change anything in i1/ or i2/. I will be editing source files in src/ (prompt wording and the aligner; not the lexicon) while you work, so use `kavi analyse` only to look a word's candidates up. Your FINAL MESSAGE: the VERDICT line, the word rates, the answers to 1 to 3, CHANGES, MODEL NOTES and STOP? (no tables).

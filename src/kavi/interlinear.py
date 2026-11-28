@@ -26,7 +26,7 @@ from pathlib import Path
 
 from .dpd import DPD, Analysis, Headword, VERB_POS, normalise, parse_words
 from .grammar import to_symbol
-from .language import LANGUAGE, PRONOUNS
+from .language import LANGUAGE, PRONOUNS, SANDHI_MARKS, particles, plain_sandhi, senses
 from .lint import _clean_dict_gloss
 from .segment import PH_RE, split_sentences
 
@@ -51,7 +51,7 @@ PERSON_RE = re.compile(r"\b(1st|2nd|3rd)\s+(nom|acc|instr|dat|abl|gen|loc|voc)\s
 OF_RE = re.compile(r"\bof (\S+?)(?:[,;]|$)")                        # "abs of upasaṃkrāmati; BHS § 2.64 …": the lemma stops at the note
 ENDINGS = {"a", "ā", "aṃ", "o", "e", "i", "ī", "u", "ū", "ena", "assa", "smiṃ", "mhi", "mhā", "smā", "āya", "āyaṃ", "ehi", "ānaṃ", "esu", "āni", "ehi"}
 PUNCT_KEEP = ",;:"
-WORD_CHARS = "A-Za-zĀāĪīŪūṂṃṀṁṄṅÑñṬṭḌḍṆṇḶḷṚṛṜṝḸḹŚśṢṣḤḥ’‘'"
+WORD_CHARS = "A-Za-zĀāĪīŪūṂṃṀṁṄṅÑñṬṭḌḍṆṇḶḷṚṛṜṝḸḹŚśṢṣḤḥÂâÎîÛûÊêÔô’‘'"       # with an edition's circumflexed sandhi vowels (nâpi)
 TOKEN_RE = re.compile(rf"[{WORD_CHARS}]+|[{PUNCT_KEEP}]")
 TOKEN_RE_SA = re.compile(rf"[{WORD_CHARS}]+(?:-[{WORD_CHARS}]+)+|[{WORD_CHARS}]+|[{PUNCT_KEEP}]")   # vedanā-saṃjñā-…: one compound
 ENGLISH_STOP = {"the", "of", "and", "to", "in", "is", "a", "that", "this", "it", "for", "with", "as", "on", "by", "are", "be"}
@@ -254,6 +254,9 @@ def candidates(h: Headword, surface: str) -> list[Parse]:
                 out.append(Parse("pron", lemma, gender=gender, case=m.group(2), number=m.group(3), person=person, **common))
             else:
                 out.append(Parse("noun", lemma, gender=gender, case=m.group(2), number=m.group(3), affix=affix, **common))
+    if LANGUAGE["code"] == "sa" and surface.endswith("ā") and lemma.endswith("a"):
+        # an a-stem's nominative singular is -aḥ, -o or -a: a form in -ā is not that, but the plural with its visarga lost before a voiced sound
+        out.sort(key=lambda p: 1 if p.kind == "noun" and (p.gender, p.case, p.number) in (("masc", "nom", "sg"), ("nt", "nom", "sg")) else 0)
     return _dedupe(out)
 
 
@@ -282,6 +285,7 @@ class Token:
     gloss: str = ""
     punct: bool = False
     src: str = ""                      # the word of the text a sandhi or compound split part was cut from
+    describing: bool = False           # Stage 2 read it as a vocative that describes the one addressed (Stage 3 writes it `word` (English))
 
     @property
     def parse(self) -> Parse:
@@ -316,15 +320,18 @@ def privative_rest(stem: str) -> str:
     return ""
 
 
-def token_terms(t: "Token") -> set[str]:
+def token_terms(t: "Token", keys=None) -> set[str]:
     """The stems a token stands for: its headword and that headword's compound members (ṃ spelling), so that a
-    glossary term is matched as a word or a member, never as a substring (bhava is not in bhavati)."""
+    glossary term is matched as a word or a member, never as a substring (bhava is not in bhavati). ``keys`` (the glossary's
+    stems) lets a term that spans adjacent members count as one: sva + bhāva is svabhāva, and its parts are then no terms of
+    their own in this word (the longest run first), so the ruling for bhāva is not forced on "intrinsic nature"."""
     heads = []
     if t.chosen and t.chosen.headword:
         heads.append(t.chosen.headword)
     if t.analysis and t.analysis.headwords:
         heads.append(t.analysis.headwords[0])
     out: set[str] = set(t.chosen.members if t.chosen else [])
+    runs: list[list[str]] = [list(t.chosen.members)] if t.chosen and len(t.chosen.members) > 1 else []
     if t.analysis and t.analysis.headwords and t.analysis.headwords[0].pos == "ind":
         out.update(h.stem for h in t.analysis.headwords[:3])      # dukkhaṃ: the adverb's entry first, the noun dukkha behind it
     for h in heads:
@@ -335,19 +342,48 @@ def token_terms(t: "Token") -> set[str]:
             out.add(rest)
         for cons in (h.compound_construction, h.construction):
             for alt in re.sub(r"</?b>", "", cons or "").split("|"):
-                out.update(m.strip() for m in alt.split(" + ") if m.strip())
+                members = [m.strip() for m in alt.split(" + ") if m.strip()]
+                out.update(members)
+                if len(members) > 1:
+                    runs.append(members)
+    if keys:
+        for run in runs:
+            for i in range(len(run) - 1):
+                for j in range(len(run), i + 1, -1):     # the longest run of members first: sva + bhāva + śūnya -> svabhāva
+                    joined = "".join(run[i:j]).replace("ṁ", "ṃ")
+                    if joined in keys:
+                        out.add(joined)
+                        out.difference_update(run[i:j])  # its parts are inside it
+                        break
     return {x.replace("ṁ", "ṃ") for x in out}
 
 
-def terms_of(tokens) -> set[str]:
+def adverb_only(stem: str, tokens: list["Token"], keys=None) -> bool:
+    """Every occurrence of the term among these words is the instrumental singular of an a-stem (sukhena, bhāvena): an adverb
+    of manner as often as a noun, and the glossary's noun would be forced on it."""
+    uses = [t for t in tokens if stem in token_terms(t, keys)]
+    return bool(uses) and all(
+        t.first is not None and t.first.kind == "noun" and t.first.case == "instr"
+        and t.first.number == "sg" and t.surface.endswith(("ena", "eṇa")) for t in uses)
+
+
+def terms_of(tokens, keys=None) -> set[str]:
     """The stems the words of a sentence stand for."""
-    return set().union(*(token_terms(t) for t in tokens if not t.punct))
+    return set().union(*(token_terms(t, keys) for t in tokens if not t.punct))
+
+
+EDITOR_QUERY_RE = re.compile(r"\(\s*[^\s()\[\]]+\s*\?\s*\)|\[\s*[^\s()\[\]]+\s*\?\s*\]")      # (śca ?)  [śca ?]: an editor's doubtful reading
+EDITION_MARKER_RE = re.compile(r"\*{0,2}\(\s*\*{0,2}[A-Za-z][A-Za-z.\-]*\s+\d+[a-z]?\*{0,2}\s*\)\*{0,2}")  # *(**Vaidya 119**)*, (Vaidya 119): edition page marker
 
 
 def tokenise(text: str) -> list[tuple[str, str, bool]]:
     """(surface, lookup key, is_punct) for the words and kept punctuation of a sentence. Quotation marks are
     dropped; a word ending in ``n`` before the closing ``ti`` of a quotation gets its niggahīta back."""
     rx = TOKEN_RE_SA if LANGUAGE["code"] == "sa" else TOKEN_RE
+    text = EDITOR_QUERY_RE.sub(lambda m: " " * len(m.group(0)), text)        # an editor's query, (śca ?), is no word of the sentence
+    text = EDITION_MARKER_RE.sub(lambda m: " " * len(m.group(0)), text)      # an edition page marker, *(**Vaidya 119**)*, is no word of the sentence
+    if LANGUAGE["code"] == "sa":
+        text = text.replace("*", "")                                         # editorial restoration italics inside words (ā*rya*satyānāṃ, *sa*tyasūtraṃ)
     raw = [(m.group(0), m.start()) for m in rx.finditer(text)]
     out: list[tuple[str, str, bool]] = []
     for i, (tok, pos) in enumerate(raw):
@@ -360,7 +396,7 @@ def tokenise(text: str) -> list[tuple[str, str, bool]]:
             continue
         if LANGUAGE["code"] == "sa" and tok.startswith(("’", "‘", "'")) and not word.startswith("a"):
             word = "a" + word                                 # ’bhūt: the avagraha marks an elided a
-        key = normalise(word)
+        key = plain_sandhi(normalise(word))                   # nâpi is looked up as nāpi; the page keeps the edition's spelling
         nxt = raw[i + 1][0] if i + 1 < len(raw) else ""
         between = text[pos + len(tok): raw[i + 1][1]] if i + 1 < len(raw) else ""
         if nxt.lower() in ("ti", "’ti") and key.endswith("n") and ("”" in between or "'" in between or '"' in between or "’" in between):
@@ -383,13 +419,175 @@ def _sandhi_parts(h: Headword) -> list[str]:
     return parts if len(parts) >= 2 else []
 
 
+def _merge_twins(tokens: list["Token"]) -> None:
+    """One candidate for one form of one word (Sanskrit): the same lemma (ṃ and m alike), gender, case and number offered twice is one reading when
+    it is the same word spelt twice (samyaksaṃbodhi with ṃ and with m), or a participle beside its adjectival entry (ukta masculine beside the participle
+    of √vac: the entry is a neuter noun used as an adjective) or a negated participle beside its entry (aniruddha: na + niruddha): the participle
+    analysis stands, and the plainer (shorter) of the two meanings is shown. A noun beside its participle (citta, dāna, nirvāṇa: neuter beside neuter) is
+    two readings, and both stay."""
+    if LANGUAGE.get("code") != "sa":
+        return
+    for t in tokens:
+        if len(t.candidates) < 2:
+            continue
+        seen: dict[tuple, "Parse"] = {}
+        out: list["Parse"] = []
+        for c in t.candidates:
+            lemma = c.lemma.replace("ṃ", "m").replace("ṁ", "m")
+            if c.kind == "noun" and lemma.endswith("o") and len(lemma) > 4:
+                lemma = lemma[:-1] + "a"                   # atrasto beside atrasta: a case ending left on the stem is the same word
+            key = (c.kind, lemma, c.gender, c.case, c.number, c.person, c.tense, c.voice)
+            keep = seen.get(key)
+            if keep is None or c.kind != "noun":
+                seen[key] = c
+                out.append(c)
+                continue
+            plain = min((m for m in (keep.meaning, c.meaning) if m), key=len, default="")
+            pp = next((x for x in (keep, c) if x.affix), None)
+            entry = next((x for x in (keep, c) if not x.affix), None)
+            if pp is None:                                 # the same word spelt twice
+                keep.meaning = plain
+            elif entry is not None and (
+                    (entry.headword is not None and entry.headword.pos in ("masc", "fem", "nt") and entry.gender != entry.headword.pos)
+                    or (bool(pp.members) and pp.members[0] == "na")):
+                pp.meaning = plain                         # the participle stands in place of its entry
+                out[out.index(keep)] = pp
+                seen[key] = pp
+            elif entry is None:
+                pass                                       # two participle analyses: the first stands
+            else:
+                out.append(c)                              # a noun beside its participle (citta, dāna): both stay
+        t.candidates = out
+
+
+def _suffix_apart(tokens: list["Token"]) -> None:
+    """An abstract in -tva or -tā is written as the author writes it (Sanskrit): the suffix is the affix 🔽(tva) and no member of the compound,
+    prāptitva 🔽(tva)(prāptitva), aprāptitva 🔽(tva)🆎(na+prāpti)."""
+    if LANGUAGE.get("code") != "sa":
+        return
+    for t in tokens:
+        for p in t.candidates:
+            if p.affix in ("tva", "tā") and p.members and p.members[-1] == p.affix:
+                p.members = p.members[:-1] if len(p.members) > 2 else []
+
+
+def _begins_with_vowel(surface: str) -> bool:
+    """A word that begins with a vowel (a word in a- written with an avagraha, ’nāgata, included)."""
+    w = modern(surface).lower().lstrip("’‘'")
+    return bool(w) and w[0] in "aāiīuūṛṝḷeo"
+
+
+def _fixed_noun(t: "Token") -> "Parse | None":
+    """The first reading of a word that is a noun of its own gender (skandhāḥ, sarvadharmāḥ), whose gender, number and case an adjective agrees with."""
+    c = t.candidates[0] if t.candidates else None
+    h = c.headword if c is not None else None
+    if (c is None or h is None or c.kind != "noun" or h.pos not in ("masc", "fem", "nt") or c.gender != h.pos or c.affix
+            or c.case in ("voc", "") or not c.number):
+        return None
+    return c
+
+
+def _concord_order(tokens: list["Token"]) -> None:
+    """The two places where a form's gender is open and the sentence closes it. (1) A word in -ā that is a feminine singular or, with the visarga
+    lost before a voiced sound, a masculine plural (anutpannā, amalā: the predicates of a plural subject): it agrees with the nearest noun of its
+    own gender to the left in the clause, and when that is a masculine plural the masculine plural reading comes first. (2) A numeral (pañca), whose
+    form serves every gender: it takes the gender of the noun after it."""
+    if LANGUAGE.get("code") != "sa":
+        return
+    for i, t in enumerate(tokens):
+        if t.punct or len(t.candidates) < 2:
+            continue
+        first = t.candidates[0]
+        h = first.headword
+        if h is None or first.kind != "noun":
+            continue
+        if h.pos == "card" and i + 1 < len(tokens) and not tokens[i + 1].punct:
+            controller = _fixed_noun(tokens[i + 1])
+            if controller is None:
+                continue
+        elif (first.gender, first.number, first.case) == ("fem", "sg", "nom") and not (h.pos == "fem" and not h.compound_construction):   # not a plain feminine noun (prajñā)
+            controller = None
+            for j in range(i - 1, max(-1, i - 14), -1):
+                if tokens[j].punct:
+                    break
+                controller = _fixed_noun(tokens[j])
+                if controller is not None:
+                    break
+            if controller is None or (controller.gender, controller.number, controller.case) != ("masc", "pl", "nom"):
+                continue
+        else:
+            continue
+        want = (controller.gender, controller.number, controller.case)
+        match = next((c for c in t.candidates if c.lemma == first.lemma and c.kind == "noun" and (c.gender, c.number, c.case) == want), None)
+        if match is not None and match is not first:
+            t.candidates.remove(match)
+            t.candidates.insert(0, match)
+
+
+def _address_series(tokens: list["Token"]) -> None:
+    """A run of three words or more in a row that can each be a vocative singular, one of them only an address (bodhi: a vocative and nothing else),
+    in a sentence with no finite verb, is a line of invocation (a mantra's, a stotra's): an oblique reading of a word in the run (gate: a locative)
+    gives way to its vocative singular. One address beside a locative (subhūte trisāhasramahāsāhasre lokadhātau) is no such run."""
+    if LANGUAGE.get("code") != "sa":
+        return
+    words = [t for t in tokens if not t.punct and t.candidates]
+    if len(words) < 3 or any(t.candidates[0].kind == "verb" for t in words):
+        return
+
+    def vocative(t: "Token"):
+        return next((c for c in t.candidates if c.kind == "noun" and c.case == "voc" and c.number == "sg"), None)
+
+    def only_address(t: "Token") -> bool:
+        return (t.candidates[0].kind == "noun" and t.candidates[0].case == "voc"
+                and all(c.case == "voc" for c in t.candidates if c.lemma == t.candidates[0].lemma))
+
+    i = 0
+    while i < len(words):
+        j = i
+        while j < len(words) and vocative(words[j]) is not None:
+            j += 1
+        run = words[i:j]
+        if len(run) >= 3 and any(only_address(t) for t in run):
+            for t in run:
+                if t.candidates[0].kind == "noun" and t.candidates[0].case in ("instr", "dat", "abl", "gen", "loc"):
+                    voc = vocative(t)
+                    t.candidates.remove(voc)
+                    t.candidates.insert(0, voc)
+        i = max(j, i + 1)
+
+
+def _context_order(tokens: list["Token"]) -> None:
+    """Order a name's or title's candidates by the words around it (Sanskrit). A form in -a read as a nominative with the visarga lost belongs
+    before a vowel (dharma utpadyate); before a consonant, or at the end of a clause, a final -aḥ would be -o or a visarga, so the
+    same word's vocative comes before that nominative (the name that addresses, not the one that acts)."""
+    if LANGUAGE.get("code") != "sa":
+        return
+    for i, t in enumerate(tokens):
+        if t.punct or len(t.candidates) < 2:
+            continue
+        first = t.candidates[0]
+        if (first.headword is None or "visarga lost" not in (first.headword.grammar or "") or first.case == "voc"
+                or first.headword.kind not in ("name", "honorific")):      # a word that can address someone: a name, a title (not kāya, draṣṭavya)
+            continue
+        nxt = tokens[i + 1] if i + 1 < len(tokens) else None
+        if nxt is not None and not nxt.punct and _begins_with_vowel(nxt.surface):
+            continue
+        if t.src and nxt is not None and nxt.src == t.src:            # āryāvalokiteśvarabodhisattvo: a member of one written word, no word follows it
+            continue
+        voc = next((c for c in t.candidates[1:] if c.case == "voc" and c.headword is first.headword and c.gender == first.gender), None)
+        if voc is not None:
+            t.candidates.remove(voc)
+            t.candidates.insert(0, voc)
+
+
 def analyse_tokens(dpd: DPD, text: str) -> list[Token]:
     tokens: list[Token] = []
     for surface, key, punct in tokenise(text):
         if punct:
             tokens.append(Token(surface, key, punct=True))
             continue
-        a = dpd.analyse(key)
+        marked = LANGUAGE.get("code") == "sa" and any(c in SANDHI_MARKS for c in surface)
+        a = dpd.analyse(surface if marked else key)                # nâpi: the lexicon is given the edition's marks, which say where its words meet
         if a.headwords and a.headwords[0].pos == "sandhi":
             parts = _sandhi_parts(a.headwords[0])
             if parts:
@@ -428,6 +626,11 @@ def analyse_tokens(dpd: DPD, text: str) -> list[Token]:
                 tokens.append(Token(part.key, part.key, part, _candidates_of(part, part.key), src=surface))
             continue
         tokens.append(Token(surface, key, a))
+    _merge_twins(tokens)
+    _suffix_apart(tokens)
+    _concord_order(tokens)
+    _context_order(tokens)
+    _address_series(tokens)
     return tokens
 
 
@@ -474,12 +677,6 @@ def _candidates_of(a: Analysis, surface: str, max_headwords: int = 6) -> list[Pa
 # The model's choice
 # --------------------------------------------------------------------------------------
 
-SYSTEM_TEMPLATE = (
-    "You are a {lang} grammarian and a literal translator. For every word of a {lang} sentence you choose the one "
-    "dictionary parse that the sentence requires, you gloss the word in that form, and you "
-    "translate the sentence literally into normal English. You answer with JSON only."
-)
-
 
 # the author's rule of 2026-11-13 on words of address: one wording for the prompts of every stage
 VOCATIVE_RULE = ("Every word of address (a word in the vocative case) is written in one of two ways only: a name, a title, "
@@ -503,10 +700,6 @@ def backtick_curb() -> str:
     return BACKTICK_CURB.format(lang=LANGUAGE["name"])
 
 
-def system_prompt() -> str:
-    return SYSTEM_TEMPLATE.format(lang=LANGUAGE["name"])
-
-
 def format_mantra(src: str, tr: str) -> str:
     """If a unit contains a mantra or dhāraṇī (e.g. ending in svāhā), format as: mantra (translation)."""
     if "svāhā" not in src.lower() and "svaha" not in src.lower():
@@ -516,8 +709,10 @@ def format_mantra(src: str, tr: str) -> str:
         return tr
     mantra = m.group(1).strip('- ')
     mantra = re.sub(r"^(?:tadyathā[-:\s]+)", "", mantra, flags=re.I).strip()
-    if mantra.lower() in tr.lower():
-        return tr
+    if len(mantra.split()) < 3 and not re.match(r"^(?:oṃ|om)\b", mantra, re.I) and "tadyathā" not in src.lower():
+        return tr                                           # colophon or fragmentary blessing ending in svāhā, not a standalone mantra
+    if mantra.lower() in tr.lower() or any(f"`{w}`" in tr for w in mantra.split()):
+        return tr                                           # the mantra is already there, or written word by word as `word` (English): not shown twice
     intro_m = re.match(r'^(as follows:\s*|tadyathā:\s*|thus:\s*)?(.*)', tr, re.I)
     intro = (intro_m.group(1) or '') if intro_m else ''
     content = intro_m.group(2) if intro_m else tr
@@ -537,7 +732,7 @@ def _shown_meaning(p: Parse) -> str:
     citations, and never the length of a dictionary column."""
     m = p.meaning or ""
     if LANGUAGE["code"] == "sa":
-        parts = []
+        parts, remark = [], False
         for part in m.split(";"):                                     # (Parse.meaning holds at most three pieces)
             part = _clean_dict_gloss(part)
             part = re.sub(r"^\d+\.\s*", "", part)
@@ -546,65 +741,13 @@ def _shown_meaning(p: Parse) -> str:
             if rest and head.replace("-", "") == p.lemma:
                 part = rest
             part = TRAILING_CITATION_RE.sub("", part).strip(" ,")
+            if re.fullmatch(r"[(\[][^()\[\]]*[)\]]\.?", part.strip()):
+                remark = True                                             # a spelling or stress remark, no sense
+                continue
             if part and not CITATION_RE.match(part):
                 parts.append(part)
-        m = "; ".join(parts) or m
+        m = "; ".join(parts) if parts or remark else m
     return (m[:157].rstrip() + "…") if len(m) > 160 else m
-
-
-def prompt_for(unit_text: str, tokens: list[Token], glossary: dict[str, str], context: list[tuple[str, str]], initial_draft: str = "",
-               whole: str = "") -> str:
-    lines = [f"Sentence: {unit_text}"]
-    if whole and whole.strip() != unit_text.strip():
-        lines.append("\nThe sentence is one line of this verse, whose words construe together across its lines (translate only the "
-                     f"sentence above, in the sense the whole verse gives it):\n{whole}")
-    if initial_draft:
-        lines.append(f"\nInitial draft translation from discourse context:\n\"{initial_draft}\"")
-    if context:
-        lines.append("\nPreceding sentences and their translations (keep their renderings for the words and formulas they share with this sentence):")
-        lines.extend(f"- {s}\n  → {t}" for s, t in context)
-    lines.append("\nWords, with the candidate parses the dictionary allows (a word written together with another in the sentence is listed as its parts):")
-    for n, t in enumerate(tokens, 1):
-        if t.punct:
-            continue
-        lines.append(f"{n}. {modern(t.surface)}")
-        if not t.candidates:
-            lines.append("   (not in the dictionary: gloss it as best you can)")
-        said = None                                   # a headword's meaning once, not on each of its ten forms
-        for c, p in enumerate(t.candidates, 1):
-            meaning = _shown_meaning(p) or "—"
-            lines.append(f"   {c}. {p.lemma} ({p.describe()})" + (f" — {meaning}" if (p.lemma, meaning) != said else " — 〃"))
-            said = (p.lemma, meaning)
-    present = terms_of(tokens)
-    used = [f"{modern(k)} = {v}" for k, v in glossary.items() if v and k in present]
-    rules = [
-        "For every word choose the candidate whose grammatical form the sentence requires: an adjective or participle agrees with its noun in gender, number and case; the verb's person and number are its subject's; a locative absolute takes the locative participle.",
-        "The gloss renders only that word in that form, in one to four English words, with the preposition the case needs where English needs one (\"by me\", \"in the night\", \"of the week\"), and no explanation.",
-    ]
-    epithets = vocative_rule() + "; its word gloss is the English alone."
-    if LANGUAGE["code"] == "sa":
-        rules.extend([
-            f"Vocatives and honorifics must NOT be translated: in both word glosses and the sentence translation, leave any vocative address and any honorific untranslated as it stands in the text (e.g. Bhagavān, bhikṣavaḥ, āyuṣmān, bhadanta, Śāriputra, Maitreya; never 'the Blessed One', 'venerable', 'venerable sir', 'O monks', 'monks', etc.). Names stay in their {LANGUAGE['name']} stem form.",
-            epithets,
-            "The title of a text stays in its untranslated Sanskrit form, with its literal English translation in parentheses on first occurrence.",
-            "A Buddhist technical term appears on its first use as `term` (English gloss), with the gloss the glossary gives; on subsequent uses, write the plain term.",
-            "For a mantra or dhāraṇī, give the original text in italics followed by the English translation in parentheses: *mantra* (translation).",
-        ])
-    else:
-        rules.append(f"Names stay in their {LANGUAGE['name']} stem form; honorifics and titles stay as they stand in the text (Bhagavā, bhikkhave, bhante). " + epithets)
-    if PH_RE.search(unit_text):
-        rules.append("The sentence contains placeholder markers of the form %%number%% (links, footnote marks, tags): reproduce every one of them exactly, once, in the translation, in the same position relative to the surrounding words, and never translate, renumber or drop one.")
-    if initial_draft:
-        rules.append("The sentence translation takes the initial draft as its baseline and improves it: correct any error against the dictionary candidates and the glossary, render every word and particle, and verify tense, aspect and case. Keep it natural, fluent, grammatical English, never a mechanical word-for-word calque: an aspectual or auxiliary idiom is rendered by the English tense it expresses, never by a tag in parentheses.")
-    else:
-        rules.append(f"The translation renders every word of the sentence, keeps a present-tense verb in the present, is rearranged into a normal English sentence, and adds nothing that the {LANGUAGE['name']} does not say.")
-    if used:
-        rules.append("These technical terms take these glosses: " + "; ".join(used) + ".")
-    lines.append("\nRules:")
-    lines.extend(f"{i}. {r}" for i, r in enumerate(rules, 1))
-    lines.append('\nAnswer with JSON only, one entry per numbered word above, repeating the word, in this form: '
-                 '{"words": [{"n": 1, "word": "evaṁ", "parse": 1, "gloss": "thus"}, {"n": 2, "word": "me", "parse": 3, "gloss": "by me"}], "translation": "…"}')
-    return "\n".join(lines)
 
 
 def _clean_quotes(s: str) -> str:
@@ -615,74 +758,265 @@ def _clean_quotes(s: str) -> str:
     return s.strip()
 
 
-def _unescape_u(s: str) -> str:
-    """Decode \\uXXXX escapes only; the rest of the string (IAST letters) is left as it is."""
-    return re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s)
+def word_indices(tokens: list[Token]) -> list[int]:
+    """The token numbers (from 1) of a unit's words: punctuation is no word, and Stage 2's prompt does not number it."""
+    return [i for i, t in enumerate(tokens, 1) if not t.punct]
 
 
-def parse_answer(text: str, tokens: list[Token]) -> tuple[dict[int, int], dict[int, str], str]:
-    """(chosen parse index per word number, gloss per word number, translation)."""
-    start = text.find("{")
-    end = text.rfind("}")
-    data: dict = {}
-    if start != -1 and end > start:
-        for cand in (text[start: end + 1], re.sub(r",\s*([}\]])", r"\1", text[start: end + 1])):
-            try:
-                data = json.loads(cand)
-                break
-            except json.JSONDecodeError:
-                continue
-    words_list = data.get("words") if isinstance(data, dict) else None
-    if not isinstance(words_list, list):
-        words_list = []
-    if not words_list:
-        for m in re.finditer(r'\{[^{}]*"n"\s*:\s*\d+[^{}]*\}', text):
-            try:
-                words_list.append(json.loads(m.group(0)))
-            except json.JSONDecodeError:
-                continue
+_ORDINALS = {"first": "1st", "second": "2nd", "third": "3rd"}
+
+
+def same_word(a: Parse, b: Parse) -> bool:
+    """Two candidates that are forms of one word: the same kind of reading, lemma (ṃ and m alike), compound members and affix; they differ only in
+    gender, case, number, person, tense or voice."""
+    norm = lambda x: x.replace("ṃ", "m").replace("ṁ", "m")
+    return a.kind == b.kind and norm(a.lemma) == norm(b.lemma) and a.members == b.members and a.affix == b.affix
+
+
+def _form_words(text: str) -> frozenset[str]:
+    """The grammar words of a form ("masculine, vocative, singular"): the candidate list's own words (or the model's, in another
+    order or the spelt-out person), without the members of a compound or the affix, which are no part of the form."""
+    head = re.split(r"[,;]?\s*(?:compound of|affix)\b", (text or "").lower())[0]
+    words = {_ORDINALS.get(w, w) for w in re.findall(r"[a-z0-9]+", head)}
+    return frozenset(words - {"of", "the", "a", "an", "and", "with", "in", "case", "gender", "number"})
+
+
+def _pick_by_form(form: str, number: int | None, candidates: list) -> int | None:
+    """The candidate number the form the model wrote names. The model finds the form it needs but does not map it to a number (it
+    answers 1 for nearly every word), so the form it wrote decides which FORM of the word its number names: the first candidate of that word
+    whose form has all the words of it, the model's number kept where that candidate is one of them. No candidate has the form, or no form:
+    the number stands."""
+    want = _form_words(form)
+    if not want or not candidates:
+        return number
+    lemma = candidates[number - 1].lemma if number is not None and 1 <= number <= len(candidates) else None
+    hits = [i for i, c in enumerate(candidates, 1) if want <= _form_words(c.describe()) and (lemma is None or c.lemma == lemma)]   # never another word
+    if not hits or number in hits:
+        return number
+    return hits[0]
+
+
+def _joined_echo(echoed: str, surface: str, src: str) -> bool:
+    """The echo is the sentence's spelling of the listed word joined with its neighbour (evameva for evam and eva; tāṃśca, rūpānna, tasmācchāriputra
+    for tān, rūpāt, tasmāt, whose last letter the junction changes): the written word the listed part was cut from, or the listed word, less its last
+    letter if need be, with two letters or more after it."""
+    if src and echoed == normalise(src) and echoed != surface:
+        return True
+    if len(echoed) < len(surface) + 2:
+        return False
+    return echoed.startswith(surface) or (len(surface) >= 3 and echoed.startswith(surface[:-1]))
+
+
+def _align_words(words_list: list, tokens: list[Token], by_word: bool = False, use_form: bool = True) -> tuple[dict[int, int], dict[int, str]]:
+    """(chosen parse index per token number, gloss per token number) from the word entries of a Stage 2 answer. The entries of a model's own
+    reply (``by_word``) are numbered 1, 2, 3 … over the unit's words, as the prompt numbers them; those of a recorded answer (``stage2.json``)
+    carry the token numbers, punctuation counted. An entry is aligned by the word it echoes, in order, when it gives one, else by its number.
+    In a model's reply, an entry that echoes the sentence's spelling of two listed words joined (``evameva`` for evam and eva) is no answer
+    for either: its gloss is of both, so the words are left unanswered and asked again; and the form the entry writes decides its parse."""
+    index = word_indices(tokens) if by_word else list(range(1, len(tokens) + 1))          # entry number -> token number
     choice: dict[int, int] = {}
     gloss: dict[int, str] = {}
-    surfaces = [normalise(getattr(t, "surface", "") or "") for t in tokens]
+    surfaces = [normalise(getattr(tokens[i - 1], "surface", "") or "") for i in index]
     cursor = 0
     for w in words_list:
         if not isinstance(w, dict):
             continue
         n = None
+        fused = False
         echoed = normalise(str(w.get("word", "")))
         if echoed:                                                   # align by the echoed word, in order
             for i in range(cursor, len(surfaces)):
-                if surfaces[i] and (surfaces[i] == echoed or echoed.startswith(surfaces[i]) or surfaces[i].startswith(echoed)):
+                s = surfaces[i]
+                if not s:
+                    continue
+                if s == echoed or s.startswith(echoed):              # the word itself, or a clipped echo of it
                     n = i + 1
+                    break
+                if by_word and _joined_echo(echoed, s, getattr(tokens[index[i] - 1], "src", "") or ""):     # the sentence's spelling of it joined with a neighbour
+                    n, fused = i + 1, True
                     break
         if n is None:
             try:
                 n = int(w.get("n"))
             except (TypeError, ValueError):
                 continue
-        if 1 <= n <= len(tokens):
+        if 1 <= n <= len(index):
             cursor = n
+            if fused:
+                continue
+            token_no = index[n - 1]
             try:
-                choice[n] = int(w.get("parse"))
+                number: int | None = int(w.get("parse"))
             except (TypeError, ValueError):
-                pass
+                number = None
+            if by_word and use_form and isinstance(w.get("form"), str):
+                number = _pick_by_form(w["form"], number, tokens[token_no - 1].candidates)
+            if number is not None:
+                choice[token_no] = number
             g = w.get("gloss")
             if isinstance(g, str) and g.strip():
-                gloss[n] = _clean_quotes(g)
-    translation = data.get("translation", "") if isinstance(data, dict) else ""
-    if isinstance(translation, list):                                  # a verse answered as a list of lines
-        translation = " ".join(str(x) for x in translation)
-    elif not isinstance(translation, str):
-        translation = ""
-    if not translation:
-        m_full = re.search(r'"translation"\s*:\s*"(.*)"\s*\}', text, re.S)
-        if m_full:
-            raw_tr = m_full.group(1)
-            translation = _unescape_u(raw_tr)
-        else:
-            for m in re.finditer(r'"translation"\s*:\s*"((?:[^"\\]|\\.)*)"', text):
-                translation = _unescape_u(m.group(1))
-    return choice, gloss, _clean_quotes(translation or "")
+                gloss[token_no] = _clean_quotes(g)
+    return choice, gloss
+
+
+# --------------------------------------------------------------------------------------
+# Stage 2: the grammatical analysis (lines 2 and 3), from the original text and the lexicon alone
+# --------------------------------------------------------------------------------------
+
+ANALYSIS_SYSTEM_TEMPLATE = (
+    "You are a {lang} grammarian and lexicographer. You analyse; you do not translate. For every word of every numbered "
+    "sentence you choose the one dictionary parse that the sentence requires and give the word's meaning in that form. "
+    "You answer with JSON only."
+)
+
+# the shape of Stage 2's answer, which a server that can hold a reply to a shape does: units, each with its words (the word
+# echoed as the list spells it, the form the sentence requires written out BEFORE the number of the candidate that has it, and the
+# gloss). There is no sentence field: Stage 2 writes no translation.
+ANALYSIS_SCHEMA = {"type": "object", "properties": {"units": {"type": "array", "items": {"type": "object", "properties": {
+    "n": {"type": "string"}, "words": {"type": "array", "items": {"type": "object", "properties": {
+        "n": {"type": "integer"}, "word": {"type": "string"}, "form": {"type": "string"}, "parse": {"type": "integer"},
+        "gloss": {"type": "string"}}, "required": ["n", "word", "form", "parse", "gloss"]}}}, "required": ["n", "words"]}}},
+    "required": ["units"]}
+
+
+COMPOUND_SCHEMA = {"type": "object", "properties": {"words": {"type": "array", "items": {"type": "object", "properties": {
+    "n": {"type": "integer"}, "gloss": {"type": "string"}}, "required": ["n", "gloss"]}}}, "required": ["words"]}          # the short call that asks again for compound glosses
+
+
+def analysis_system_prompt() -> str:
+    return ANALYSIS_SYSTEM_TEMPLATE.format(lang=LANGUAGE["name"])
+
+
+def analysis_rules(used_glosses: list[str]) -> list[str]:
+    """The rules of Stage 2, once for the whole prompt: how to choose a parse and how to gloss, and the house conventions of
+    the gloss line (names and honorifics bare, a describing vocative's gloss its English alone, the glossary's renderings)."""
+    name = LANGUAGE["name"]
+    epithets = vocative_rule() + "; its word gloss is the English alone."
+    rules = [
+        "For every word choose the candidate whose grammatical form the sentence requires: an adjective or participle agrees with its noun in gender, number and case; the verb's person and number are its subject's; a locative absolute takes the locative participle. A word in the accusative is the object of its verb or participle and never the subject of the sentence. First write that form in \"form\", in the words the candidate list uses (gender, case and number; or tense, person and number for a verb); then give in \"parse\" the number of the candidate that has exactly that form, read from that word's own list. Work through the words once, in order, and draft nothing twice.",
+        "The gloss renders only that word in that form, in one to four English words (more for a compound of several members), with the preposition the case needs where English needs one (\"by me\", \"in the night\", \"of the week\"), and no explanation; Australian spelling. The preposition belongs to the word that carries the case, never to its neighbour (\"gift\", then \"to the monk\"; not \"gift to\", then \"the monk\"); a nominative or an accusative takes none. Add nothing from outside the word: no \"is\" or \"are\", no joining word that belongs to the sentence, nothing of a neighbouring word; an indeclinable is glossed by its own meaning, never by a verb. A compound's gloss renders every member, in English order, joined by the word that relates them (of, by, in, and): \"lord of men\" and \"destruction of enemies\", never \"men lord\", \"enemy destruction\" or \"men-lord\"; these joining words are part of the gloss. Words that differ only in a prefix get different glosses.",
+    ]
+    if LANGUAGE["code"] == "sa":
+        rules.extend([
+            f"Honorifics, the names of persons and places, the titles of persons and customary forms of address must NOT be translated: in the word glosses leave each untranslated as it stands in the text (e.g. Bhagavān, bhikṣavaḥ, āyuṣmān, bhadanta, Śāriputra, Maitreya; never 'the Blessed One', 'venerable', 'venerable sir', 'O monks', 'monks', etc.). Names stay in their {name} stem form. A vocative that describes the one addressed is written as the next rule says. Everything else is translated: the title of a text, the name of a teaching or of a formula, and every compound, member by member.",
+            epithets,
+        ])
+    else:
+        rules.append(f"Names stay in their {name} stem form; honorifics and titles stay as they stand in the text (Bhagavā, bhikkhave, bhante). " + epithets)
+    if used_glosses:
+        rules.append("These technical terms take these glosses, also where the term is a member of a compound, and for no other word that merely contains or resembles it (a word that is not in this list is glossed from its candidates): " + "; ".join(used_glosses) + ".")
+    return rules
+
+
+def listed_text(tokens: list[Token]) -> str:
+    """A sentence as the list of its words spells it: the words as listed (the parts of a word that sandhi or a compound joined, apart), the punctuation
+    beside the word it follows."""
+    out = ""
+    for t in tokens:
+        out += modern(t.surface) if t.punct else (" " if out else "") + modern(t.surface)
+    return out.strip()
+
+
+def analysis_unit_lines(number: str, source: str, tokens: list[Token]) -> list[str]:
+    """One sentence of Stage 2's prompt: its number and text, then each word with the candidate parses the dictionary allows
+    (a headword's meaning once, not on each of its forms)."""
+    lines = [f"\n[{number}] {listed_text(tokens) or source}"]            # the listed words, not the sentence's spelling: nothing joined to be echoed
+    n = 0
+    for t in tokens:
+        if t.punct:
+            continue                                  # punctuation is no word: the words are numbered 1, 2, 3 … without a gap for it
+        n += 1
+        lines.append(f"  {n}. {modern(t.surface)}")
+        if not t.candidates:
+            lines.append("     (not in the dictionary: gloss it as best you can)")
+        said = None
+        for c, p in enumerate(t.candidates, 1):
+            meaning = _shown_meaning(p) or "—"
+            own = senses().get(p.lemma) if p.kind == "ind" else None
+            if own:                                       # eva: "indeed" alone, without the dictionary's special sense (after kaścid), which no sentence needs
+                meaning = own
+            lines.append(f"     {c}. {p.lemma} ({p.describe()})" + (f" — {meaning}" if (p.lemma, meaning) != said else " — 〃"))
+            said = (p.lemma, meaning)
+    return lines
+
+
+def analysis_prompt(units: list[tuple[str, str, list[Token]]], glossary: dict[str, str], whole_source: str = "",
+                    missing: dict[str, list[tuple[int, str]]] | None = None) -> str:
+    """Stage 2's prompt for a pass: the numbered sentences with every word's candidate parses, the rules, and the shape of the
+    answer. It carries the original text and the lexicon's data and no translation of any kind. ``units`` is (number, source
+    text, tokens) per sentence; ``glossary`` is stem -> gloss; ``whole_source`` is the whole text, for context; ``missing`` (a
+    pass that asks again) is, per sentence number, the (word number, word) pairs an earlier answer left without an entry of their own."""
+    lines: list[str] = []
+    if whole_source.strip():
+        lines += ["The whole text, for context:", whole_source.strip(), ""]
+    lines.append("Below are numbered sentences. Every word of a sentence is listed with the candidate parses the dictionary allows. "
+                 "Where the sentence writes two words together, the list gives them as separate numbered words: answer the list, not "
+                 "the sentence. Give every listed word its own entry, copying the word exactly as the list spells it, and gloss only "
+                 "that word, never a neighbour with it. Analyse every word of every sentence, the last word of a sentence included.")
+    every = [t for _, _, tokens in units for t in tokens]
+    for number, source, tokens in units:
+        lines.extend(analysis_unit_lines(number, source, tokens))
+    if missing and any(missing.values()):
+        lines.append("\nAn earlier answer left these words without an entry of their own: "
+                      + "; ".join(f"[{number}] " + ", ".join(f"{n} {modern(w)}" for n, w in words)
+                                  for number, words in missing.items() if words)
+                      + ". Answer every word of every sentence again, and give each of these words its own entry and its own gloss, "
+                        "the word copied exactly as the list spells it.")
+    present = {s for s in terms_of(every, glossary) if not adverb_only(s, every, glossary)}     # sukhena "easily" is no rendering of the noun
+    used = [f"{modern(k)} = {v}" for k, v in glossary.items() if v and k in present]
+    lines.append("\nRules:")
+    lines.extend(f"{i}. {r}" for i, r in enumerate(analysis_rules(used), 1))
+    lines.append('\nAnswer with JSON only: one entry per numbered sentence above, and in it one entry per numbered word, in this form: '
+                 '{"units": [{"n": "' + (units[0][0] if units else "1.1") + '", "words": [{"n": 1, "word": "evaṃ", "form": "indeclinable", '
+                 '"parse": 2, "gloss": "thus"}, {"n": 2, "word": "mayā", "form": "pronoun, 1st person, instrumental, singular", '
+                 '"parse": 1, "gloss": "by me"}]}]}')
+    return "\n".join(lines)
+
+
+def _json_objects(text: str) -> list[dict]:
+    """Every complete JSON object in ``text``, innermost first, found with a brace counter that knows strings: a reply cut off
+    in the middle still gives the objects it completed."""
+    found: list[dict] = []
+    starts: list[int] = []
+    in_string = escaped = False
+    for i, ch in enumerate(text):
+        if in_string:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            continue
+        if ch == '"':
+            in_string = True
+        elif ch == "{":
+            starts.append(i)
+        elif ch == "}" and starts:
+            start = starts.pop()
+            try:
+                obj = json.loads(re.sub(r",\s*([}\]])", r"\1", text[start: i + 1]))
+            except json.JSONDecodeError:
+                continue
+            if isinstance(obj, dict):
+                found.append(obj)
+    return found
+
+
+def parse_analysis(text: str, units: list[tuple[str, list[Token]]], by_word: bool = True, use_form: bool = True) -> dict[str, tuple[dict[int, int], dict[int, str]]]:
+    """Stage 2's answer: for each unit number the model completed, (chosen parse index per token number, gloss per token
+    number). ``units`` is (number, tokens) per sentence of the pass. ``by_word``: the entries are numbered over the words, as the
+    prompt numbers them (a model's reply); False for a recorded answer, which carries token numbers. ``use_form``: the form an entry writes decides
+    its parse (a thinking model's; without thinking the form is a guess from the look of the word, and only the number is read). A unit the reply does not
+    give, or gives twice (the first wins), is absent or kept as first read; the caller finds the words still unanswered."""
+    tokens_of = {number: tokens for number, tokens in units}
+    found: dict[str, tuple[dict[int, int], dict[int, str]]] = {}
+    for obj in _json_objects(text):
+        number = str(obj.get("n", "")).strip().strip("[]")
+        words = obj.get("words")
+        if number in tokens_of and number not in found and isinstance(words, list):
+            found[number] = _align_words(words, tokens_of[number], by_word, use_form)
+    return found
 
 
 # --------------------------------------------------------------------------------------
@@ -705,7 +1039,7 @@ def load_segments(path: Path) -> list[tuple[str, str]]:
 
 
 def _norm(s: str) -> str:
-    return re.sub(r"[\s“”\"‘’'—–-]+", "", modern(s)).lower()
+    return re.sub(r"[\s“”\"‘’'—–-]+", "", plain_sandhi(modern(s))).lower()
 
 
 def match_segments(paragraph: str, segments: list[tuple[str, str]], start: int) -> tuple[list[tuple[str, str]], int] | None:
@@ -759,6 +1093,35 @@ def _conventional(gloss: str, form: str) -> str:
         return gloss
     m = PREFIX_RE.match(gloss)
     return (m.group(0) if m else "") + form
+
+
+def _edit_distance(a: str, b: str) -> int:
+    row = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        prev, row[0] = row[0], i
+        for j, y in enumerate(b, 1):
+            prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (x != y))
+    return row[-1]
+
+
+def mend_spelling(gloss: str, render: str) -> str:
+    """A ruled one-word rendering the model misspelt inside a longer gloss (appreceptions for apperceptions): a word of eight letters or more with
+    the rendering's first letter, within two edits of it and of about its length, is the rendering, its plural kept."""
+    if " " in render or len(render) < 8:
+        return gloss
+    want = render.lower()
+
+    def one(m: re.Match) -> str:
+        w = m.group(0)
+        low = w.lower()
+        splits = [(w, "")] + ([(w[:-1], w[-1:])] if low.endswith("s") else []) + ([(w[:-2], w[-2:])] if low.endswith("es") else [])
+        if any(stem.lower() == want for stem, _ in splits):
+            return w                                                     # already right, in the singular or the plural
+        for stem, suffix in splits:
+            if stem[:1].lower() == want[:1] and abs(len(stem) - len(want)) <= 1 and _edit_distance(stem.lower(), want) <= 2:
+                return render + suffix
+        return w
+    return re.sub(r"[A-Za-z]{8,}", one, gloss)
 
 
 SOURCE_LETTER_RE = re.compile(r"[āīūṃṁṅñṭḍṇḷṛṝśṣḥ]", re.I)

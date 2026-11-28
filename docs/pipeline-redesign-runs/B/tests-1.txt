@@ -1,0 +1,15 @@
+..F.......                                                               [100%]
+=================================== FAILURES ===================================
+_____ test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others _____
+
+    def test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others():
+        tokens = [Token("khandho", "khandho", candidates=[Parse("noun", "khandha", gender="masc", case="nom", number="sg", meaning="mass")])]
+        from kavi.dpd import Headword
+>       tokens[0].candidates[0].headword = Headword(stem="khandha", pos="masc", meaning="mass")
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: Headword.__init__() missing 10 required positional arguments: 'id', 'lemma', 'grammar', 'meaning_lit', 'meaning_2', 'construction', 'root', 'root_meaning', 'family_set', and 'plus_case'
+
+tests/test_analysis.py:42: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_analysis.py::test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others
+1 failed, 9 passed in 0.06s

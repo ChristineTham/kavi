@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 2,
+    "models": {
+      "1": "qwen3.8:27b-mlx",
+      "2": "qwen3.8:27b-mlx",
+      "3": "qwen3.8:27b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 6,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage2/gemma-26b/i6/stage2.all-first.json"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "model",
+      "model_departures": 0,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    }
+  },
+  "total": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "tokens": 0,
+    "seconds": 0,
+    "thinking_chars": 0,
+    "finish": {}
+  },
+  "seconds": 5.04,
+  "units": 21,
+  "model_calls": 0,
+  "thinking_overruns": 0
+}

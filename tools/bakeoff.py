@@ -1,154 +1,101 @@
-"""Bake-off: run several models as translator and as reviewer on the same passages and lay the results side by side.
+"""Bake-off: run the three stages with several models on the same text and lay the results side by side.
 
     uv run python tools/bakeoff.py tests/samples/dn15-short.md \
-        --model ~/.cache/mlx-models/mitra-qwen35-translate-mlx-bf16:translate \
-        --model ~/.cache/mlx-models/mitra-qwen35-it-mlx-bf16:both \
-        --model ~/.cache/mlx-models/Qwen3.8-27B-8bit:both -o bakeoff.md
+        --model gemma4:26b-mlx --model qwen3.8:27b-mlx --model gemma4:31b-mlx -o bakeoff.md
 
-Each model is loaded once and freed before the next. As translator it gets the generic instruction prompt (or
-MITRA's own prompt for the mitra-translate model) with the DPD analysis; the checker then runs on its draft and
-the remaining findings are counted. As reviewer it gets the first translator's checked draft with the checker's
-open findings, and the report shows what it reported, what it changed, and whether the open findings were resolved.
+Each model runs the whole pipeline (or up to ``--until``) on the text, one model after the other, and is freed before the
+next. Nothing is cached, so each model's own answers are timed. Every model's run files (``calls.jsonl``, each stage's
+output, ``run.json``) are kept under ``--keep`` (default: a folder beside the report). The report gives, for each model,
+the seconds and tokens of each stage and what the checks found (whether Stage 1 is complete, the words Stage 2 left
+unanswered, Stage 3's warnings, the checker's open findings), then each model's Stage 1 text and, unit by unit, the final
+English of every model under the source. It runs models: run it on purpose, with one kavi run at a time.
 """
 
 from __future__ import annotations
 
 import argparse
-import gc
+import re
 import sys
 import time
+from argparse import Namespace
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from kavi.config import Settings  # noqa: E402
-from kavi.dpd import DPD, analyse_text  # noqa: E402
-from kavi.lint import lint  # noqa: E402
-from kavi.models import (MLXModel, is_mitra_translate, parse_review, review_prompt, strip_wrapper,  # noqa: E402
-                         translate_messages_generic, translate_prompt)
-from kavi.segment import parse_markdown  # noqa: E402
+from kavi.cli import _dpd, _settings  # noqa: E402
+from kavi.models import ModelPool  # noqa: E402
+from kavi.pipeline import Translator  # noqa: E402
+from kavi.runlog import RunLog  # noqa: E402
 
 
-def load(path: str) -> MLXModel:
-    return MLXModel(path, log=lambda m: sys.stderr.write(m + "\n"))
+def slug(model: str) -> str:
+    return re.sub(r"[^\w.-]+", "_", model).strip("_")
 
 
-def free(model: MLXModel) -> None:
-    model.unload()
+def run_model(model: str, text: str, lexicon, args: Namespace, keep: Path) -> dict:
+    """The whole pipeline of one model on the text: its result, the seconds and tokens of each stage, and what the checks found."""
+    s = _settings(Namespace(model=model, lang=args.lang, think=args.think, context_tokens=args.context_tokens,
+                            stage3_passes=args.stage3_passes))
+    pool = ModelPool.for_settings(s)
+    log = RunLog(keep / slug(model))
+    tr = Translator(s, lexicon, pool, progress=lambda m: sys.stderr.write(f"  [{model}] {m}\n"), use_cache=False, runlog=log)
+    t0 = time.time()
+    result = tr.translate_markdown(text, until=args.until, refine=not args.no_refine)
+    seconds = time.time() - t0
+    pool.release_all()                                           # the next model is loaded into free memory
+    return {"model": model, "result": result, "seconds": seconds, "totals": {n: log.totals(f"stage{n}") for n in (1, 2, 3)},
+            "open": sum(len(u.open_findings) for u in result.units), "keep": log.folder}
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("sample")
-    ap.add_argument("--model", action="append", required=True, help="path[:translate|review|both]")
+def render(sample: str, runs: list[dict], args: Namespace) -> str:
+    """The report: a table of the models, then each model's Stage 1 text, then the units side by side."""
+    first = runs[0]["result"]
+    lines = [f"# Bake-off on `{sample}`", "",
+             f"{len(first.units)} units; stages run: up to {args.until}; thinking: {args.think or 'on (default)'}; "
+             f"Stage 3 refine passes: {'none' if args.no_refine else args.stage3_passes if args.stage3_passes is not None else 'default'}.", "",
+             "| model | total s | Stage 1 s / tok | Stage 2 s / tok | Stage 3 s / tok | Stage 1 complete | Stage 2 words unanswered | Stage 3 warnings | checker open |",
+             "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for run in runs:
+        r, t = run["result"], run["totals"]
+        cell = lambda n: f"{t[n]['seconds']:.0f} / {t[n]['tokens']}" if t[n]["calls"] else "-"
+        s1 = r.stage1.stats.get("complete") if r.stage1 is not None else "-"
+        s2 = r.stage2.get("unanswered", 0) if r.stage2 else "-"
+        s3 = r.stage3.stats.get("warnings", 0) if r.stage3 is not None else "-"
+        lines.append(f"| {run['model']} | {run['seconds']:.0f} | {cell(1)} | {cell(2)} | {cell(3)} | {s1} | {s2} | {s3} | {run['open']} |")
+    lines += ["", "## Stage 1: the free translation", ""]
+    for run in runs:
+        lines += [f"### {run['model']}", "", run["result"].stage1_text or "(Stage 1 did not run)", ""]
+    lines += ["## Units", ""]
+    for i, unit in enumerate(first.units):
+        label = f"Segment {unit.number}" if unit.number else f"Segment {i + 1}"
+        lines += [f"### {label}", "", f"> {unit.source}", ""]
+        for run in runs:
+            u = run["result"].units[i]
+            warnings = run["result"].stage3.warnings.get(u.number, []) if run["result"].stage3 is not None else []
+            lines.append(f"**{run['model']}**: {u.final}" + (f"  \n*warnings: {'; '.join(warnings)}*" if warnings else ""))
+            lines.append("")
+    lines.append(f"Each model's run files are under `{runs[0]['keep'].parent}`.")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("sample", help="the text (Markdown or plain)")
+    ap.add_argument("--model", action="append", required=True, help="a model (Ollama name, MLX folder or Hugging Face repo); repeat for each")
     ap.add_argument("-o", "--out", default="bakeoff.md")
-    ap.add_argument("--think", action="store_true", help="enable thinking for non-MITRA models")
-    ap.add_argument("--max-tokens", type=int, default=2048)
-    args = ap.parse_args()
-
-    s = Settings()
-    dpd = DPD(s.dpd_db, s.decon_db, s.decon_json)
+    ap.add_argument("--keep", help="folder for each model's run files (default: <out>.runs beside the report)")
+    ap.add_argument("--lang", choices=["pi", "sa"], default="pi")
+    ap.add_argument("--until", type=int, choices=[1, 2, 3], default=3)
+    ap.add_argument("--think", help="thinking for every stage: on (default), off or a level the models know")
+    ap.add_argument("--context-tokens", type=int)
+    ap.add_argument("--stage3-passes", type=int)
+    ap.add_argument("--no-refine", action="store_true", help="Stage 3's first draft only")
+    args = ap.parse_args(argv)
     text = Path(args.sample).read_text(encoding="utf-8")
-    paras = [b for b in parse_markdown(text) if b.kind in ("para", "list") and b.text.strip() and len(b.text.split()) > 3]
-    sources = [b.text for b in paras]
-    if not sources:
-        sys.exit("no paragraphs found in the sample")
-    analyses = [analyse_text(dpd, src) for src in sources]
-    specs = []
-    for m in args.model:
-        path, _, role = m.rpartition(":") if ":" in m and not m.endswith((".mdx", ".md")) else (m, "", "both")
-        role = role or "both"
-        specs.append((str(Path(path).expanduser()), role))
-
-    results: dict[str, dict] = {}       # model name -> {"translate": [(text, seconds, findings)], "review": [...]}
-    reference: list[str] | None = None  # the first translator's checked drafts, reviewed by everyone
-
-    for path, role in specs:
-        name = Path(path).name
-        model = load(path)
-        think = args.think and not name.lower().startswith("mitra")
-        results[name] = {}
-        if role in ("translate", "both"):
-            outs = []
-            for src, an in zip(sources, analyses):
-                t0 = time.time()
-                if is_mitra_translate(path):
-                    msgs = [{"role": "user", "content": translate_prompt(src, an, False, False, extra_terms=s.glossary_terms, glossary=s.glossary_map)}]
-                else:
-                    msgs = translate_messages_generic(src, an, False, False, extra_terms=s.glossary_terms, glossary=s.glossary_map)
-                r = model.chat(msgs, max_tokens=args.max_tokens, thinking=think)
-                draft = strip_wrapper(r.text)
-                fixed, findings = lint(an, draft, s.glossary_map)
-                outs.append({"draft": draft, "checked": fixed, "findings": findings, "seconds": time.time() - t0,
-                             "tokens": r.tokens, "thinking": len(r.thinking)})
-                sys.stderr.write(f"  [{name} translate] {time.time() - t0:.0f}s {r.tokens} tok\n")
-            results[name]["translate"] = outs
-            if reference is None:
-                reference = [o["checked"] for o in outs]
-                ref_findings = [[f for f in o["findings"] if f.severity == "ask"] for o in outs]
-        if role in ("review", "both") and reference is not None:
-            outs = []
-            for i, (src, an) in enumerate(zip(sources, analyses)):
-                t0 = time.time()
-                known = {1: [str(f) for f in ref_findings[i]]} if ref_findings[i] else None
-                prompt = review_prompt([(src, reference[i])], an, extra_terms=s.glossary_terms, glossary=s.glossary_map, known=known)
-                r = model.chat([{"role": "system", "content": "You are a meticulous reviewer of Pāli-to-English translations."},
-                                {"role": "user", "content": prompt}], max_tokens=args.max_tokens * 2, thinking=think)
-                res = parse_review(r.text, 1)
-                revised = res.revised.get(1, "")
-                after, findings = lint(an, revised, s.glossary_map) if revised else (reference[i], ref_findings[i])
-                outs.append({"issues": res.issues, "revised": after, "parsed": res.parsed, "seconds": time.time() - t0,
-                             "open": [f for f in findings if f.severity == "ask"], "raw": r.text[:1500], "thinking": len(r.thinking)})
-                sys.stderr.write(f"  [{name} review] {time.time() - t0:.0f}s parsed={res.parsed} issues={len(res.issues)}\n")
-            results[name]["review"] = outs
-        free(model)
-
-    # ---- report
-    lines = [f"# Bake-off on `{Path(args.sample).name}`", "",
-             f"{len(sources)} paragraphs; glossary: {Path(str(s.glossary)).name}; thinking: {'on' if args.think else 'off'} (non-MITRA models)", ""]
-    lines.append("## As translator\n")
-    lines.append("| model | mean s/para | tokens | checker findings left (ask) | checker fixes applied |")
-    lines.append("| --- | --- | --- | --- | --- |")
-    for name, res in results.items():
-        if "translate" in res:
-            outs = res["translate"]
-            asks = sum(1 for o in outs for f in o["findings"] if f.severity == "ask")
-            fixes = sum(1 for o in outs for f in o["findings"] if f.severity == "fix")
-            lines.append(f"| {name} | {sum(o['seconds'] for o in outs) / len(outs):.0f} | {sum(o['tokens'] for o in outs)} | {asks} | {fixes} |")
-    for i, src in enumerate(sources):
-        lines.append(f"\n### Paragraph {i + 1}\n\n> {src}\n")
-        for name, res in results.items():
-            if "translate" in res:
-                o = res["translate"][i]
-                lines.append(f"**{name}** ({o['seconds']:.0f}s)\n\n{o['checked']}\n")
-                if o["draft"] != o["checked"]:
-                    lines.append(f"<details><summary>raw draft and checker</summary>\n\n{o['draft']}\n\n" +
-                                 "\n".join(f"- {'fixed' if f.severity == 'fix' else 'open'}: {f}" for f in o["findings"]) + "\n\n</details>\n")
-                elif o["findings"]:
-                    lines.append("- " + "\n- ".join(f"open: {f}" for f in o["findings"]) + "\n")
-    lines.append("\n## As reviewer (of the first translator's checked draft)\n")
-    lines.append("| model | mean s/para | parsed | issues reported | open findings resolved |")
-    lines.append("| --- | --- | --- | --- | --- |")
-    for name, res in results.items():
-        if "review" in res:
-            outs = res["review"]
-            before = sum(len(x) for x in ref_findings)
-            after = sum(len(o["open"]) for o in outs)
-            lines.append(f"| {name} | {sum(o['seconds'] for o in outs) / len(outs):.0f} | {sum(o['parsed'] for o in outs)}/{len(outs)} | "
-                         f"{sum(len(o['issues']) for o in outs)} | {before - after}/{before} |")
-    for i, src in enumerate(sources):
-        lines.append(f"\n### Paragraph {i + 1} — reviewed draft\n\n{reference[i] if reference else ''}\n")
-        if ref_findings[i]:
-            lines.append("Open findings handed to the reviewer:\n" + "\n".join(f"- {f}" for f in ref_findings[i]) + "\n")
-        for name, res in results.items():
-            if "review" in res:
-                o = res["review"][i]
-                lines.append(f"**{name}** ({o['seconds']:.0f}s; issues: {len(o['issues'])}; still open: {len(o['open'])})\n")
-                lines.extend(f"- {iss}" for iss in o["issues"])
-                lines.append(f"\nRevised: {o['revised']}\n")
-                if not o["parsed"]:
-                    lines.append(f"<details><summary>unparsed output</summary>\n\n```\n{o['raw']}\n```\n\n</details>\n")
-    Path(args.out).write_text("\n".join(lines), encoding="utf-8")
+    keep = Path(args.keep).expanduser() if args.keep else Path(args.out).with_suffix(".runs")
+    lexicon = _dpd(_settings(Namespace(lang=args.lang)))
+    runs = [run_model(model, text, lexicon, args, keep) for model in args.model]
+    Path(args.out).write_text(render(Path(args.sample).name, runs, args), encoding="utf-8")
     sys.stderr.write(f"-> {args.out}\n")
     return 0
 

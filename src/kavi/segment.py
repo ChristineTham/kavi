@@ -239,7 +239,7 @@ def render(blocks: list[Block]) -> str:
 # Sentences
 # --------------------------------------------------------------------------------------
 
-SENT_END_RE = re.compile(r"[.?!।॥][”’\"')\]]*(?:\s+(?=\S)|$)|\s*\|\|?\s+(?=\S)|\n")
+SENT_END_RE = re.compile(r"[.?!।॥][”’\"')\]]*(?:\s+(?=\S)|$)|\s*\|\|?\s+(?=\S)|\s+//?(?:\s+(?=\S)|$)|\n")
 ABBREV_RE = re.compile(r"\b(?:[A-Z][a-z]?|Ma|Saṃ|Aṅ|Dī|Vi|Su|Ni|Pe|Ud|Iti|Dha|Vibh|Pu|Dhs|Ma\.\s*Ni)\.$")
 
 
@@ -254,6 +254,9 @@ def split_sentences(text: str) -> list[str]:
             continue
         if m.group(0) != "\n" and ABBREV_RE.search(text[start:m.start() + 1].strip()):
             continue                      # "Ma. Ni." style abbreviation, not a sentence end
+        before = text[start:m.start() + 1]
+        if m.group(0) != "\n" and any(before.count(o) > before.count(c) and c in text[m.start() + 1:] for o, c in ("()", "[]")):
+            continue                      # inside a bracket that closes later: an editor's query "(śca ?)", not a sentence end
         pieces.append(cand)
         start = m.end()
     tail = text[start:].strip()

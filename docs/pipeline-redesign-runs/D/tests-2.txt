@@ -1,0 +1,26 @@
+..................F.....                                                 [100%]
+=================================== FAILURES ===================================
+____________ test_the_checks_are_warnings_and_none_triggers_a_retry ____________
+
+dpd = <kavi.dpd.DPD object at 0x106b65dc0>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-157/test_the_checks_are_warnings_a0')
+
+    def test_the_checks_are_warnings_and_none_triggers_a_retry(dpd, tmp_path):
+        bad = dict(DRAFT, **{"3.1": "Atha kho āyasmā ānando bhagavantaṃ etadavoca.", "1.1": "A [nominative singular] line."})
+        model = s3_model(draft=numbered(bad))
+        tr, units = staged(dpd, tmp_path, model, stage3_passes=0)
+        result = stage3.run(tr, units, FREE)
+        assert len(model.calls) == 1                                           # a faulty line is reported (or mended by the conventions), never asked again
+        assert tr.runlog.stages["stage3"]["warnings"] == sum(len(v) for v in result.warnings.values())
+        one, two, three = units
+        warn = lambda u, text: stage3.warnings_for(tr, u, text)
+        assert warn(three, three.source) == ["the line copies the source"] or any("copies the source" in w for w in warn(three, three.source))
+        assert any("grammatical tags" in w for w in warn(one, "A [nominative singular] line."))
+>       assert any("particle not rendered: kho" in w for w in warn(three, "Then the Venerable Ānanda said this to the Bhagavā."))
+E       assert False
+E        +  where False = any(<generator object test_the_checks_are_warnings_and_none_triggers_a_retry.<locals>.<genexpr> at 0x10704b030>)
+
+tests/test_stages.py:348: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_stages.py::test_the_checks_are_warnings_and_none_triggers_a_retry
+1 failed, 23 passed in 0.33s

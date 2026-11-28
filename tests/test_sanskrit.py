@@ -250,9 +250,62 @@ def test_stotra_lessons():
     assert lx.analyse("parinirvāpito").headwords[0].lemma == "parinirvāpita"
     assert lx.analyse("tenocyata").splits[0].analyses[1].headwords[0].lemma == "ucyate"   # e written a before a vowel: the common verb
     assert lx.analyse("sarvopalambhopaśamaḥ").headwords[0].construction == "sarva + upalambha + upaśama"
-    assert lx.analyse("jarāmaraṇaduḥkhādi").splits[0].parts == ["jarāmaraṇaduḥkha", "ādi"]   # a stem before ādi stays
+    h = lx.analyse("jarāmaraṇaduḥkhādi").headwords[0]               # a compound that ends in ādi (the noun, not the chance aorist of ādyate), as the author's page has it
+    assert h.compound_construction == "jarā + maraṇa + duḥkha + ādi" and "nt nom sg" in h.parses, (h.compound_construction, h.parses)
+    assert lx.analyse("darśanādi").headwords[0].compound_construction == "darśana + ādi"
     for stem, sense in [("niravadya", "unblamable"), ("niṣprapañca", "expansion"), ("kṛpā", "pity"), ("sattva", "being"), ("loka", "connected with roka"),
                         ("manas", "mind"), ("ātman", "breath"), ("anya", "other"), ("buddha", "awakened"), ("agni", "fire"),
                         ("dharma", "normally m. as in Skt."), ("prapañca", "hard to define"), ("saṃskāra", "Pali saṃkhāra")]:   # the last three: Edgerton's own entries are still the first
         assert sense in lx._meaning(stem)[0], (stem, lx._meaning(stem)[0][:80])
     assert lx.analyse("sarpo").headwords[0].pos == "masc"            # a line of cognates is no sense under a gender
+
+
+def test_junction_marks_without_data():
+    """An edition's circumflexed sandhi vowels (Ye Shaoyong's Mūlamadhyamakakārikā, 2011): the plain vowel for a lookup, and the cuts a mark allows."""
+    from kavi.language import junction_marked, plain_sandhi
+    from kavi.sanskrit import as_printed, marked_cuts, normalise
+    assert plain_sandhi("nâpi naîva pratītyêmān itîme nôtpadyate sādhûktam") == "nāpi naiva pratītyemān itīme notpadyate sādhūktam"
+    assert plain_sandhi("nāmâikonaviṃśatitamaṃ") == "nāmaikonaviṃśatitamaṃ" and plain_sandhi("Nâpi") == "Nāpi"
+    assert plain_sandhi("bhāi rājā") == "bhāi rājā"                             # a text without the marks is unchanged
+    assert normalise("Nâpi,") == "nāpi" and as_printed("Nâpi,") == "nâpi" and as_printed("’stîty") == "astîty"
+    assert junction_marked("na dvābhyāṃ nâpy ahetutaḥ")                         # macrons and circumflexes: the circumflex marks a junction
+    assert not junction_marked("Tathâgata nirvâna") and not junction_marked("tathāgataḥ")   # an old romanisation's â is ā; a text without marks
+    assert marked_cuts("nâpi") == [["na", "api"], ["na", "āpi"], ["nā", "api"], ["nā", "āpi"]]
+    assert ["tathā", "eva", "ādhipateyaṃ"] in marked_cuts("tathaîvâdhipateyaṃ") and ["nāma", "ekonaviṃśatitamaṃ"] in marked_cuts("nāmâikonaviṃśatitamaṃ")
+    assert ["nirmimīta", "ṛddhisaṃpadā"] in marked_cuts("nirmimītârddhisaṃpadā") and ["na", "ārabhyate"] in marked_cuts("nârabhyate")   # a + ṛ, and a + ā before r
+    assert ["pratītya", "imān"] in marked_cuts("pratītyêmān") and ["jātu", "upapadyate"] in marked_cuts("jātûpapadyate") and ["na", "utpadyate"] in marked_cuts("nôtpadyate")
+
+
+@pytest.mark.skipif(not HAVE_DATA, reason="Sanskrit data not installed (kavi setup --sanskrit)")
+def test_junction_marks():
+    """In an edition that marks where two words have met in a vowel, a marked word is cut at its marks and a word without a mark is never cut."""
+    from kavi.interlinear import analyse_tokens
+    from kavi.language import set_language
+    from kavi.sanskrit import SanskritLexicon
+    lx = SanskritLexicon(DATA)
+    set_language(lx)
+    lx.junction_marks = True
+    for word, parts in [("nâpi", ["na", "api"]), ("nâpy", ["na", "apy"]), ("câpy", ["ca", "apy"]), ("evâyaṃ", ["eva", "ayaṃ"]), ("cêty", ["ca", "ity"]),
+                        ("nâsti", ["na", "asti"]), ("nâstîti", ["na", "asti", "iti"]), ("nôtpadyate", ["na", "utpadyate"]), ("nâtmā", ["na", "ātmā"]),
+                        ("saîva", ["sā", "eva"]),                                              # sa before a vowel stands in hiatus: sā
+                        ("tathaîvâdhipateyaṃ", ["tathā", "eva", "ādhipateyaṃ"]), ("kalpanâtrôpapadyate", ["kalpanā", "atra", "upapadyate"]),
+                        ("nirmimītârddhisaṃpadā", ["nirmimīta", "ṛddhisaṃpadā"]),               # a + ṛ
+                        ("nāmaîkādaśamaṃ", ["nāma", "ekādaśamaṃ"]),                            # a part between two marks is one word: not eka + adaśamaṃ
+                        ("gantâtha", ["gantā", "atha"]), ("’stîty", ["asti", "ity"])]:
+        a = lx.analyse(word)
+        assert not a.headwords and a.splits and a.splits[0].parts == parts, (word, [s.parts for s in a.splits], [h.stem for h in a.headwords])
+    for word, construction in [("buddhānuśāsanam", "buddha + anuśāsana"), ("pūrvāparasahakramāḥ", "pūrvāpara + saha + krama"),
+                               ("tathāgataparīkṣā", "tathāgata + parīkṣā"), ("darśanādi", "darśana + ādi"),
+                               ("jarāmaraṇaduḥkhādi", "jarā + maraṇa + duḥkha + ādi")]:
+        a = lx.analyse(word)                                                    # one word or a compound: the edition would have marked a junction of two words
+        assert a.headwords and (a.headwords[0].compound_construction or a.headwords[0].construction) == construction, (word, a.headwords[:1], [s.parts for s in a.splits])
+        assert not any(s.source == "sandhi" for s in a.splits), (word, [s.parts for s in a.splits])
+    assert lx.analyse("nāstitvaṃ").headwords[0].stem == "nāstitva" and lx.analyse("anupaśyasi").headwords[0].pos == "pr"
+    tokens = analyse_tokens(lx, "na svato nâpi parato na dvābhyāṃ nâpy ahetutaḥ")
+    assert [t.surface for t in tokens] == ["na", "svato", "na", "api", "parato", "na", "dvābhyāṃ", "na", "apy", "ahetutaḥ"], [t.surface for t in tokens]
+    assert tokens[2].src == "nâpi" and tokens[3].src == "nâpi" and tokens[7].src == "nâpy"
+    lx.junction_marks = False                                                   # a text with no such marks: the plain spelling is read as before
+    assert lx.analyse("pakṣo").headwords[0].stem == "pakṣa"                     # the thesis (pakṣaḥ), not an address to the nāga king Pakṣu
+    assert lx.analyse("subhūte").headwords[0].kind == "name" and lx.analyse("ānanda").headwords[0].kind == "name"   # a name's vocative stays where no well-known nominative competes
+    assert lx.analyse("nâpi").splits[0].parts == ["na", "api"]                  # nāpi, by the table of pairs
+

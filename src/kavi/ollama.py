@@ -2,8 +2,11 @@
 
 A model is named as Ollama names it, ``qwen3.8:27b-mlx``; ``ollama:NAME`` says so explicitly for a name without a
 tag. The server is ``$OLLAMA_HOST`` (default ``127.0.0.1:11434``). Ollama's default context window is far smaller
-than a model's, and a prompt longer than it is cut without a word, so every request asks for
-``$KAVI_OLLAMA_NUM_CTX`` tokens (default 32768: a review batch with its analysis table fits).
+than a model's, and a prompt longer than it is cut without a word, so every request asks for the model's own maximum
+window, read from the server (``context_length``: 262144 for these models), unless ``Settings.context_tokens`` or
+``$KAVI_OLLAMA_NUM_CTX`` names another; a window only costs memory where it is used (gemma4:26b-mlx loads in 2.6 s and
+holds 16 GB at 262144). It is one value for a whole run, because a different one makes Ollama reload the model. A reply is
+sized per call, ``num_predict``, from its work (``chunks.output_budget``).
 """
 
 from __future__ import annotations
@@ -44,8 +47,57 @@ def host() -> str:
     return h.rstrip("/")
 
 
-def num_ctx() -> int:
-    return int(os.environ.get("KAVI_OLLAMA_NUM_CTX", "32768"))
+DEFAULT_NUM_CTX = 65536     # when the server does not say what the model offers
+_CONTEXT: dict[str, int] = {}
+
+
+def context_length(model: str) -> int | None:
+    """The context window the model itself offers: ``/api/show`` answers with ``model_info``, which holds one key ending
+    in ``.context_length`` (``gemma4.context_length``, ``qwen3_5.context_length``). None when the server does not say.
+    Only answers are remembered, so a server that was down is asked again."""
+    name = model_name(model)
+    if name in _CONTEXT:
+        return _CONTEXT[name]
+    try:
+        info = call("/api/show", {"model": name}).get("model_info") or {}
+    except (OSError, ValueError):
+        return None
+    for key, value in info.items():
+        if key.endswith(".context_length") and isinstance(value, int) and value > 0:
+            _CONTEXT[name] = value
+            return value
+    return None
+
+
+def num_ctx(model: str | None = None, requested: int = 0) -> int:
+    """The context window one run asks for: ``requested`` (``Settings.context_tokens``) if it is set, else
+    ``$KAVI_OLLAMA_NUM_CTX``, else the model's own maximum, else 65536."""
+    if requested > 0:
+        return requested
+    env = os.environ.get("KAVI_OLLAMA_NUM_CTX")
+    if env:
+        return int(env)
+    return (context_length(model) if model else None) or DEFAULT_NUM_CTX
+
+
+# Sampling for a model that is thinking. Greedy decoding in thinking mode makes a model circle through its drafts until its token budget is gone
+# (Qwen3's model card: "DO NOT use greedy decoding, as it can lead to performance degradation and endless repetitions"; Gemma's own
+# default is temperature 1.0, top_k 64, top_p 0.95). Measured on gemma4:26b-mlx at temperature 0 with thinking on: three calls of the Heart
+# Sūtra spent their whole 17,000-token budget thinking, about half of it repeated passages, and wrote no answer.
+THINKING_SAMPLING = {
+    "gemma": {"temperature": 1.0, "top_p": 0.95, "top_k": 64},
+    "qwen": {"temperature": 0.6, "top_p": 0.95, "top_k": 20},
+}
+DEFAULT_THINKING_SAMPLING = {"temperature": 0.6, "top_p": 0.95, "top_k": 20}
+
+
+def thinking_sampling(model: str) -> dict:
+    """The sampling options the makers of this model give for thinking mode (a fresh dict: temperature, top_p, top_k)."""
+    name = model_name(model).lower()
+    for prefix, options in THINKING_SAMPLING.items():
+        if name.startswith(prefix):
+            return dict(options)
+    return dict(DEFAULT_THINKING_SAMPLING)
 
 
 def read_timeout() -> float:

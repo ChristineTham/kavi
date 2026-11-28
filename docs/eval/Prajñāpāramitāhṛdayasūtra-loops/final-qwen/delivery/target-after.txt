@@ -1,0 +1,18 @@
+# The delivery paths after the delivery (2026-11-22 17:10:49)
+-rw-r--r--@ 1 christie  staff   3414 Nov 22 17:10 /Users/christie/Repositories/Sanskrit/meobtis-en/en/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+-rw-r--r--@ 1 christie  staff  10685 Nov 22 17:10 /Users/christie/Repositories/Sanskrit/meobtis-en/interlinear/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+## sha256: the run's pages, then the delivered pages
+f7c0358918ce762793467e4815f791e3e4dfe65b36420baa5c27b3f46d6f43ec  docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run/interlinear.md
+7b2724091a0540ff6f925438d103b5a7172b165552eda51572d16fa8f731f096  docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run/english.md
+f7c0358918ce762793467e4815f791e3e4dfe65b36420baa5c27b3f46d6f43ec  /Users/christie/Repositories/Sanskrit/meobtis-en/interlinear/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+7b2724091a0540ff6f925438d103b5a7172b165552eda51572d16fa8f731f096  /Users/christie/Repositories/Sanskrit/meobtis-en/en/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+## sha256: the backup of the pages that were there
+11980d57ecea2c78696a93c094c517299e726235df6705cefbb0e66240051b00  docs/eval/Prajñāpāramitāhṛdayasūtra-loops/previous-meobtis/delivered-2026-11-15-D4-i1/interlinear/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+f0661c8915e2f8ff6c41104dd31c9bef62b02467a9ef01dd57c36ba28f1b9977  docs/eval/Prajñāpāramitāhṛdayasūtra-loops/previous-meobtis/delivered-2026-11-15-D4-i1/en/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+## git status of the two folders (nothing is committed)
+ M "en/s\305\253trapi\341\271\255aka/praj\303\261\304\201p\304\201ramit\304\201/Praj\303\261\304\201p\304\201ramit\304\201h\341\271\233dayas\305\253tram [sa\341\271\203k\341\271\243iptam\304\201t\341\271\233k\304\201].md"
+ M "interlinear/s\305\253trapi\341\271\255aka/praj\303\261\304\201p\304\201ramit\304\201/Praj\303\261\304\201p\304\201ramit\304\201h\341\271\233dayas\305\253tram [sa\341\271\203k\341\271\243iptam\304\201t\341\271\233k\304\201].md"
+## git diff --stat against the committed pages
+ ...271\243iptam\304\201t\341\271\233k\304\201].md" |  22 ++--
+ ...271\243iptam\304\201t\341\271\233k\304\201].md" | 123 ++++++++++-----------
+ 2 files changed, 70 insertions(+), 75 deletions(-)

@@ -1,0 +1,44 @@
+[
+  {
+    "n": "2.1",
+    "word": "katameṣāṃ",
+    "issue": "meaning",
+    "fault": "The translation omits the remainder of the sentence from 'katameṣāṃ caturṇām' through section 5 and the manuscript note.",
+    "sentence": "The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations. Of which four? For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"?",
+    "pass": 1,
+    "ground": "`katameṣāṃ` (katama (pronoun, 3rd person, neuter, genitive, plural) — of which)",
+    "status": "applied",
+    "find": "realisations.",
+    "replace": "realisations. Of which four? For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"?",
+    "words_replaced": 0,
+    "judged": "reverted"
+  },
+  {
+    "n": "3.1",
+    "word": "katameṣāṃ",
+    "issue": "meaning",
+    "fault": "'katameṣāṃ caturṇām' means only 'Of which four?'; the translation includes sentences from the previous section that no word of this analysis gives, and repeats 'Of which four?'.",
+    "sentence": "Of which four?",
+    "pass": 1,
+    "ground": "`katameṣāṃ` (katama (pronoun, 3rd person, neuter, genitive, plural) — of which)",
+    "status": "applied",
+    "find": "For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"? Of which four?",
+    "replace": "",
+    "words_replaced": 78,
+    "judged": "kept"
+  },
+  {
+    "n": "2.1",
+    "word": "katameṣāṃ",
+    "issue": "meaning",
+    "fault": "parts 3, 4, 5 and the manuscript note of 2.1 (from katameṣāṃ caturṇām onwards) are omitted from the sentence",
+    "sentence": "The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations. Which four? For the knowledge of these: the realisation of dissatisfaction, the origin of dissatisfaction, the cessation of dissatisfaction, and the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application through awareness and clear comprehension must be made. MS \"for the comprehension, excessive, intense and effort\" for \"for the comprehension, exceedingly intense zeal and effort\"?",
+    "pass": 2,
+    "ground": "`katameṣāṃ` (katama (pronoun, 3rd person, neuter, genitive, plural) — of which)",
+    "status": "applied",
+    "find": "realisations.",
+    "replace": "realisations. Which four? For the knowledge of these: the realisation of dissatisfaction, the origin of dissatisfaction, the cessation of dissatisfaction, and the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application through awareness and clear comprehension must be made. MS \"for the comprehension, excessive, intense and effort\" for \"for the comprehension, exceedingly intense zeal and effort\"?",
+    "words_replaced": 0,
+    "judged": "reverted"
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "agent-neon",
+      "2": "agent-neon",
+      "3": "agent-neon"
+    },
+    "thinking": {
+      "1": false,
+      "2": false,
+      "3": false
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt"
+  },
+  "stages": {
+    "stage1": {
+      "units": 7,
+      "blocks": 4,
+      "passes": 1,
+      "continuations": 0,
+      "tails": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1"
+        ]
+      ],
+      "words_source": 90,
+      "words_english": 153,
+      "paragraphs": 4,
+      "complete": true,
+      "matched": true,
+      "seconds": 99.14,
+      "calls": 1,
+      "prompt_tokens": 2964,
+      "tokens": 265,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage2": {
+      "units": 7,
+      "asked": 7,
+      "cached": 0,
+      "passes": 1,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4"
+        ]
+      ],
+      "whole_source": "included",
+      "parse_policy": "model",
+      "model_departures": 19,
+      "kept_first": 0,
+      "compound_asks": 0,
+      "compound_changed": 0,
+      "seconds": 130.49,
+      "calls": 1,
+      "prompt_tokens": 12094,
+      "tokens": 2778,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage3": {
+      "units": 7,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1"
+        ]
+      ],
+      "copy_calls": 1,
+      "baselines": 7,
+      "missing": 0,
+      "written": 0,
+      "edit_passes": 2,
+      "edit_calls": 2,
+      "edits_proposed": 3,
+      "edits_applied": 3,
+      "edits_refused": 0,
+      "ungrounded": 0,
+      "grammar_edits": 0,
+      "meaning_edits": 3,
+      "align_calls": 0,
+      "no_english": 0,
+      "sentences_edited": 1,
+      "sentences_replaced": 1,
+      "judge_calls": 1,
+      "kept": 1,
+      "reverted": 2,
+      "reasks": 0,
+      "halvings": 0,
+      "unreadable": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "fallback": 0,
+      "problems_at_start": 1,
+      "problems_at_end": 1,
+      "translation_words": 150,
+      "words_replaced": 78,
+      "placed": 1,
+      "joined": 0,
+      "seams": 0,
+      "teams": 0,
+      "divisions_settled": 0,
+      "unchanged": 6,
+      "seconds": 201.48,
+      "warnings": 5,
+      "calls": 2,
+      "prompt_tokens": 13402,
+      "tokens": 578,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3.judge": {
+      "calls": 1,
+      "prompt_tokens": 1809,
+      "tokens": 6,
+      "seconds": 51.14,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage3.copy": {
+      "calls": 1,
+      "prompt_tokens": 1221,
+      "tokens": 272,
+      "seconds": 43.47,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    }
+  },
+  "total": {
+    "calls": 6,
+    "prompt_tokens": 31490,
+    "tokens": 3899,
+    "seconds": 525.72,
+    "thinking_chars": 0,
+    "finish": {
+      "stop": 6
+    }
+  },
+  "seconds": 527.28,
+  "units": 7,
+  "model_calls": 6,
+  "thinking_overruns": 0
+}

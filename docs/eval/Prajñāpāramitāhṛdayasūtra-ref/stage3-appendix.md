@@ -1,0 +1,14 @@
+# Corrections to the analysis in the Stage 3 prompt (verified by an independent review of the reference Stage 2)
+
+The analysis in the prompt comes from a dictionary that has gaps, and a few of its readings are wrong. An independent reviewer checked every word against the original. Where this list and the prompt's analysis differ, this list is right. The numbered units are the prompt's own; write one line for every unit of the prompt, as the prompt asks.
+
+1. **Śāriputra** (units 4.1, 6.1 and 6.2) is the name of the disciple, a vocative: write it bare, "Śāriputra", as rule 1 says. It is NOT a describing word of address, so rule 3's list is wrong for it: the describing words of address in this text are only `gate`, `pāragate`, `pārasaṃgate` and `bodhi` (each with its English as rule 3 gives it), and no other word goes in backticks.
+2. **4.3 `tadrūpam`** is two words: tat "that" and rūpam "form" (as `yadrūpaṃ` is yat + rūpaṃ in the same sentence): "whatever is form, that is emptiness; whatever is emptiness, that is form".
+3. **6.1 `ihaṃ`** is a misprint of `iha`, "here".
+4. **6.3 `cakṣuḥśrotraghrāṇajihvākāyamanāṃsi`** is one compound word, "eye, ear, nose, tongue, body and mind" (not `cakṣuḥ` and a second compound).
+5. **6.4 `cakṣurdhāturyāvanna`** is three words, not a name: `cakṣurdhātuḥ` "eye component", `yāvat` "up to" (so "and so forth up to"), `na` "no". `manodhātuḥ` is manas + dhātu, "mind component".
+6. **7.1 `jarāmaraṇakṣayo`** is singular, jarā + maraṇa + kṣaya: "exhaustion (destruction) of ageing and death".
+7. **8.1 and 8.2 are one sentence** that the dictionary's tools cut into two units at the question mark of the editor's query. `(śca ?)` is that query: the editor suggests reading `bodhisattvaśca` ("and the bodhisattva") for `bodhisattvasya` ("of the bodhisattva"); it is not a word of the sūtra to be analysed. Write the sentence over the two numbered lines 8.1 and 8.2 so that they read together as one sentence. The word `cittāvaraṇaḥ` is to be translated as printed (a possessive compound, "having obstruction of the mind", nominative): the reading the sense seems to need, `acittāvaraṇaḥ`, is an emendation that is not made here.
+8. **8.3 `cittāvaraṇanāstitvādatrasto`** is two words in sandhi, not three: `cittāvaraṇanāstitvāt` (one compound in the ablative, "because of the non-existence of obstruction of the mind") and `atrasto` ("unafraid"). The analysis's `cittāvaraṇana` + `astitvāt` is wrong.
+9. **9.1 `satyamamithyatvāt`** is two words: `satyam` "true" and `amithyatvāt` "because of non-falsity" (not "sat + yama + mithyatva").
+10. Also noted by the reviewer, for your information: `niṣṭhanirvāṇaḥ` is a possessive compound with first member niṣṭhā "end" (the glossary's "final extinguishment" stands), and `abhisaṃbuddhāḥ` is a past participle used as the predicate.

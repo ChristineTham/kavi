@@ -1,0 +1,53 @@
+{
+  "model": "gemma4:26b-mlx",
+  "started": "2026-11-14T18:18:52+1100",
+  "context_length_reported": 262144,
+  "num_ctx_asked": 262144,
+  "thinking_capable": true,
+  "first_call": {
+    "seconds_including_load": 2.7,
+    "text": "ready",
+    "finish": "stop",
+    "prompt_tokens": 21,
+    "tokens": 1,
+    "num_ctx": 262144,
+    "num_predict": 64
+  },
+  "ollama_ps_after_load": "NAME              ID              SIZE     PROCESSOR    CONTEXT    RUNNER    UNTIL               \ngemma4:26b-mlx    21c59a2eae30    16 GB    100% GPU     262144     mlx       29 minutes from now    \n",
+  "thinking_on": {
+    "text": "42",
+    "thinking_chars": 171,
+    "thinking_start": "The user is asking for the sum of 17 and 25.\n17 + 25 = ?\n10 + 20 = 30\n7 + 5 = 12\n30 + 12 = 42\nThe user requested \"Answer",
+    "finish": "stop",
+    "prompt_tokens": 32,
+    "tokens": 89,
+    "seconds": 1.2
+  },
+  "thinking_off": {
+    "text": "42",
+    "thinking_chars": 0,
+    "thinking_start": "",
+    "finish": "stop",
+    "prompt_tokens": 29,
+    "tokens": 2,
+    "seconds": 0.1
+  },
+  "thinking_on_with_schema": {
+    "text": "{\"answer\": \n\"42\"}",
+    "thinking_chars": 177,
+    "thinking_start": "The user wants to know the sum of 17 and 25.\n\n    *   17 + 25\n    *   Break it down: (10 + 20) + (7 + 5) = 30 + 12 = 42.",
+    "finish": "stop",
+    "prompt_tokens": 34,
+    "tokens": 112,
+    "seconds": 1.4
+  },
+  "thinking_off_with_schema": {
+    "text": "{\"answer\": \n  \"42\"\n}",
+    "thinking_chars": 0,
+    "thinking_start": "",
+    "finish": "stop",
+    "prompt_tokens": 31,
+    "tokens": 12,
+    "seconds": 0.2
+  }
+}

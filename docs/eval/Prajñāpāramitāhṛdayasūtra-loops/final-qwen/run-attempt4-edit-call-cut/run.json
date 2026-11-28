@@ -1,0 +1,172 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "qwen3.8:27b-mlx",
+      "2": "qwen3.8:27b-mlx",
+      "3": "qwen3.8:27b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": false,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 32768,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run-attempt3-server-restarted/stage1.txt"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 1,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "1.2",
+          "2.1",
+          "3.1",
+          "3.2",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5.1",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4",
+          "7.1",
+          "8.1",
+          "8.2",
+          "8.3",
+          "9.1",
+          "9.2",
+          "10.1"
+        ]
+      ],
+      "whole_source": "included",
+      "parse_policy": "lexicon",
+      "model_departures": 9,
+      "kept_first": 9,
+      "compound_asks": 2,
+      "compound_changed": 0,
+      "seconds": 714.75,
+      "calls": 2,
+      "prompt_tokens": 22769,
+      "tokens": 8932,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3": {
+      "units": 21,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "copy_calls": 1,
+      "baselines": 21,
+      "missing": 0,
+      "written": 0,
+      "edit_passes": 2,
+      "edit_calls": 2,
+      "edits_proposed": 9,
+      "edits_applied": 9,
+      "edits_refused": 0,
+      "ungrounded": 0,
+      "grammar_edits": 5,
+      "meaning_edits": 4,
+      "left_out": 2,
+      "sentences_edited": 3,
+      "sentences_replaced": 0,
+      "judge_calls": 2,
+      "kept": 3,
+      "reverted": 3,
+      "reasks": 0,
+      "halvings": 0,
+      "unreadable": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "fallback": 0,
+      "problems_at_start": 1,
+      "problems_at_end": 0,
+      "translation_words": 292,
+      "words_replaced": 7,
+      "divisions_settled": 0,
+      "unchanged": 18,
+      "seconds": 2706.44,
+      "warnings": 4,
+      "calls": 2,
+      "prompt_tokens": 21164,
+      "tokens": 45677,
+      "thinking_chars": 153740,
+      "finish": {
+        "length": 1,
+        "stop": 1
+      }
+    },
+    "stage3.copy": {
+      "calls": 1,
+      "prompt_tokens": 1656,
+      "tokens": 583,
+      "seconds": 42.13,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage3.judge": {
+      "calls": 2,
+      "prompt_tokens": 5254,
+      "tokens": 6097,
+      "seconds": 390.72,
+      "thinking_chars": 21399,
+      "finish": {
+        "stop": 2
+      }
+    }
+  },
+  "total": {
+    "calls": 7,
+    "prompt_tokens": 50843,
+    "tokens": 61289,
+    "seconds": 3854.04,
+    "thinking_chars": 175139,
+    "finish": {
+      "stop": 6,
+      "length": 1
+    }
+  },
+  "seconds": 3859.37,
+  "units": 21,
+  "model_calls": 7,
+  "thinking_overruns": 0
+}

@@ -1,0 +1,13 @@
+== docs/eval/Prajñāpāramitāhṛdayasūtra-loops/rerun-2026-11-22/source/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+stage 1: 11 block(s) [0.1…10.1]
+   call 001 stage1: answered after 990 s, 2263 characters
+stage 2: 21 unit(s) [0.1…10.1]
+   call 002 stage2: answered after 25639 s, 15358 characters
+stage 2: 2 compound gloss(es) asked again
+   call 003 stage2 (compound glosses): answered after 18 s, 108 characters
+stage 3: the free translation's own words for 21 sentence(s) [0.1…10.1]
+   call 004 stage3.copy: answered after 22 s, 2335 characters
+stage 3: edit pass 1, 18 sentence(s) [0.1…10.1]
+   call 005 stage3: answered after 39 s, 14 characters
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/claude-as-model/2026-11-23/run/out.md
+   21 segments, 5 model calls, 26713s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/claude-as-model/2026-11-23/run

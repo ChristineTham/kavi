@@ -1,0 +1,8 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+using qwen3.8:27b-mlx through Ollama at http://127.0.0.1:11434, context 262144 tokens …
+stage 3: the free translation's own words for 21 sentence(s) [0.1…10.1]
+stage 3: edit pass 1, 18 sentence(s) [0.1…10.1]
+stage 3: edit pass 2, 3 sentence(s) [0.1…10.1]
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run/out.md
+   21 segments, 4 model calls, 2281s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run
+exit 0

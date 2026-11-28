@@ -5,8 +5,7 @@ import json
 import pytest
 from kavi.config import Settings
 from kavi.dpd import DPD
-from kavi.interlinear import (Parse, analyse_tokens, is_source, load_segments, match_segments,
-                              parse_answer, tokenise)
+from kavi.interlinear import Parse, analyse_tokens, is_source, load_segments, match_segments, tokenise
 from kavi.models import Reply
 from kavi.pipeline import Translator
 
@@ -39,14 +38,6 @@ def test_tokenise_drops_quotes_and_restores_the_niggahita_before_ti():
     toks = tokenise("Evaṁ me sutaṁ— ekaṁ samayaṁ, bhagavā viharati:")
     assert [t[0] for t in toks] == ["Evaṁ", "me", "sutaṁ", "ekaṁ", "samayaṁ", ",", "bhagavā", "viharati"]
     assert toks[5][2] is True
-
-
-def test_parse_answer_tolerates_prose_around_the_json():
-    tokens = [object(), object(), object()]
-    choice, gloss, tr = parse_answer('Here: {"words": [{"n": 1, "parse": 2, "gloss": "thus"}, {"n": 3, "parse": "x", "gloss": "heard"}], "translation": "Thus heard."} ok', tokens)
-    assert choice == {1: 2} and gloss == {1: "thus", 3: "heard"} and tr == "Thus heard."
-    choice, gloss, tr = parse_answer("nothing useful", tokens)
-    assert choice == {} and gloss == {} and tr == ""
 
 
 def test_segments_match_a_paragraph(tmp_path):
@@ -90,18 +81,30 @@ def test_is_source(dpd):
 
 
 class FakeModel:
-    path = "Qwen3.8-27B-bf16"
+    """A fake model for the three stages: Stage 1 answers a free text, Stage 2 the word choices it is given, Stage 3 its numbered lines."""
+    num_ctx = 262144
 
-    def __init__(self, answers):
-        self.answers, self.calls = answers, []
+    def __init__(self, analysis, lines):
+        self.analysis, self.lines, self.calls = analysis, lines, []
 
     def chat(self, messages, **kw):
         self.calls.append(messages)
-        first = messages[-1]["content"].split("\n")[0]          # the "Sentence: …" line, not the context lines
-        for key, answer in self.answers:
-            if key in first:
-                return Reply(answer, "stop", 10, 0.1)
-        return Reply("{}", "stop", 1, 0.1)
+        prompt = messages[-1]["content"]
+        if "Translate the whole of the following" in prompt:
+            text = "Heading.\n\nFirst paragraph of the free translation.\n\nSecond paragraph of the free translation."
+        elif "Analyse every word of every sentence" in prompt:
+            text = json.dumps({"units": [{"n": n, "words": [{"n": i, "parse": parse, "gloss": gloss} for i, (gloss, parse) in enumerate(words, 1)]}
+                                         for n, words in self.analysis.items() if f"[{n}]" in prompt]})
+        elif "Answer two questions about each sentence" in prompt:
+            text = ""
+        elif "render that word" in prompt:                                # Stage 3's alignment call: nothing to report
+            text = '{"units": []}'
+        elif "copy from the translation" in prompt:                       # Stage 3's copy call: this fake finds no sentence of the free translation
+            text = "\n".join(f"{n} none" for n in self.lines)
+        else:                                                             # Stage 3's edit call: each sentence shown without its words is written
+            text = json.dumps({"edits": [{"n": n, "word": "", "issue": "grammar", "fault": "missing", "sentence": english} for n, english in self.lines.items()
+                                         if f"[{n}]" in prompt and "Translation: (none)" in prompt.split(f"[{n}]", 1)[1].split("\n\n")[0]]}, ensure_ascii=False)
+        return Reply(text, "stop", 10, 0.1, "", len(prompt) // 3, self.num_ctx, 0)
 
 
 class FakePool:
@@ -119,15 +122,16 @@ class FakePool:
 def test_document_with_a_fake_model(dpd, tmp_path):
     text = ('---\ntitle: x\n---\n\n:::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n## Paṭhamabodhisutta\n\n'
             '>Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati.\n\n>“Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n')
-    model = FakeModel([
-        ("Sentence: Evaṁ me sutaṁ", '{"words": [{"n": 1, "parse": 1, "gloss": "thus"}, {"n": 2, "parse": 2, "gloss": "by me"}, {"n": 3, "parse": 1, "gloss": "heard"}], "translation": "Thus heard by me—"}'),
-        ("Sentence: ekaṁ samayaṁ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}, {"n": 2, "parse": 1, "gloss": "time"}, {"n": 3, "parse": 1, "gloss": "the Blessed One"}, {"n": 4, "parse": 1, "gloss": "at Uruvelā"}, {"n": 5, "parse": 1, "gloss": "dwells"}], "translation": "At one time the Blessed One dwells at Uruvelā."}'),
-        ("Yadā have pātubhavanti", '{"words": [{"n": 1, "parse": 1, "gloss": "when"}, {"n": 2, "parse": 1, "gloss": "indeed"}, {"n": 3, "parse": 1, "gloss": "appear"}, {"n": 4, "parse": 1, "gloss": "phenomena"}], "translation": "When indeed phenomena appear,"}'),
-        ("Ātāpino jhāyato", '{"words": [{"n": 1, "parse": 1, "gloss": "ardent"}, {"n": 2, "parse": 1, "gloss": "meditating"}, {"n": 3, "parse": 1, "gloss": "to the brahmin"}], "translation": "to the ardent, meditating brahmin."}'),
-    ])
+    model = FakeModel(
+        {"1.1": [("thus", 1), ("by me", 2), ("heard", 1)],
+         "1.2": [("one", 1), ("time", 1), ("the Blessed One", 1), ("at Uruvelā", 1), ("dwells", 1)],
+         "2.1": [("when", 1), ("indeed", 1), ("appear", 1), ("phenomena", 1)],
+         "2.2": [("ardent", 1), ("meditating", 1), ("to the brahmin", 1)]},
+        {"1.1": "Thus heard by me—", "1.2": "At one time the Blessed One dwells at Uruvelā.",
+         "2.1": "When indeed phenomena appear,", "2.2": "to the ardent, meditating brahmin."})
     st = Settings()
     st.cache_dir = tmp_path
-    st.max_rounds = 0
+    st.stage3_passes = 0
     inter = Translator(st, dpd, FakePool(model), progress=lambda m: None, use_cache=False)
     segments = [("0.2", "Paṭhamabodhisutta"), ("1.1", "Evaṁ me sutaṁ—"), ("1.2", "ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati. ")]
     res = inter.translate_markdown(text, segments, interlinear=True)
@@ -141,7 +145,7 @@ def test_document_with_a_fake_model(dpd, tmp_path):
     assert "2.1 “Yadā have pātubhavanti dhammā,  " in out and "2.2 Ātāpino" in out      # the quotation mark stays
     assert out.rstrip().endswith("When indeed phenomena appear,  \nto the ardent, meditating brahmin.")
     assert ">" not in out.split("## Paṭhamabodhisutta")[1]                                # the blockquotes are replaced
-    assert len(model.calls) == 5                                                          # the discourse pass and four sentences
+    assert len(model.calls) == 5                                                          # Stage 1, Stage 2, and Stage 3's copy call (asked twice: this fake copies nothing) and edit call
 
     # The deterministic normal English markdown
     en = res.en_markdown
@@ -151,9 +155,53 @@ def test_document_with_a_fake_model(dpd, tmp_path):
     assert ">When indeed phenomena appear,  \n>to the ardent, meditating brahmin." in en
 
 
-def test_parse_answer_survives_odd_json_and_keeps_diacritics():
+def test_a_mantra_is_given_its_form():
     from kavi.interlinear import format_mantra
-    assert parse_answer('{"words": [], "translation": ["a", "b"]}', [])[2] == "a b"
-    assert parse_answer('{"words": null, "translation": "x"}', [])[2] == "x"
-    assert parse_answer('{"words": [{"n": 1, "gloss": "x"}], "translation": "Bhagavān said \\u201cŚāriputra\\u201d" ', [object()])[2] == "Bhagavān said “Śāriputra”"
     assert not format_mantra("tadyathā gate gate pāragate pārasaṃgate bodhi svāhā", "gone, gone beyond, awakening, hail!").startswith("None")
+
+
+def test_edition_markers_parse_policy_sma_and_heading_cover():
+    from kavi.config import Settings
+    from kavi.interlinear import tokenise
+    from kavi.language import set_language
+    from kavi.stage3 import cover
+
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        toks = [s for s, _, p in tokenise("*(**Vaidya 119**)* Āryapratītyasamutpādo nāma mahāyānasūtram |")]
+        assert "Vaidya" not in toks
+        assert "Āryapratītyasamutpādo" in toks
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
+
+    s_local = Settings(lang="sa", model2="qwen3.8:27b-mlx", parse_policy="auto")
+    assert s_local.parse_policy_for() == "lexicon"
+    s_agent = Settings(lang="sa", model2="agent-neon", parse_policy="auto")
+    assert s_agent.parse_policy_for() == "model"
+
+    stage1 = "The Great Vehicle Sūtra.\n\n(Vaidya 119) The sūtra by name. Thus heard by me."
+    base = {"1.1": "(Vaidya 119) The sūtra by name.", "1.2": "Thus heard by me."}
+    placed = cover(base, ["1.1", "1.2"], set(), stage1, skip_leading_heading=True)
+    assert not placed
+    assert base["1.1"] == "(Vaidya 119) The sūtra by name."
+
+
+def test_turfan_slash_dandas_inline_italics_and_colophon_svaha():
+    from kavi.interlinear import format_mantra, tokenise
+    from kavi.language import set_language
+    from kavi.segment import split_sentences
+
+    sents = split_sentences("1 śrāvastyāṃ nidānam / 2 ye kecid bhikṣavaḥ / 3 katameṣāṃ caturṇām //")
+    assert len(sents) == 3
+    assert sents[0].endswith("/") and sents[2].endswith("//")
+    assert len(split_sentences("See https://example.com/a/b and/or 1/2 here.")) == 1
+
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        toks = [s for s, _, p in tokenise("ā*rya*satyānāṃ duḥkha*n*i*r*odhagāminī tīvra*ccha*ndo *sa*tyasūtraṃ i*ti*")]
+        assert toks == ["āryasatyānāṃ", "duḥkhanirodhagāminī", "tīvracchando", "satyasūtraṃ", "iti"]
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
+
+    tr = "May there be protection. ... Hail."
+    assert format_mantra("9 rakṣaṃ bhavatu // + + + syasya svāhā //", tr) == tr

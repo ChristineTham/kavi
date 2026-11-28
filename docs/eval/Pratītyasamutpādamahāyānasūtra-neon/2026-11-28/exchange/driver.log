@@ -1,0 +1,20 @@
+== /Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/p/Pratītyasamutpādamahāyānasūtra.md
+stage 1: 6 block(s) [0.1…5.1]
+   call 001 stage1: answered after 110 s, 2541 characters
+stage 2: 15 unit(s) [1.1…5.1]
+   call 002 stage2: answered after 219 s, 21111 characters
+stage 2: 1 compound gloss(es) asked again
+   call 003 stage2 (compound glosses): answered after 43 s, 63 characters
+stage 3: the free translation's own words for 15 sentence(s) [1.1…5.1]
+   call 004 stage3.copy: answered after 55 s, 2540 characters
+stage 3: edit pass 1, 15 sentence(s) [1.1…5.1]
+   call 005 stage3: answered after 118 s, 2879 characters
+stage 3: edit pass 2, 8 sentence(s) [1.1…5.1]
+   call 006 stage3: answered after 88 s, 1882 characters
+stage 3: edit pass 3, 6 sentence(s) [1.1…5.1]
+   call 007 stage3: answered after 86 s, 2122 characters
+   call 008 stage3.judge: answered after 40 s, 26 characters
+stage 3: edit pass 4, 5 sentence(s) [1.1…5.1]
+   call 009 stage3: answered after 65 s, 14 characters
+   -> docs/eval/Pratītyasamutpādamahāyānasūtra-neon/2026-11-28/run/out.md
+   16 segments, 9 model calls, 828s; the run's files: docs/eval/Pratītyasamutpādamahāyānasūtra-neon/2026-11-28/run

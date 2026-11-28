@@ -1,0 +1,8 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+using gemma4:26b-mlx through Ollama at http://127.0.0.1:11434, context 262144 tokens …
+stage 2: 21 unit(s) [0.1…10.1]
+stage 2: 9 compound gloss(es) asked again
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage2/gemma-26b/i11/run/lines123.md
+   21 segments, 2 model calls, 214s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage2/gemma-26b/i11/run
+[timed] stage 2 i11 run (thinking off; code S9 = S8 + the compound glosses asked again; parse policy lexicon strict): 214.1 s, exit 0
+exit 0

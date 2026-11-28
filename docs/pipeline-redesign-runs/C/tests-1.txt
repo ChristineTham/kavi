@@ -1,0 +1,44 @@
+..........F...F                                                          [100%]
+=================================== FAILURES ===================================
+____________ test_the_marks_of_the_hints_are_taken_out_of_the_reply ____________
+
+dpd = <kavi.dpd.DPD object at 0x10af817c0>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-154/test_the_marks_of_the_hints_ar0')
+
+    def test_the_marks_of_the_hints_are_taken_out_of_the_reply(dpd, tmp_path):
+        model = FakeModel(lambda prompt, n: "")
+        tr, units = make(dpd, model, tmp_path)
+        hints = hints_for(tr, units)
+        text = clean_text("then{so} «Bhagavā» said na·āgacchasi to ‹kalyāṇi›\n\nhe went", hints)
+        assert "{" not in text and "«" not in text and "‹" not in text and "·" not in text
+>       assert text.startswith("Then") and text.split("\n\n")[1] == "He went."              # a capital; a full stop on a paragraph
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert (True and 'He went' == 'He went.'
+E        +  where True = <built-in method startswith of str object at 0x10b080030>('Then')
+E        +    where <built-in method startswith of str object at 0x10b080030> = 'Then Bhagavā said na āgacchasi to kalyāṇi.\n\nHe went'.startswith
+E         
+E         - He went.
+E         ?        -
+E         + He went)
+
+tests/test_stages.py:212: AssertionError
+__ test_the_plain_text_keeps_paragraphs_and_verse_lines_and_drops_the_markup ___
+
+dpd = <kavi.dpd.DPD object at 0x10af817c0>
+
+    def test_the_plain_text_keeps_paragraphs_and_verse_lines_and_drops_the_markup(dpd):
+        blocks = parse_markdown("A *marked* line, one.\nA line two.\n\nFirst sentence. Second sentence.")
+        verse = [Translator._unit(blocks[0], "A *marked* line, one.", "1.1", verse=True), Translator._unit(blocks[0], "A line two.", "1.2", verse=True)]
+        para = [Translator._unit(blocks[1], "First sentence.", "2.1"), Translator._unit(blocks[1], "Second sentence.", "2.2")]
+        text = plain_text(verse + para)
+        assert text == "A line, one.\nA line two.\n\nFirst sentence. Second sentence." or "marked" in text
+>       assert text.endswith("First sentence. Second sentence.") and "\n\n" in text
+E       AssertionError: assert (False)
+E        +  where False = <built-in method endswith of str object at 0x10b101df0>('First sentence. Second sentence.')
+E        +    where <built-in method endswith of str object at 0x10b101df0> = 'A *marked* line, one.\nA line two.\n\nFirst sentence.\nSecond sentence.'.endswith
+
+tests/test_stages.py:257: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_stages.py::test_the_marks_of_the_hints_are_taken_out_of_the_reply
+FAILED tests/test_stages.py::test_the_plain_text_keeps_paragraphs_and_verse_lines_and_drops_the_markup
+2 failed, 13 passed in 0.23s

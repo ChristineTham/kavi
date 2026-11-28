@@ -2,6 +2,33 @@
 
 from __future__ import annotations
 
+import re
+
+# A vowel that arose in sandhi between two words is printed with a circumflex by some critical editions (Ye Shaoyong's Mūlamadhyamakakārikā, 2011: nâpi = na api,
+# itîme = iti ime, pratītyêmān = pratītya imān, nôtpadyate = na utpadyate, naîva and nāmâikona- = na eva, nāma ekona-). The letter is the plain vowel of the junction:
+# long, guṇa, or one letter of the diphthong. The edition's spelling stays on the page; a word is looked up, and matched with the model's echo of it, in its plain form.
+SANDHI_MARKS = "âîûêôÂÎÛÊÔ"
+_PLAIN_VOWEL = str.maketrans("âîûêôÂÎÛÊÔ", "āīūeoĀĪŪEO")
+_DIPHTHONG_RE = re.compile(r"([aâAÂ])([iîuû])")
+
+
+def plain_sandhi(text: str) -> str:
+    """The text with a circumflexed sandhi vowel written as the plain vowel it is (â ā, î ī, û ū, ê e, ô o; aî or âi ai; aû or âu au). Other text is unchanged."""
+    if not any(c in SANDHI_MARKS for c in text):
+        return text
+    def diphthong(m):
+        a, v = m.group(1), m.group(2)
+        if a in "âÂ" or v in "îû":                                # one of the two carries the mark: the junction's diphthong
+            return ("a" if a in "aâ" else "A") + ("i" if v in "iî" else "u")
+        return m.group(0)
+    return _DIPHTHONG_RE.sub(diphthong, text).translate(_PLAIN_VOWEL)
+
+
+def junction_marked(text: str) -> bool:
+    """Does this text mark its vowel junctions with a circumflex? It does when it has circumflexed vowels and also writes its long vowels with the macron: the
+    circumflex is then no mark of length (an old romanisation that writes â for ā has no macrons), so it stands where two words have met (nâpi = na api)."""
+    return any(c in SANDHI_MARKS for c in text) and any(c in "āīūĀĪŪ" for c in text)
+
 # Kaccāyana's sabbanāma (Appendix L of the textbook), which take the pronoun mark whatever the DPD calls them.
 SABBANAMA = {"sabba", "katara", "katama", "ubhaya", "itara", "añña", "aññatara", "aññatama", "pubba", "para", "apara",
              "dakkhiṇa", "uttara", "adhara", "ya", "ta", "eta", "ima", "amu", "kiṃ", "eka", "tumha", "amha", "ahaṃ", "tvaṃ"}
@@ -14,7 +41,7 @@ PRONOUNS: set[str] = set(SABBANAMA)
 # particle" and a list far away are not.
 PARTICLES = {
     "sa": {"api": "too / even", "iva": "like", "eva": "indeed", "ca": "and", "vā": "or", "tu": "but", "hi": "for / indeed", "khalu": "indeed",
-           "kila": "indeed", "nāma": "by name", "aho": "oh", "bata": "alas"},
+           "kila": "indeed", "nāma": "by name", "aho": "oh", "bata": "alas", "svāhā": "hail", "sma": "past"},
     "pi": {"pi": "too / even", "iva": "like", "eva": "indeed", "ca": "and", "vā": "or", "tu": "but", "hi": "for / indeed", "kho": "indeed",
            "kira": "it is said", "nāma": "by name", "pana": "but", "aho": "oh"},
 }
@@ -22,6 +49,21 @@ PARTICLES = {
 
 def particles() -> dict[str, str]:
     return PARTICLES.get(LANGUAGE["code"], {})
+
+
+# The senses of small words whose dictionary entry hides or misleads (Edgerton's first entry for na is the pronoun, for eva a special use after kaścid, for yāvat
+# "how"): shown first beside the word in Stage 2's candidate list, before the dictionary's text. Not shown to Stage 1, and not braced in its text like PARTICLES.
+# Sanskrit only so far: Pāḷi's are added when a Pāḷi text is calibrated.
+SENSES = {
+    "sa": {"na": "not; no", "iti": "thus; so (closes a quotation)", "yāvat": "up to, as far as; as long as", "tāvat": "so long; so much; up to there",
+           "atha": "then; now", "evam": "thus; so", "iha": "here", "tadyathā": "namely; as follows", "yathā": "as; like; in what way", "tathā": "so; thus; also"},
+    "pi": {},
+}
+
+
+def senses() -> dict[str, str]:
+    """The small words' own English for Stage 2: the particles' (PARTICLES) and the senses of SENSES, the latter taking precedence."""
+    return {**PARTICLES.get(LANGUAGE["code"], {}), **SENSES.get(LANGUAGE["code"], {})}
 
 
 # The oblique cases of the pronouns a draft drops (tasya, tvayi) or takes for the subject (an accusative): the English of stem,
@@ -34,7 +76,7 @@ PRONOUN_FRAMES = {"acc": "{}, object", "instr": "by {}", "dat": "to {}", "abl": 
 ENCLITICS = {"me", "te", "mā", "tvā", "nas", "vas", "naḥ", "vaḥ", "no", "vo"}
 # the relative pronoun, in the cases where it is a pronoun and not a conjunction (yena, yasmāt are "whereby", "because"; the neuter
 # nominative and accusative yad is "that", "because", "which": the clause decides)
-RELATIVE_FRAMES = {"nom": "who / which", "acc": "whom / which", "dat": "to whom / to which", "gen": "of whom / of which",
+RELATIVE_FRAMES = {"nom": "who / which / whatever", "acc": "whom / which", "dat": "to whom / to which", "gen": "of whom / of which",
                    "loc": "in whom / in which"}
 
 

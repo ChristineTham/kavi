@@ -1,0 +1,15 @@
+   stage 3: the free translation's own words for 21 sentence(s) [0.1…10.1]
+   stage 3: edit pass 1, 18 sentence(s) [0.1…10.1]
+   stage 3: edit pass 2, 4 sentence(s) [0.1…10.1]
+pass 1 3.1 [meaning: vyavalokayati] 'looked back and saw that' -> 'examined.' | applied | reverted
+pass 1 3.2 [grammar: skandhāḥ] 'the five collections are' -> 'There are five collections, and he sees them as' | applied | reverted
+pass 1 9.1 [grammar: tasmāt] 'knowledge-incantation, the unsurpassed incantation, the incomparable incantation, that soothes all dissatisfaction, true and not false,' -> 'incantation of knowledge, the unsurpassed incantation, the unequalled incantation, having the pacifying of all dissatisfaction, being truth, free from falsity,' | applied | reverted
+pass 1 9.2 [meaning: tadyathā] 'It is thus—. `gate` (gone), `gate` (gone), `pāragate` (gone beyond), `pārasaṃgate` (gone completely beyond),' -> 'Namely— `gate` (gone), `gate` (gone), `pāragate` (gone to the other shore), `pārasaṃgate` (fully gone to the other shore),' | applied | reverted
+pass 1 10.1 [grammar: iti] 'Thus the Heart Sūtra of the Perfection of Wisdom is completed.' | refused: it changes nothing | 
+pass 2 3.1 [meaning: vyavalokayati] 'looked back and saw' -> 'examined' | applied | reverted
+pass 1 3.1: A: the judge sound=yes, says=less, problems 1 against 0 (decided as one sentence with 3.1, 3.2)
+pass 1 3.2: A: the judge sound=yes, says=less, problems 1 against 0 (decided as one sentence with 3.1, 3.2)
+pass 1 9.1: A: the check finds more problems in the edited sentence (0 against 2)
+pass 1 9.2: A: the check finds more problems in the edited sentence (0 against 2)
+pass 2 3.1: A: the judge sound=yes, says=same, problems 0 against 0 (decided as one sentence with 3.1, 3.2)
+{'edit_passes': 2, 'edits_proposed': 6, 'edits_applied': 5, 'edits_refused': 1, 'ungrounded': 0, 'kept': 0, 'reverted': 5, 'sentences_edited': 0, 'sentences_replaced': 0, 'problems_at_start': 1, 'problems_at_end': 1, 'words_replaced': 0, 'translation_words': 298, 'converged': True}

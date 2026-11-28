@@ -1,0 +1,334 @@
+=== the copy call (the free translation's own words for each sentence) ===
+
+You are a careful copyist of English translations of classical Sanskrit Buddhist texts.
+
+Below are the numbered sentences of a Sanskrit text, and a free English translation of the whole text. For each numbered sentence, copy from the translation, exactly as they are written and unchanged, the words that render it. Never reword, join, shorten or add. Copy whole sentences wherever you can: a numbered sentence takes the sentence, or the sentences, of the translation that render it, from its first word to its stop. Only where a single sentence of the translation renders two numbered sentences is it divided between them, at the place where the second begins, each part copied exactly. A line marked heading or title is a title: copy the translation's title for it (for a line that is one part of the title, that part), each time the text writes it. Where the translation has nothing for a numbered sentence, write `none`. Give each numbered sentence its own line, starting with its number exactly as shown, and write only the numbered lines.
+
+Sanskrit text:
+0.1 (heading) Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+1.1 (title) prajñāpāramitāhṛdayasūtram
+1.2 (title) [saṃkṣiptamātṛkā]
+2.1 namaḥ sarvajñāya
+3.1 āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma
+3.2 pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma
+4.1 iha śāriputra rūpaṃ śūnyatā, śūnyataiva rūpam
+4.2 rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam
+4.3 yadrūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+5.1 evameva vedanāsaṃjñāsaṃskāravijñānāni
+6.1 ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā nonā na paripūrṇāḥ
+6.2 tasmācchāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni
+6.3 na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ
+6.4 na cakṣurdhāturyāvanna manodhātuḥ
+7.1 na vidyā nāvidyā na vidyākṣayo nāvidyākṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+8.1 bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ
+8.2 cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ
+8.3 tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ
+9.1 tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro'nuttaramantro'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ
+9.2 tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā
+10.1 iti prajñāpāramitāhṛdayasūtraṃ samāptam
+
+Free translation:
+The Heart of the Perfection of Wisdom Sutra [Shortened Version].
+
+Homage to the All Knowing.
+
+The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing. He saw the five collections and saw them as empty of intrinsic nature.
+
+Here, Śāriputra, form is emptiness, emptiness indeed is form. From form, emptiness is not separate, and from emptiness, form is not separate. Whatever form there is, that is emptiness; whatever emptiness there is, that is form.
+
+Thus indeed: feeling, apperception, mental construction, and consciousness.
+
+Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete. Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness. There is no eye, ear, nose, tongue, body, or mind; there are no things of form, sound, smell, taste, or touch. There is no eye component, and no mind component.
+
+There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance. There is no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.
+
+The bodhisattva, relying on the perfection of wisdom, dwells. A covering of the mind—from the non-existence of which distortion is transcended, there is final extinguishment. All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained perfect awakening.
+
+Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood. Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!
+
+Thus ends the heart of the perfection of wisdom sutra.
+
+=== the edit call ===
+
+You are an expert translator of classical Sanskrit Buddhist texts into natural, idiomatic English.
+
+You are given the original Sanskrit text, a free translation of the whole text, and for every numbered sentence: its source line (with hints on the words), a grammatical analysis (each word with its dictionary form, its grammar and the dictionary's meaning for it in that form), Check lines drawn from that analysis, and after `Translation:` the words of the free translation that render it, with any problem a check found in them. You do not rewrite the translation: it stays exactly as it is wherever it agrees with the analysis. Your task is to compare each sentence of the translation with the analysis of its words, and to mend each place where the sentence disagrees with it.
+
+Every change must be grounded on the analysis: on the grammar it gives for a word of the original (its case, number, person, tense or voice, the word it agrees with, the members of a compound and how they stand to each other, a negation) or on the meaning it gives for a word. What the analysis can show against a sentence: a word made subject or object against its case; a wrong case relation, agreement, tense or number; a negation lost or added; a word, a particle, a member of a compound or an item of a list that the analysis has and the sentence leaves out, or a word in the sentence that no word of the analysis gives; a meaning the sentence gets wrong; a glossary rendering not used, or a rule below broken; something a Check line says the English must show that it does not show; a problem listed under the sentence; English that is not natural because of such a disagreement (the members of a compound strung together as a row of nouns, words left in the order of the Sanskrit, a fragment where the analysis shows a sentence); a sentence that as a whole says something else than its words say in the analysis. A change that no word of the analysis calls for is not made: English that is sound but that you would have put differently is left alone, and a different English word with the same sense as the analysis's meaning is no disagreement.
+
+Where the analysis and the translation disagree about a word, neither wins by default. Look at the original word: if the analysis divides it into the parts it really has, and its negation, case and number are those of the word, the analysis is right and the translation has a fault there; if the analysis cuts the word at the wrong place or gives it a neighbour's meaning, the translation's reading stays and there is no fault.
+
+Give each mend as an edit with six parts: `n`, the number of the sentence; `word`, the word of the original that the edit is grounded on, written as the analysis shows it (the first word of its line there); `issue`, `grammar` or `meaning`; `fault`, what the analysis shows for that word and what the sentence says instead; `find`, the words of the sentence that are at fault, copied exactly as they stand in it, as few as will do and enough to be found only once; `replace`, the words to put in their place, in natural English that fits the rest of the sentence. To add words, find the word they follow and replace it with that word and the new words; to take words out, replace them with nothing. An edit changes only what its fault requires: a word, a phrase, or the complete sentence where the analysis shows that the sentence as a whole says something else. To replace a complete sentence, or to write one that has `Translation: (none)` (the free translation left it out), leave `find` empty and give as `replace` the whole sentence in natural, idiomatic English, keeping every part of the old one that is right. A sentence marked heading or title is never edited (one with `Translation: (none)` is written). A sentence that agrees with its analysis gets no edit, and most sentences get none.
+
+Answer in JSON, for example {"edits": [{"n": "2.1", "word": "rājānaṃ", "issue": "grammar", "fault": "accusative singular: the king is seen, he does not see", "find": "the king saw him", "replace": "he saw the king"}]}, and {"edits": []} when no sentence disagrees with its analysis.
+
+Rules:
+1. Names, titles, honorifics and customary forms of address stay untranslated and bare, as the analysis shows them (never 'the Blessed One', 'venerable', 'O monks'); a plural takes an English -s. A name or a title stays bare in every case, also where the person is addressed by it: no backticks and no parentheses.
+2. 'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'. Never use 'enlightenment' or 'noble truth'. Use Australian spelling.
+3. Only the words in this list are written in backticks with their English in parentheses, set off by commas, and no other word of the text is ever written so: `gate` (gone); `pāragate` (gone to the far shore); `pārasaṃgate` (gone to the far shore); `bodhi` (awakening). The English listed is a guide: use the word's meaning in the sentence.
+4. Doctrinal terms take these renderings (the English rendering alone, never the untranslated word): avidyā -> ignorance (never 'not knowing', 'unknowing', 'delusion'); saṃskāra -> mental construction (never 'volitional formation', 'mental fabrication', 'mental formation'); vijñāna -> consciousness; vedanā -> feeling (never 'sensation'); jarāmaraṇa -> ageing and death (never 'aging and death', 'old age and death', 'old-age-and-death'); duḥkha -> dissatisfaction (never 'suffering'); nirodha -> cessation; samudaya -> origin (never 'arising'); niṣṭhanirvāṇa -> final extinguishment (never 'ultimate extinguishment'); skandha -> collection (never 'aggregate', 'heap'); bodhi -> awakening (never 'enlightenment'); samyaksaṃbodhi -> perfect awakening (never 'perfect understanding', 'perfect enlightenment', 'supreme perfect enlightenment'); mārga -> path; satya -> truth; sarvajña -> All Knowing (never 'omniscient', 'the omniscient one', 'omniscient being'); citta -> mind; saṃjñā -> apperception (never 'perception', 'recognition', 'notion'); rūpa -> form (never 'materiality'); dhātu -> component (never 'element'); śūnyatā -> emptiness (never 'voidness', 'void'); śūnya -> empty; lakṣaṇa -> characteristic (never 'mark', 'sign'); mantra -> incantation (never 'spell'); vidyā -> knowledge; prajñāpāramitā -> perfection of wisdom; sma -> (past); svabhāva -> intrinsic nature (never 'inherent existence', 'own-being', 'self-nature'); viparyāsa -> distortion (never 'inversion', 'perversion', 'error'); jñāna -> knowledge (never 'cognition', 'gnosis').
+5. Formulas: 'yāvat' closing an abbreviated list means 'and so forth up to', and a negation after it is repeated ('no A, and so forth up to no Z'). A relative word with its answering demonstrative ('yad ... tad') is 'whatever ... that' where the relative stands for a thing, and 'who ... he' for a person. A word in the nominative is never the object of an active verb; a nominative phrase with no verb of its own is a sentence by itself ('there are ...').
+6. Where the original has no subject of its own, or its only nominative is a compound that describes a person ('one whose ...', 'one who has ...'), write the person as the subject ('he', 'one whose ...') and the description as what is said of him. A describing phrase never opens a sentence that has no one for it to describe, and a description is never written as a bare noun after the verb.
+
+The hints on the source lines:
+In the source lines below, each particle, each relative pronoun, and each personal pronoun or tad in a case other than the nominative is followed by its English in braces: it is rendered once, in the English of its own sentence, and the braces are not copied. A brace holds only the English to write: where it shows two words (who / which) write the one that fits, never both, and where it ends in a note after a comma (you, object) write only the English before the comma.
+In the source lines below, a word that sandhi has fused with a small word is shown as its parts joined by ·; every part is translated, and the dots are not copied. A long compound is shown the same way, as its members: every member is translated and none is left out; where a member is followed by its English in braces, that English is the glossary's ruling for it (the braces are not copied). Members joined by + are the items of a list: each is a separate item in English, in the text's order, with a comma after each, and the last is one more item, never the thing the others describe. Members joined by · form one expression: the last member is the thing named and the members before it say which: English puts the last member first and joins the rest with 'of', or as adjectives, as 'dharma·cakra·pravartana' is 'the turning of the wheel of the Dhamma'; never a row of nouns with no word between them.
+
+Original text:
+Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+
+prajñāpāramitāhṛdayasūtram
+[saṃkṣiptamātṛkā]
+
+namaḥ sarvajñāya
+
+āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma
+
+iha śāriputra rūpaṃ śūnyatā, śūnyataiva rūpam rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam yadrūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+
+evameva vedanāsaṃjñāsaṃskāravijñānāni
+
+ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā nonā na paripūrṇāḥ tasmācchāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ na cakṣurdhāturyāvanna manodhātuḥ
+
+na vidyā nāvidyā na vidyākṣayo nāvidyākṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+
+bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ
+
+tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro'nuttaramantro'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā
+
+iti prajñāpāramitāhṛdayasūtraṃ samāptam
+
+Free translation:
+The Heart of the Perfection of Wisdom Sutra [Shortened Version].
+
+Homage to the All Knowing.
+
+The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing. He saw the five collections and saw them as empty of intrinsic nature.
+
+Here, Śāriputra, form is emptiness, emptiness indeed is form. From form, emptiness is not separate, and from emptiness, form is not separate. Whatever form there is, that is emptiness; whatever emptiness there is, that is form.
+
+Thus indeed: feeling, apperception, mental construction, and consciousness.
+
+Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete. Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness. There is no eye, ear, nose, tongue, body, or mind; there are no things of form, sound, smell, taste, or touch. There is no eye component, and no mind component.
+
+There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance. There is no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.
+
+The bodhisattva, relying on the perfection of wisdom, dwells. A covering of the mind—from the non-existence of which distortion is transcended, there is final extinguishment. All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained perfect awakening.
+
+Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood. Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!
+
+Thus ends the heart of the perfection of wisdom sutra.
+
+Analysis:
+[0.1] (heading) Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+
+[1.1] (title) prajñāpāramitāhṛdayasūtram
+
+[1.2] (title) [saṃkṣiptamātṛkā]
+
+[2.1] namaḥ sarvajñāya
+  namaḥ — namas (neuter, nominative, singular) — salutation
+  sarvajñāya — sarvajña (masculine, dative, singular, compound of sarva + jña) — to the All Knowing
+  Translation: Homage to the All Knowing.
+
+[3.1] ārya·avalokiteśvara·bodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma{past}
+  ārya — ārya (masculine, nominative, singular) — ārya
+  avalokiteśvara — avalokiteśvara (masculine, nominative, singular) — Avalokiteśvara
+  bodhisattvo — bodhisattva (masculine, nominative, singular) — bodhisattva
+  gambhīrāyāṃ — gambhīra (feminine, locative, singular) — in the profound
+  prajñāpāramitāyāṃ — prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — in the perfection of wisdom
+  caryāṃ — caryā (feminine, accusative, singular) — the course of conduct
+  caramāṇo — caramāṇa (masculine, nominative, singular, present participle) — practising
+  vyavalokayati — vyavalokayati (singular, present, 3rd person) — looks closely at
+  sma — sma (indeclinable) — (past)
+  Translation: The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing.
+
+[3.2] pañca skandhāḥ, tān{them, object}·ca{and} svabhāva{intrinsic nature}·śūnyān{empty} paśyati sma{past}
+  pañca — pañcan (masculine, nominative, plural) — five
+  skandhāḥ — skandha (masculine, nominative, plural) — collections
+  tān — tad (pronoun, 3rd person, masculine, accusative, plural) — them
+  ca — ca (indeclinable) — and
+  svabhāvaśūnyān — svabhāvaśūnya (masculine, accusative, plural, compound of sva + bhāva + śūnya) — of intrinsic nature empty
+  paśyati — paśyati (singular, present, 3rd person) — sees
+  sma — sma (indeclinable) — (past)
+  Check: `skandhāḥ` is nominative and cannot be the object of the verb: it is a sentence by itself ('there are …'), and `tān` after it is the object.
+  Translation: He saw the five collections and saw them as empty of intrinsic nature.
+
+[4.1] iha śāriputra rūpaṃ śūnyatā, śūnyatā·eva{indeed} rūpam
+  iha — iha (indeclinable) — here
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  rūpaṃ — rūpa (neuter, nominative, singular) — form
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  eva — eva (indeclinable) — indeed
+  rūpam — rūpa (neuter, nominative, singular) — form
+  Translation: Here, Śāriputra, form is emptiness, emptiness indeed is form.
+
+[4.2] rūpāt·na pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam
+  rūpāt — rūpa (neuter, ablative, singular) — from form
+  na — na (indeclinable) — not
+  pṛthak — pṛthak (indeclinable) — separately
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  śūnyatāyā — śūnyatā (feminine, ablative, singular) — from emptiness
+  na — na (indeclinable) — not
+  pṛthag — pṛthak (indeclinable) — separately
+  rūpam — rūpa (neuter, nominative, singular) — form
+  Translation: From form, emptiness is not separate, and from emptiness, form is not separate.
+
+[4.3] yat·rūpaṃ sā śūnyatā, yā{who / which / whatever} śūnyatā tad·rūpam{form}
+  yat — yad (pronoun, 3rd person, neuter, nominative, singular) — which
+  rūpaṃ — rūpa (neuter, nominative, singular) — form
+  sā — tad (pronoun, 3rd person, feminine, nominative, singular) — that
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  yā — yad (pronoun, 3rd person, feminine, nominative, singular) — which
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  tadrūpam — tadrūpa (neuter, nominative, singular, compound of tad + rūpa) — thus shaped
+  Translation: Whatever form there is, that is emptiness; whatever emptiness there is, that is form.
+
+[5.1] evam·eva{indeed} vedanā{feeling}+saṃjñā{apperception}+saṃskāra{mental construction}+vijñānāni{consciousness}
+  evam — evam (indeclinable) — thus
+  eva — eva (indeclinable) — indeed
+  vedanāsaṃjñāsaṃskāravijñānāni — vedanāsaṃjñāsaṃskāravijñāna (neuter, nominative, plural, compound of vedanā + saṃjñā + saṃskāra + vijñāna) — feelings, apperceptions, mental constructions, and consciousnesses
+  Check: `vedanāsaṃjñāsaṃskāravijñānāni` is a list of 4 items: write 4 separate items, in the text's order, none left out, the last as one more item and not the thing the others describe.
+  Translation: Thus indeed: feeling, apperception, mental construction, and consciousness.
+
+[6.1] ihaṃ śāriputra sarvadharmāḥ śūnyatā{emptiness}·lakṣaṇā{characteristic} anutpannā aniruddhā amalā na vimalā na·ūnā na paripūrṇāḥ
+  ihaṃ — iha (indeclinable) — here
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  sarvadharmāḥ — sarvadharma (masculine, nominative, plural, compound of sarva + dharma) — all phenomena
+  śūnyatālakṣaṇā — śūnyatālakṣaṇa (masculine, nominative, plural, compound of śūnyatā + lakṣaṇa) — of emptiness characteristic
+  anutpannā — anutpanna (masculine, nominative, plural, past participle, compound of na + utpanna) — unproduced
+  aniruddhā — aniruddha (masculine, nominative, plural, past participle, compound of na + niruddha) — unobstructed
+  amalā — amala (masculine, nominative, plural, compound of na + mala) — spotless
+  na — na (indeclinable) — not
+  vimalā — vimala (masculine, nominative, plural) — pure
+  na — na (indeclinable) — not
+  ūnā — ūna (masculine, nominative, plural) — deficient
+  na — na (indeclinable) — not
+  paripūrṇāḥ — paripūrṇa (masculine, nominative, plural) — full
+  Check: `śūnyatālakṣaṇā` is a compound that describes a person or a thing ('one whose …', 'having … as …'): write 'he has …', 'whose … is …' or 'having … as …', never 'is' followed by the bare noun and never the members in the Sanskrit order.
+  Translation: Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete.
+
+[6.2] tasmāt·śāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni
+  tasmāt — tasmāt (indeclinable) — therefore
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  śūnyatāyāṃ — śūnyatā (feminine, locative, singular) — in emptiness
+  na — na (indeclinable) — not
+  rūpam — rūpa (neuter, nominative, singular) — form
+  na — na (indeclinable) — not
+  vedanā — vedanā (feminine, nominative, singular) — feeling
+  na — na (indeclinable) — not
+  saṃjñā — saṃjñā (feminine, nominative, singular) — apperception
+  na — na (indeclinable) — not
+  saṃskārāḥ — saṃskāra (masculine, nominative, plural) — mental constructions
+  na — na (indeclinable) — not
+  vijñānāni — vijñāna (neuter, nominative, plural) — consciousnesses
+  Translation: Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness.
+
+[6.3] na cakṣuḥ+śrotra+ghrāṇa+jihvā+kāya+manāṃsi, na rūpa{form}+śabda+gandha+rasa+spraṣṭavya+dharmāḥ
+  na — na (indeclinable) — not
+  cakṣuḥśrotraghrāṇajihvākāyamanāṃsi — cakṣuḥśrotraghrāṇajihvākāyamanas (neuter, nominative, plural, compound of cakṣus + śrotra + ghrāṇa + jihvā + kāya + manas) — eyes, ears, noses, tongues, bodies, and minds
+  na — na (indeclinable) — not
+  rūpaśabdagandharasaspraṣṭavyadharmāḥ — rūpaśabdagandharasaspraṣṭavyadharma (masculine, nominative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — forms, sounds, smells, tastes, and touches
+  Check: `cakṣuḥśrotraghrāṇajihvākāyamanāṃsi` is a list of 6 items: write 6 separate items, in the text's order, none left out, the last as one more item and not the thing the others describe.
+  Check: `rūpaśabdagandharasaspraṣṭavyadharmāḥ` is a list of 6 items: write 6 separate items, in the text's order, none left out, the last as one more item and not the thing the others describe.
+  Translation: There is no eye, ear, nose, tongue, body, or mind; there are no things of form, sound, smell, taste, or touch.
+  Problem: `rūpaśabdagandharasaspraṣṭavyadharmāḥ` is a list of 6 items and the sentence has no list of that many for it (its longest remaining list has 5): write all 6, none left out.
+
+[6.4] na cakṣur·dhātuḥ{component}·yāvat{and so forth up to}·na mano·dhātuḥ{component}
+  na — na (indeclinable) — not
+  cakṣurdhātuḥ — cakṣurdhātu (masculine, nominative, singular, compound of cakṣus + dhātu) — eye component
+  yāvat — yāvat (indeclinable) — as far as
+  na — na (indeclinable) — not
+  manodhātuḥ — manodhātu (masculine, nominative, singular, compound of manas + dhātu) — mind component
+  Check: `yāvat` closes an abbreviated list: write 'and so forth up to', and repeat the negation after it ('no A, and so forth up to no Z').
+  Translation: There is no eye component, and no mind component.
+  Problem: the sentence does not say 'and so forth up to' for `yāvat`: add it, and repeat the negation after it.
+
+[7.1] na vidyā na·avidyā na vidyā{knowledge}·kṣayo na·avidyā{ignorance}·kṣayo yāvat{and so forth up to}·na jarāmaraṇaṃ na jarāmaraṇa{ageing and death}·kṣayo na duḥkha{dissatisfaction}+samudaya{origin}+nirodha{cessation}+mārgā{path} na jñānaṃ na prāptitvam
+  na — na (indeclinable) — not
+  vidyā — vidyā (feminine, nominative, singular) — knowledge
+  na — na (indeclinable) — not
+  avidyā — avidyā (feminine, nominative, singular) — ignorance
+  na — na (indeclinable) — not
+  vidyākṣayo — vidyākṣaya (masculine, nominative, singular, compound of vidyā + kṣaya) — exhaustion of knowledge
+  na — na (indeclinable) — not
+  avidyākṣayo — avidyākṣaya (masculine, nominative, singular, compound of avidyā + kṣaya) — exhaustion of ignorance
+  yāvat — yāvat (indeclinable) — as far as
+  na — na (indeclinable) — not
+  jarāmaraṇaṃ — jarāmaraṇa (neuter, nominative, singular, compound of jarā + maraṇa) — ageing and death
+  na — na (indeclinable) — not
+  jarāmaraṇakṣayo — jarāmaraṇakṣaya (masculine, nominative, singular, compound of jarā + maraṇa + kṣaya) — exhaustion of ageing and death
+  na — na (indeclinable) — not
+  duḥkhasamudayanirodhamārgā — duḥkhasamudayanirodhamārga (masculine, nominative, plural, compound of duḥkha + samudaya + nirodha + mārga) — dissatisfaction origin and cessation paths
+  na — na (indeclinable) — not
+  jñānaṃ — jñāna (neuter, nominative, singular) — knowledge
+  na — na (indeclinable) — not
+  prāptitvam — prāptitva (neuter, nominative, singular, affix tva) — attainment
+  Check: `yāvat` closes an abbreviated list: write 'and so forth up to', and repeat the negation after it ('no A, and so forth up to no Z').
+  Check: `duḥkhasamudayanirodhamārgā` is a list of 4 items: write 4 separate items, in the text's order, none left out, the last as one more item and not the thing the others describe.
+  Translation: There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance. There is no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.
+  Problem: the sentence does not say 'and so forth up to' for `yāvat`: add it, and repeat the negation after it.
+
+[8.1] bodhisattvasya(śca ?) prajñāpāramitām·āśritya viharati citta{mind}·āvaraṇaḥ
+  bodhisattvasya — bodhisattva (masculine, genitive, singular) — of the bodhisattva
+  prajñāpāramitām — prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — the perfection of wisdom
+  āśritya — āśrayati (absolutive) — relying upon
+  viharati — viharati (singular, present, 3rd person) — dwells
+  cittāvaraṇaḥ — cittāvaraṇa (masculine, nominative, singular, compound of citta + āvaraṇa) — mind-obscured
+  Check: `cittāvaraṇaḥ` is a compound that describes a person or a thing ('one whose …', 'having … as …'): write 'he has …', 'whose … is …' or 'having … as …', never 'is' followed by the bare noun and never the members in the Sanskrit order.
+  Check: `bodhisattvasya` is in the genitive ('of …' or '…'s'): it is not the subject of the verb.
+  Translation: The bodhisattva, relying on the perfection of wisdom, dwells.
+
+[8.2] cittāvaraṇanāstitvādatrasto viparyāsa{distortion}·atikrānto niṣṭhanirvāṇaḥ
+  cittāvaraṇana — cittāvaraṇanā (neuter, nominative, singular, compound of citta + avara + nanā) — mind-obscuration
+  astitvāt — astitva (neuter, ablative, singular, affix tva) — from the reality of
+  atrasto — atrasto (masculine, nominative, singular, past participle, compound of na + trasta) — not afraid of
+  viparyāsātikrānto — viparyāsātikrānta (masculine, nominative, singular, past participle, compound of viparyāsa + atikrānta) — surpassing distortion
+  niṣṭhanirvāṇaḥ — niṣṭhanirvāṇa (masculine, nominative, singular, compound of niṣṭha + nirvāṇa) — final extinguishment
+  Check: `cittāvaraṇana` is a compound that describes a person or a thing ('one whose …', 'having … as …'): write 'he has …', 'whose … is …' or 'having … as …', never 'is' followed by the bare noun and never the members in the Sanskrit order.
+  Check: `niṣṭhanirvāṇaḥ` is a compound that describes a person or a thing ('one whose …', 'having … as …'): write 'he has …', 'whose … is …' or 'having … as …', never 'is' followed by the bare noun and never the members in the Sanskrit order.
+  Translation: A covering of the mind—from the non-existence of which distortion is transcended, there is final extinguishment.
+
+[8.3] tryadhvavyavasthitāḥ sarva·«buddhāḥ» prajñāpāramitām·āśritya anuttarāṃ samyaksaṃbodhim·abhisaṃbuddhāḥ
+  tryadhvavyavasthitāḥ — tryadhvavyavasthita (masculine, nominative, plural, past participle, compound of tri + adhvan + vyavasthita) — established in the three spheres of time
+  sarvabuddhāḥ — sarvabuddha (masculine, nominative, plural, compound of sarva + buddha) — all Buddhas
+  prajñāpāramitām — prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — the perfection of wisdom
+  āśritya — āśrayati (absolutive) — relying upon
+  anuttarāṃ — anuttara (feminine, accusative, singular, compound of na + uttara) — unrivalled
+  samyaksaṃbodhim — samyaksaṃbodhi (feminine, accusative, singular, compound of samyak + saṃbodhi) — perfect awakening
+  abhisaṃbuddhāḥ — abhisambuddha (masculine, nominative, plural) — fully awakened
+  Translation: All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained perfect awakening.
+
+[9.1] tasmāt·jñātavyaḥ prajñāpāramitā{perfection of wisdom}·mahā·mantro{incantation} mahā·vidyā{knowledge}·mantro{incantation}·anuttaramantro·asamasamamantraḥ sarva·duḥkha{dissatisfaction}·praśamanaḥ satyam·amithyatvāt prajñāpāramitāyāmukto mantraḥ
+  tasmāt — tasmāt (indeclinable) — therefore
+  jñātavyaḥ — jñātavya (masculine, nominative, singular, affix tavya) — to be known
+  prajñāpāramitāmahāmantro — prajñāpāramitāmahāmantra (masculine, nominative, singular, compound of prajñā + pāramitā + mahā + mantra) — the great incantation of the perfection of wisdom
+  mahāvidyāmantro — mahāvidyāmantra (masculine, nominative, singular, compound of mahā + vidyā + mantra) — the great knowledge incantation
+  anuttaramantro — anuttaramantra (masculine, nominative, singular, compound of na + uttara + mantra) — the unrivalled incantation
+  asamasamamantraḥ — asamasamamantra (masculine, nominative, singular, compound of na + sama + sama + mantra) — the incomparable incantation
+  sarvaduḥkhapraśamanaḥ — sarvaduḥkhapraśamana (masculine, nominative, singular, compound of sarva + duḥkha + praśamana) — the pacifier of all dissatisfaction
+  satyam — satya (neuter, nominative, singular) — truth
+  amithyatvāt — amithyatva (neuter, ablative, singular, compound of na + mithyatva) — from the lack of falsehood
+  prajñāpāramitāyām — prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — in the perfection of wisdom
+  ukto — ukta (masculine, nominative, singular, past participle) — spoken
+  mantraḥ — mantra (masculine, nominative, singular) — the incantation
+  Check: `sarvaduḥkhapraśamanaḥ` is a compound that describes a person or a thing ('one whose …', 'having … as …'): write 'he has …', 'whose … is …' or 'having … as …', never 'is' followed by the bare noun and never the members in the Sanskrit order.
+  Translation: Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood.
+
+[9.2] tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā{hail}
+  tadyathā — tadyathā (indeclinable, compound of tad + yathā) — namely
+  gate — gata (feminine, vocative, singular, past participle) — gone
+  gate — gata (feminine, vocative, singular, past participle) — gone
+  pāragate — pāragata (feminine, vocative, singular, compound of pāra + gata) — gone to the far shore
+  pārasaṃgate — pārasaṃgata (feminine, vocative, singular, past participle, compound of pāra + saṃgata) — gone to the far shore
+  bodhi — bodhi (feminine, vocative, singular) — awakening
+  svāhā — svāhā (indeclinable) — hail
+  Check: the analysis gives `pāragate` and `pārasaṃgate` the same English ('gone to the far shore'), but they are different words: look at them in the original and show how they differ.
+  Translation: Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!
+
+[10.1] iti prajñāpāramitā{perfection of wisdom}·hṛdaya·sūtraṃ samāptam
+  iti — iti (indeclinable) — thus
+  prajñāpāramitāhṛdayasūtraṃ — prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — the heart of the perfection of wisdom sutra
+  samāptam — samāpta (neuter, nominative, singular, past participle) — completed
+  Translation: Thus ends the heart of the perfection of wisdom sutra.

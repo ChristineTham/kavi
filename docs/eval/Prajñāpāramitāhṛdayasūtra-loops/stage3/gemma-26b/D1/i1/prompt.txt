@@ -1,0 +1,241 @@
+You are an expert translator of classical Sanskrit Buddhist texts into natural, idiomatic English.
+
+You are given the original Sanskrit text, a free translation of the whole text, and a grammatical analysis of every numbered sentence (each word with its dictionary form, its grammar and its meaning in that form). Write the final translation of every numbered sentence.
+
+The free translation is your starting point: keep what is right in it, and reword or restructure it wherever it conflicts with the analysis or the word meanings, reads unnaturally, or drops or adds anything. The result must be natural, idiomatic English that a reader who does not know Sanskrit understands at once, not a word-by-word rendering, and accurate to the analysis and the word meanings: every word and particle accounted for, nothing added.
+
+Give each numbered sentence its English on its own line, starting with its number exactly as shown (for example `2.1 English sentence`). Where a sentence runs over several numbered verse lines, divide your English sentence across those lines so that together they read as one natural sentence. Write only the numbered lines.
+
+Rules:
+1. Names, titles, honorifics and customary forms of address stay untranslated and bare, as the analysis shows them (never 'the Blessed One', 'venerable', 'O monks'); a plural takes an English -s.
+2. 'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'. Never use 'enlightenment' or 'noble truth'. Use Australian spelling.
+3. These words of address describe the one addressed. Write each as the word in backticks followed by its English in parentheses, exactly as listed, set off by commas, and put no other word in backticks: `gate` (gone); `pāragate` (gone to the far shore); `pārasaṃgate` (gone to the far shore); `bodhi` (awakening).
+4. Doctrinal terms take these renderings (the English rendering alone, never the untranslated word): avidyā -> ignorance (never 'not knowing', 'unknowing', 'delusion'); saṃskāra -> mental construction (never 'volitional formation', 'mental fabrication', 'mental formation'); vijñāna -> consciousness; vedanā -> feeling (never 'sensation'); jarāmaraṇa -> ageing and death (never 'aging and death', 'old age and death', 'old-age-and-death'); duḥkha -> dissatisfaction (never 'suffering'); nirodha -> cessation; samudaya -> origin (never 'arising'); niṣṭhanirvāṇa -> final extinguishment (never 'ultimate extinguishment'); skandha -> collection (never 'aggregate', 'heap'); bodhi -> awakening (never 'enlightenment'); samyaksaṃbodhi -> perfect awakening (never 'perfect understanding', 'perfect enlightenment', 'supreme perfect enlightenment'); mārga -> path; satya -> truth; sarvajña -> All Knowing (never 'omniscient', 'the omniscient one', 'omniscient being'); citta -> mind; saṃjñā -> apperception (never 'perception', 'recognition', 'notion'); rūpa -> form (never 'materiality'); dhātu -> component (never 'element'); śūnyatā -> emptiness (never 'voidness', 'void'); śūnya -> empty; lakṣaṇa -> characteristic (never 'mark', 'sign'); mantra -> incantation (never 'spell'); vidyā -> knowledge; prajñāpāramitā -> perfection of wisdom; sma -> (past); svabhāva -> intrinsic nature (never 'inherent existence', 'own-being', 'self-nature'); viparyāsa -> distortion (never 'inversion', 'perversion', 'error'); jñāna -> knowledge (never 'cognition', 'gnosis').
+
+Original text:
+Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+
+prajñāpāramitāhṛdayasūtram
+[saṃkṣiptamātṛkā]
+
+namaḥ sarvajñāya
+
+āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma
+
+iha śāriputra rūpaṃ śūnyatā, śūnyataiva rūpam rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam yadrūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+
+evameva vedanāsaṃjñāsaṃskāravijñānāni
+
+ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā nonā na paripūrṇāḥ tasmācchāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ na cakṣurdhāturyāvanna manodhātuḥ
+
+na vidyā nāvidyā na vidyākṣayo nāvidyākṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+
+bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ
+
+tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro'nuttaramantro'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā
+
+iti prajñāpāramitāhṛdayasūtraṃ samāptam
+
+Free translation:
+The Heart of the Perfection of Wisdom Sutra [Shortened Version].
+
+Homage to the All Knowing.
+
+The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing. He saw the five collections and saw them as empty of intrinsic nature.
+
+Here, Śāriputra, form is emptiness, emptiness indeed is form. From form, emptiness is not separate, and from emptiness, form is not separate. Whatever form there is, that is emptiness; whatever emptiness there is, that is form.
+
+Thus indeed: feeling, apperception, mental construction, and consciousness.
+
+Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete. Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness. There is no eye, ear, nose, tongue, body, or mind; there are no things of form, sound, smell, taste, or touch. There is no eye component, and no mind component.
+
+There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance. There is no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.
+
+The bodhisattva, relying on the perfection of wisdom, dwells. A covering of the mind—from the non-existence of which distortion is transcended, there is final extinguishment. All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained perfect awakening.
+
+Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood. Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!
+
+Thus ends the heart of the perfection of wisdom sutra.
+
+Analysis:
+[0.1] Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+  Prajñāpāramitāhṛdayasūtram — prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — the heart of the perfection of wisdom sutra
+  saṃkṣiptamātṛkā — saṃkṣiptamātṛkā (feminine, nominative, singular, compound of saṃkṣipta + mātṛkā) — the condensed matrix
+
+[1.1] prajñāpāramitāhṛdayasūtram
+  prajñāpāramitāhṛdayasūtram — prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — the heart of the perfection of wisdom sutra
+
+[1.2] [saṃkṣiptamātṛkā]
+  saṃkṣiptamātṛkā — saṃkṣiptamātṛkā (feminine, nominative, singular, compound of saṃkṣipta + mātṛkā) — the condensed matrix
+
+[2.1] namaḥ sarvajñāya
+  namaḥ — namas (neuter, nominative, singular) — salutation
+  sarvajñāya — sarvajña (masculine, dative, singular, compound of sarva + jña) — to the All Knowing
+
+[3.1] āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma
+  ārya — ārya (masculine, nominative, singular) — ārya
+  avalokiteśvara — avalokiteśvara (masculine, nominative, singular) — Avalokiteśvara
+  bodhisattvo — bodhisattva (masculine, nominative, singular) — bodhisattva
+  gambhīrāyāṃ — gambhīra (feminine, locative, singular) — in the profound
+  prajñāpāramitāyāṃ — prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — in the perfection of wisdom
+  caryāṃ — caryā (feminine, accusative, singular) — the course of conduct
+  caramāṇo — caramāṇa (masculine, nominative, singular, present participle) — practising
+  vyavalokayati — vyavalokayati (singular, present, 3rd person) — looks closely at
+  sma — sma (indeclinable) — (past)
+
+[3.2] pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma
+  pañca — pañcan (masculine, nominative, plural) — five
+  skandhāḥ — skandha (masculine, nominative, plural) — collections
+  tān — tad (pronoun, 3rd person, masculine, accusative, plural) — them
+  ca — ca (indeclinable) — and
+  svabhāvaśūnyān — svabhāvaśūnya (masculine, accusative, plural, compound of sva + bhāva + śūnya) — of intrinsic nature empty
+  paśyati — paśyati (singular, present, 3rd person) — sees
+  sma — sma (indeclinable) — (past)
+
+[4.1] iha śāriputra rūpaṃ śūnyatā, śūnyataiva rūpam
+  iha — iha (indeclinable) — here
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  rūpaṃ — rūpa (neuter, nominative, singular) — form
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  eva — eva (indeclinable) — indeed
+  rūpam — rūpa (neuter, nominative, singular) — form
+
+[4.2] rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam
+  rūpāt — rūpa (neuter, ablative, singular) — from form
+  na — na (indeclinable) — not
+  pṛthak — pṛthak (indeclinable) — separately
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  śūnyatāyā — śūnyatā (feminine, ablative, singular) — from emptiness
+  na — na (indeclinable) — not
+  pṛthag — pṛthak (indeclinable) — separately
+  rūpam — rūpa (neuter, nominative, singular) — form
+
+[4.3] yadrūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+  yat — yad (pronoun, 3rd person, neuter, nominative, singular) — which
+  rūpaṃ — rūpa (neuter, nominative, singular) — form
+  sā — tad (pronoun, 3rd person, feminine, nominative, singular) — that
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  yā — yad (pronoun, 3rd person, feminine, nominative, singular) — which
+  śūnyatā — śūnyatā (feminine, nominative, singular) — emptiness
+  tadrūpam — tadrūpa (neuter, nominative, singular, compound of tad + rūpa) — thus shaped
+
+[5.1] evameva vedanāsaṃjñāsaṃskāravijñānāni
+  evam — evam (indeclinable) — thus
+  eva — eva (indeclinable) — indeed
+  vedanāsaṃjñāsaṃskāravijñānāni — vedanāsaṃjñāsaṃskāravijñāna (neuter, nominative, plural, compound of vedanā + saṃjñā + saṃskāra + vijñāna) — feelings, apperceptions, mental constructions, and consciousnesses
+
+[6.1] ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā nonā na paripūrṇāḥ
+  ihaṃ — iha (indeclinable) — here
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  sarvadharmāḥ — sarvadharma (masculine, nominative, plural, compound of sarva + dharma) — all phenomena
+  śūnyatālakṣaṇā — śūnyatālakṣaṇa (masculine, nominative, plural, compound of śūnyatā + lakṣaṇa) — of emptiness characteristic
+  anutpannā — anutpanna (masculine, nominative, plural, past participle, compound of na + utpanna) — unproduced
+  aniruddhā — aniruddha (masculine, nominative, plural, past participle, compound of na + niruddha) — unobstructed
+  amalā — amala (masculine, nominative, plural, compound of na + mala) — spotless
+  na — na (indeclinable) — not
+  vimalā — vimala (masculine, nominative, plural) — pure
+  na — na (indeclinable) — not
+  ūnā — ūna (masculine, nominative, plural) — deficient
+  na — na (indeclinable) — not
+  paripūrṇāḥ — paripūrṇa (masculine, nominative, plural) — full
+
+[6.2] tasmācchāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni
+  tasmāt — tasmāt (indeclinable) — therefore
+  śāriputra — śāriputra (masculine, vocative, singular) — Śāriputra
+  śūnyatāyāṃ — śūnyatā (feminine, locative, singular) — in emptiness
+  na — na (indeclinable) — not
+  rūpam — rūpa (neuter, nominative, singular) — form
+  na — na (indeclinable) — not
+  vedanā — vedanā (feminine, nominative, singular) — feeling
+  na — na (indeclinable) — not
+  saṃjñā — saṃjñā (feminine, nominative, singular) — apperception
+  na — na (indeclinable) — not
+  saṃskārāḥ — saṃskāra (masculine, nominative, plural) — mental constructions
+  na — na (indeclinable) — not
+  vijñānāni — vijñāna (neuter, nominative, plural) — consciousnesses
+
+[6.3] na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ
+  na — na (indeclinable) — not
+  cakṣuḥśrotraghrāṇajihvākāyamanāṃsi — cakṣuḥśrotraghrāṇajihvākāyamanas (neuter, nominative, plural, compound of cakṣus + śrotra + ghrāṇa + jihvā + kāya + manas) — eyes, ears, noses, tongues, bodies, and minds
+  na — na (indeclinable) — not
+  rūpaśabdagandharasaspraṣṭavyadharmāḥ — rūpaśabdagandharasaspraṣṭavyadharma (masculine, nominative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — forms, sounds, smells, tastes, and touches
+
+[6.4] na cakṣurdhāturyāvanna manodhātuḥ
+  na — na (indeclinable) — not
+  cakṣurdhātuḥ — cakṣurdhātu (masculine, nominative, singular, compound of cakṣus + dhātu) — eye component
+  yāvat — yāvat (indeclinable) — as far as
+  na — na (indeclinable) — not
+  manodhātuḥ — manodhātu (masculine, nominative, singular, compound of manas + dhātu) — mind component
+
+[7.1] na vidyā nāvidyā na vidyākṣayo nāvidyākṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+  na — na (indeclinable) — not
+  vidyā — vidyā (feminine, nominative, singular) — knowledge
+  na — na (indeclinable) — not
+  avidyā — avidyā (feminine, nominative, singular) — ignorance
+  na — na (indeclinable) — not
+  vidyākṣayo — vidyākṣaya (masculine, nominative, singular, compound of vidyā + kṣaya) — exhaustion of knowledge
+  na — na (indeclinable) — not
+  avidyākṣayo — avidyākṣaya (masculine, nominative, singular, compound of avidyā + kṣaya) — exhaustion of ignorance
+  yāvat — yāvat (indeclinable) — as far as
+  na — na (indeclinable) — not
+  jarāmaraṇaṃ — jarāmaraṇa (neuter, nominative, singular, compound of jarā + maraṇa) — ageing and death
+  na — na (indeclinable) — not
+  jarāmaraṇakṣayo — jarāmaraṇakṣaya (masculine, nominative, singular, compound of jarā + maraṇa + kṣaya) — exhaustion of ageing and death
+  na — na (indeclinable) — not
+  duḥkhasamudayanirodhamārgā — duḥkhasamudayanirodhamārga (masculine, nominative, plural, compound of duḥkha + samudaya + nirodha + mārga) — dissatisfaction origin and cessation paths
+  na — na (indeclinable) — not
+  jñānaṃ — jñāna (neuter, nominative, singular) — knowledge
+  na — na (indeclinable) — not
+  prāptitvam — prāptitva (neuter, nominative, singular, affix tva) — attainment
+
+[8.1] bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ
+  bodhisattvasya — bodhisattva (masculine, genitive, singular) — of the bodhisattva
+  prajñāpāramitām — prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — the perfection of wisdom
+  āśritya — āśrayati (absolutive) — relying upon
+  viharati — viharati (singular, present, 3rd person) — dwells
+  cittāvaraṇaḥ — cittāvaraṇa (masculine, nominative, singular, compound of citta + āvaraṇa) — mind-obscured
+
+[8.2] cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ
+  cittāvaraṇana — cittāvaraṇanā (neuter, nominative, singular, compound of citta + avara + nanā) — mind-obscuration
+  astitvāt — astitva (neuter, ablative, singular, affix tva) — from the reality of
+  atrasto — atrasto (masculine, nominative, singular, past participle, compound of na + trasta) — not afraid of
+  viparyāsātikrānto — viparyāsātikrānta (masculine, nominative, singular, past participle, compound of viparyāsa + atikrānta) — surpassing distortion
+  niṣṭhanirvāṇaḥ — niṣṭhanirvāṇa (masculine, nominative, singular, compound of niṣṭha + nirvāṇa) — final extinguishment
+
+[8.3] tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ
+  tryadhvavyavasthitāḥ — tryadhvavyavasthita (masculine, nominative, plural, past participle, compound of tri + adhvan + vyavasthita) — established in the three spheres of time
+  sarvabuddhāḥ — sarvabuddha (masculine, nominative, plural, compound of sarva + buddha) — all Buddhas
+  prajñāpāramitām — prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — the perfection of wisdom
+  āśritya — āśrayati (absolutive) — relying upon
+  anuttarāṃ — anuttara (feminine, accusative, singular, compound of na + uttara) — unrivalled
+  samyaksaṃbodhim — samyaksaṃbodhi (feminine, accusative, singular, compound of samyak + saṃbodhi) — perfect awakening
+  abhisaṃbuddhāḥ — abhisambuddha (masculine, nominative, plural) — fully awakened
+
+[9.1] tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro'nuttaramantro'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ
+  tasmāt — tasmāt (indeclinable) — therefore
+  jñātavyaḥ — jñātavya (masculine, nominative, singular, affix tavya) — to be known
+  prajñāpāramitāmahāmantro — prajñāpāramitāmahāmantra (masculine, nominative, singular, compound of prajñā + pāramitā + mahā + mantra) — the great incantation of the perfection of wisdom
+  mahāvidyāmantro — mahāvidyāmantra (masculine, nominative, singular, compound of mahā + vidyā + mantra) — the great knowledge incantation
+  anuttaramantro — anuttaramantra (masculine, nominative, singular, compound of na + uttara + mantra) — the unrivalled incantation
+  asamasamamantraḥ — asamasamamantra (masculine, nominative, singular, compound of na + sama + sama + mantra) — the incomparable incantation
+  sarvaduḥkhapraśamanaḥ — sarvaduḥkhapraśamana (masculine, nominative, singular, compound of sarva + duḥkha + praśamana) — the pacifier of all dissatisfaction
+  satyam — satya (neuter, nominative, singular) — truth
+  amithyatvāt — amithyatva (neuter, ablative, singular, compound of na + mithyatva) — from the lack of falsehood
+  prajñāpāramitāyām — prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — in the perfection of wisdom
+  ukto — ukta (masculine, nominative, singular, past participle) — spoken
+  mantraḥ — mantra (masculine, nominative, singular) — the incantation
+
+[9.2] tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā
+  tadyathā — tadyathā (indeclinable, compound of tad + yathā) — namely
+  gate — gata (feminine, vocative, singular, past participle) — gone
+  gate — gata (feminine, vocative, singular, past participle) — gone
+  pāragate — pāragata (feminine, vocative, singular, compound of pāra + gata) — gone to the far shore
+  pārasaṃgate — pārasaṃgata (feminine, vocative, singular, past participle, compound of pāra + saṃgata) — gone to the far shore
+  bodhi — bodhi (feminine, vocative, singular) — awakening
+  svāhā — svāhā (indeclinable) — hail
+
+[10.1] iti prajñāpāramitāhṛdayasūtraṃ samāptam
+  iti — iti (indeclinable) — thus
+  prajñāpāramitāhṛdayasūtraṃ — prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — the heart of the perfection of wisdom sutra
+  samāptam — samāpta (neuter, nominative, singular, past participle) — completed

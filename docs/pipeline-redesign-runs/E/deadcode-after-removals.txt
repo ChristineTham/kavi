@@ -1,0 +1,27 @@
+--- pipeline
+   51-51       1 lines  Progress
+   68-68       1 lines  Unit.from_cache
+  442-461     20 lines  Translator.__init__
+-- 3 dead definitions, 22 lines of 1272
+--- stage1
+  266-266      1 lines  Stage1Result.raw
+  268-268      1 lines  Stage1Result.matched
+-- 2 dead definitions, 2 lines of 362
+--- stage3
+-- 0 dead definitions, 0 lines of 389
+--- chunks
+   23-23       1 lines  CHARS_PER_TOKEN
+   36-37       2 lines  TokenEstimator.__init__
+   39-40       2 lines  TokenEstimator.__call__
+   49-51       3 lines  estimate_tokens
+  135-135      1 lines  _BOUNDARY
+  138-148     11 lines  split_text
+-- 6 dead definitions, 20 lines of 148
+--- runlog
+   18-26       9 lines  RunLog.__init__
+-- 1 dead definitions, 9 lines of 73
+--- config
+  109-113      5 lines  Settings.__post_init__
+-- 1 dead definitions, 5 lines of 217
+--- ollama
+-- 0 dead definitions, 0 lines of 122

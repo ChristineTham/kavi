@@ -1,0 +1,17 @@
+{
+ "model": "qwen3.8:27b-mlx",
+ "created_at": "2026-11-22T06:05:54.883108Z",
+ "message": {
+  "role": "assistant",
+  "content": "The five aggregates are seen as empty of inherent existence."
+ },
+ "done": true,
+ "done_reason": "stop",
+ "total_duration": 870424375,
+ "load_duration": 3994375,
+ "prompt_eval_count": 57,
+ "prompt_eval_cached_count": 0,
+ "prompt_eval_duration": 383525125,
+ "eval_count": 11,
+ "eval_duration": 482042042
+}

@@ -1,0 +1,3671 @@
+---
+title: "Mūlamadhyamakakārikā"
+author: "Nāgārjuna"
+editor: "Ye Shaoyong (叶少勇)"
+edition: "Ye Shaoyong (2011). 中论颂：梵藏汉合校·导读·译注 [Mūlamadhyamakakārikā: Sanskrit–Tibetan–Chinese edition, introduction and translation]. Shanghai: Zhongxi Book Company (Sanskrit–Tibetan–Chinese Buddhist Texts Series 1)."
+script: iast
+plain: true
+language: sa
+buddhist: true
+source_edition: "Ye Shaoyong (2011). 中论颂：梵藏汉合校·导读·译注 [Mūlamadhyamakakārikā: Sanskrit–Tibetan–Chinese edition, introduction and translation]. Shanghai: Zhongxi Book Company (Sanskrit–Tibetan–Chinese Buddhist Texts Series 1)."
+omitted: "Only the Sanskrit text of the edition (the editor’s critical text, with the chapter titles) is given. The Tibetan and Chinese texts, translation, introduction, notes and apparatus are not reproduced."
+conventions: "A leading * on a chapter title marks a title reconstructed by the editor from the Tibetan and Chinese translations. Verses are numbered chapter.verse as in the edition. Elisions and sandhi are as printed (e.g. nâpi)."
+---
+
+# Mūlamadhyamakakārikā
+
+## Pratyayaparīkṣā nāma prathamaṃ prakaraṇam
+
+1.1 anirodham anutpādam anucchedam aśāśvatam |  
+🚹⨀②🆎(na+nirodha) 🚹⨀②🆎(na+utpāda) 🚹⨀②🆎(na+uccheda) 🚻⨀①🆎(na+śāśvata)  
+without cessation | without arising | without annihilation | not eternal
+
+1.2 anekārtham anānārtham anāgamam anirgamam ||  
+🚻⨀①(anekārtha) 🚻⨀①🆎(na+nānārtha) 🚻⨀①🆎(na+āgama) 🚹⨀②🆎(na+nirgama)  
+not of one meaning | not of diverse meanings | without coming | without going forth
+
+1.3 yaḥ pratītyasamutpādaṃ prapañcopaśamaṃ śivam |  
+*️⃣🤟🚹⨀①(yad) 🚹⨀②🆎(pratītya+samutpāda) 🚹⨀②🆎(prapañca+upaśama) 🚻⨀①(śiva)  
+who | contingent coarising | calming of proliferation | auspicious
+
+1.4 deśayāmāsa saṃbuddhas taṃ vande vadatāṃ varam ||  
+🟢⨀🤟🔄(deśayati) 🚹⨀①(sambuddha) *️⃣🤟🚹⨀②(tad) 🟢⨀👆▶️(vandate) 🟢⨀🤟⏹(vadati) 🚹⨀②(vara)  
+taught | the fully awakened one | him | I salute | of speakers | the best
+
+2.1 na svato nâpi parato na dvābhyāṃ nâpy ahetutaḥ |  
+⏏️(na) ⏏️(svatas) ⏏️(na) ⏏️(api) ⏏️(paratas) ⏏️(na) 🚹⨁③(dvi) ⏏️(na) ⏏️(api) ⏏️(ahetutas)  
+not | from itself | not | also | from another | not | from both | not | also | from no primary cause
+
+2.2 utpannā jātu vidyante bhāvāḥ kvacana kecana || 1.1  
+🚺⨀①🔽(ta)(utpanna) ⏏️(jātu) 🔵⨂🤟▶️(vidyate) 🚹⨂①(bhāva) ⏏️(kvacana) *️⃣🤟🚺⨀⓪(kaścana)  
+arisen | ever | are found | existents | anywhere | any
+
+3.1 na hi svabhāvo bhāvānāṃ pratyayādiṣu vidyate |  
+⏏️(na) ⏏️(hi) 🚹⨀①🆎(sva+bhāva) 🚹⨂⑥(bhāva) 🚹⨂⑦🆎(pratyaya+ādi) 🔵⨀🤟▶️(vidyate)  
+not | for | intrinsic nature | of existents | in causes and so on | is found
+
+3.2 avidyamāne svabhāve parabhāvo na vidyate || 1.2  
+🚹⨀⑦🔽(māna)🆎(na+vidyamāna) 🚹⨀⑦🆎(sva+bhāva) 🚹⨀①🆎(para+bhāva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not being found | with intrinsic nature | extrinsic nature | not | is found
+
+4.1 catvāraḥ pratyayā hetur ārambaṇam anantaram |  
+🚹⨂①(catur) 🚹⨂①(pratyaya) 🚹⨀①(hetu) 🚻⨀①(ārambaṇa) 🚻⨀①🆎(na+antara)  
+four | causes | primary primary cause | objective support | the immediately preceding
+
+4.2 tathaîvâdhipateyaṃ ca pratyayo nâsti pañcamaḥ || 1.3  
+⏏️(tathā) ⏏️(eva) 🚻⨀①(ādhipateya) ⏏️(ca) 🚹⨀①(pratyaya) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(pañcama)  
+likewise | just | dominance | and | cause | not | exists | fifth
+
+5.1 kriyā na pratyayavatī nâpratyayavatī kriyā |  
+🚺⨀①(kriyā) ⏏️(na) 🚺⨀①🔽(vat)(pratyayavat) ⏏️(na) 🚺⨀①🔽(vat)(apratyayavat) 🚺⨀①(kriyā)  
+activity | not | possessing causes | not | not possessing causes | activity
+
+5.2 pratyayā nâkriyāvantaḥ kriyāvantaś ca santy uta || 1.4  
+🚹⨂①(pratyaya) ⏏️(na) 🚹⨂①🆎(na+kriyāvat) 🚹⨂①(kriyāvat) ⏏️(ca) 🟢⨂🤟▶️(asti) ⏏️(uta)  
+causes | not | not possessing activity | possessing activity | and | are | or
+
+6.1 utpadyate pratītyêmān itîme pratyayāḥ kila |  
+🔵⨀🤟▶️(utpadyate) 🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(idam) ⏏️(iti) *️⃣🤟🚹⨂①(idam) 🚹⨂①(pratyaya) ⏏️(kila)  
+arises | contingent on | these | thus | these | causes | reportedly
+
+6.2 yāvan nôtpadyata ime tāvan nâpratyayāḥ katham || 1.5  
+⏏️(yāvat) ⏏️(na) 🔵⨀🤟▶️(utpadyate) *️⃣🤟🚹⨂①(idam) ⏏️(tāvat) ⏏️(na) 🚹⨂①🆎(na+pratyaya) ⏏️(katham)  
+as long as | not | arises | these | so long | not | non-causes | how
+
+7.1 naîvâsato naîva sataḥ pratyayo ’rthasya yujyate |  
+⏏️(na) ⏏️(eva) 🚹⨀⑤🔽(at)🆎(na+sat) ⏏️(na) ⏏️(eva) 🚹⨀⑤🔽(at)(sat) 🚹⨀①(pratyaya) 🚻⨀⑥(artha) 🔵⨀🤟▶️(yujyate)  
+not | indeed | of a non-existing | not | indeed | of an existing | cause | of a thing | is tenable
+
+7.2 asataḥ pratyayaḥ kasya sataś ca pratyayena kim || 1.6  
+🚹⨀⑤🔽(at)🆎(na+sat) 🚹⨀①(pratyaya) *️⃣🤟🚹⨀⑥(kim) 🚹⨀⑤🔽(at)(sat) ⏏️(ca) 🚹⨀③(pratyaya) *️⃣🤟🚻⨀①(kim)  
+of a non-existing | cause | of what | of an existing | and | with a cause | what
+
+8.1 na san nâsan na sadasan dharmo nirvartate yadā |  
+⏏️(na) 🚹⨀①🔽(at)(sat) ⏏️(na) 🚹⨀①🔽(at)🆎(na+sat) ⏏️(na) 🚻⨀①🆎(sad+asat) 🚹⨀①(dharma) 🔵⨀🤟▶️(nirvartate) ⏏️(yadā)  
+not | existing | not | non-existing | not | existing and non-existing | phenomenon | comes forth | when
+
+8.2 kathaṃ nirvartako hetur evaṃ sati hi yujyate || 1.7  
+⏏️(katham) 🚹⨀①(nirvartaka) 🚹⨀①(hetu) ⏏️(evam) 🚹⨀⑦🔽(at)(sat) ⏏️(hi) 🔵⨀🤟▶️(yujyate)  
+how | producing | primary primary cause | thus | being | for | is tenable
+
+9.1 anārambaṇa evâyaṃ san dharma upadiśyate |  
+🚹⨀①🆎(na+ārambaṇa) ⏏️(eva) *️⃣🤟🚹⨀①(idam) 🚹⨀①🔽(at)(sat) 🚹⨀①(dharma) 🔵⨀🤟▶️(upadiśyate)  
+without objective support | indeed | this | existing | phenomenon | is taught
+
+9.2 athânārambaṇe dharme kuta ārambaṇaṃ punaḥ || 1.8  
+⏏️(atha) 🚹⨀⑦🆎(na+ārambaṇa) 🚹⨀⑦(dharma) ⏏️(kutas) 🚻⨀①(ārambaṇa) ⏏️(punar)  
+now | without objective support | in a phenomenon | whence | objective support | again
+
+10.1 anutpanneṣu dharmeṣu nirodho nôpapadyate |  
+🚹⨂⑦🔽(ta)🆎(na+utpanna) 🚹⨂⑦(dharma) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+unarisen | in phenomena | cessation | not | is possible
+
+10.2 nânantaram ato yuktaṃ niruddhe pratyayaś ca kaḥ || 1.9  
+⏏️(na) 🚻⨀①🆎(na+antara) ⏏️(atas) 🚻⨀①🔽(ta)(yukta) 🚹⨀⑦🔽(ta)(niruddha) 🚹⨀①(pratyaya) ⏏️(ca) *️⃣🤟🚹⨀①(kim)  
+not | the immediately preceding | hence | tenable | when ceased | cause | and | what
+
+11.1 bhāvānāṃ niḥsvabhāvānāṃ na sattā vidyate yataḥ |  
+🚹⨂⑥(bhāva) 🚹⨂⑥(niḥsvabhāva) ⏏️(na) 🚺⨀①(satta) 🔵⨀🤟▶️(vidyate) ⏏️(yatas)  
+of existents | without intrinsic nature | not | existence | is found | since
+
+11.2 satîdam asmin bhavatîty etan naîvôpapadyate || 1.10  
+🚹⨀⑦🔽(at)(sat) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚹⨀⑦(idam) 🟢⨀🤟▶️(bhavati) ⏏️(iti) *️⃣🤟🚻⨀①(etad) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+existing | this | with this | comes to be | thus | this | not | indeed | is possible
+
+12.1 na ca vyastasamasteṣu pratyayeṣv asti tat phalam |  
+⏏️(na) ⏏️(ca) 🚹⨂⑦🔽(ta)🆎(vyasta+samasta) 🚹⨂⑦(pratyaya) 🟢⨀🤟▶️(asti) *️⃣🤟🚻⨀①(tad) 🚻⨀①(phala)  
+not | and | separate or combined | in causes | exists | that | fruit
+
+12.2 pratyayebhyaḥ kathaṃ tac ca bhaven na pratyayeṣu yat || 1.11  
+🚹⨂④(pratyaya) ⏏️(katham) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🟢⨀🤟⏯(bhavati) ⏏️(na) 🚹⨂⑦(pratyaya) *️⃣🤟🚻⨀①(yad)  
+from causes | how | that | and | could come to be | not | in causes | which
+
+13.1 athâsad api tat tebhyaḥ pratyayebhyaḥ pravartate |  
+⏏️(atha) 🚻⨀①🔽(at)🆎(na+sat) ⏏️(api) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨂④(tad) 🚹⨂④(pratyaya) 🔵⨀🤟▶️(pravartate)  
+now | non-existing | even | that | from those | from causes | proceeds
+
+13.2 phalam apratyayebhyo ’pi kasmān nâbhipravartate || 1.12  
+🚻⨀①(phala) 🚹⨂④🆎(na+pratyaya) ⏏️(api) *️⃣🤟🚹⨀⑤(kim) ⏏️(na) 🔵⨀🤟▶️(abhipravartate)  
+fruit | from non-causes | also | why | not | proceeds forth
+
+14.1 phalaṃ ca pratyayamayaṃ pratyayāś câsvayaṃmayāḥ |  
+🚻⨀①(phala) ⏏️(ca) 🟢⨀👆↩️(pratiyamayati) 🟢⨀🤘↩️(pratiyāti) ⏏️(ca) 🚹⨂①🔽(maya)🆎(na+svayaṃ)  
+fruit | and | made of causes | causes | and | not made of themselves
+
+14.2 phalam asvamayebhyo yat tat pratyayamayaṃ katham || 1.13  
+🚻⨀①(phala) 🚹⨂④🔽(maya)(asvamaya) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(tad) 🟢⨀👆↩️(pratiyamayati) ⏏️(katham)  
+fruit | from those not self-made | which | that | made of causes | how
+
+15.1 tasmān na pratyayamayaṃ nâpratyayamayaṃ phalam |  
+⏏️(tasmāt) ⏏️(na) 🟢⨀👆↩️(pratiyamayati) ⏏️(na) 🚻⨀①🔽(maya)🆎(na+pratyaya) 🚻⨀①(phala)  
+therefore | not | made of causes | not | made of non-causes | fruit
+
+15.2 saṃvidyate phalābhāvāt pratyayāpratyayāḥ kutaḥ || 1.14  
+🔵⨀🤟▶️(saṃvidyate) 🚹⨀⑤🆎(phala+abhāva) 🚹⨂①🆎(pratyaya+na+pratyaya) ⏏️(kutas)  
+exists | from fruit being non-existent | causes and non-causes | whence
+
+
+## *Gatāgatagamyamānaparīkṣā nāma dvitīyaṃ prakaraṇam
+
+16.1 gataṃ na gamyate tāvad agataṃ naîva gamyate |  
+🚻⨀①🔽(ta)(gata) ⏏️(na) 🔵⨀🤟▶️(gamyate) ⏏️(tāvat) 🚻⨀①🔽(ta)🆎(na+gata) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(gamyate)  
+the gone | not | is gone | to begin with | the not gone | not | indeed | is gone
+
+16.2 gatāgatavinirmuktaṃ gamyamānaṃ na gamyate || 2.1  
+🚻⨀①🆎(gatāgata+vinirmukta) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(na) 🔵⨀🤟▶️(gamyate)  
+free from the gone and the not gone | what is being gone | not | is gone
+
+17.1 ceṣṭā yatra gatis tatra gamyamāne ca sā yataḥ |  
+🚺⨀①(ceṣṭā) ⏏️(yatra) 🚺⨀①(gati) ⏏️(tatra) 🚹⨀⑦(gamyamāna) ⏏️(ca) *️⃣🤟🚺⨀①(tad) ⏏️(yatas)  
+movement | where | going | there | in what is being gone | and | that | since
+
+17.2 na gate nâgate ceṣṭā gamyamāne gatis tataḥ || 2.2  
+⏏️(na) 🚹⨀⑦🔽(ta)(gata) ⏏️(na) 🚹⨀⑦🔽(ta)🆎(na+gata) 🚺⨀①(ceṣṭā) 🚹⨀⑦(gamyamāna) 🚺⨀①(gati) ⏏️(tatas)  
+not | in the gone | not | in the not gone | movement | in what is being gone | going | therefore
+
+18.1 gamyamānasya gamanaṃ kathaṃ nāmôpapatsyate |  
+🚹⨀⑥(gamyamāna) 🚻⨀①(gamana) ⏏️(katham) ⏏️(nāma) 🔵⨀🤟⏭(upapadyate)  
+of what is being gone | motion | how | indeed | will be possible
+
+18.2 gamyamānaṃ vigamanaṃ yadā naîvôpapadyate || 2.3  
+🚻⨀①🔽(māna)(gamyamāna) 🚻⨀①(vigamana) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+what is being gone | devoid of motion | when | not | indeed | is possible
+
+19.1 gamyamānasya gamanaṃ yasya tasya prasajyate |  
+🚹⨀⑥(gamyamāna) 🚻⨀①(gamana) *️⃣🤟🚹⨀⑥(yad) *️⃣🤟🚹⨀⑥(tad) 🔵⨀🤟▶️(prasajyate)  
+of what is being gone | motion | for whom | for him | is entailed
+
+19.2 ṛte gater gamyamānaṃ gamyamānaṃ hi gamyate || 2.4  
+⏏️(ṛte) 🚺⨀⑤(gati) 🚻⨀①🔽(māna)(gamyamāna) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(hi) 🔵⨀🤟▶️(gamyate)  
+without | going | what is being gone | what is being gone | for | is gone
+
+20.1 gamyamānasya gamane prasaktaṃ gamanadvayam |  
+🚹⨀⑥(gamyamāna) 🚻⨀⑦(gamana) 🚻⨀①🔽(ta)(prasakta) 🚻⨀①🆎(gamana+dvaya)  
+of what is being gone | in the motion | entailed | a pair of motions
+
+20.2 yena tad gamyamānaṃ ca yac câtra gamanaṃ punaḥ || 2.5  
+*️⃣🤟🚹⨀③(yad) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(ca) *️⃣🤟🚻⨀①(yad) ⏏️(ca) ⏏️(atra) 🚻⨀①(gamana) ⏏️(punar)  
+by which | that | what is being gone | and | which | and | here | motion | again
+
+21.1 dvau gantārau prasajyete prasakte gamanadvaye |  
+🚹⨁①(dvi) 🟢⨁🤟⏩(gacchati) 🔵⨁🤟▶️(prasajyate) 🚹⨀⑦🔽(ta)(prasakta) 🚻⨀⑦🆎(gamana+dvaya)  
+two | goers | are entailed | entailed | with a pair of motions
+
+21.2 gantāraṃ hi tiraskṛtya gamanaṃ nôpapadyate || 2.6  
+🚹⨀②(gantṛ) ⏏️(hi) 🔽(ya)(tiraskaroti) 🚻⨀①(gamana) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+goer | for | having set aside | motion | not | is possible
+
+22.1 gantāraṃ cet tiraskṛtya gamanaṃ nôpapadyate |  
+🚹⨀②(gantṛ) ⏏️(cet) 🔽(ya)(tiraskaroti) 🚻⨀①(gamana) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+goer | if | having set aside | motion | not | is possible
+
+22.2 gamane ’sati gantâtha kuta eva bhaviṣyati || 2.7  
+🚻⨀⑦(gamana) 🚹⨀⑦🔽(at)🆎(na+sat) 🚹⨀①(gantṛ) ⏏️(atha) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
+with motion | not existing | goer | then | whence | indeed | will come to be
+
+23.1 gantā na gacchate tāvad agantā naîva gacchati |  
+🚹⨀①(gantṛ) ⏏️(na) 🟢⨀🤟▶️(gacchati) ⏏️(tāvat) 🚹⨀①🆎(na+gantṛ) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(gacchati)  
+goer | not | goes | to begin with | non-goer | not | indeed | goes
+
+23.2 anyo gantur agantuś ca kas tṛtīyo ’tha gacchati || 2.8  
+*️⃣🤟🚹⨀①(anya) 🚹⨀①(gantu) 🚹⨀①🆎(na+gantu) ⏏️(ca) *️⃣🤟🚹⨀①(kim) 🚹⨀①(tṛtīya) ⏏️(atha) 🟢⨀🤟▶️(gacchati)  
+other | than the goer | than the non-goer | and | what | third | then | goes
+
+24.1 gantā tāvad gacchatîti katham evôpapatsyate |  
+🚹⨀①(gantṛ) ⏏️(tāvat) 🟢⨀🤟▶️(gacchati) ⏏️(iti) ⏏️(katham) ⏏️(eva) 🔵⨀🤟⏭(upapadyate)  
+goer | to begin with | goes | thus | how | indeed | will be possible
+
+24.2 gamanena vinā gantā yadā naîvôpapadyate || 2.9  
+🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+motion | without | goer | when | not | indeed | is possible
+
+25.1 pakṣo gantā gacchatîti yasya tasya prasajyate |  
+🚹⨀①(pakṣa) 🚹⨀①(gantṛ) 🟢⨀🤟▶️(gacchati) ⏏️(iti) *️⃣🤟🚹⨀⑥(yad) *️⃣🤟🚹⨀⑥(tad) 🔵⨀🤟▶️(prasajyate)  
+position | goer | goes | thus | whose | for him | is entailed
+
+25.2 gamanena vinā gantā gantur gamanam icchataḥ || 2.10  
+🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) 🚹⨀①(gantu) 🚻⨀①(gamana) 🟢⨁🤟▶️(icchati)  
+motion | without | goer | of a goer | motion | of one maintaining
+
+26.1 gamane dve prasajyete gantā yady uta gacchati |  
+🚻⨀⑦(gamana) 🚺⨁①(dvi) 🔵⨁🤟▶️(prasajyate) 🚹⨀①(gantṛ) ⏏️(yadi) ⏏️(uta) 🟢⨀🤟▶️(gacchati)  
+motions | two | are entailed | goer | if | indeed | goes
+
+26.2 gantêti câjyate yena gantā san yac ca gacchati || 2.11  
+🚹⨀①(gantṛ) ⏏️(iti) ⏏️(ca) 🔵⨀🤟▶️(ajyate) *️⃣🤟🚹⨀③(yad) 🚹⨀①(gantṛ) 🚹⨀①🔽(at)(sat) *️⃣🤟🚻⨀①(yad) ⏏️(ca) 🟢⨀🤟▶️(gacchati)  
+goer | thus | and | is made manifest | by which | goer | being | which | and | goes
+
+27.1 gate nârabhyate gantuṃ gantuṃ nârabhyate ’gate |  
+🚹⨀⑦🔽(ta)(gata) ⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🚹⨀②(gantu) 🚹⨀②(gantu) ⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🚹⨀⑦🔽(ta)🆎(na+gata)  
+in the gone | not | is begun | to go | to go | not | is begun | in the not gone
+
+27.2 nârabhyate gamyamāne gantum ārabhyate kuha || 2.12  
+⏏️(na) 🔵⨀🤟▶️(ārabhyate) 🚹⨀⑦(gamyamāna) 🚹⨀②(gantu) 🔵⨀🤟▶️(ārabhyate) ⏏️(kuha)  
+not | is begun | in what is being gone | to go | is begun | where
+
+28.1 prāg asti gamanārambhād gamyamānaṃ na no gatam |  
+⏏️(prāk) 🟢⨀🤟▶️(asti) 🚹⨀⑤🆎(gamana+ārambha) 🚻⨀①🔽(māna)(gamyamāna) ⏏️(na) *️⃣👆⚧⨂②(asmad) 🚻⨀①🔽(ta)(gata)  
+before | exists | the beginning of motion | what is being gone | not | nor | the gone
+
+28.2 yatrârabhyeta gamanam agate gamanaṃ kutaḥ || 2.13  
+⏏️(yatra) 🔴⨀🤟⏯(ārabhyate) 🚻⨀①(gamana) 🚹⨀⑦🔽(ta)🆎(na+gata) 🚻⨀①(gamana) ⏏️(kutas)  
+where | would be begun | motion | in the not gone | motion | whence
+
+29.1 gataṃ kiṃ gamyamānaṃ kim agataṃ kiṃ vikalpyate |  
+🚻⨀①🔽(ta)(gata) *️⃣🤟🚻⨀①(kim) 🚻⨀①🔽(māna)(gamyamāna) *️⃣🤟🚻⨀①(kim) 🚻⨀①🔽(ta)🆎(na+gata) *️⃣🤟🚻⨀①(kim) 🔵⨀🤟▶️(vikalpyate)  
+the gone | what | what is being gone | what | the not gone | what | is imagined
+
+29.2 adṛśyamāna ārambhe gamanasyaîva sarvathā || 2.14  
+🚹⨀①🔽(māna)🆎(na+dṛśyamān) 🚹⨀⑦(ārambha) 🚻⨀⑥(gamana) ⏏️(eva) ⏏️(sarvathā)  
+not being seen | with the beginning | of motion | indeed | in every way
+
+30.1 gantā na tiṣṭhate tāvad agantā naîva tiṣṭhati |  
+🚹⨀①(gantṛ) ⏏️(na) 🔵⨀🤟▶️(tiṣṭhati) ⏏️(tāvat) 🚹⨀①🆎(na+gantṛ) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(tiṣṭhati)  
+goer | not | stops | to begin with | non-goer | not | indeed | stops
+
+30.2 anyo gantur agantuś ca kas tṛtīyo ’tha tiṣṭhati || 2.15  
+*️⃣🤟🚹⨀①(anya) 🚹⨀①(gantu) 🚹⨀①🆎(na+gantu) ⏏️(ca) *️⃣🤟🚹⨀①(kim) 🚹⨀①(tṛtīya) ⏏️(atha) 🟢⨀🤟▶️(tiṣṭhati)  
+other | than the goer | than the non-goer | and | what | third | then | stops
+
+31.1 gantā tāvat tiṣṭhatîti katham evôpapatsyate |  
+🚹⨀①(gantṛ) ⏏️(tāvat) 🟢⨀🤟▶️(tiṣṭhati) ⏏️(iti) ⏏️(katham) ⏏️(eva) 🔵⨀🤟⏭(upapadyate)  
+goer | to begin with | stops | thus | how | indeed | will be possible
+
+31.2 gamanena vinā gantā yadā naîvôpapadyate || 2.16  
+🚻⨀③(gamana) ⏏️(vinā) 🚹⨀①(gantṛ) ⏏️(yadā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+motion | without | goer | when | not | indeed | is possible
+
+32.1 na tiṣṭhate gamyamānān na gatān nâgatād api |  
+⏏️(na) 🔵⨀🤟▶️(tiṣṭhati) 🚹⨀⑤(gamyamāna) ⏏️(na) 🚹⨂②🔽(ta)(gata) ⏏️(na) 🚹⨀⑤🔽(ta)🆎(na+gata) ⏏️(api)  
+not | stops | from what is being gone | not | from the gone | not | from the not gone | even
+
+32.2 gamanaṃ saṃpravṛttiś ca nivṛttiś ca gateḥ samā || 2.17  
+🚻⨀①(gamana) 🚺⨀①(saṃpravṛtti) ⏏️(ca) 🚺⨀①(nivṛtti) ⏏️(ca) 🚺⨀⑤(gati) *️⃣🤟🚺⨀①(sama)  
+motion | commencement | and | ceasing | and | to going | equal
+
+33.1 yad eva gamanaṃ gantā sa evêti na yujyate |  
+*️⃣🤟🚻⨀①(yad) ⏏️(eva) 🚻⨀①(gamana) 🚹⨀①(gantṛ) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+which | just | motion | goer | that | just | thus | not | is tenable
+
+33.2 anya eva punar gantā gater iti na yujyate || 2.18  
+*️⃣🤟🚹⨀①(anya) ⏏️(eva) ⏏️(punar) 🚹⨀①(gantṛ) 🚺⨀⑤(gati) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+other | indeed | moreover | goer | than going | thus | not | is tenable
+
+34.1 yad eva gamanaṃ gantā sa eva hi bhaved yadi |  
+*️⃣🤟🚻⨀①(yad) ⏏️(eva) 🚻⨀①(gamana) 🚹⨀①(gantṛ) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(hi) 🟢⨀🤟⏯(bhavati) ⏏️(yadi)  
+which | just | motion | goer | that | just | indeed | would be | if
+
+34.2 ekībhāvaḥ prasajyeta kartuḥ karmaṇa eva ca || 2.19  
+🚹⨀①(ekībhāva) 🔴⨀🤟⏯(prasajyate) 🚹⨀⑤(kartṛ) 🚻⨀⑤(karman) ⏏️(eva) ⏏️(ca)  
+becoming one | would be entailed | of agent | of action | indeed | and
+
+35.1 anya eva punar gantā gater yadi vikalpyate |  
+*️⃣🤟🚹⨀①(anya) ⏏️(eva) ⏏️(punar) 🚹⨀①(gantṛ) 🚺⨀⑤(gati) ⏏️(yadi) 🔵⨀🤟▶️(vikalpyate)  
+other | indeed | moreover | goer | than going | if | is imagined
+
+35.2 gamanaṃ syād ṛte gantur gantā syād gamanād ṛte || 2.20  
+🚻⨀①(gamana) 🟢⨀🤟⏯(asti) ⏏️(ṛte) 🚹⨀①(gantu) 🚹⨀①(gantṛ) 🟢⨀🤟⏯(asti) 🚻⨀⑤(gamana) ⏏️(ṛte)  
+motion | would exist | without | a goer | goer | would exist | motion | without
+
+36.1 ekībhāvena vā siddhir nānābhāvena vā yayoḥ |  
+🚹⨀③(ekībhāva) ⏏️(vā) 🚺⨀①(siddhi) 🚹⨀③🆎(nānā+bhāva) ⏏️(vā) *️⃣🤟🚹⨁⑥(yad)  
+by being one | or | establishment | by existent different existents | or | of which two
+
+36.2 na vidyate tayoḥ siddhiḥ kathaṃ nu khalu vidyate || 2.21  
+⏏️(na) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚹⨁⑥(tad) 🚺⨀①(siddhi) ⏏️(katham) ⏏️(nu) ⏏️(khalu) 🔵⨀🤟▶️(vidyate)  
+not | is found | of those two | establishment | how | then | indeed | is found
+
+37.1 gatyā yayâjyate gantā gatiṃ tāṃ sa na gacchati |  
+🚺⨀③(gati) *️⃣🤟🚺⨀③(yad) 🔵⨀🤟▶️(ajyate) 🚹⨀①(gantṛ) 🚺⨀②(gati) *️⃣🤟🚺⨀②(tad) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
+by going | by which | is made manifest | goer | going | that | he | not | goes
+
+37.2 yasmān na gatipūrvo ’sti kaścit kiṃcid dhi gacchati || 2.22  
+⏏️(yasmāt) ⏏️(na) *️⃣🤟🚹⨀①🆎(gati+pūrva) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀①(kaścit) 🚺⨀⓪(dhī) 🟢⨀🤟▶️(gacchati)  
+because | not | prior to the going | exists | anyone | something | indeed | goes
+
+38.1 gatyā yayâjyate gantā tato ’nyāṃ sa na gacchati |  
+🚺⨀③(gati) *️⃣🤟🚺⨀③(yad) 🔵⨀🤟▶️(ajyate) 🚹⨀①(gantṛ) ⏏️(tatas) *️⃣🤟🚺⨀②(anya) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
+by the going | by which | is made manifest | goer | than that | another | he | not | goes
+
+38.2 gatī dve nôpapadyete yasmād ekatra gantari || 2.23  
+🚺⨁①(gati) 🚺⨁①(dvi) ⏏️(na) 🔵⨁🤟▶️(upapadyate) ⏏️(yasmāt) ⏏️(ekatra) 🚹⨀⑦(gantṛ)  
+goings | two | not | are tenable | because | in one | in a goer
+
+39.1 sadbhūto gamanaṃ gantā triprakāraṃ na gacchati |  
+🚹⨀①🆎(sad+bhūta) 🚻⨀①(gamana) 🚹⨀①(gantṛ) 🚻⨀①🆎(tri+prakāra) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
+really existing | motion | goer | of three kinds | not | goes
+
+39.2 nâsadbhūto ’pi gamanaṃ triprakāraṃ sa gacchati || 2.24  
+⏏️(na) 🚹⨀①🆎(na+sad+bhūta) ⏏️(api) 🚻⨀①(gamana) 🚻⨀①🆎(tri+prakāra) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(gacchati)  
+not | not really existing | even | motion | of three kinds | he | goes
+
+40.1 gamanaṃ sadasadbhūtaḥ triprakāraṃ na gacchati |  
+🚻⨀①(gamana) 🚹⨀①🔽(ta)🆎(sad+na+sat+bhūta) 🚻⨀①🆎(tri+prakāra) ⏏️(na) 🟢⨀🤟▶️(gacchati)  
+motion | both really and not really existing | of three kinds | not | goes
+
+40.2 tasmād gatiś ca gantā ca gantavyaṃ ca na vidyate || 2.25  
+⏏️(tasmāt) 🚺⨀①(gati) ⏏️(ca) 🚹⨀①(gantṛ) ⏏️(ca) 🚻⨀①🔽(tavya)(gantavya) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+therefore | going | and | goer | and | what is to be gone to | and | not | exists
+
+
+## *Āyatanaparīkṣā nāma tṛtīyaṃ prakaraṇam
+
+41.1 darśanaṃ śravaṇaṃ ghrāṇaṃ rasanaṃ sparśanaṃ manaḥ |  
+🚻⨀①(darśana) 🚻⨀①(śravaṇa) 🚻⨀①🔽(ta)(ghrāṇa) 🚻⨀①(rasana) 🚻⨀①(sparśana) 🚹⨀①(mana)  
+seeing | hearing | smelling | tasting | touching | thinking organ
+
+41.2 indriyāṇi ṣaḍ eteṣāṃ draṣṭavyādīni gocaraḥ || 3.1  
+🚻⨂①(indriya) 🚹⨀①(ṣaṣ) *️⃣🤟🚹⨂⑥(etad) 🚻⨂①🆎(draṣṭavya+ādi) 🚹⨀①(gocara)  
+faculty | six | of these | what is to be seen and so on | range
+
+42.1 svam ātmānaṃ darśanaṃ hi tat tam eva na paśyati |  
+*️⃣🤟🚻⨀①(sva) 🚹⨀②(ātman) 🚻⨀①(darśana) ⏏️(hi) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀②(tad) ⏏️(eva) ⏏️(na) 🟢⨀🤟▶️(paśyati)  
+its own | self | seeing | indeed | that | that | very | not | sees
+
+42.2 na paśyati yad ātmānaṃ kathaṃ drakṣyati tat parān || 3.2  
+⏏️(na) 🟢⨀🤟▶️(paśyati) *️⃣🤟🚻⨀①(yad) 🚹⨀②(ātman) ⏏️(katham) 🟢⨀🤟⏭(paśyati) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨂②(para)  
+not | sees | which | self | how | will see | that | others
+
+43.1 na paryāpto ’gnidṛṣṭānto darśanasya prasiddhaye |  
+⏏️(na) 🚹⨀①🔽(ta)(paryāpta) 🚹⨀①🆎(agni+dṛṣṭānta) 🚻⨀⑥(darśana) 🚺⨀④(prasiddhi)  
+not | adequate | example of fire | of seeing | for the proof
+
+43.2 sadarśanaḥ sa pratyukto gamyamānagatāgataiḥ || 3.3  
+🚹⨀①🆎(sa+darśana) *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)(pratyukta) 🚻⨂③🆎(gamyamāna+gatāgata)  
+together with seeing | that | refuted | by what is being gone over, what is gone and what is not gone
+
+44.1 nâpaśyamānaṃ bhavati yadā kiṃcana darśanam |  
+⏏️(na) 🚻⨀①🔽(māna)(apaśyamāna) 🟢⨀🤟▶️(bhavati) ⏏️(yadā) *️⃣🤟🚻⨀①(kaścana) 🚻⨀①(darśana)  
+not | not seeing | is | when | any | seeing
+
+44.2 darśanaṃ paśyatîty evaṃ katham etat tu yujyate || 3.4  
+🚻⨀①(darśana) 🟢⨀🤟▶️(paśyati) ⏏️(iti) ⏏️(evam) ⏏️(katham) *️⃣🤟🚻⨀①(etad) ⏏️(tu) 🔵⨀🤟▶️(yujyate)  
+seeing | sees | thus | so | how | this | but | is reasonable
+
+45.1 paśyate darśanaṃ naîva naîva paśyaty adarśanam |  
+🟢⨀🤟▶️(paśyati) 🚻⨀①(darśana) ⏏️(na) ⏏️(eva) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(paśyati) 🚻⨀①🆎(na+darśana)  
+sees | seeing | not | at all | not | at all | sees | non-seeing
+
+45.2 vyākhyāto darśanenaîva draṣṭā câpy avagamyatām || 3.5  
+🚹⨀①🔽(ta)(vyākhyāta) 🚻⨀③(darśana) ⏏️(eva) 🚹⨀①(draṣṭṛ) ⏏️(ca) ⏏️(api) 🔴⨀🤟⏹(avagamyate)  
+explained | by seeing | just | seer | and | too | let it be understood
+
+46.1 draṣṭā nâsty atiraskṛtya tiraskṛtya ca darśanam |  
+🚹⨀①(draṣṭṛ) ⏏️(na) 🟢⨀🤟▶️(asti) 🔽(ya)🆎(na+tiraskaroti) 🔽(ya)(tiraskaroti) ⏏️(ca) 🚻⨀①(darśana)  
+seer | not | exists | not having set aside | having set aside | and | seeing
+
+46.2 draṣṭavyaṃ darśanaṃ caîva draṣṭary asati te kutaḥ || 3.6  
+🚻⨀①🔽(tavya)(draṣṭavya) 🚻⨀①(darśana) ⏏️(ca) ⏏️(eva) 🚹⨀⑦(draṣṭṛ) 🚹⨀⑦🔽(at)🆎(na+sat) *️⃣🤟🚹⨂①(tad) ⏏️(kutas)  
+what is to be seen | seeing | and | indeed | with the seer | not existing | those two | from where
+
+47.1 draṣṭavyadarśanābhāvād vijñānādicatuṣṭayam |  
+🚹⨀⑤🆎(draṣṭavya+darśana+abhāva) 🚻⨀①🆎(vijñāna+ādi+catuṣṭaya)  
+from what is to be seen and seeing being non-existent | the set of four beginning with consciousness
+
+47.2 nâstîty upādānādīni bhaviṣyanti punaḥ katham || 3.7  
+⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) 🚻⨂①🆎(upādāna+ādi) 🟢⨂🤟⏭(bhavati) ⏏️(punar) ⏏️(katham)  
+not | exists | thus | fuel and so on | will be | again | how
+
+48.1 vyākhyātaṃ śravaṇaṃ ghrāṇaṃ rasanaṃ sparśanaṃ manaḥ |  
+🚻⨀①🔽(ta)(vyākhyāta) 🚻⨀①(śravaṇa) 🚻⨀①🔽(ta)(ghrāṇa) 🚻⨀①(rasana) 🚻⨀①(sparśana) 🚹⨀①(mana)  
+explained | hearing | smelling | tasting | touching | thinking organ
+
+48.2 darśanenaîva jānīyāc chrotṛśrotavyakādi ca || 3.8  
+🚻⨀③(darśana) ⏏️(eva) 🟢⨀🤟⏯(jānāti) ?(chrotṛśrotavyakādi) ⏏️(ca)  
+by seeing | just | one should know | the hearer, what is to be heard and so on | and
+
+
+## Skandhaparīkṣā nāma caturthaṃ prakaraṇam
+
+49.1 rūpakāraṇanirmuktaṃ na rūpam upalabhyate |  
+🚻⨀①🔽(ta)🆎(rūpa+kāraṇa+nirmukta) ⏏️(na) 🚻⨀①(rūpa) 🔵⨀🤟▶️(upalambhyate)  
+separated from the cause of form | not | form | is perceived
+
+49.2 rūpeṇâpi na nirmuktaṃ dṛśyate rūpakāraṇam || 4.1  
+🚻⨀③(rūpa) ⏏️(api) ⏏️(na) 🚻⨀①🔽(ta)(nirmukta) 🔵⨀🤟▶️(dṛśyate) 🚻⨀①🆎(rūpa+kāraṇa)  
+from form | too | not | separated | is seen | cause of form
+
+50.1 rūpakāraṇanirmukte rūpe rūpaṃ prasajyate |  
+🚹⨀⑦🔽(ta)🆎(rūpa+kāraṇa+nirmukta) 🚻⨀⑦(rūpa) 🚻⨀①(rūpa) 🔵⨀🤟▶️(prasajyate)  
+separated from the cause of form | with form | form | follows as a consequence
+
+50.2 āhetukaṃ na câsty arthaḥ kaścid āhetukaḥ kvacit || 4.2  
+🚻⨀①(āhetuka) ⏏️(na) ⏏️(ca) 🟢⨀🤟▶️(asti) 🚹⨀⑤(arth) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(āhetuka) ⏏️(kvacit)  
+causeless | not | and | exists | thing | any | causeless | anywhere
+
+51.1 rūpeṇa tu vinirmuktaṃ yadi syād rūpakāraṇam |  
+🚻⨀③(rūpa) ⏏️(tu) 🚻⨀①(vinirmukta) ⏏️(yadi) 🟢⨀🤟⏯(asti) 🚻⨀①🆎(rūpa+kāraṇa)  
+from form | but | wholly separated | if | were | cause of form
+
+51.2 akāryakaṃ kāraṇaṃ syād nâsty akāryaṃ ca kāraṇam || 4.3  
+🚻⨀①(akāryaka) 🚻⨀①(kāraṇa) 🟢⨀🤟⏯(asti) ⏏️(na) 🟢⨀🤟▶️(asti) 🚻⨀①🔽(ya)🆎(na+kārya) ⏏️(ca) 🚻⨀①(kāraṇa)  
+having no effect | cause | would be | not | exists | without effect | and | cause
+
+52.1 rūpe saty eva rūpasya kāraṇaṃ nôpapadyate |  
+🚻⨀⑦(rūpa) 🚺⨀①🔽(at)(sat) ⏏️(eva) 🚻⨀⑥(rūpa) 🚻⨀①(kāraṇa) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+with form | existing | indeed | of form | cause | not | is tenable
+
+52.2 rūpe ’saty eva rūpasya kāraṇaṃ nôpapadyate || 4.4  
+🚻⨀⑦(rūpa) 🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(eva) 🚻⨀⑥(rūpa) 🚻⨀①(kāraṇa) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+with form | not existing | indeed | of form | cause | not | is tenable
+
+53.1 niṣkāraṇaṃ punā rūpaṃ naîva naîvôpapadyate |  
+🚻⨀①(niṣkāraṇa) 🚺⨀①(punā) 🚻⨀①(rūpa) ⏏️(na) ⏏️(eva) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+without a cause | again | form | not | at all | not | at all | is tenable
+
+53.2 tasmād rūpagatān kāṃścin na vikalpān vikalpayet || 4.5  
+⏏️(tasmāt) 🚻⨀⑤🆎(rūpa+gata) ?(kāṃścin) ⏏️(na) 🚹⨂②(vikalpa) 🟢⨀🤟⏯(vikalpayati)  
+therefore | concerning form | any | not | conceptualisations | one should conceptualise
+
+54.1 na kāraṇasya sadṛśaṃ kāryam ity upapadyate |  
+⏏️(na) 🚻⨀⑥(kāraṇa) 🚹⨀②🆎(sa+dṛś) 🚻⨀①(kārya) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
+not | of the cause | the like | effect | thus | is tenable
+
+54.2 na kāraṇasyâsadṛśaṃ kāryam ity upapadyate || 4.6  
+⏏️(na) 🚻⨀⑥(kāraṇa) 🚻⨀①🆎(na+sadṛśa) 🚻⨀①(kārya) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
+not | of the cause | the unlike | effect | thus | is tenable
+
+55.1 vedanācittasaṃjñānāṃ saṃskārāṇāṃ ca sarvaśaḥ |  
+🚺⨂⑥🆎(vedanā+citta+saṃjñā) 🚹⨂⑥(saṃskāra) ⏏️(ca) ⏏️(sarvaśas)  
+of feeling, mind and apperception | of mental constructions | and | in every way
+
+55.2 sarveṣām eva bhāvānāṃ rūpeṇaîva samaḥ kramaḥ || 4.7  
+*️⃣🤟🚹⨂⑥(sarva) ⏏️(eva) 🚹⨂⑥(bhāva) 🚻⨀③(rūpa) ⏏️(eva) *️⃣🤟🚹⨀①(sama) 🚹⨀①(krama)  
+of all | indeed | of existents | with form | just | the same | procedure
+
+56.1 vigrahe yaḥ parīhāraṃ kṛte śūnyatayā vadet |  
+🚹⨀⑦(vigraha) *️⃣🤟🚹⨀①(yad) 🚹⨀②(parīhāra) 🚹⨀⑦🔽(ta)(kṛta) 🚺⨀③(śūnyatā) 🟢⨀🤟⏯(vadati)  
+in a dispute | who | a reply | made | by emptiness | would state
+
+56.2 sarvaṃ tasyâparihṛtaṃ samaṃ sādhyena jāyate || 4.8  
+*️⃣🤟🚻⨀①(sarva) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①🆎(na+pariharati) ⏏️(samam) 🚹⨀③🔽(ya)(sādhya) 🔵⨀🤟▶️(jāyate)  
+all | of him | not replied to | equally | with what is to be proven | becomes
+
+57.1 vyākhyāne ya upālambhaṃ kṛte śūnyatayā vadet |  
+🚹⨀⑦🔽(māna)(vyākhyāna) *️⃣🤟🚹⨀①(yad) 🚹⨀②(upālambha) 🚹⨀⑦🔽(ta)(kṛta) 🚺⨀③(śūnyatā) 🟢⨀🤟⏯(vadati)  
+in an explanation | who | an objection | made | by emptiness | would state
+
+57.2 sarvaṃ tasyânupālabdhaṃ samaṃ sādhyena jāyate || 4.9  
+*️⃣🤟🚻⨀①(sarva) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①🔽(ta)🆎(na+upālabdha) ⏏️(samam) 🚹⨀③🔽(ya)(sādhya) 🔵⨀🤟▶️(jāyate)  
+all | of him | not objected to | equally | with what is to be proven | becomes
+
+
+## Dhātuparīkṣā nāma pañcamaṃ prakaraṇam
+
+58.1 nâkāśaṃ vidyate kiṃcit pūrvam ākāśalakṣaṇāt |  
+⏏️(na) 🚹⨀②🆎(na+kāśa) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚻⨀①(kaścit) *️⃣🤟🚻⨀①(pūrva) 🚻⨀⑤🆎(ākāśa+lakṣaṇa)  
+not | space | exists | any | prior | to the characteristic of space
+
+58.2 alakṣaṇaṃ prasajyeta syāt pūrvaṃ yadi lakṣaṇāt || 5.1  
+🚻⨀①🆎(na+lakṣaṇa) 🔴⨀🤟⏯(prasajyate) 🟢⨀🤟⏯(asti) *️⃣🤟🚻⨀①(pūrva) ⏏️(yadi) 🚻⨀⑤(lakṣaṇa)  
+without characteristic | would follow as a consequence | were | prior | if | to the characteristic
+
+59.1 alakṣaṇo na kaścic ca bhāvaḥ saṃvidyate kvacit |  
+🚹⨀①🆎(na+lakṣaṇa) ⏏️(na) ?(kaścic) ⏏️(ca) 🚹⨀①(bhāva) 🔵⨀🤟▶️(saṃvidyate) ⏏️(kvacit)  
+without characteristic | not | any | and | existent | is found | anywhere
+
+59.2 asaty alakṣaṇe bhāve kramatāṃ kuha lakṣaṇam || 5.2  
+🚹⨀⑦🔽(at)🆎(na+sat) 🚹⨀⑦🆎(na+lakṣaṇa) 🚹⨀⑦(bhāva) 🟢⨀🤟⏹(krāmati) ⏏️(kuha) 🚻⨀①(lakṣaṇa)  
+not existing | without characteristic | with an existent | should proceed | where | characteristic
+
+60.1 nâlakṣaṇe lakṣaṇasya pravṛttir na salakṣaṇe |  
+⏏️(na) 🚹⨀⑦🆎(na+lakṣaṇa) 🚻⨀⑥(lakṣaṇa) 🚺⨀①(pravṛtti) ⏏️(na) 🚹⨀⑦🆎(sa+lakṣaṇa)  
+not | in what is without characteristic | of the characteristic | operation | not | in what has a characteristic
+
+60.2 salakṣaṇālakṣaṇābhyāṃ nâpy anyatra pravartate || 5.3  
+🚹⨁③🆎(sa+lakṣaṇa+na+lakṣaṇa) ⏏️(na) ⏏️(api) ⏏️(anyatra) 🔵⨀🤟▶️(pravartate)  
+from what has a characteristic and what is without characteristic | not | also | elsewhere | operates
+
+61.1 lakṣaṇāsaṃpravṛttau ca na lakṣyam upapadyate |  
+🚹⨁①🔽(ta)🆎(lakṣaṇā+sampravṛtta) ⏏️(ca) ⏏️(na) 🚻⨀①(lakṣya) 🔵⨀🤟▶️(upapadyate)  
+in the non-functioning of the characteristic | and | not | the characterised | is tenable
+
+61.2 lakṣyasyânupapattau ca lakṣaṇasyâpy asaṃbhavaḥ || 5.4  
+🚻⨀⑥(lakṣya) 🚺⨀⑦🆎(na+upapatti) ⏏️(ca) 🚻⨀⑥(lakṣaṇa) ⏏️(api) 🚹⨀①🆎(na+saṃbhava)  
+of the characterised | in the untenability | and | of the characteristic | too | no coming to be
+
+62.1 tasmān na vidyate lakṣyaṃ lakṣaṇaṃ naîva vidyate |  
+⏏️(tasmāt) ⏏️(na) 🔵⨀🤟▶️(vidyate) 🚻⨀①(lakṣya) 🚻⨀①(lakṣaṇa) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(vidyate)  
+therefore | not | exists | the characterised | characteristic | not | at all | exists
+
+62.2 lakṣyalakṣaṇanirmukto naîva bhāvo ’pi vidyate || 5.5  
+🚹⨀①🔽(ta)🆎(lakṣya+lakṣaṇa+nirmukta) ⏏️(na) ⏏️(eva) 🚹⨀①(bhāva) ⏏️(api) 🔵⨀🤟▶️(vidyate)  
+separated from the characterised and the characteristic | not | at all | existent | too | exists
+
+63.1 avidyamāne bhāve ca kasyâbhāvo bhaviṣyati |  
+🚹⨀⑦🔽(māna)🆎(na+vidyamāna) 🚹⨀⑦(bhāva) ⏏️(ca) *️⃣🤟🚹⨀⑥(kim) 🚹⨀①(abhāva) 🟢⨀🤟⏭(bhavati)  
+not existing | with the existent | and | of what | non-existent | will be
+
+63.2 bhāvābhāvavidharmā ca bhāvābhāvāv avaiti kaḥ || 5.6  
+🚹⨀①🆎(bhāva+abhāva+vidharman) ⏏️(ca) 🚹⨁①🆎(bhāva+abhāva) 🟢⨀🤟▶️(avaiti) *️⃣🤟🚹⨀①(kim)  
+of a nature distinct from the existent and the non-existent | and | the existent and the non-existent | understands | who
+
+64.1 tasmān na bhāvo nâbhāvo na lakṣyaṃ nâpi lakṣaṇam |  
+⏏️(tasmāt) ⏏️(na) 🚹⨀①(bhāva) ⏏️(na) 🚹⨀①(abhāva) ⏏️(na) 🚻⨀①(lakṣya) ⏏️(na) ⏏️(api) 🚻⨀①(lakṣaṇa)  
+therefore | not | existent | not | non-existent | not | the characterised | not | also | characteristic
+
+64.2 ākāśam ākāśasamā dhātavaḥ pañca ye ’pare || 5.7  
+🚻⨀①(ākāśa) *️⃣🤟🚺⨀①🆎(ākāśa+sama) 🚹⨂①(dhātu) 🚻⨂①(pañcan) *️⃣🤟🚺⨀⓪(yad) *️⃣🤟🚹⨀⑦🆎(na+para)  
+space | equal to space | components | five | which | other
+
+65.1 astitvaṃ ye tu paśyanti nāstitvaṃ câlpabuddhayaḥ |  
+🚻⨀①🔽(tva)(astitva) *️⃣🤟🚺⨀⓪(yad) ⏏️(tu) 🟢⨂🤟▶️(paśyati) 🚻⨀①🔽(tva)(nāstitva) ⏏️(ca) 🚹⨂①🆎(alpa+buddhi)  
+existence | who | but | see | non-existence | and | those of little understanding
+
+65.2 bhāvānāṃ te na paśyanti draṣṭavyopaśamaṃ śivam || 5.8  
+🚹⨂⑥(bhāva) *️⃣🤟🚹⨂①(tad) ⏏️(na) 🟢⨂🤟▶️(paśyati) 🚹⨀②🆎(draṣṭavya+upaśama) 🚻⨀①(śiva)  
+of existents | they | not | see | the calming of what is to be seen | auspicious
+
+
+## Rāgaraktaparīkṣā nāma ṣaṣṭhaṃ prakaraṇam
+
+66.1 rāgād yadi bhavet pūrvaṃ rakto rāgatiraskṛtaḥ |  
+🚹⨀⑤(rāga) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚻⨀①(pūrva) 🚹⨀①🔽(ta)(rakta) 🚹⨀①🆎(rāga+tiras+kṛta)  
+to passion | if | were to be | prior | the impassioned | set apart from passion
+
+66.2 taṃ pratītya bhaved rāgo rakte rāgo bhavet sati || 6.1  
+*️⃣🤟🚹⨀②(tad) 🔽(ya)(pratyeti) 🟢⨀🤟⏯(bhavati) 🚹⨀①(rāga) 🚹⨀⑦🔽(ta)(rakta) 🚹⨀①(rāga) 🟢⨀🤟⏯(bhavati) 🚹⨀⑦🔽(at)(sat)  
+him | depending on | would be | passion | with the impassioned | passion | would be | existing
+
+67.1 rakte sati punā rāgaḥ kuta eva bhaviṣyati |  
+🚹⨀⑦🔽(ta)(rakta) 🚹⨀⑦🔽(at)(sat) 🚺⨀①(punā) 🚹⨀①(rāga) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
+with the impassioned | existing | again | passion | from where | indeed | will be
+
+67.2 sati vâsati vā rāge rakte ’py eṣa samaḥ kramaḥ || 6.2  
+🚹⨀⑦🔽(at)(sat) ⏏️(vā) 🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(vā) 🚹⨀⑦(rāga) 🚹⨀⑦🔽(ta)(rakta) ⏏️(api) *️⃣🤟🚹⨀①(etad) *️⃣🤟🚹⨀①(sama) 🚹⨀①(krama)  
+existing | or | not existing | or | with passion | in the impassioned | too | this | the same | procedure
+
+68.1 sahaîva punar udbhūtir na yuktā rāgaraktayoḥ |  
+⏏️(saha) ⏏️(eva) ⏏️(punar) 🚺⨀①(udbhūti) ⏏️(na) 🚺⨀①🔽(ta)(yukta) 🚹⨁⑥🔽(ta)🆎(rāga+rakta)  
+together | just | again | emergence | not | reasonable | of passion and the impassioned
+
+68.2 bhavetāṃ rāgaraktau hi nirapekṣau parasparam || 6.3  
+🟢⨁🤟⏯(bhavati) 🚹⨁①🔽(ta)🆎(rāga+rakta) ⏏️(hi) 🚹⨁①(nirapekṣa) 🚻⨀①🆎(paras+para)  
+would be | passion and the impassioned | for | independent | of each other
+
+69.1 naîkatve sahabhāvo ’sti na tenaîva hi tat saha |  
+⏏️(na) 🚻⨀⑦🔽(tva)(aikatva) 🚹⨀①🆎(saha+bhāva) 🟢⨀🤟▶️(asti) ⏏️(na) *️⃣🤟🚹⨀③(tad) ⏏️(eva) ⏏️(hi) *️⃣🤟🚻⨀①(tad) ⏏️(saha)  
+not | in oneness | existent existent together | exists | not | with that | very | for | that | together
+
+69.2 pṛthaktve sahabhāvo ’tha kuta eva bhaviṣyati || 6.4  
+🚻⨀⑦🔽(tva)(pṛthaktva) 🚹⨀①🆎(saha+bhāva) ⏏️(atha) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
+in separateness | existent existent together | then | from where | indeed | will be
+
+70.1 ekatve sahabhāvaś cet syāt sahāyaṃ vinâpi saḥ |  
+🚻⨀⑦(ekatva) 🚹⨀①🆎(saha+bhāva) ⏏️(cet) 🟢⨀🤟⏯(asti) 🚹⨀②(sahāya) ⏏️(vinā) ⏏️(api) *️⃣🤟🚹⨀①(tad)  
+in oneness | existent existent together | if | would be | a companion | without | even | that
+
+70.2 pṛthaktve sahabhāvaś cet syāt sahāyaṃ vinâpi saḥ || 6.5  
+🚻⨀⑦🔽(tva)(pṛthaktva) 🚹⨀①🆎(saha+bhāva) ⏏️(cet) 🟢⨀🤟⏯(asti) 🚹⨀②(sahāya) ⏏️(vinā) ⏏️(api) *️⃣🤟🚹⨀①(tad)  
+in separateness | existent existent together | if | would be | a companion | without | even | that
+
+71.1 pṛthaktve sahabhāvaś ca yadi kiṃ rāgaraktayoḥ |  
+🚻⨀⑦🔽(tva)(pṛthaktva) 🚹⨀①🆎(saha+bhāva) ⏏️(ca) ⏏️(yadi) *️⃣🤟🚻⨀①(kim) 🚹⨁⑥🔽(ta)🆎(rāga+rakta)  
+in separateness | existent existent together | and | if | whether | of passion and the impassioned
+
+71.2 siddhaḥ pṛthakpṛthagbhāvaḥ sahabhāvas tatas tayoḥ || 6.6  
+🚹⨀①🔽(ta)(siddha) 🚹⨀①🆎(pṛthak+pṛthagbhāva) 🚹⨀①🆎(saha+bhāva) ⏏️(tatas) *️⃣🤟🚹⨁⑥(tad)  
+established | separate state of each apart | existent existent together | thence | of those two
+
+72.1 siddhaḥ pṛthakpṛthagbhāvo yadi vā rāgaraktayoḥ |  
+🚹⨀①🔽(ta)(siddha) 🚹⨀①🆎(pṛthak+pṛthagbhāva) ⏏️(yadi) ⏏️(vā) 🚹⨁⑥🔽(ta)🆎(rāga+rakta)  
+established | separate state of each apart | if | or | of passion and the impassioned
+
+72.2 sahabhāvaṃ kimarthaṃ tu parikalpayase tayoḥ || 6.7  
+🚹⨀②🆎(saha+bhāva) 🚻⨀①🆎(kim+artha) ⏏️(tu) 🔵⨀🤘▶️(parikalpayati) *️⃣🤟🚹⨁⑥(tad)  
+existent existent together | for what purpose | but | you imagine | of those two
+
+73.1 pṛthag na sidhyatîty evaṃ sahabhāvaṃ vikāṅkṣasi |  
+⏏️(pṛthak) ⏏️(na) 🟢⨀🤟▶️(sidhyati) ⏏️(iti) ⏏️(evam) 🚹⨀②🆎(saha+bhāva) 🟢⨀🤘▶️(vikāṅkṣati)  
+separately | not | is established | thus | so | existent existent together | you long for
+
+73.2 sahabhāvaprasiddhyarthaṃ pṛthaktvaṃ bhūya icchasi || 6.8  
+🚻⨀①🆎(saha+bhāva+prasiddhi+artha) 🚻⨀①🔽(tva)(pṛthaktva) 🔽(ya)(bhavati) 🟢⨀🤘▶️(icchati)  
+for the purpose of the proof of existent existent together | separateness | once more | you want
+
+74.1 pṛthagbhāvāprasiddheś ca sahabhāvo na sidhyati |  
+🚺⨀⑤🆎(pṛthagbhāva+āpra+siddhi) ⏏️(ca) 🚹⨀①🆎(saha+bhāva) ⏏️(na) 🟢⨀🤟▶️(sidhyati)  
+from the lack of proof of the separate state | and | existent existent together | not | is established
+
+74.2 katamasmin pṛthagbhāve sahabhāvaṃ satîcchasi || 6.9  
+*️⃣🤟🚹⨀⑦(katama) 🚹⨀⑦(pṛthagbhāva) 🚹⨀②🆎(saha+bhāva) 🚹⨀⑦🔽(at)(sat) 🟢⨀🤘▶️(icchati)  
+which | with a separate state | existent existent together | existing | you want
+
+75.1 evaṃ raktena rāgasya siddhir na saha nâsaha |  
+⏏️(evam) 🚹⨀③🔽(ta)(rakta) 🚹⨀⑥(rāga) 🚺⨀①(siddhi) ⏏️(na) ⏏️(saha) ⏏️(na) 🚹⨀①🆎(na+saha)  
+thus | with the impassioned | of passion | establishment | not | together | not | not together
+
+75.2 rāgavat sarvadharmāṇāṃ siddhir na saha nâsaha || 6.10  
+🚻⨀①(rāgavat) 🚹⨂⑥🆎(sarva+dharma) 🚺⨀①(siddhi) ⏏️(na) ⏏️(saha) ⏏️(na) 🚹⨀①🆎(na+saha)  
+like passion | of all phenomena | establishment | not | together | not | not together
+
+
+## *Utpādasthitibhaṅgaparīkṣā nāma saptamaṃ prakaraṇam
+
+76.1 yadi saṃskṛta utpādas tatra yuktā trilakṣaṇī |  
+⏏️(yadi) 🚹⨀①🔽(ta)(saṃskṛta) 🚹⨀①(utpāda) ⏏️(tatra) 🚺⨀①🔽(ta)(yukta) 🚹⨀①🆎(tri+lakṣaṇin)  
+if | constructed | arising | there | applicable | the set of three characteristics
+
+76.2 athâsaṃskṛta utpādaḥ kathaṃ saṃskṛtalakṣaṇam || 7.1  
+⏏️(atha) 🚹⨀①🔽(ta)🆎(na+saṃskṛta) 🚹⨀①(utpāda) ⏏️(katham) 🚻⨀①🆎(saṃskṛta+lakṣaṇa)  
+now | unconstructed | arising | how | characteristic of the constructed
+
+77.1 utpādādyās trayo vyastā nâlaṃ lakṣaṇakarmaṇi |  
+🚹⨂①🔽(ya)🆎(utpāda+ādya) 🚹⨂①(tri) 🚹⨂①🔽(ta)(vyasta) ⏏️(na) 🚻⨀①(āla) 🚻⨀⑦🆎(lakṣaṇa+karman)  
+those beginning with arising | three | taken separately | not | sufficient | for the action of a characteristic
+
+77.2 saṃskṛtasya samastāḥ syur ekatra katham ekadā || 7.2  
+🚹⨀⑥🔽(ta)(saṃskṛta) 🚹⨂①🔽(ta)(samasta) 🟢⨂🤟⏯(asti) ⏏️(ekatra) ⏏️(katham) ⏏️(ekadā)  
+of the constructed | combined | could be | in one place | how | at one time
+
+78.1 utpādasthitibhaṅgānām anyat saṃskṛtalakṣaṇam |  
+🚹⨂⑥🆎(utpāda+sthiti+bhaṅga) *️⃣🤟🚻⨀①(anya) 🚻⨀①🆎(saṃskṛta+lakṣaṇa)  
+of arising, enduring and dissolution | another | characteristic of the constructed
+
+78.2 asti ced anavasthaîvaṃ nâsti cet te na saṃskṛtāḥ || 7.3  
+🟢⨀🤟▶️(asti) ⏏️(ced) 🚺⨀①🆎(na+avastha) ⏏️(evam) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(cet) *️⃣🤟🚹⨂①(tad) ⏏️(na) 🚹⨂①🔽(ta)(saṃskṛta)  
+there is | if | infinite regress | thus | not | there is | if | they | not | constructed
+
+79.1 utpādotpāda utpādo mūlotpādasya kevalam |  
+🚹⨀①🆎(utpāda+utpāda) 🚹⨀①(utpāda) 🚹⨀⑥🆎(mūla+utpāda) 🚻⨀①(kevala)  
+arising of arising | arising | of the root arising | only
+
+79.2 utpādotpādam utpādo maulo janayate punaḥ || 7.4  
+🚹⨀②🆎(utpāda+utpāda) 🚹⨀①(utpāda) 🚹⨀①(maula) 🟢⨀🤟▶️(janayati) ⏏️(punar)  
+arising of arising | arising | fundamental | produces | in turn
+
+80.1 utpādotpāda utpādo mūlotpādasya te yadi |  
+🚹⨀①🆎(utpāda+utpāda) 🚹⨀①(utpāda) 🚹⨀⑥🆎(mūla+utpāda) *️⃣🤟🚹⨂①(tad) ⏏️(yadi)  
+arising of arising | arising | of the root arising | for you | if
+
+80.2 maulenâjanitas taṃ te sa kathaṃ janayiṣyati || 7.5  
+🚹⨀③(maula) ⏏️(ajanitas) *️⃣🤟🚹⨀②(tad) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨀①(tad) ⏏️(katham) 🟢⨀🤟⏭(janayati)  
+by the fundamental | not produced | that | for you | it | how | will produce
+
+81.1 sa te maulena janito maulaṃ janayate yadi |  
+*️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨂①(tad) 🚹⨀③(maula) 🚹⨀①🔽(ta)(janita) 🚻⨀①(maula) 🟢⨀🤟▶️(janayati) ⏏️(yadi)  
+it | for you | by the fundamental | produced | the fundamental | produces | if
+
+81.2 maulaḥ sa tenâjanitas tam utpādayate katham || 7.6  
+🚹⨀①(maula) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀③(tad) ⏏️(ajanitas) *️⃣🤟🚹⨀②(tad) 🔵⨀🤟▶️(utpādayati) ⏏️(katham)  
+the fundamental | that | by that | not produced | that | makes arise | how
+
+82.1 ayam utpadyamānas te kāmam utpādayed imam |  
+*️⃣🤟🚹⨀①(idam) 🚹⨀①🔽(māna)(utpadyamāna) *️⃣🤟🚹⨂①(tad) 🚻⨀①(kāma) 🟢⨀🤟⏯(utpādayati) *️⃣🤟🚹⨀②(idam)  
+this | arising | for you | granted | would make arise | this
+
+82.2 yadîmam utpādayitum ajātaḥ śaknuyād ayam || 7.7  
+⏏️(yadi) *️⃣🤟🚹⨀②(idam) 🔽(tum)(utpādayati) 🚹⨀①🔽(ta)🆎(na+jāta) 🟢⨀🤟⏯(śaknoti) *️⃣🤟🚹⨀①(idam)  
+if | this | to make arise | unborn | would be able | this
+
+83.1 pradīpaḥ svaparātmānau saṃprakāśayate yathā |  
+🚹⨀①(pradīpa) 🚹⨁①🆎(sva+parātman) 🔵⨀🤟▶️(saṃprakāśayati) ⏏️(yathā)  
+lamp | its own self and another self | fully illuminates | as
+
+83.2 utpādaḥ svaparātmānāv ubhāv utpādayet tathā || 7.8  
+🚹⨀①(utpāda) 🚹⨁①🆎(sva+parātman) *️⃣🤟🚹⨁①(ubha) 🟢⨀🤟⏯(utpādayati) ⏏️(tathā)  
+arising | its own self and another self | both | would make arise | so
+
+84.1 pradīpe nândhakāro ’sti yatra câsau pratiṣṭhitaḥ |  
+🚹⨀⑦(pradīpa) ⏏️(na) 🚹⨀①🆎(andha+kāra) 🟢⨀🤟▶️(asti) ⏏️(yatra) ⏏️(ca) *️⃣🤟🚹⨀①(adas) 🚹⨀①🔽(ta)(pratiṣṭhita)  
+in the lamp | not | darkness | there is | where | and | that | situated
+
+84.2 kiṃ prakāśayate dīpaḥ prakāśo hi tamovadhaḥ || 7.9  
+*️⃣🤟🚻⨀①(kim) 🔵⨀🤟▶️(prakāśayati) 🚹⨀①(dīpa) 🚹⨀①(prakāśa) ⏏️(hi) 🚹⨀①🆎(tamas+vadha)  
+what | illuminates | light | illumination | for | destruction of darkness
+
+85.1 katham utpadyamānena pradīpena tamo hatam |  
+⏏️(katham) 🚹⨀③🔽(māna)(utpadyamāna) 🚹⨀③(pradīpa) 🚹⨀①(tama) 🚻⨀①🔽(ta)(hata)  
+how | by the arising | by the lamp | darkness | destroyed
+
+85.2 nôtpadyamāno hi tamaḥ pradīpaḥ prāpnute yadā || 7.10  
+⏏️(na) 🚹⨀①🔽(māna)(utpadyamāna) ⏏️(hi) 🚹⨀①(tama) 🚹⨀①(pradīpa) 🟢⨁🤟▶️(prāpnoti) ⏏️(yadā)  
+not | arising | for | darkness | lamp | reaches | when
+
+86.1 aprāpyaîva pradīpena yadi vā nihataṃ tamaḥ |  
+🚺⨀①🔽(ya)🆎(na+prāpya) ⏏️(eva) 🚹⨀③(pradīpa) ⏏️(yadi) ⏏️(vā) 🚻⨀①🔽(ta)(nihata) 🚹⨀①(tama)  
+without having reached | indeed | by the lamp | if | or | struck down | darkness
+
+86.2 ihasthaḥ sarvalokasthaṃ sa tamo nihaniṣyati || 7.11  
+🚹⨀①🆎(iha+stha) 🚻⨀①🆎(sarva+loka+stha) *️⃣🤟🚹⨀①(tad) 🚹⨀①(tama) 🟢⨀🤟⏭(nihanti)  
+standing here | standing in the whole world | it | darkness | will strike down
+
+87.1 pradīpaḥ svaparātmānau saṃprakāśayate yadi |  
+🚹⨀①(pradīpa) 🚹⨁①🆎(sva+parātman) 🔵⨀🤟▶️(saṃprakāśayati) ⏏️(yadi)  
+lamp | its own self and another self | fully illuminates | if
+
+87.2 tamo ’pi svaparātmānau chādayiṣyaty asaṃśayam || 7.12  
+🚹⨀①(tama) ⏏️(api) 🚹⨁①🆎(sva+parātman) 🟢⨀🤟⏭(chadati) 🚹⨀②🆎(na+saṃśaya)  
+darkness | too | its own self and another self | will conceal | without doubt
+
+88.1 anutpanno ’yam utpādaḥ svātmānaṃ janayet katham |  
+🚹⨀①🔽(ta)🆎(na+utpanna) *️⃣🤟🚹⨀①(idam) 🚹⨀①(utpāda) 🚹⨀②(svātman) 🟢⨀🤟⏯(janayati) ⏏️(katham)  
+unarisen | this | arising | its own self | would produce | how
+
+88.2 athôtpanno janayate jāte kiṃ janyate punaḥ || 7.13  
+⏏️(atha) 🚹⨀①🔽(ta)(utpanna) 🟢⨀🤟▶️(janayati) 🚹⨀⑦🔽(ta)(jāta) *️⃣🤟🚻⨀①(kim) 🔵⨀🤟▶️(jāyate) ⏏️(punar)  
+or if | arisen | produces | when born | what | is produced | again
+
+89.1 nôtpadyamānaṃ nôtpannaṃ nânutpannaṃ kathaṃcana |  
+⏏️(na) 🚻⨀①🔽(māna)(utpadyamāna) ⏏️(na) 🚻⨀①🔽(ta)(utpanna) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+utpanna) ⏏️(kathaṃcana)  
+not | what is arising | not | what has arisen | not | the unarisen | in any way
+
+89.2 utpadyate tad vyākhyātaṃ gamyamānagatāgataiḥ || 7.14  
+🔵⨀🤟▶️(utpadyate) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)(vyākhyāta) 🚻⨂③🆎(gamyamāna+gatāgata)  
+arises | that | explained | by what is being gone, the gone and the not gone
+
+90.1 utpadyamānam utpattāv idaṃ na kramate yadā |  
+🚻⨀①🔽(māna)(utpadyamāna) 🚺⨀⑦(utpatti) *️⃣🤟🚻⨀①(idam) ⏏️(na) 🔵⨀🤟▶️(krāmati) ⏏️(yadā)  
+what is arising | in origination | this | not | proceeds | when
+
+90.2 katham utpadyamānaṃ tu pratītyôtpattim ucyate || 7.15  
+⏏️(katham) 🚻⨀①🔽(māna)(utpadyamāna) ⏏️(tu) 🔽(ya)(pratyeti) 🚺⨀②(utpatti) 🔵⨀🤟▶️(ucyate)  
+how | arising | but | depending on | origination | is said
+
+91.1 pratītya yad yad bhavati tat tac chāntaṃ svabhāvataḥ |  
+🔽(ya)(pratyeti) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(yad) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)(chānta) ⏏️(svabhāvatas)  
+in dependence | whatever | whatever | comes to be | that | that | stilled | by intrinsic nature
+
+91.2 tasmād utpadyamānaṃ ca śāntam utpattir eva ca || 7.16  
+⏏️(tasmāt) 🚻⨀①🔽(māna)(utpadyamāna) ⏏️(ca) 🚻⨀①🔽(ta)(śānta) 🚺⨀①(utpatti) ⏏️(eva) ⏏️(ca)  
+therefore | what is arising | and | stilled | origination | indeed | and
+
+92.1 yadi kaścid anutpanno bhāvaḥ saṃvidyate kvacit |  
+⏏️(yadi) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①🔽(ta)🆎(na+utpanna) 🚹⨀①(bhāva) 🔵⨀🤟▶️(saṃvidyate) ⏏️(kvacit)  
+if | some | unarisen | existent | is found | anywhere
+
+92.2 utpadyeta sa kiṃ tasmin bhāva utpadyate sati || 7.17  
+🔴⨀🤟⏯(utpadyate) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚻⨀①(kim) *️⃣🤟🚹⨀⑦(tad) 🚹⨀①(bhāva) 🔵⨀🤟▶️(utpadyate) 🚹⨀⑦🔽(at)(sat)  
+would arise | it | why | with that | existent | arises | existing
+
+93.1 utpadyamānam utpādo yadi côtpādayaty ayam |  
+🚻⨀①🔽(māna)(utpadyamāna) 🚹⨀①(utpāda) ⏏️(yadi) ⏏️(ca) 🟢⨀🤟▶️(utpādayati) *️⃣🤟🚹⨀①(idam)  
+what is arising | arising | if | and | makes arise | this
+
+93.2 utpādayet tam utpādam utpādaḥ katamaḥ punaḥ || 7.18  
+🟢⨀🤟⏯(utpādayati) *️⃣🤟🚹⨀②(tad) 🚹⨀②(utpāda) 🚹⨀①(utpāda) *️⃣🤟🚹⨀①(katama) ⏏️(punar)  
+would make arise | that | arising | arising | which | in turn
+
+94.1 anya utpādayaty enaṃ yady utpādo ’navasthitiḥ |  
+*️⃣🤟🚹⨀①(anya) 🟢⨀🤟▶️(utpādayati) *️⃣🤟🚻⨀①🆎(na+ina) ⏏️(yadi) 🚹⨀①(utpāda) 🚺⨀①🆎(na+avasthiti)  
+another | makes arise | it | if | arising | endless regress
+
+94.2 athânutpāda utpannaḥ sarvam utpadyatāṃ tathā || 7.19  
+⏏️(atha) 🚹⨀①🆎(na+utpāda) 🚹⨀①🔽(ta)(utpanna) *️⃣🤟🚻⨀①(sarva) 🔴⨀🤟⏹(utpadyate) ⏏️(tathā)  
+or if | without arising | arisen | everything | let it arise | so
+
+95.1 sataś ca tāvad utpattir asataś ca na yujyate |  
+🚹⨀⑤🔽(at)(sat) ⏏️(ca) ⏏️(tāvat) 🚺⨀①(utpatti) 🚹⨀⑤🔽(at)🆎(na+sat) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+of the existing | and | to begin with | origination | of the non-existing | and | not | is tenable
+
+95.2 na sataś câsataś cêti pūrvam evôpapāditam || 7.20  
+⏏️(na) 🚹⨀⑤🔽(at)(sat) ⏏️(ca) 🚹⨀⑤🔽(at)🆎(na+sat) ⏏️(ca) ⏏️(iti) *️⃣🤟🚻⨀①(pūrva) ⏏️(eva) 🚻⨀①🔽(ta)(upapādita)  
+not | of the existing | and | of the non-existing | and | thus | previously | indeed | demonstrated
+
+96.1 nirudhyamānasyôtpattir na bhāvasyôpapadyate |  
+🚹⨀⑥🔽(māna)(nirundhāna) 🚺⨀①(utpatti) ⏏️(na) 🚹⨀⑥(bhāva) 🔵⨀🤟▶️(upapadyate)  
+of one that is ceasing | origination | not | of an existent | is possible
+
+96.2 yaś cânirudhyamānas tu sa bhāvo nôpapadyate || 7.21  
+*️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🔽(māna)🆎(na+nirundhāna) ⏏️(tu) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhāva) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+which | and | not ceasing | but | that | existent | not | is possible
+
+97.1 nâsthitas tiṣṭhate bhāvaḥ sthito bhāvo na tiṣṭhati |  
+⏏️(na) 🚹⨀①🔽(ta)🆎(na+sthita) 🔵⨀🤟▶️(tiṣṭhati) 🚹⨀①(bhāva) 🚹⨀①🔽(ta)(sthita) 🚹⨀①(bhāva) ⏏️(na) 🟢⨀🤟▶️(tiṣṭhati)  
+not | not having endured | endures | existent | having endured | existent | not | endures
+
+97.2 na tiṣṭhate tiṣṭhamānaḥ ko ’nutpannaś ca tiṣṭhati || 7.22  
+⏏️(na) 🔵⨀🤟▶️(tiṣṭhati) 🚹⨀①🔽(māna)(tiṣṭhamāna) *️⃣🤟🚹⨀①(kim) 🚹⨀①🔽(ta)🆎(na+utpanna) ⏏️(ca) 🟢⨀🤟▶️(tiṣṭhati)  
+not | endures | one that is enduring | which | unarisen | and | endures
+
+98.1 sthitir nirudhyamānasya na bhāvasyôpapadyate |  
+🚺⨀①(sthiti) 🚹⨀⑥🔽(māna)(nirundhāna) ⏏️(na) 🚹⨀⑥(bhāva) 🔵⨀🤟▶️(upapadyate)  
+enduring | of one that is ceasing | not | of an existent | is possible
+
+98.2 yaś cânirudhyamānas tu sa bhāvo nôpapadyate || 7.23  
+*️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🔽(māna)🆎(na+nirundhāna) ⏏️(tu) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhāva) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+which | and | not ceasing | but | that | existent | not | is possible
+
+99.1 jarāmaraṇadharmeṣu sarvabhāveṣu sarvadā |  
+🚹⨂⑦🆎(jarā+maraṇa+dharma) 🚹⨂⑦🆎(sarva+bhāva) ⏏️(sarvadā)  
+among those having the nature of ageing and death | among all existents | always
+
+99.2 tiṣṭhanti katame bhāvā ye jarāmaraṇaṃ vinā || 7.24  
+🟢⨂🤟▶️(tiṣṭhati) *️⃣🤟🚺⨀⓪(katama) 🚹⨂①(bhāva) *️⃣🤟🚺⨀⓪(yad) 🚻⨀①🆎(jarā+maraṇa) ⏏️(vinā)  
+endure | which ones | existents | which | ageing and death | without
+
+100.1 sthityânyayā sthiteḥ sthānaṃ tayaîva ca na yujyate |  
+🚺⨀③(sthiti) *️⃣🤟🚺⨀③(anya) 🚺⨀⑤(sthiti) 🚻⨀①(sthāna) *️⃣🤟🚺⨀③(tad) ⏏️(eva) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+by an enduring | by another | of enduring | staying | by that | indeed | and | not | is tenable
+
+100.2 utpādasya yathôtpādo nâtmanā na parātmanā || 7.25  
+🚹⨀⑥(utpāda) ⏏️(yathā) 🚹⨀①(utpāda) ⏏️(na) 🚹⨀③(ātman) ⏏️(na) 🚹⨀③(parātman)  
+of arising | as | arising | not | by its self | not | by another self
+
+101.1 nirudhyate nâniruddhaṃ na niruddhaṃ nirudhyate |  
+🔵⨀🤟▶️(nirudhyate) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+niruddha) ⏏️(na) 🚻⨀①🔽(ta)(niruddha) 🔵⨀🤟▶️(nirudhyate)  
+ceases | not | the unceased | not | the ceased | ceases
+
+101.2 tathā nirudhyamānaṃ ca kim ajātaṃ nirudhyate || 7.26  
+⏏️(tathā) 🚻⨀①🔽(māna)(nirundhāna) ⏏️(ca) *️⃣🤟🚻⨀①(kim) 🚻⨀①🔽(ta)🆎(na+jāta) 🔵⨀🤟▶️(nirudhyate)  
+also | what is ceasing | and | what | unborn | ceases
+
+102.1 sthitasya tāvad bhāvasya nirodho nôpapadyate |  
+🚹⨀⑥🔽(ta)(sthita) ⏏️(tāvat) 🚹⨀⑥(bhāva) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+of one having endured | to begin with | of an existent | cessation | not | is possible
+
+102.2 nâsthitasyâpi bhāvasya nirodha upapadyate || 7.27  
+⏏️(na) 🚹⨀⑥🔽(ta)🆎(na+sthita) ⏏️(api) 🚹⨀⑥(bhāva) 🚹⨀①(nirodha) 🔵⨀🤟▶️(upapadyate)  
+not | of one not having endured | too | of an existent | cessation | is possible
+
+103.1 tayaîvâvasthayâvasthā na hi saîva nirudhyate |  
+*️⃣🤟🚺⨀③(tad) ⏏️(eva) 🚺⨀③(avasthā) 🚺⨀①(avasthā) ⏏️(na) ⏏️(hi) *️⃣🤟🚺⨀①(tad) ⏏️(eva) 🔵⨀🤟▶️(nirudhyate)  
+by that | indeed | by a state | state | not | for | that | indeed | ceases
+
+103.2 anyayâvasthayâvasthā na cânyaîva nirudhyate || 7.28  
+*️⃣🤟🚺⨀③(anya) 🚺⨀③(avasthā) 🚺⨀①(avasthā) ⏏️(na) ⏏️(ca) *️⃣🤟🚺⨀①(anya) ⏏️(eva) 🔵⨀🤟▶️(nirudhyate)  
+by another | by a state | state | not | and | another | indeed | ceases
+
+104.1 yadaîva sarvadharmāṇām utpādo nôpapadyate |  
+⏏️(yadā) ⏏️(eva) 🚹⨂⑥🆎(sarva+dharma) 🚹⨀①(utpāda) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+when | indeed | of all phenomena | arising | not | is possible
+
+104.2 tadaîva sarvadharmāṇāṃ nirodho nôpapadyate || 7.29  
+⏏️(tadā) ⏏️(eva) 🚹⨂⑥🆎(sarva+dharma) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+then | indeed | of all phenomena | cessation | not | is possible
+
+105.1 sataś ca tāvad bhāvasya nirodho nôpapadyate |  
+🚹⨀⑤🔽(at)(sat) ⏏️(ca) ⏏️(tāvat) 🚹⨀⑥(bhāva) 🚹⨀①(nirodha) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+of an existing | and | to begin with | of an existent | cessation | not | is possible
+
+105.2 ekatve na hi bhāvaś ca nâbhāvaś côpapadyate || 7.30  
+🚻⨀⑦(ekatva) ⏏️(na) ⏏️(hi) 🚹⨀①(bhāva) ⏏️(ca) ⏏️(na) 🚹⨀①(abhāva) ⏏️(ca) 🔵⨀🤟▶️(upapadyate)  
+in oneness | not | for | existent | and | not | non-existent | and | is possible
+
+106.1 asato ’pi na bhāvasya nirodha upapadyate |  
+🚹⨀⑤🔽(at)🆎(na+sat) ⏏️(api) ⏏️(na) 🚹⨀⑥(bhāva) 🚹⨀①(nirodha) 🔵⨀🤟▶️(upapadyate)  
+of a non-existing | too | not | of an existent | cessation | is possible
+
+106.2 na dvitīyasya śirasaś chedanaṃ vidyate yathā || 7.31  
+⏏️(na) 🚹⨀⑥(dvitīya) 🚻⨀⑤(śiras) 🚻⨀①(chedana) 🔵⨀🤟▶️(vidyate) ⏏️(yathā)  
+not | of a second | of a head | cutting off | exists | as
+
+107.1 na svātmanā nirodhasya nirodho na parātmanā |  
+⏏️(na) 🚹⨀③(svātman) 🚹⨀⑥(nirodha) 🚹⨀①(nirodha) ⏏️(na) 🚹⨀③(parātman)  
+not | by its own self | of cessation | cessation | not | by another self
+
+107.2 utpādasya yathôtpādo nâtmanā na parātmanā || 7.32  
+🚹⨀⑥(utpāda) ⏏️(yathā) 🚹⨀①(utpāda) ⏏️(na) 🚹⨀③(ātman) ⏏️(na) 🚹⨀③(parātman)  
+of arising | as | arising | not | by its self | not | by another self
+
+108.1 utpādasthitibhaṅgānām asiddher nâsti saṃskṛtam |  
+🚹⨂⑥🆎(utpāda+sthiti+bhaṅga) 🚺⨀⑤🆎(na+siddhi) ⏏️(na) 🟢⨀🤟▶️(asti) 🚻⨀①🔽(ta)(saṃskṛta)  
+of arising, enduring and dissolution | because of the non-establishment | not | there is | the constructed
+
+108.2 saṃskṛtasyâprasiddhau ca kathaṃ setsyaty asaṃskṛtam || 7.33  
+🚹⨀⑥🔽(ta)(saṃskṛta) 🚹⨁①🔽(ta)🆎(na+prasiddha) ⏏️(ca) ⏏️(katham) 🟢⨀🤟⏭(sidhyati) 🚻⨀①🔽(ta)🆎(na+saṃskṛta)  
+of the constructed | in the lack of establishment | and | how | will be established | the unconstructed
+
+109.1 yathā māyā yathā svapno gandharvanagaraṃ yathā |  
+⏏️(yathā) 🚺⨀③(mā) ⏏️(yathā) 🚹⨀①(svapna) 🚻⨀①🆎(gandharva+nagara) ⏏️(yathā)  
+like | illusion | like | dream | city of gandharvas | like
+
+109.2 tathôtpādas tathā sthānaṃ tathā bhaṅga udāhṛtam || 7.34  
+⏏️(tathā) 🚹⨀①(utpāda) ⏏️(tathā) 🚻⨀①(sthāna) ⏏️(tathā) 🚹⨀①(bhaṅga) 🚻⨀①🔽(ta)(udāhṛta)  
+so | arising | so | staying | so | dissolution | declared
+
+
+## Karmakārakaparīkṣā nāmâṣṭamaṃ prakaraṇam
+
+110.1 sadbhūtaḥ kārakaḥ karma sadbhūtaṃ na karoty ayam |  
+🚹⨀①🆎(sad+bhūta) 🚹⨀①(kāraka) 🚻⨀①(karman) 🚻⨀①🆎(sad+bhūta) ⏏️(na) 🟢⨀🤟▶️(karoti) *️⃣🤟🚹⨀①(idam)  
+really existing | agent | action | really existing | not | performs | this
+
+110.2 kārako nâpy asadbhūtaḥ karmâsadbhūtam īhate || 8.1  
+🚹⨀①(kāraka) ⏏️(na) ⏏️(api) 🚹⨀①🆎(na+sad+bhūta) 🚻⨀①(karman) 🚻⨀①🆎(na+sad+bhūta) 🔵⨀🤟▶️(īhate)  
+agent | not | too | not really existing | action | not really existing | attempts
+
+111.1 sadbhūtasya kriyā nâsti karma ca syād akartṛkam |  
+🚹⨀⑥🆎(sad+bhūta) 🚺⨀①(kriyā) ⏏️(na) 🟢⨀🤟▶️(asti) 🚻⨀①(karman) ⏏️(ca) 🟢⨀🤟⏯(asti) 🚻⨀①🆎(na+kartṛka)  
+of a really existing | activity | not | there is | action | and | would be | without an agent
+
+111.2 sadbhūtasya kriyā nâsti kartā ca syād akarmakaḥ || 8.2  
+🚹⨀⑥🆎(sad+bhūta) 🚺⨀①(kriyā) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(kartṛ) ⏏️(ca) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(na+karmaka)  
+of a really existing | activity | not | there is | agent | and | would be | without an action
+
+112.1 karoti yady asadbhūto ’sadbhūtaṃ karma kārakaḥ |  
+🟢⨀🤟▶️(karoti) ⏏️(yadi) 🚹⨀①🆎(na+sad+bhūta) 🚻⨀①🆎(na+sad+bhūta) 🚻⨀①(karman) 🚹⨀①(kāraka)  
+performs | if | not really existing | not really existing | action | agent
+
+112.2 ahetukaṃ bhavet karma kartā câhetuko bhavet || 8.3  
+🚻⨀①🆎(na+hetuka) 🟢⨀🤟⏯(bhavati) 🚻⨀①(karman) 🚹⨀①(kartṛ) ⏏️(ca) 🚹⨀①🆎(na+hetuka) 🟢⨀🤟⏯(bhavati)  
+without a cause | would be | action | agent | and | without a cause | would be
+
+113.1 hetāv asati kāryaṃ ca kāraṇaṃ ca na vidyate |  
+🚺⨀⑦(heti) 🚹⨀⑦🔽(at)🆎(na+sat) 🚻⨀①(kārya) ⏏️(ca) 🚻⨀①(kāraṇa) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+with the cause | not existing | effect | and | cause | and | not | exists
+
+113.2 tadabhāve kriyā kartā karaṇaṃ ca na vidyate || 8.4  
+🚹⨀⑦🆎(tad+abhāva) 🚺⨀①(kriyā) 🚹⨀①(kartṛ) 🚻⨀①(karaṇa) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+with that non-existent | activity | agent | instrument | and | not | exists
+
+114.1 dharmādharmau na vidyete kriyādīnām asaṃbhave |  
+🚹⨁①(dharmādharma) ⏏️(na) 🔵⨁🤟▶️(vidyate) 🚹⨂⑥🆎(kriyā+ādi) 🚹⨀⑦🆎(na+saṃbhava)  
+righteousness and unrighteousness | not | exist | of activity and so on | in the non-coming to be
+
+114.2 dharme câsaty adharme ca phalaṃ tajjaṃ na vidyate || 8.5  
+🚹⨀⑦(dharma) ⏏️(ca) 🚹⨀⑦🔽(at)🆎(na+sat) 🚹⨀⑦🆎(na+dharma) ⏏️(ca) 🚻⨀①(phala) 🚻⨀①(tajja) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+with righteousness | and | not existing | with unrighteousness | and | fruit | born of that | not | exists
+
+115.1 phale ’sati na mokṣāya na svargāyôpapadyate |  
+🚻⨀⑦(phala) 🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(na) 🚹⨀④(mokṣa) ⏏️(na) 🚹⨀④(svarga) 🔵⨀🤟▶️(upapadyate)  
+with the fruit | not existing | not | for release | not | for heaven | is possible
+
+115.2 mārgaḥ sarvakriyāṇāṃ ca nairarthakyaṃ prasajyate || 8.6  
+🚹⨀①(mārga) 🚺⨂⑥🆎(sarva+kriyā) ⏏️(ca) 🚻⨀①🆎(na+artha+kya) 🔵⨀🤟▶️(prasajyate)  
+path | of all activities | and | pointlessness | follows
+
+116.1 kārakaḥ sadasadbhūtaḥ sadasat kurute na tat |  
+🚹⨀①(kāraka) 🚹⨀①🔽(ta)🆎(sad+na+sat+bhūta) 🚻⨀①🆎(sad+asat) 🔵⨀🤟▶️(karoti) ⏏️(na) *️⃣🤟🚻⨀①(tad)  
+agent | really existing and not existing | existing and non-existing | performs | not | that
+
+116.2 parasparaviruddhaṃ hi sac câsac caîkataḥ kutaḥ || 8.7  
+🚻⨀①🆎(paras+para+viruddha) ⏏️(hi) 🚻⨀①🔽(at)(sat) ⏏️(ca) 🚻⨀①🔽(at)🆎(na+sat) ⏏️(ca) ⏏️(ekatas) ⏏️(kutas)  
+opposed to one another | for | existing | and | non-existing | and | in one | whence
+
+117.1 satā ca kriyate nâsan nâsatā kriyate ca sat |  
+🚹⨀③🔽(at)(sat) ⏏️(ca) 🔵⨀🤟▶️(kriyate) ⏏️(na) 🚹⨀①🔽(at)🆎(na+sat) ⏏️(na) 🚹⨀③🔽(at)🆎(na+sat) 🔵⨀🤟▶️(kriyate) ⏏️(ca) ⏏️(sat)  
+by an existing | and | is performed | not | non-existing | not | by a non-existing | is performed | and | existing
+
+117.2 kartrā karma prasajyante doṣās tatra ta eva hi || 8.8  
+🚹⨀③(kartṛ) 🚻⨀①(karman) 🔵⨂🤟▶️(prasajyate) 🚹⨂①(doṣa) ⏏️(tatra) *️⃣🤟🚹⨂①(tad) ⏏️(eva) ⏏️(hi)  
+by the agent | action | follow | faults | there | those | indeed | for
+
+118.1 nâsadbhūtaṃ na sadbhūtaḥ sadasadbhūtam eva vā |  
+⏏️(na) 🚻⨀①🆎(na+sad+bhūta) ⏏️(na) 🚹⨀①🆎(sad+bhūta) 🚻⨀①🔽(ta)🆎(sad+na+sat+bhūta) ⏏️(eva) ⏏️(vā)  
+not | not really existing | not | really existing | really existing and not existing | indeed | or
+
+118.2 karoti kārakaḥ karma pūrvoktair eva hetubhiḥ || 8.9  
+🟢⨀🤟▶️(karoti) 🚹⨀①(kāraka) 🚻⨀①(karman) 🚹⨂③(pūrvokta) ⏏️(eva) 🚹⨂③(hetu)  
+does | agent | action | by the previously stated | just | by primary primary cause
+
+119.1 nâsadbhūto ’pi sadbhūtaṃ sadasadbhūtam eva vā |  
+⏏️(na) 🚹⨀①🆎(na+sad+bhūta) ⏏️(api) 🚻⨀①🆎(sad+bhūta) 🚻⨀①🔽(ta)🆎(sad+na+sat+bhūta) ⏏️(eva) ⏏️(vā)  
+not | not really existent | even | really existent | both really existent and not really existent | indeed | or
+
+119.2 karoti kārakaḥ karma pūrvoktair eva hetubhiḥ || 8.10  
+🟢⨀🤟▶️(karoti) 🚹⨀①(kāraka) 🚻⨀①(karman) 🚹⨂③(pūrvokta) ⏏️(eva) 🚹⨂③(hetu)  
+does | agent | action | by the previously stated | just | by primary primary cause
+
+120.1 karoti sadasadbhūto na san nâsac ca kārakaḥ |  
+🟢⨀🤟▶️(karoti) 🚹⨀①🔽(ta)🆎(sad+na+sat+bhūta) ⏏️(na) 🚹⨀①🔽(at)(sat) ⏏️(na) 🚻⨀①🔽(at)🆎(na+sat) ⏏️(ca) 🚹⨀①(kāraka)  
+does | both really existent and not really existent | not | existing | not | non-existing | and | agent
+
+120.2 karma tatra vijānīyāt pūrvoktair eva hetubhiḥ || 8.11  
+🚻⨀①(karman) ⏏️(tatra) 🟢⨀🤟⏯(vijānāti) 🚹⨂③(pūrvokta) ⏏️(eva) 🚹⨂③(hetu)  
+action | there | should understand | by the previously stated | just | by primary primary cause
+
+121.1 pratītya kārakaḥ karma taṃ pratītya ca kārakam |  
+🔽(ya)(pratyeti) 🚹⨀①(kāraka) 🚻⨀①(karman) *️⃣🤟🚹⨀②(tad) 🔽(ya)(pratyeti) ⏏️(ca) 🚻⨀①(kāraka)  
+depending on | agent | action | that | depending on | and | agent
+
+121.2 karma pravartate nânyat paśyāmaḥ siddhikāraṇam || 8.12  
+🚻⨀①(karman) 🔵⨀🤟▶️(pravartate) ⏏️(na) *️⃣🤟🚻⨀①(anya) 🟢⨂👆▶️(paśyati) 🚻⨀①🆎(siddhi+kāraṇa)  
+action | proceeds | not | other | we see | cause of establishment
+
+122.1 evaṃ vidyād upādānaṃ vyutsargād iti karmaṇaḥ |  
+⏏️(evam) 🟢⨀🤟⏫(vindati) 🚻⨀①(upādāna) 🚹⨀⑤(vyutsarga) ⏏️(iti) 🚻⨀⑤(karman)  
+thus | should know | fuel | because of the rejection | thus | of action
+
+122.2 kartuś ca karmakartṛbhyāṃ śeṣān bhāvān vibhāvayet || 8.13  
+🚹⨀①(kartu) ⏏️(ca) 🚹⨁③(karmakartṛ) 🚹⨂②(śeṣa) 🚹⨂②(bhāva) 🟢⨀🤟⏯(vibhāvayati)  
+of the agent | and | by action and agent | remaining | existents | should discern
+
+
+## *Upādātrupādānaparīkṣā nāma navamaṃ prakaraṇam
+
+123.1 darśanaśravaṇādīni vedanādīni câpy atha |  
+🚻⨂①🆎(darśana+śravaṇa+ādi) 🚻⨂①🆎(veda+nādin) ⏏️(ca) ⏏️(api) ⏏️(atha)  
+seeing, hearing and so on | feeling and so on | and | also | then
+
+123.2 bhavanti yasya prāg ebhyaḥ so ’stîty eke vadanty uta || 9.1  
+🟢⨂🤟▶️(bhavati) *️⃣🤟🚹⨀⑥(yad) ⏏️(prāk) *️⃣🤟🚹⨂④(idam) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(asti) ⏏️(iti) *️⃣🤟🚹⨀⑦(eka) 🟢⨂🤟▶️(vadati) ⏏️(uta)  
+come to be | of whom | prior | to these | he | exists | thus | some | say | also
+
+124.1 kathaṃ hy avidyamānasya darśanādi bhaviṣyati |  
+⏏️(katham) ⏏️(hi) 🚹⨀⑥🔽(māna)🆎(na+vidyamāna) 🚻⨀①🆎(darśana+ādi) 🟢⨀🤟⏭(bhavati)  
+how | for | of one not found | seeing and so on | will be
+
+124.2 bhāvasya tasmāt prāg ebhyaḥ so ’sti bhāvo vyavasthitaḥ || 9.2  
+🚹⨀⑥(bhāva) ⏏️(tasmāt) ⏏️(prāk) *️⃣🤟🚹⨂④(idam) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(asti) 🚹⨀①(bhāva) 🚹⨀①🔽(ta)(vyavasthita)  
+of an existent | therefore | prior | to these | that | exists | existent | established
+
+125.1 darśanaśravaṇādibhyo vedanādibhya eva ca |  
+🚹⨂④🆎(darśana+śravaṇa+ādi) 🚹⨂④🆎(veda+nādin) ⏏️(eva) ⏏️(ca)  
+to seeing, hearing and so on | to feeling and so on | indeed | and
+
+125.2 yaḥ prāg vyavasthito bhāvaḥ kena prajñapyate ’tha saḥ || 9.3  
+*️⃣🤟🚹⨀①(yad) ⏏️(prāk) 🚹⨀①🔽(ta)(vyavasthita) 🚹⨀①(bhāva) *️⃣🤟🚹⨀③(kim) 🔵⨀🤟▶️(prajñapyate) ⏏️(atha) *️⃣🤟🚹⨀①(tad)  
+which | prior | established | existent | by what | is made known | then | that
+
+126.1 vinâpi darśanādīni yadi câsau vyavasthitaḥ |  
+⏏️(vinā) ⏏️(api) 🚻⨂①🆎(darśana+ādi) ⏏️(yadi) ⏏️(ca) *️⃣🤟🚹⨀①(adas) 🚹⨀①🔽(ta)(vyavasthita)  
+without | even | seeing and so on | if | and | that one | established
+
+126.2 amūny api bhaviṣyanti vinā tena na saṃśayaḥ || 9.4  
+*️⃣🤟🚻⨂①(adas) ⏏️(api) 🟢⨂🤟⏭(bhavati) ⏏️(vinā) *️⃣🤟🚹⨀③(tad) ⏏️(na) 🚹⨀①🆎(sam+śaya)  
+those | too | will exist | without | that one | no | doubt
+
+127.1 ajyate kenacit kaścit kiṃcit kenacid ajyate |  
+🔵⨀🤟▶️(ajyate) *️⃣🤟🚹⨀③(kaścit) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀①(kaścit) *️⃣🤟🚹⨀③(kaścit) 🔵⨀🤟▶️(ajyate)  
+is made manifest | by something | someone | something | by someone | is made manifest
+
+127.2 kutaḥ kiṃcid vinā kaścit kiṃcit kaṃcid vinā kutaḥ || 9.5  
+⏏️(kutas) *️⃣🤟🚻⨀①(kaścit) ⏏️(vinā) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀①(kaścit) *️⃣🤟🚹⨀②(kaścit) ⏏️(vinā) ⏏️(kutas)  
+whence | something | without | someone | something | someone | without | whence
+
+128.1 sarvebhyo darśanādibhyaḥ kaścit pūrvo na vidyate |  
+*️⃣🤟🚹⨂④(sarva) 🚹⨂④🆎(darśana+ādi) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚹⨀①(pūrva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+to all | to seeing and so on | anyone | prior | not | is found
+
+128.2 ajyate darśanādīnām anyena punar anyadā || 9.6  
+🔵⨀🤟▶️(ajyate) 🚹⨂⑥🆎(darśana+ādi) *️⃣🤟🚹⨀③(anya) ⏏️(punar) ⏏️(anyadā)  
+is made manifest | of seeing and so on | by another | however | at another time
+
+129.1 sarvebhyo darśanādibhyo yadi pūrvo na vidyate |  
+*️⃣🤟🚹⨂④(sarva) 🚹⨂④🆎(darśana+ādi) ⏏️(yadi) *️⃣🤟🚹⨀①(pūrva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+to all | to seeing and so on | if | prior | not | is found
+
+129.2 ekaikasmāt kathaṃ pūrvo darśanādeḥ sa vidyate || 9.7  
+*️⃣🤟🚹⨀⑤🆎(eka+eka) ⏏️(katham) *️⃣🤟🚹⨀①(pūrva) 🚹⨀⑤🆎(darśana+ādi) *️⃣🤟🚹⨀①(tad) 🔵⨀🤟▶️(vidyate)  
+to each one | how | prior | to seeing and so on | he | is found
+
+130.1 draṣṭā sa eva sa śrotā sa eva yadi vedakaḥ |  
+🚹⨀①(draṣṭṛ) *️⃣🤟🚹⨀①(tad) ⏏️(eva) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟⏩(śṛṇoti) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(yadi) 🚹⨀①(vedaka)  
+seer | he | just | he | hearer | he | just | if | feeler
+
+130.2 ekaikasmād bhavet pūrvam evaṃ caîtan na yujyate || 9.8  
+*️⃣🤟🚹⨀⑤🆎(eka+eka) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚻⨀①(pūrva) ⏏️(evam) ⏏️(ca) *️⃣🤟🚻⨀①(etad) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+to each one | would be | prior | thus | and | this | not | is fitting
+
+131.1 draṣṭânya eva śrotānyo vedako ’nyaḥ punar yadi |  
+🚹⨀①(draṣṭṛ) *️⃣🤟🚹⨀①(anya) ⏏️(eva) *️⃣🤟🚹⨀①🆎(śrota+anya) 🚹⨀①(vedaka) *️⃣🤟🚹⨀①(anya) ⏏️(punar) ⏏️(yadi)  
+seer | different | indeed | the hearer different | feeler | different | again | if
+
+131.2 sati syād draṣṭari śrotā bahutvaṃ câtmanāṃ bhavet || 9.9  
+🚹⨀⑦🔽(at)(sat) 🟢⨀🤟⏯(asti) 🚹⨀⑦(draṣṭṛ) 🟢⨀🤟⏩(śṛṇoti) 🚻⨀①🔽(tva)(bahutva) ⏏️(ca) 🚹⨂⑥(ātman) 🟢⨀🤟⏯(bhavati)  
+existing | would be | when the seer | hearer | plurality | and | of self | would be
+
+132.1 darśanaśravaṇādīni vedanādīni câpy atha |  
+🚻⨂①🆎(darśana+śravaṇa+ādi) 🚻⨂①🆎(veda+nādin) ⏏️(ca) ⏏️(api) ⏏️(atha)  
+seeing, hearing and so on | feeling and so on | and | also | then
+
+132.2 bhavanti yebhyas teṣv eṣa bhūteṣv api na vidyate || 9.10  
+🟢⨂🤟▶️(bhavati) *️⃣🤟🚹⨂④(yad) *️⃣🤟🚹⨂⑦(tad) *️⃣🤟🚹⨀①(etad) 🚹⨂⑦🔽(ta)(bhūta) ⏏️(api) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+come to be | from which | in those | this one | in the elements | even | not | is found
+
+133.1 darśanaśravaṇādīni vedanādīni câpy atha |  
+🚻⨂①🆎(darśana+śravaṇa+ādi) 🚻⨂①🆎(veda+nādin) ⏏️(ca) ⏏️(api) ⏏️(atha)  
+seeing, hearing and so on | feeling and so on | and | also | then
+
+133.2 na vidyate ced yasya syur na vidyanta imāny api || 9.11  
+⏏️(na) 🔵⨀🤟▶️(vidyate) ⏏️(ced) *️⃣🤟🚹⨀⑥(yad) 🟢⨂🤟⏯(asti) ⏏️(na) 🔵⨂🤟▶️(vidyate) 🚻⨂①(ima) ⏏️(api)  
+not | is found | if | of whom | they would be | not | are found | these | too
+
+134.1 prāk ca yo darśanādibhyaḥ sāṃprataṃ côrdhvam eva ca |  
+⏏️(prāk) ⏏️(ca) *️⃣🤟🚹⨀①(yad) 🚹⨂④🆎(darśana+ādi) ⏏️(sāmpratam) ⏏️(ca) 🚻⨀①(ūrdhva) ⏏️(eva) ⏏️(ca)  
+prior | and | who | to seeing and so on | at present | and | afterwards | indeed | and
+
+134.2 na vidyate ’sti nâstîti nivṛttās tatra kalpanāḥ || 9.12  
+⏏️(na) 🔵⨀🤟▶️(vidyate) 🟢⨀🤟▶️(asti) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) 🚹⨂①🔽(ta)(nivṛtta) ⏏️(tatra) 🚺⨂①(kalpanā)  
+not | is found | exists | not | exists | thus | ceased | there | conceptions
+
+
+## Agnīndhanaparīkṣā nāma daśamaṃ prakaraṇam
+
+135.1 yadîndhanaṃ bhaved agnir ekatvaṃ kartṛkarmaṇoḥ |  
+⏏️(yadi) 🚻⨀①(indhana) 🟢⨀🤟⏯(bhavati) 🚹⨀①(agni) 🚻⨀①(ekatva) 🚻⨁⑥🆎(kartṛ+karman)  
+if | firewood | would be | fire | oneness | of agent and action
+
+135.2 anyaś ced indhanād agnir indhanād apy ṛte bhavet || 10.1  
+*️⃣🤟🚹⨀①(anya) ⏏️(ced) 🚻⨀⑤(indhana) 🚹⨀①(agni) 🚻⨀⑤(indhana) ⏏️(api) ⏏️(ṛte) 🟢⨀🤟⏯(bhavati)  
+different | if | from firewood | fire | from firewood | even | apart | would exist
+
+136.1 nityapradīpta eva syād apradīpanahetukaḥ |  
+🚹⨀①🆎(nitya+pradīpta) ⏏️(eva) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(na+pradīpana+hetuka)  
+permanently ablaze | indeed | would be | not having igniting as primary cause
+
+136.2 punarārambhavaiyarthyam evaṃ câkarmakaḥ sati || 10.2  
+🚻⨀①🆎(punar+ārambha+vaiyarthya) ⏏️(evam) ⏏️(ca) 🚹⨀①🆎(na+karmaka) 🚹⨀⑦🔽(at)(sat)  
+futility of starting again | thus | and | having no action | being so
+
+137.1 paratra nirapekṣatvād apradīpanahetukaḥ |  
+⏏️(paratra) 🚻⨀⑤🔽(tva)(nirapekṣatva) 🚹⨀①🆎(na+pradīpana+hetuka)  
+on another | because of not relying | not having igniting as primary cause
+
+137.2 punarārambhavaiyarthyaṃ nityadīpte prasajyate || 10.3  
+🚻⨀①🆎(punar+ārambha+vaiyarthya) 🚹⨀⑦🔽(ta)🆎(nitya+dīpta) 🔵⨀🤟▶️(prasajyate)  
+futility of starting again | in the permanently burning | follows
+
+138.1 tatraîtat syād idhyamānam indhanaṃ bhavatîti cet |  
+⏏️(tatra) *️⃣🤟🚻⨀①(etad) 🟢⨀🤟⏯(asti) 🚻⨀①🔽(māna)(indhāna) 🚻⨀①(indhana) 🟢⨀🤟▶️(bhavati) ⏏️(iti) ⏏️(cet)  
+there | this | might be | being kindled | firewood | is | thus | if
+
+138.2 kenêdhyatām indhanaṃ tat tāvanmātram idaṃ yadā || 10.4  
+*️⃣🤟🚹⨀③(kim) 🔴⨀🤟⏹(idhyate) 🚻⨀①(indhana) *️⃣🤟🚻⨀①(tad) 🚻⨀①(tāvanmātra) *️⃣🤟🚻⨀①(idam) ⏏️(yadā)  
+by what | should be kindled | firewood | that | only so much | this | when
+
+139.1 anyo na prāpsyate ’prāpto na dhakṣyaty adahan punaḥ |  
+*️⃣🤟🚹⨀①(anya) ⏏️(na) 🔵⨀🤟⏭(prāpyate) 🚹⨀①🔽(ta)🆎(na+prāpta) ⏏️(na) 🟢⨀🤟⏭(dahati) 🟢⨀🤟↩️(dahati) ⏏️(punar)  
+different | not | will reach | not having reached | not | will burn | not burning | moreover
+
+139.2 na nirvāsyaty anirvāṇaḥ sthāsyate vā svaliṅgavān || 10.5  
+⏏️(na) 🟢⨀🤟⏭(nirvāti) 🚹⨀①🔽(ta)🆎(na+nirvāṇa) 🔵⨀🤟⏭(tiṣṭhati) ⏏️(vā) 🚹⨀①🆎(sva+liṅgavat)  
+not | will be extinguished | unextinguished | will remain | or | possessing its own mark
+
+140.1 anya evêndhanād agnir indhanaṃ prāpnuyād yadi |  
+*️⃣🤟🚹⨀①(anya) ⏏️(eva) 🚻⨀⑤(indhana) 🚹⨀①(agni) 🚻⨀①(indhana) 🟢⨀🤟⏯(prāpnoti) ⏏️(yadi)  
+different | indeed | from firewood | fire | firewood | would reach | if
+
+140.2 strī saṃprāpnoti puruṣaṃ puruṣaś ca striyaṃ yathā || 10.6  
+🚺⨀①(strī) 🟢⨀🤟▶️(saṃprāpnoti) 🚹⨀②(puruṣa) 🚹⨀①(puruṣa) ⏏️(ca) 🚺⨀②(strī) ⏏️(yathā)  
+woman | meets | man | man | and | woman | as
+
+141.1 anya evêndhanād agnir prāpnuyāt kāmam indhanaṃ |  
+*️⃣🤟🚹⨀①(anya) ⏏️(eva) 🚻⨀⑤(indhana) 🚹⨀①(agni) 🟢⨀🤟⏯(prāpnoti) 🚻⨀①(kāma) 🚻⨀①(indhana)  
+different | indeed | from firewood | fire | would reach | granted | firewood
+
+141.2 agnīndhane yadi syātām anyonyena tiraskṛte || 10.7  
+🚻⨀⑦(agnīndhana) ⏏️(yadi) 🟢⨁🤟⏯(asti) 🚹⨀③(anyonya) 🚹⨀⑦🆎(tiras+kṛta)  
+fire and firewood | if | would be | by each other | set apart
+
+142.1 yadîndhanam apekṣyâgnir apekṣyâgniṃ yadîndhanam |  
+⏏️(yadi) 🚻⨀①(indhana) 🔽(ya)(apekṣate) 🚹⨀①(agni) 🔽(ya)(apekṣate) 🚹⨀②(agni) ⏏️(yadi) 🚻⨀①(indhana)  
+if | firewood | relying on | fire | relying on | fire | if | firewood
+
+142.2 katarat pūrvaniṣpannaṃ yad apekṣyâgnir indhanam || 10.8  
+*️⃣🤟🚻⨀①(katara) 🚻⨀①🔽(ta)🆎(pūrva+niṣpanna) *️⃣🤟🚻⨀①(yad) 🔽(ya)(apekṣate) 🚹⨀①(agni) 🚻⨀①(indhana)  
+which of the two | accomplished first | which | relying on | fire | firewood
+
+143.1 yadîndhanam apekṣyâgnir agneḥ siddhasya sādhanam |  
+⏏️(yadi) 🚻⨀①(indhana) 🔽(ya)(apekṣate) 🚹⨀①(agni) 🚹⨀⑤(agni) 🚹⨀⑥🔽(ta)(siddha) 🚻⨀①(sādhana)  
+if | firewood | relying on | fire | of fire | of the established | establishing
+
+143.2 bhaviṣyatîndhanaṃ câpi bhaviṣyati niragnikam || 10.9  
+🟢⨀🤟⏭(bhavati) 🚻⨀①(indhana) ⏏️(ca) ⏏️(api) 🟢⨀🤟⏭(bhavati) 🚻⨀①(niragnika)  
+will be | firewood | and | also | will be | without fire
+
+144.1 yo ’pekṣya sidhyate bhāvas tam evâpekṣya sidhyati |  
+*️⃣🤟🚹⨀①(yad) 🔽(ya)(apekṣate) 🔵⨀🤟▶️(sidhyate) 🚹⨀①(bhāva) *️⃣🤟🚹⨀②(tad) ⏏️(eva) 🔽(ya)(apekṣate) 🟢⨀🤟▶️(sidhyati)  
+which | relying on | is established | existent | that | very | relying on | is established
+
+144.2 yadi yo ’pekṣitavyaḥ sa sidhyatāṃ kam apekṣya kaḥ || 10.10  
+⏏️(yadi) *️⃣🤟🚹⨀①(yad) 🚹⨀①🔽(tavya)(apekṣitavya) *️⃣🤟🚹⨀①(tad) 🟢⨁🤟⏹(sidhyati) *️⃣🤟🚹⨀②(kim) 🔽(ya)(apekṣate) *️⃣🤟🚹⨀①(kim)  
+if | which | to be relied on | that | let it be established | which | relying on | which
+
+145.1 yo ’pekṣya sidhyate bhāvaḥ so ’siddho ’pekṣate katham |  
+*️⃣🤟🚹⨀①(yad) 🔽(ya)(apekṣate) 🔵⨀🤟▶️(sidhyate) 🚹⨀①(bhāva) *️⃣🤟🚹⨀①(tad) 🚹⨀①🔽(ta)🆎(na+siddha) 🔵⨀🤟▶️(apekṣate) ⏏️(katham)  
+which | relying on | is established | existent | that | unestablished | relies | how
+
+145.2 athâpy apekṣate siddhas tv apekṣâsya na yujyate || 10.11  
+⏏️(atha) ⏏️(api) 🔵⨀🤟▶️(apekṣate) 🚹⨀①🔽(ta)(siddha) ⏏️(tu) 🚺⨀①(apekṣā) *️⃣🤟🚹⨀⑥(idam) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+now | even | relies | established | but | reliance | of it | not | is fitting
+
+146.1 apekṣyêndhanam agnir na nânapekṣyâgnir indhanam |  
+🔽(ya)(apekṣate) 🚻⨀①(indhana) 🚹⨀①(agni) ⏏️(na) ⏏️(na) 🔽(ya)(anapekṣate) 🚹⨀①(agni) 🚻⨀①(indhana)  
+relying on | firewood | fire | not | not | not relying on | fire | firewood
+
+146.2 apekṣyêndhanam agniṃ na nânapekṣyâgnim indhanam || 10.12  
+🔽(ya)(apekṣate) 🚻⨀①(indhana) 🚹⨀②(agni) ⏏️(na) ⏏️(na) 🔽(ya)(anapekṣate) 🚹⨀②(agni) 🚻⨀①(indhana)  
+relying on | firewood | fire | not | not | not relying on | fire | firewood
+
+147.1 āgacchaty anyato nâgnir indhane ’gnir na vidyate |  
+🟢⨀🤟▶️(āgacchati) ⏏️(anyatas) ⏏️(na) 🚹⨀①(agni) 🚻⨀⑦(indhana) 🚹⨀①(agni) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+comes | from elsewhere | not | fire | in firewood | fire | not | is found
+
+147.2 tathêndhane śeṣam uktaṃ gamyamānagatāgataiḥ || 10.13  
+⏏️(tathā) 🚻⨀⑦(indhana) 🚹⨀②(śeṣa) 🚻⨀①🔽(ta)(ukta) 🚻⨂③🆎(gamyamāna+gatāgata)  
+likewise | in the case of firewood | the rest | stated | by what is being gone over, the gone and the not gone
+
+148.1 indhanaṃ punar agnir na nâgnir anyatra cêndhanāt |  
+🚻⨀①(indhana) ⏏️(punar) 🚹⨀①(agni) ⏏️(na) ⏏️(na) 🚹⨀①(agni) ⏏️(anyatra) ⏏️(ca) 🚻⨀⑤(indhana)  
+firewood | moreover | fire | not | not | fire | elsewhere | and | from firewood
+
+148.2 nâgnir indhanavān nâgnāv indhanāni na teṣu saḥ || 10.14  
+⏏️(na) 🚹⨀①(agni) 🚹⨀①(indhanavat) ⏏️(na) 🚹⨀⑦(agni) 🚻⨂①(indhana) ⏏️(na) *️⃣🤟🚹⨂⑦(tad) *️⃣🤟🚹⨀①(tad)  
+not | fire | possessing firewood | not | in fire | pieces of firewood | not | in those | it
+
+149.1 agnīndhanābhyāṃ vyākhyāta ātmopādānayoḥ kramaḥ |  
+🚻⨁③(agnīndhana) 🚹⨀①🔽(ta)(vyākhyāta) 🚻⨁⑥🆎(ātman+upādāna) 🚹⨀①(krama)  
+by fire and firewood | explained | of self and fuel | method
+
+149.2 sarvo niravaśeṣeṇa sārdhaṃ ghaṭapaṭādibhiḥ || 10.15  
+*️⃣🤟🚹⨀①(sarva) ⏏️(niravaśeṣeṇa) ⏏️(sārdham) 🚹⨂③🆎(ghaṭa+paṭa+ādi)  
+whole | without remainder | together | with pot, cloth and so on
+
+150.1 ātmanaś ca satattvaṃ ye bhāvānāṃ ca pṛthak pṛthak |  
+🚹⨀⑤(ātman) ⏏️(ca) 🚻⨀①🆎(sa+tattva) *️⃣🤟🚺⨀⓪(yad) 🚹⨂⑥(bhāva) ⏏️(ca) ⏏️(pṛthak) ⏏️(pṛthak)  
+of the self | and | being together with that | those who | of existents | and | separately | separately
+
+150.2 nirdiśanti na tān manye śāsanasyârthakovidān || 10.16  
+🟢⨂🤟▶️(nirdiśati) ⏏️(na) *️⃣🤟🚹⨂②(tad) 🟢⨀👆▶️(manyate) 🚻⨀⑥(śāsana) 🚹⨂②🆎(artha+kovida)  
+teach | not | them | I think | of the teaching | skilled in the meaning
+
+
+## *Saṃsāraparīkṣā nāmaîkādaśamaṃ prakaraṇam
+
+151.1 pūrvā prajñāyate koṭir nêty uvāca mahāmuniḥ |  
+*️⃣🤟🚺⨀①(pūrva) 🔵⨀🤟▶️(prajñāyate) 🚺⨀①(koṭi) ⏏️(na) ⏏️(iti) 🟢⨀🤟🔄(bravīti) 🚹⨀①🆎(mahā+muni)  
+prior | is discerned | limit | not | thus | said | the great sage
+
+151.2 saṃsāro ’navarāgro hi nâsyâdir nâpi paścimam || 11.1  
+🚹⨀①(saṃsāra) 🚹⨀①🆎(na+avara+agra) ⏏️(hi) ⏏️(na) *️⃣🤟🚹⨀⑥(idam) 🚹⨀①(ādi) ⏏️(na) ⏏️(api) 🚻⨀①(paścima)  
+cycle of rebirth | without a last or first point | for | not | of it | beginning | not | also | end
+
+152.1 naîvâgraṃ nâvaraṃ yasya tasya madhyaṃ kuto bhavet |  
+⏏️(na) ⏏️(eva) 🚻⨀①(agra) ⏏️(na) 🚻⨀①(avara) *️⃣🤟🚹⨀⑥(yad) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①(madhya) ⏏️(kutas) 🟢⨀🤟⏯(bhavati)  
+not | indeed | first point | not | last point | of which | of that | middle | whence | would be
+
+152.2 tasmān nâtrôpapadyante pūrvāparasahakramāḥ || 11.2  
+⏏️(tasmāt) ⏏️(na) ⏏️(atra) 🔵⨂🤟▶️(upapadyate) 🚹⨂①🆎(pūrvāpara+saha+krama)  
+therefore | not | here | are tenable | sequences of before, after and together
+
+153.1 pūrvaṃ jātir yadi bhavej jarāmaraṇam uttaram |  
+*️⃣🤟🚻⨀①(pūrva) 🚺⨀①(jāti) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🚻⨀①🆎(jarā+maraṇa) *️⃣🤟🚻⨀①(uttara)  
+earlier | birth | if | would be | ageing and death | later
+
+153.2 nirjarāmaraṇā jātir bhavej jāyeta câmṛtaḥ || 11.3  
+🚺⨀①🆎(nirjara+na+maraṇa) 🚺⨀①(jāti) 🟢⨀🤟⏯(bhavati) 🔴⨀🤟⏯(jāyate) ⏏️(ca) 🚹⨀①🔽(ta)🆎(na+mṛta)  
+without ageing and death | birth | would be | would be born | and | deathless
+
+154.1 paścāj jātir yadi bhavej jarāmaraṇam āditaḥ |  
+⏏️(paścāt) 🚺⨀①(jāti) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🚻⨀①🆎(jarā+maraṇa) ⏏️(āditas)  
+afterwards | birth | if | would be | ageing and death | at first
+
+154.2 ahetukam ajātasya syāj jarāmaraṇaṃ katham || 11.4  
+🚻⨀①🆎(na+hetuka) 🚹⨀⑥🔽(ta)🆎(na+jāta) 🟢⨀🤟⏯(asti) 🚻⨀①🆎(jarā+maraṇa) ⏏️(katham)  
+without primary cause | of one unborn | would be | ageing and death | how
+
+155.1 na jarāmaraṇaṃ caîva jātiś ca saha yujyate |  
+⏏️(na) 🚻⨀①🆎(jarā+maraṇa) ⏏️(ca) ⏏️(eva) 🚺⨀①(jāti) ⏏️(ca) ⏏️(saha) 🔵⨀🤟▶️(yujyate)  
+not | ageing and death | and | indeed | birth | and | together | is fitting
+
+155.2 mriyeta jāyamānaś ca syāc câhetukatôbhayoḥ || 11.5  
+🔴⨀🤟⏯(mriyate) 🚹⨀①🔽(māna)(jāyamāna) ⏏️(ca) 🟢⨀🤟⏯(asti) ⏏️(ca) 🚺⨀①🔽(tā)🆎(na+hetuka) *️⃣🤟🚹⨁⑥(ubha)  
+would die | one being born | and | would be | and | the state of being without primary primary cause | of both
+
+156.1 yatra na prabhavanty ete pūrvāparasahakramāḥ |  
+⏏️(yatra) ⏏️(na) 🟢⨂🤟▶️(prabhavati) *️⃣🤟🚹⨂①(etad) 🚹⨂①🆎(pūrvāpara+saha+krama)  
+where | not | are possible | these | sequences of before, after and together
+
+156.2 prapañcayanti tāṃ jātiṃ taj jarāmaraṇaṃ ca kim || 11.6  
+🟢⨂🤟▶️(prapañcati) *️⃣🤟🚺⨀②(tad) 🚺⨀②(jāti) *️⃣🤟🚻⨀①(tad) 🚻⨀①🆎(jarā+maraṇa) ⏏️(ca) *️⃣🤟🚻⨀①(kim)  
+they conceptually proliferate | that | birth | that | ageing and death | and | why
+
+157.1 kāryaṃ ca kāraṇaṃ caîva lakṣyaṃ lakṣaṇam eva ca |  
+🚻⨀①(kārya) ⏏️(ca) 🚻⨀①(kāraṇa) ⏏️(ca) ⏏️(eva) 🚻⨀①(lakṣya) 🚻⨀①(lakṣaṇa) ⏏️(eva) ⏏️(ca)  
+effect | and | cause | and | indeed | the characterised | characteristic | indeed | and
+
+157.2 vedanā vedakaś caîva santy arthā ye ca kecana || 11.7  
+🚺⨀①(vedanā) 🚹⨀①(vedaka) ⏏️(ca) ⏏️(eva) 🟢⨂🤟▶️(asti) 🚹⨀③(arth) *️⃣🤟🚺⨀⓪(yad) ⏏️(ca) *️⃣🤟🚺⨀⓪(kaścana)  
+feeling | feeler | and | indeed | exist | things | which | and | whatever
+
+158.1 pūrvā na vidyate koṭiḥ saṃsārasya na kevalam |  
+*️⃣🤟🚺⨀①(pūrva) ⏏️(na) 🔵⨀🤟▶️(vidyate) 🚺⨀①(koṭi) 🚹⨀⑥(saṃsāra) ⏏️(na) 🚻⨀①(kevala)  
+prior | not | is found | limit | of the cycle of rebirth | not | only
+
+158.2 sarveṣām api bhāvānāṃ pūrvā koṭī na vidyate || 11.8  
+*️⃣🤟🚹⨂⑥(sarva) ⏏️(api) 🚹⨂⑥(bhāva) *️⃣🤟🚺⨀①(pūrva) 🚹⨀①(koṭin) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+of all | also | of existents | prior | limit | not | is found
+
+
+## Duḥkhaparīkṣā nāma dvādaśamaṃ prakaraṇam
+
+159.1 svayaṃ kṛtaṃ parakṛtaṃ dvābhyāṃ kṛtam ahetukam |  
+⏏️(svayam) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🔽(ta)🆎(para+kṛta) 🚹⨁③(dvi) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①🆎(na+hetuka)  
+by itself | made | made by another | by the two | made | without primary cause
+
+159.2 duḥkham ity eka icchanti tac ca kāryaṃ na yujyate || 12.1  
+🚻⨀①(duḥkha) ⏏️(iti) *️⃣🤟🚹⨀①(eka) 🟢⨂🤟▶️(icchati) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚻⨀①(kārya) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+dissatisfaction | thus | some | maintain | that | and | effect | not | is tenable
+
+160.1 svayaṃ kṛtaṃ yadi bhavet pratītya na tato bhavet |  
+⏏️(svayam) 🚻⨀①🔽(ta)(kṛta) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🔽(ya)(pratyeti) ⏏️(na) ⏏️(tatas) 🟢⨀🤟⏯(bhavati)  
+by itself | made | if | were | depending | not | then | would be
+
+160.2 skandhān imān amī skandhāḥ saṃbhavanti pratītya hi || 12.2  
+🚹⨂②(skandha) *️⃣🤟🚹⨂②(idam) *️⃣🤟🚹⨂①(adas) 🚹⨂①(skandha) 🟢⨂🤟▶️(saṃbhavati) 🔽(ya)(pratyeti) ⏏️(hi)  
+collections | these | those | collections | come to be | depending on | for
+
+161.1 yady amībhya ime ’nye syur ebhyo vâmī pare yadi |  
+⏏️(yadi) *️⃣🤟🚹⨂④(adas) *️⃣🤟🚹⨂①(idam) *️⃣🤟🚺⨀⓪(anya) 🟢⨂🤟⏯(asti) *️⃣🤟🚹⨂④(idam) ⏏️(vā) *️⃣🤟🚹⨂①(adas) *️⃣🤟🚹⨀⑦(para) ⏏️(yadi)  
+if | than those | these | other | were | than these | or | those | different | if
+
+161.2 bhavet parakṛtaṃ duḥkhaṃ parair ebhir amī kṛtāḥ || 12.3  
+🟢⨀🤟⏯(bhavati) 🚻⨀①🔽(ta)🆎(para+kṛta) 🚻⨀①(duḥkha) *️⃣🤟🚹⨂③(para) *️⃣🤟🚹⨂③(idam) *️⃣🤟🚹⨂①(adas) 🚹⨂①🔽(ta)(kṛta)  
+would be | made by another | dissatisfaction | by others | by these | those | made
+
+162.1 svapudgalakṛtaṃ duḥkhaṃ yadi duḥkhaṃ punar vinā |  
+🚻⨀①🔽(ta)🆎(sva+pudgala+kṛta) 🚻⨀①(duḥkha) ⏏️(yadi) 🚻⨀①(duḥkha) ⏏️(punar) ⏏️(vinā)  
+made by one's own person | dissatisfaction | if | dissatisfaction | moreover | without
+
+162.2 svapudgalaḥ sa katamo yena duḥkhaṃ svayaṃ kṛtam || 12.4  
+🚹⨀①🆎(sva+pudgala) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚹⨀①(katama) *️⃣🤟🚹⨀③(yad) 🚻⨀①(duḥkha) ⏏️(svayam) 🚻⨀①🔽(ta)(kṛta)  
+one's own person | that | which | by whom | dissatisfaction | by himself | made
+
+163.1 parapudgalajaṃ duḥkhaṃ yadi yasmai pradīyate |  
+🚻⨀①🆎(para+pudgala) 🚻⨀①(duḥkha) ⏏️(yadi) *️⃣🤟🚹⨀④(yad) 🔵⨀🤟▶️(pradīyate)  
+born of another person | dissatisfaction | if | to whom | is given
+
+163.2 pareṇa kṛtvā tad duḥkhaṃ sa duḥkhena vinā kutaḥ || 12.5  
+*️⃣🤟🚹⨀③(para) 🔽(tvā)(karoti) *️⃣🤟🚻⨀①(tad) 🚻⨀①(duḥkha) *️⃣🤟🚹⨀①(tad) 🚻⨀③(duḥkha) ⏏️(vinā) ⏏️(kutas)  
+by another | having made | that | dissatisfaction | he | dissatisfaction | without | whence
+
+164.1 svayaṃ kṛtasyâprasiddher duḥkhaṃ parakṛtaṃ kutaḥ |  
+⏏️(svayam) 🚹⨀⑥🔽(ta)(kṛta) 🚺⨀⑤🆎(na+prasiddhi) 🚻⨀①(duḥkha) 🚻⨀①🔽(ta)🆎(para+kṛta) ⏏️(kutas)  
+by itself | of what is made | because of the non-establishment | dissatisfaction | made by another | whence
+
+164.2 paro hi duḥkhaṃ yat kuryāt tat tasya syāt svayaṃ kṛtam || 12.6  
+*️⃣🤟🚹⨀①(para) ⏏️(hi) 🚻⨀①(duḥkha) *️⃣🤟🚻⨀①(yad) 🟢⨀🤟⏯(karoti) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚹⨀⑥(tad) 🟢⨀🤟⏯(asti) ⏏️(svayam) 🚻⨀①🔽(ta)(kṛta)  
+another | for | dissatisfaction | which | would make | that | of him | would be | by himself | made
+
+165.1 na tāvat svakṛtaṃ duḥkhaṃ na hi tenaîva tat kṛtam |  
+⏏️(na) ⏏️(tāvat) 🚹⨀②🆎(sva+kṛt) 🚻⨀①(duḥkha) ⏏️(na) ⏏️(hi) *️⃣🤟🚹⨀③(tad) ⏏️(eva) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)(kṛta)  
+not | to begin with | self-made | dissatisfaction | not | for | by that | very | that | made
+
+165.2 paro nâtmakṛtaś cet syād duḥkhaṃ parakṛtaṃ katham || 12.7  
+*️⃣🤟🚹⨀①(para) ⏏️(na) 🚹⨀①(ātmakṛta) ⏏️(cet) 🟢⨀🤟⏯(asti) 🚻⨀①(duḥkha) 🚻⨀①🔽(ta)🆎(para+kṛta) ⏏️(katham)  
+the other | not | made by the self | if | were | dissatisfaction | made by another | how
+
+166.1 syād ubhābhyāṃ kṛtaṃ duḥkhaṃ syād ekaikakṛtaṃ yadi |  
+🟢⨀🤟⏯(asti) *️⃣🤟🚹⨁③(ubha) 🚻⨀①🔽(ta)(kṛta) 🚻⨀①(duḥkha) 🟢⨀🤟⏯(asti) 🚻⨀①🔽(ta)🆎(ekaika+kṛta) ⏏️(yadi)  
+would be | by both | made | dissatisfaction | were | made by each one | if
+
+166.2 parākārāsvayaṃkāraṃ duḥkham āhetukaṃ kutaḥ || 12.8  
+🚹⨀②🆎(parākārā+svayam+kāra) 🚻⨀①(duḥkha) 🚻⨀①(āhetuka) ⏏️(kutas)  
+not made by another and not made by itself | dissatisfaction | arising from no primary cause | whence
+
+167.1 na kevalaṃ hi duḥkhasya cāturvidhyaṃ na vidyate |  
+⏏️(na) 🚻⨀①(kevala) ⏏️(hi) 🚻⨀⑥(duḥkha) 🚻⨀①(cāturvidhya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not | only | for | of dissatisfaction | fourfoldness | not | is found
+
+167.2 bāhyānām api bhāvānāṃ cāturvidhyaṃ na vidyate || 12.9  
+🚹⨂⑥🔽(ya)(bāhya) ⏏️(api) 🚹⨂⑥(bhāva) 🚻⨀①(cāturvidhya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+of external | also | of existents | fourfoldness | not | is found
+
+
+## *Tattvaparīkṣā nāma trayodaśamaṃ prakaraṇam
+
+168.1 tan mṛṣā moṣadharmaṃ yad bhagavān ity abhāṣata |  
+🚹⨀⓪(tan) ⏏️(mṛṣā) 🚻⨀①🆎(moṣa+dharma) *️⃣🤟🚻⨀①(yad) 🚹⨀①(bhagavat) ⏏️(iti) 🟢⨀🤟↩️(bhāṣate)  
+that | false | of deceptive nature | which | Bhagavān | thus | said
+
+168.2 sarve ca moṣadharmāṇaḥ saṃskārās tena te mṛṣā || 13.1  
+*️⃣🤟🚹⨀⑦(sarva) ⏏️(ca) 🚹⨂①🆎(moṣa+dharman) 🚹⨂①(saṃskāra) *️⃣🤟🚹⨀③(tad) *️⃣🤟🚹⨂①(tad) ⏏️(mṛṣā)  
+all | and | of deceptive nature | mental constructions | therefore | they | false
+
+169.1 tan mṛṣā moṣadharmaṃ yad yadi kiṃ tatra muṣyate |  
+🚹⨀⓪(tan) ⏏️(mṛṣā) 🚻⨀①🆎(moṣa+dharma) *️⃣🤟🚻⨀①(yad) ⏏️(yadi) *️⃣🤟🚻⨀①(kim) ⏏️(tatra) 🔵⨀🤟▶️(muṣyate)  
+that | false | of deceptive nature | which | if | what | there | is deceived
+
+169.2 etat tûktaṃ bhagavatā śūnyatāparidīpakam || 13.2  
+*️⃣🤟🚻⨀①(etad) ⏏️(tu) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(bhagavat) 🚻⨀①🆎(śūnyatā+par+dīpaka)  
+this | but | said | by the Bhagavān | illuminating emptiness
+
+170.1 bhāvānāṃ niḥsvabhāvatvam anyathābhāvadarśanāt |  
+🚹⨂⑥(bhāva) 🚻⨀①🔽(tva)(niḥsvabhāvatva) 🚻⨀⑤🆎(anyathā+bhāva+darśana)  
+of existents | lack of intrinsic nature | from the seeing of becoming otherwise
+
+170.2 nâsvabhāvaś ca bhāvo ’sti bhāvānāṃ śūnyatā yataḥ || 13.3  
+⏏️(na) 🚹⨀①🆎(na+sva+bhāva) ⏏️(ca) 🚹⨀①(bhāva) 🟢⨀🤟▶️(asti) 🚹⨂⑥(bhāva) 🚺⨀①(śūnyatā) ⏏️(yatas)  
+not | without intrinsic nature | and | existent | exists | of existents | emptiness | since
+
+171.1 kasya syād anyathābhāvaḥ svabhāvaś cen na vidyate |  
+*️⃣🤟🚹⨀⑥(kim) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(anyathā+bhāva) 🚹⨀①🆎(sva+bhāva) ?(cen) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+of what | would be | becoming otherwise | intrinsic nature | if | not | is found
+
+171.2 kasya syād anyathābhāvaḥ svabhāvo yadi vidyate || 13.4  
+*️⃣🤟🚹⨀⑥(kim) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(anyathā+bhāva) 🚹⨀①🆎(sva+bhāva) ⏏️(yadi) 🔵⨀🤟▶️(vidyate)  
+of what | would be | becoming otherwise | intrinsic nature | if | is found
+
+172.1 tasyaîva nânyathābhāvo nâpy anyasyaîva yujyate |  
+*️⃣🤟🚹⨀⑥(tad) ⏏️(eva) ⏏️(na) 🚹⨀①🆎(anyathā+bhāva) ⏏️(na) ⏏️(api) *️⃣🤟🚹⨀⑥(anya) ⏏️(eva) 🔵⨀🤟▶️(yujyate)  
+of that | very | not | becoming otherwise | not | also | of another | indeed | is tenable
+
+172.2 yuvā na jīryate yasmād yasmāj jīrṇo na jīryate || 13.5  
+🚹⨀①(yuvan) ⏏️(na) 🔵⨀🤟▶️(jīryate) ⏏️(yasmāt) ⏏️(yasmāt) 🚹⨀①🔽(ta)(jīrṇa) ⏏️(na) 🔵⨀🤟▶️(jīryate)  
+a youth | not | grows old | because | because | one grown old | not | grows old
+
+173.1 tasya ced anyathābhāvaḥ kṣīram eva bhaved dadhi |  
+*️⃣🤟🚹⨀⑥(tad) ⏏️(ced) 🚹⨀①🆎(anyathā+bhāva) 🚹⨀②(kṣīra) ⏏️(eva) 🟢⨀🤟⏯(bhavati) 🚻⨀①(dadhi)  
+of that | if | becoming otherwise | milk | itself | would be | curd
+
+173.2 kṣīrād anyasya kasyâtha dadhibhāvo bhaviṣyati || 13.6  
+🚹⨀⑤(kṣīra) *️⃣🤟🚹⨀⑥(anya) *️⃣🤟🚹⨀⑥(kim) ⏏️(atha) 🚹⨀①🆎(dadhi+bhāva) 🟢⨀🤟⏭(bhavati)  
+than milk | of another | of what | then | state of curd | will be
+
+174.1 yady aśūnyaṃ bhavet kiṃcit syāc chūnyam api kiṃcana |  
+⏏️(yadi) 🚻⨀①🆎(na+śūnya) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟⏯(asti) 🚻⨀①(śūnya) ⏏️(api) *️⃣🤟🚻⨀①(kaścana)  
+if | not empty | were | anything | would be | empty | also | something
+
+174.2 na kiṃcid asty aśūnyaṃ ca kutaḥ śūnyaṃ bhaviṣyati || 13.7  
+⏏️(na) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟▶️(asti) 🚻⨀①🆎(na+śūnya) ⏏️(ca) ⏏️(kutas) 🚻⨀①(śūnya) 🟢⨀🤟⏭(bhavati)  
+not | anything | exists | not empty | and | whence | empty | will be
+
+175.1 śūnyatā sarvadṛṣṭīnāṃ proktā niḥsaraṇaṃ jinaiḥ |  
+🚺⨀①(śūnyatā) 🚺⨂⑥🆎(sarva+dṛṣṭi) 🚺⨀①🔽(ta)(prokta) 🚻⨀①(niḥsaraṇa) 🚹⨂③(jina)  
+emptiness | of all views | proclaimed | escape | by the Jina
+
+175.2 yeṣāṃ tu śūnyatādṛṣṭis tān asādhyān babhāṣire || 13.8  
+*️⃣🤟🚹⨂⑥(yad) ⏏️(tu) 🚺⨀①🆎(śūnyatā+dṛṣṭi) *️⃣🤟🚹⨂②(tad) 🚹⨂②🔽(ya)🆎(na+sādhya) 🟢⨂🤟🔄(bhāṣate)  
+of whom | but | view of emptiness | them | incurable | declared
+
+
+## Saṃsargaparīkṣā nāma caturdaśamaṃ prakaraṇam
+
+176.1 draṣṭavyaṃ darśanaṃ draṣṭā trīṇy etāni dviśo dviśaḥ |  
+🚻⨀①🔽(tavya)(draṣṭavya) 🚻⨀①(darśana) 🚹⨀①(draṣṭṛ) ?(trīṇy) *️⃣🤟🚻⨂①(etad) ⏏️(dviśas) ⏏️(dviśas)  
+what is to be seen | seeing | seer | three | these | two by two | two by two
+
+176.2 sarvaśaś ca na saṃsargam anyonyena vrajanty uta || 14.1  
+⏏️(sarvaśas) ⏏️(ca) ⏏️(na) 🚹⨀②(saṃsarga) 🚹⨀③(anyonya) 🟢⨂🤟▶️(vrajati) ⏏️(uta)  
+altogether | and | not | conjunction | with one another | go | even
+
+177.1 evaṃ rāgaś ca raktaś ca rañjanīyaṃ ca dṛśyatām |  
+⏏️(evam) 🚹⨀①(rāga) ⏏️(ca) 🚹⨀①🔽(ta)(rakta) ⏏️(ca) 🚻⨀①🔽(anīya)(rañjanīya) ⏏️(ca) 🔴⨀🤟⏹(dṛśyate)  
+thus | passion | and | the impassioned | and | the object of passion | and | should be seen
+
+177.2 traidhena śeṣāḥ kleśāś ca śeṣāṇy āyatanāni ca || 14.2  
+🚹⨀③(traidha) 🚹⨂①(śeṣa) 🚹⨀⑤(kleśa) ⏏️(ca) 🚻⨂①(śeṣa) 🚻⨂①(āyatana) ⏏️(ca)  
+in a threefold way | remaining | defilements | and | remaining | sense bases | and
+
+178.1 anyenânyasya saṃsargas tac cânyatvaṃ na vidyate |  
+*️⃣🤟🚹⨀③(anya) *️⃣🤟🚹⨀⑥(anya) 🚹⨀①(saṃsarga) *️⃣🤟🚻⨀①(tad) ⏏️(ca) 🚻⨀①🔽(tva)(anyatva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+with another | of another | conjunction | that | and | otherness | not | is found
+
+178.2 draṣṭavyaprabhṛtīnāṃ yan na saṃsargaṃ vrajanty ataḥ || 14.3  
+🚺⨂⑥🆎(draṣṭavya+prabhṛti) 🚹⨀①🔽(at)(yat) ⏏️(na) 🚹⨀②(saṃsarga) 🟢⨂🤟▶️(vrajati) ⏏️(atas)  
+of what is to be seen and the rest | since | not | conjunction | go | therefore
+
+179.1 na ca kevalam anyatvaṃ draṣṭavyāder na vidyate |  
+⏏️(na) ⏏️(ca) 🚻⨀①(kevala) 🚻⨀①🔽(tva)(anyatva) 🚹⨀⑤🆎(draṣṭavya+ādi) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not | and | only | otherness | of what is to be seen and so on | not | is found
+
+179.2 kasyacit kenacit sārdhaṃ nânyatvam upapadyate || 14.4  
+*️⃣🤟🚹⨀⑥(kaścit) *️⃣🤟🚹⨀③(kaścit) ⏏️(sārdham) ⏏️(na) 🚻⨀①🔽(tva)(anyatva) 🔵⨀🤟▶️(upapadyate)  
+of anything | with anything | together | not | otherness | is possible
+
+180.1 anyad anyat pratītyânyan nânyad anyad ṛte ’nyataḥ |  
+*️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(anya) 🔽(ya)(pratyeti) *️⃣🤟🚻⨀①(anya) ⏏️(na) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(anya) ⏏️(ṛte) ⏏️(anyatas)  
+the other | another | depending on | other | not | the other | other | apart | from another
+
+180.2 yat pratītya ca yat tasmāt tad anyan nôpapadyate || 14.5  
+*️⃣🤟🚻⨀①(yad) 🔽(ya)(pratyeti) ⏏️(ca) *️⃣🤟🚻⨀①(yad) ⏏️(tasmāt) *️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(anya) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+what | depending on | and | which | than that | that | other | not | is possible
+
+181.1 yady anyad anyad anyasmād anyasmād apy ṛte bhavet |  
+⏏️(yadi) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚹⨀⑤(anya) *️⃣🤟🚹⨀⑤(anya) ⏏️(api) ⏏️(ṛte) 🟢⨀🤟⏯(bhavati)  
+if | the other | other | than another | from another | even | apart | would be
+
+181.2 tad anyad anyad anyasmād ṛte nâsti ca nâsty ataḥ || 14.6  
+*️⃣🤟🚻⨀①(tad) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚹⨀⑤(anya) ⏏️(ṛte) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(atas)  
+that | other | other | from another | apart | not | exists | and | not | exists | therefore
+
+182.1 nânyasmin vidyate ’nyatvam ananyasmin na vidyate |  
+⏏️(na) *️⃣🤟🚹⨀⑦(anya) 🔵⨀🤟▶️(vidyate) 🚻⨀①🔽(tva)(anyatva) *️⃣🤟🚹⨀⑦🆎(na+anya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not | in the other | is found | otherness | in the non-other | not | is found
+
+182.2 avidyamāne cânyatve nâsty anyad vā tad eva vā || 14.7  
+🚹⨀⑦🔽(māna)🆎(na+vidyamāna) ⏏️(ca) 🚻⨀⑦🔽(tva)(anyatva) ⏏️(na) 🟢⨀🤟▶️(asti) *️⃣🤟🚻⨀①(anya) ⏏️(vā) *️⃣🤟🚻⨀①(tad) ⏏️(eva) ⏏️(vā)  
+not being found | and | when otherness | not | exists | the other | or | that | very | or
+
+183.1 na tena tasya saṃsargo nânyenânyasya yujyate |  
+⏏️(na) *️⃣🤟🚹⨀③(tad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀①(saṃsarga) ⏏️(na) *️⃣🤟🚹⨀③(anya) *️⃣🤟🚹⨀⑥(anya) 🔵⨀🤟▶️(yujyate)  
+not | with that | of that | conjunction | not | with another | of another | is tenable
+
+183.2 saṃsṛjyamānaṃ saṃsṛṣṭaṃ saṃsraṣṭā ca na vidyate || 14.8  
+🚻⨀①🔽(māna)(saṃsṛjyamāna) 🚻⨀①🔽(ta)(saṃsṛṣṭa) 🟢⨀🤟⏩(saṃsṛjati) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+what is being conjoined | what is conjoined | conjoiner | and | not | is found
+
+
+## *Bhāvābhāvaparīkṣā nāma pañcadaśamaṃ prakaraṇam
+
+184.1 na saṃbhavaḥ svabhāvasya yuktaḥ pratyayahetubhiḥ |  
+⏏️(na) 🚹⨀①(saṃbhava) 🚹⨀⑥🆎(sva+bhāva) 🚹⨀①🔽(ta)(yukta) 🚹⨂③🆎(pratyaya+hetu)  
+not | coming to be | of intrinsic nature | tenable | by primary cause and primary primary cause
+
+184.2 hetupratyayasaṃbhūtaḥ svabhāvaḥ kṛtako bhavet || 15.1  
+🚹⨀①🆎(hetu+pratyaya+sambhūta) 🚹⨀①🆎(sva+bhāva) 🚹⨀①(kṛtaka) 🟢⨀🤟⏯(bhavati)  
+come to be from primary primary cause and primary cause | intrinsic nature | fabricated | would be
+
+185.1 svabhāvaḥ kṛtako nāma bhaviṣyati punaḥ katham |  
+🚹⨀①🆎(sva+bhāva) 🚹⨀①(kṛtaka) ⏏️(nāma) 🟢⨀🤟⏭(bhavati) ⏏️(punar) ⏏️(katham)  
+intrinsic nature | fabricated | indeed | will be | moreover | how
+
+185.2 akṛtrimaḥ svabhāvo hi nirapekṣaḥ paratra ca || 15.2  
+🚹⨀①🆎(na+kṛtrima) 🚹⨀①🆎(sva+bhāva) ⏏️(hi) 🚹⨀①(nirapekṣa) ⏏️(paratra) ⏏️(ca)  
+not artificial | intrinsic nature | for | independent | on another | and
+
+186.1 kutaḥ svabhāvasyâbhāve parabhāvo bhaviṣyati |  
+⏏️(kutas) 🚹⨀⑥🆎(sva+bhāva) 🚹⨀⑦(abhāva) 🚹⨀①🆎(para+bhāva) 🟢⨀🤟⏭(bhavati)  
+whence | of intrinsic nature | in the non-existent | extrinsic nature | will be
+
+186.2 svabhāvaḥ parabhāvasya parabhāvo hi kathyate || 15.3  
+🚹⨀①🆎(sva+bhāva) 🚹⨀⑥🆎(para+bhāva) 🚹⨀①🆎(para+bhāva) ⏏️(hi) 🔵⨀🤟▶️(kathyate)  
+intrinsic nature | of extrinsic nature | extrinsic nature | for | is called
+
+187.1 svabhāvaparabhāvābhyām ṛte bhāvaḥ kutaḥ punaḥ |  
+🚹⨁③🆎(sva+bhāva+para+bhāva) ⏏️(ṛte) 🚹⨀①(bhāva) ⏏️(kutas) ⏏️(punar)  
+from intrinsic nature and extrinsic nature | apart | existent | whence | moreover
+
+187.2 svabhāve parabhāve ca sati bhāvo hi sidhyati || 15.4  
+🚹⨀⑦🆎(sva+bhāva) 🚹⨀⑦🆎(para+bhāva) ⏏️(ca) 🚹⨀⑦🔽(at)(sat) 🚹⨀①(bhāva) ⏏️(hi) 🟢⨀🤟▶️(sidhyati)  
+when intrinsic nature | when extrinsic nature | and | there being | existent | for | is established
+
+188.1 bhāvasya ced aprasiddhir abhāvo naîva sidhyati |  
+🚹⨀⑥(bhāva) ⏏️(ced) 🚺⨀①🆎(na+prasiddhi) 🚹⨀①(abhāva) ⏏️(na) ⏏️(eva) 🟢⨀🤟▶️(sidhyati)  
+of the existent | if | non-establishment | the non-existent | not | indeed | is established
+
+188.2 bhāvasya hy anyathābhāvam abhāvaṃ bruvate janāḥ || 15.5  
+🚹⨀⑥(bhāva) ⏏️(hi) 🚹⨀②🆎(anyathā+bhāva) 🚹⨀②(abhāva) 🔵⨂🤟▶️(bravīti) 🚹⨂①(jana)  
+of an existent | for | becoming otherwise | the non-existent | call | people
+
+189.1 svabhāvaṃ parabhāvaṃ ca bhāvaṃ câbhāvam eva ca |  
+🚹⨀②🆎(sva+bhāva) 🚹⨀②🆎(para+bhāva) ⏏️(ca) 🚹⨀②(bhāva) ⏏️(ca) 🚹⨀②(abhāva) ⏏️(eva) ⏏️(ca)  
+intrinsic nature | extrinsic nature | and | the existent | and | the non-existent | indeed | and
+
+189.2 ye paśyanti na paśyanti te tattvaṃ buddhaśāsane || 15.6  
+*️⃣🤟🚺⨀⓪(yad) 🟢⨂🤟▶️(paśyati) ⏏️(na) 🟢⨂🤟▶️(paśyati) *️⃣🤟🚹⨂①(tad) 🚻⨀①🔽(tva)(tattva) 🚻⨀⑦🆎(buddha+śāsana)  
+who | see | not | see | they | reality | in the teaching of the Buddha
+
+190.1 Kātyāyanāvavāde câstîti nâstîti côbhayam |  
+🚹⨀⑦🆎(kātyāyana+avavāda) ⏏️(ca) 🟢⨀🤟▶️(asti) ⏏️(iti) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) ⏏️(ca) *️⃣🤟🚻⨀①(ubhaya)  
+in the Instruction to Kātyāyana | and | it exists | thus | not | it exists | thus | and | both
+
+190.2 pratiṣiddhaṃ bhagavatā bhāvābhāvavibhāvinā || 15.7  
+🚻⨀①(pratiṣiddha) 🚹⨀③(bhagavat) 🚹⨀③🆎(bhāva+abhāva+vibhāvin)  
+rejected | by the Bhagavān | by the discerner of the existent and the non-existent
+
+191.1 yady astitvaṃ prakṛtyā syān na bhaved asya nāstitā |  
+⏏️(yadi) 🚻⨀①🔽(tva)(astitva) 🚺⨀③(prakṛti) 🟢⨀🤟⏯(asti) ⏏️(na) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚹⨀⑥(idam) 🚺⨀①🔽(tā)(nāstitā)  
+if | existence | by nature | were | not | would be | of it | non-existence
+
+191.2 prakṛter anyathābhāvo na hi jātûpapadyate || 15.8  
+🚺⨀⑤(prakṛti) 🚹⨀①🆎(anyathā+bhāva) ⏏️(na) ⏏️(hi) ⏏️(jātu) 🔵⨀🤟▶️(upapadyate)  
+of nature | becoming otherwise | not | for | ever | is possible
+
+192.1 prakṛtau kasya vâsatyām anyathātvaṃ bhaviṣyati |  
+🚹⨁①🔽(ta)(prakṛta) *️⃣🤟🚹⨀⑥(kim) ⏏️(vā) 🚺⨂⑥🔽(at)🆎(na+sat) 🚻⨀①🔽(tva)(anyathātva) 🟢⨀🤟⏭(bhavati)  
+when nature | of what | or | not existing | state of being otherwise | will be
+
+192.2 prakṛtau kasya vā satyām anyathātvaṃ bhaviṣyati || 15.9  
+🚹⨁①🔽(ta)(prakṛta) *️⃣🤟🚹⨀⑥(kim) ⏏️(vā) 🚺⨂⑥🔽(at)(sat) 🚻⨀①🔽(tva)(anyathātva) 🟢⨀🤟⏭(bhavati)  
+when nature | of what | or | existing | state of being otherwise | will be
+
+193.1 astîti śāśvatagrāho nâstîty ucchedadarśanam |  
+🟢⨀🤟▶️(asti) ⏏️(iti) 🚹⨀①🆎(śāśvata+grāha) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) 🚻⨀①🆎(uccheda+darśana)  
+it exists | thus | grasping at the eternal | not | it exists | thus | view of annihilation
+
+193.2 tasmād astitvanāstitve nâśrayeta vicakṣaṇaḥ || 15.10  
+⏏️(tasmāt) 🚻⨀⑦🔽(tva)🆎(astitva+nāsti) ⏏️(na) 🟢⨀🤟⏯(āśrayati) 🚹⨀①(vicakṣaṇa)  
+therefore | existence and non-existence | not | should rely on | the discerning one
+
+194.1 asti yad dhi svabhāvena na tan nâstîti śāśvatam |  
+🟢⨀🤟▶️(asti) *️⃣🤟🚻⨀①(yad) 🚺⨀⓪(dhī) 🚹⨀③🆎(sva+bhāva) ⏏️(na) 🚹⨀⓪(tan) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) 🚻⨀①(śāśvata)  
+exists | what | for | by intrinsic nature | not | that | not | exists | thus | eternal
+
+194.2 nâstîdānīm abhūt pūrvam ity ucchedaḥ prasajyate || 15.11  
+⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(idānīm) 🟢⨀🤟⏮(bhavati) *️⃣🤟🚻⨀①(pūrva) ⏏️(iti) 🚹⨀⑤(ucched) 🔵⨀🤟▶️(prasajyate)  
+not | exists | now | existed | formerly | thus | annihilation | follows
+
+
+## Bandhanamokṣaparīkṣā nāma ṣoḍaśamaṃ prakaraṇam
+
+195.1 saṃskārāḥ saṃsaranti cen na nityāḥ saṃsaranti te |  
+🚹⨂①(saṃskāra) 🟢⨂🤟▶️(saṃsarati) ?(cen) ⏏️(na) 🚹⨂①(nitya) 🟢⨂🤟▶️(saṃsarati) *️⃣🤟🚹⨂①(tad)  
+mental constructions | transmigrate | if | not | permanent | transmigrate | they
+
+195.2 saṃsaranti ca nânityāḥ sattve ’py eṣa samaḥ kramaḥ || 16.1  
+🟢⨂🤟▶️(saṃsarati) ⏏️(ca) ⏏️(na) 🚹⨂①(anitya) 🚹⨀⑦(sattva) ⏏️(api) *️⃣🤟🚹⨀①(etad) *️⃣🤟🚹⨀①(sama) 🚹⨀①(krama)  
+transmigrate | and | not | impermanent | in the case of a being | too | this | same | procedure
+
+196.1 pudgalaḥ saṃsarati cet skandhāyatanadhātuṣu |  
+🚹⨀①(pudgala) 🟢⨀🤟▶️(saṃsarati) ⏏️(cet) 🚹⨂⑦🆎(skandha+āyatana+dhātu)  
+person | transmigrates | if | in the collections, sense bases and components
+
+196.2 pañcadhā mṛgyamāṇo ’sau nâsti kaḥ saṃsariṣyati || 16.2  
+⏏️(pañcadhā) 🚹⨀①🔽(māna)(mṛgayamāṇa) *️⃣🤟🚹⨀①(adas) ⏏️(na) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kim) 🟢⨀🤟⏭(saṃsarati)  
+in five ways | being sought | that one | not | exists | who | will transmigrate
+
+197.1 upādānād upādānaṃ saṃsaran vibhavo bhavet |  
+🚻⨀⑤(upādāna) 🚻⨀①(upādāna) 🚹⨀①🔽(at)(saṃsarat) 🚹⨂①(vibhu) 🟢⨀🤟⏯(bhavati)  
+from fuel | fuel | transmigrating | without existence | would be
+
+197.2 vibhavaś cânupādānaḥ kaḥ sa kiṃ saṃsariṣyati || 16.3  
+🚹⨂①(vibhu) ⏏️(ca) 🚹⨀①🆎(na+upādāna) *️⃣🤟🚹⨀①(kim) *️⃣🤟🚹⨀①(tad) *️⃣🤟🚻⨀①(kim) 🟢⨀🤟⏭(saṃsarati)  
+without existence | and | without fuel | who | he | what | will transmigrate
+
+198.1 saṃskārāṇāṃ na nirvāṇaṃ kathaṃcid upapadyate |  
+🚹⨂⑥(saṃskāra) ⏏️(na) 🚻⨀①(nirvāṇa) ⏏️(kathaṃcit) 🔵⨀🤟▶️(upapadyate)  
+of mental constructions | not | extinguishment | in any way | is possible
+
+198.2 sattvasyâpi na nirvāṇaṃ kathaṃcid upapadyate || 16.4  
+🚹⨀⑥(sattva) ⏏️(api) ⏏️(na) 🚻⨀①(nirvāṇa) ⏏️(kathaṃcit) 🔵⨀🤟▶️(upapadyate)  
+of a being | too | not | extinguishment | in any way | is possible
+
+199.1 na badhyante na mucyanta udayavyayadharmiṇaḥ |  
+⏏️(na) 🔵⨂🤟▶️(badhyate) ⏏️(na) 🔵⨂🤟▶️(mucyate) 🚹⨀⑤🆎(udaya+vyaya+dharmin)  
+not | are bound | not | are released | having the nature of arising and passing away
+
+199.2 saṃskārāḥ pūrvavat sattvo badhyate na na mucyate || 16.5  
+🚹⨂①(saṃskāra) ⏏️(pūrvavat) 🚹⨀①(sattva) 🔵⨀🤟▶️(badhyate) ⏏️(na) ⏏️(na) 🔵⨀🤟▶️(mucyate)  
+mental constructions | as before | being | is bound | not | not | is released
+
+200.1 bandhanaṃ ced upādānaṃ sopādāno na badhyate |  
+🚻⨀①(bandhana) ⏏️(ced) 🚻⨀①(upādāna) 🚹⨀①(sopādāna) ⏏️(na) 🔵⨀🤟▶️(badhyate)  
+bondage | if | fuel | one with fuel | not | is bound
+
+200.2 badhyate nânupādānaḥ kimavastho ’tha badhyate || 16.6  
+🔵⨀🤟▶️(badhyate) ⏏️(na) 🚹⨀①🆎(na+upādāna) 🚹⨀①🆎(kim+avastha) ⏏️(atha) 🔵⨀🤟▶️(badhyate)  
+is bound | not | one without fuel | one in what state | then | is bound
+
+201.1 badhnīyād bandhanaṃ kāmaṃ bandhyāt pūrvaṃ bhaved yadi |  
+🟢⨀🤟⏯(badhnāti) 🚻⨀①(bandhana) 🚻⨀①(kāma) 🟢⨀🤟⏫(bandhayati) *️⃣🤟🚻⨀①(pūrva) 🟢⨀🤟⏯(bhavati) ⏏️(yadi)  
+would bind | bondage | granted | to the Bandhayati | prior | would be | if
+
+201.2 na câsti tac cheṣam uktaṃ gamyamānagatāgataiḥ || 16.7  
+⏏️(na) ⏏️(ca) 🟢⨀🤟▶️(asti) *️⃣🤟🚻⨀①(tad) 🚹⨀②(śeṣa) 🚻⨀①🔽(ta)(ukta) 🚻⨂③🆎(gamyamāna+gatāgata)  
+not | and | exists | that | the rest | stated | by what is being gone over, the gone over and the not gone over
+
+202.1 baddho na mucyate tāvad abaddho naîva mucyate |  
+🚹⨀①🔽(ta)(baddha) ⏏️(na) 🔵⨀🤟▶️(mucyate) ⏏️(tāvat) 🚹⨀①🔽(ta)🆎(na+baddha) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(mucyate)  
+the bound one | not | is released | to begin with | the unbound one | not | indeed | is released
+
+202.2 syātāṃ baddhe mucyamāne yugapad bandhamokṣaṇe || 16.8  
+🟢⨁🤟⏯(asti) 🚹⨀⑦🔽(ta)(baddha) 🚹⨀⑦🔽(māna)(muñcamāna) ⏏️🆎(yuga+pad) 🚻⨀⑦🆎(bandha+mokṣaṇa)  
+would both be | when the bound one | is being released | simultaneously | binding and releasing
+
+203.1 nirvāsyāmy anupādāno nirvāṇaṃ me bhaviṣyati |  
+🟢⨀👆⏭(nirvāti) 🚹⨀①🆎(na+upādāna) 🚻⨀①(nirvāṇa) *️⃣👆⚧⨀④(asmad) 🟢⨀🤟⏭(bhavati)  
+I will be extinguished | without fuel | extinguishment | mine | will be
+
+203.2 iti yeṣāṃ grahas teṣām upādānamahāgrahaḥ || 16.9  
+⏏️(iti) *️⃣🤟🚹⨂⑥(yad) 🚹⨀①(graha) *️⃣🤟🚹⨂⑥(tad) 🚹⨀①🆎(upādāna+mahā+graha)  
+thus | of whom | grasping | of them | great fuel of fuel
+
+204.1 na nirvāṇasamāropo na saṃsārāpakarṣaṇam |  
+⏏️(na) 🚹⨀①🆎(nirvāṇa+samāropa) ⏏️(na) 🚻⨀①🆎(saṃsāra+apakarṣaṇa)  
+not | superimposition of extinguishment | not | removal of the cycle of rebirth
+
+204.2 yatra kas tatra saṃsāro nirvāṇaṃ kiṃ vikalpyate || 16.10  
+⏏️(yatra) *️⃣🤟🚹⨀①(kim) ⏏️(tatra) 🚹⨀①(saṃsāra) 🚻⨀①(nirvāṇa) *️⃣🤟🚻⨀①(kim) 🔵⨀🤟▶️(vikalpyate)  
+where | what | there | cycle of rebirth | extinguishment | what | is conceived
+
+
+## Karmaphalaparīkṣā nāma saptadaśamaṃ prakaraṇam
+
+205.1 ātmasaṃyamakaṃ cetaḥ parānugrāhakaṃ ca yat |  
+🚻⨀①🔽(ka)🆎(ātmasaṃyama+ka) 🚻⨀①(cetas) 🚻⨀①🆎(para+anugrāhaka) ⏏️(ca) *️⃣🤟🚻⨀①(yad)  
+restraining oneself | thought | benefiting others | and | which
+
+205.2 maitraṃ sa dharmas tad bījaṃ phalasya pretya cêha ca || 17.1  
+🚻⨀①(maitra) *️⃣🤟🚹⨀①(tad) 🚹⨀①(dharma) *️⃣🤟🚻⨀①(tad) 🚻⨀①(bīja) 🚻⨀⑥(phala) 🔽(ya)(praiti) ⏏️(ca) ⏏️(iha) ⏏️(ca)  
+friendly | that | dharma | that | seed | of fruit | having passed away | and | here | and
+
+206.1 cetanā cetayitvā ca karmôktaṃ paramarṣiṇā |  
+🚺⨀①(cetana) 🔽(tvā)(cetayate) ⏏️(ca) 🚻⨀①(karman) 🚻⨀①🔽(ta)(ukta) 🚹⨀③(paramarṣi)  
+volition | having willed | and | action | declared | by the supreme sage
+
+206.2 tasyânekavidho bhedaḥ karmaṇaḥ parikīrtitaḥ || 17.2  
+*️⃣🤟🚹⨀⑥(tad) 🚹⨀①🆎(na+eka+vidha) 🚹⨀①(bheda) 🚻⨀⑤(karman) 🚹⨀①(parikīrtita)  
+of that | of many kinds | division | of action | proclaimed
+
+207.1 tatra yac cetanêty uktaṃ karma tan mānasaṃ smṛtam |  
+⏏️(tatra) *️⃣🤟🚻⨀①(yad) 🚺⨀①(cetana) ⏏️(iti) 🚻⨀①🔽(ta)(ukta) 🚻⨀①(karman) 🚹⨀⓪(tan) 🚻⨀①(mānasa) 🚻⨀①🔽(ta)(smṛta)  
+therein | which | volition | thus | called | action | that | mental | considered
+
+207.2 cetayitvā ca yat tûktaṃ tat tu kāyikavācikam || 17.3  
+🔽(tvā)(cetayate) ⏏️(ca) *️⃣🤟🚻⨀①(yad) ⏏️(tu) 🚻⨀①🔽(ta)(ukta) *️⃣🤟🚻⨀①(tad) ⏏️(tu) 🚻⨀①🆎(kāyika+vācika)  
+having willed | and | which | but | called | that | but | bodily and verbal
+
+208.1 vāg viṣpando ’viratayo yāś câvijñaptisaṃjñitāḥ |  
+🚺⨀①(vāc) 🚹⨀①(viṣpanda) 🚺⨂①🆎(na+virati) *️⃣🤟🚺⨂①(yad) ⏏️(ca) 🚹⨂①🆎(na+vijñapti+saṃjñita)  
+speech | movement | non-abstentions | which | and | termed non-intimation
+
+208.2 avijñaptaya evânyāḥ smṛtā viratayas tathā || 17.4  
+🚺⨂①🆎(na+vijñapti) ⏏️(eva) *️⃣🤟🚺⨂①(anya) 🚺⨀①🔽(ta)(smṛta) 🚺⨂①(virati) ⏏️(tathā)  
+non-intimations | indeed | other | considered | abstentions | likewise
+
+209.1 paribhogānvayaṃ puṇyam apuṇyaṃ ca tathāvidham |  
+🚹⨀②🆎(paribhoga+anvaya) 🚻⨀①(puṇya) 🚻⨀①🆎(na+puṇya) ⏏️(ca) 🚻⨀①🆎(tathā+vidha)  
+following from use | merit | non-merit | and | of the same kind
+
+209.2 cetanā cêti saptaîte dharmāḥ karmāñjanāḥ smṛtāḥ || 17.5  
+🚺⨀①(cetana) ⏏️(ca) ⏏️(iti) 🚹⨂①(saptan) *️⃣🤟🚹⨂①(etad) 🚹⨂①(dharma) 🚹⨂①🆎(karman+añjana) 🚹⨂①🔽(ta)(smṛta)  
+volition | and | thus | seven | these | phenomena | manifestations of action | considered
+
+210.1 tiṣṭhaty ā pākakālāc cet karma tan nityatām iyāt |  
+🟢⨀🤟▶️(tiṣṭhati) ⏏️(ā) 🚻⨀⑤🆎(pāka+kāla) ⏏️(cet) 🚻⨀①(karman) 🚹⨀⓪(tan) 🚺⨀②🔽(tā)(nityatā) 🟢⨀🤟⏯(eti)  
+remains | until | the time of ripening | if | action | that | permanent | would reach
+
+210.2 niruddhaṃ cen niruddhaṃ sat kiṃ phalaṃ janayiṣyati || 17.6  
+🚻⨀①🔽(ta)(niruddha) ?(cen) 🚻⨀①🔽(ta)(niruddha) ⏏️(sat) *️⃣🤟🚻⨀①(kim) 🚻⨀①(phala) 🟢⨀🤟⏭(janayati)  
+ceased | if | ceased | being | what | fruit | will produce
+
+211.1 yo ’ṅkuraprabhṛtir bījāt saṃtāno ’bhipravartate |  
+*️⃣🤟🚹⨀①(yad) 🚺⨀①🆎(aṅkura+prabhṛti) 🚻⨀⑤(bīja) 🚹⨀①(saṃtāna) 🔵⨀🤟▶️(abhipravartate)  
+which | beginning with the sprout | from the seed | continuum | issues forth
+
+211.2 tataḥ phalam ṛte bījāt sa ca nâbhipravartate || 17.7  
+⏏️(tatas) 🚻⨀①(phala) ⏏️(ṛte) 🚻⨀⑤(bīja) *️⃣🤟🚹⨀①(tad) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(abhipravartate)  
+from that | fruit | without | the seed | it | and | not | issues forth
+
+212.1 bījāc ca yasmāt saṃtānaḥ saṃtānāc ca phalodbhavaḥ |  
+🚻⨀⑤(bīja) ⏏️(ca) ⏏️(yasmāt) 🚹⨀①(saṃtāna) 🚹⨀⑤(saṃtāna) ⏏️(ca) 🚹⨀①(phalodbhava)  
+from the seed | and | since | continuum | from the continuum | and | arising of the fruit
+
+212.2 bījapūrvaṃ phalaṃ tasmān nôcchinnaṃ nâpi śāśvatam || 17.8  
+*️⃣🤟🚻⨀①🆎(bīja+pūrva) 🚻⨀①(phala) ⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(ta)(ucchinna) ⏏️(na) ⏏️(api) 🚻⨀①(śāśvata)  
+preceded by the seed | fruit | therefore | not | annihilated | not | either | eternal
+
+213.1 yas tasmāc cittasaṃtānaś cetaso ’bhipravartate |  
+*️⃣🤟🚹⨀①(yad) ⏏️(tasmāt) 🚹⨀①🆎(citta+saṃtāna) 🚻⨀⑤(cetas) 🔵⨀🤟▶️(abhipravartate)  
+which | from that | continuum of mind | from thought | issues forth
+
+213.2 tataḥ phalam ṛte cittāt sa ca nâbhipravartate || 17.9  
+⏏️(tatas) 🚻⨀①(phala) ⏏️(ṛte) 🚻⨀⑤(citta) *️⃣🤟🚹⨀①(tad) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(abhipravartate)  
+from that | fruit | without | the mind | it | and | not | issues forth
+
+214.1 cittāc ca yasmāt saṃtānaḥ saṃtānāc ca phalodbhavaḥ |  
+🚻⨀⑤(citta) ⏏️(ca) ⏏️(yasmāt) 🚹⨀①(saṃtāna) 🚹⨀⑤(saṃtāna) ⏏️(ca) 🚹⨀①(phalodbhava)  
+from the mind | and | since | continuum | from the continuum | and | arising of the fruit
+
+214.2 karmapūrvaṃ phalaṃ tasmān nôcchinnaṃ nâpi śāśvatam || 17.10  
+*️⃣🤟🚻⨀①🆎(karman+pūrva) 🚻⨀①(phala) ⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(ta)(ucchinna) ⏏️(na) ⏏️(api) 🚻⨀①(śāśvata)  
+preceded by action | fruit | therefore | not | annihilated | not | either | eternal
+
+215.1 dharmasya sādhanopāyāḥ śuklāḥ karmapathā daśa |  
+🚹⨀⑥(dharma) 🚹⨂①🆎(sādhana+upāya) 🚹⨂①(śukla) 🚹⨂①(karmapatha) 🚹⨂①(daśan)  
+of dharma | means of accomplishment | bright | paths of action | ten
+
+215.2 phalaṃ kāmaguṇāḥ pañca dharmasya pretya cêha ca || 17.11  
+🚻⨀①(phala) 🚹⨂①🆎(kāma+guṇa) 🚻⨂①(pañcan) 🚹⨀⑥(dharma) 🔽(ya)(praiti) ⏏️(ca) ⏏️(iha) ⏏️(ca)  
+fruit | qualities of sensual desire | five | of dharma | having passed away | and | here | and
+
+216.1 bahavaś ca mahāntaś ca doṣāḥ syur yadi kalpanā |  
+🚹⨂①(bahu) ⏏️(ca) 🚹⨂①(mahat) ⏏️(ca) 🚹⨂①(doṣa) 🟢⨂🤟⏯(asti) ⏏️(yadi) 🚺⨀①(kalpanā)  
+many | and | great | and | faults | there would be | if | supposition
+
+216.2 syād eṣā tena naîvaîṣā kalpanâtrôpapadyate || 17.12  
+🟢⨀🤟⏯(asti) *️⃣🤟🚺⨀①(etad) *️⃣🤟🚹⨀③(tad) ⏏️(na) ⏏️(eva) *️⃣🤟🚺⨀①(etad) 🚺⨀①(kalpanā) ⏏️(atra) 🔵⨀🤟▶️(upapadyate)  
+were to be | this | by that | not | indeed | this | supposition | here | is possible
+
+217.1 imāṃ punaḥ pravakṣyāmi kalpanāṃ yâtra yojyate |  
+*️⃣🤟🚺⨀②(idam) ⏏️(punar) 🟢⨀👆⏭(prabravīti) 🚺⨀②(kalpanā) *️⃣🤟🚺⨀①(yad) ⏏️(atra) 🔵⨀🤟▶️(yujyate)  
+this | however | I will explain | supposition | which | here | is applicable
+
+217.2 buddhaiḥ pratyekabuddhaiś ca śrāvakaiś cânuvarṇitām || 17.13  
+🚹⨂③(buddha) 🚹⨂③🆎(pratyeka+buddha) ⏏️(ca) 🚹⨂③(śrāvaka) ⏏️(ca) 🚺⨀②🔽(ta)(anuvarṇita)  
+by Buddhas | by pratyekabuddha | and | by śrāvaka | and | extolled
+
+218.1 pattraṃ yathâvipraṇāśas tathaârṇam iva karma ca |  
+🚻⨀①(pattra) ⏏️(yathā) 🚹⨀①🆎(na+vipraṇāśa) ?(tathaa) 🚻⨀①(ṛṇa) ⏏️(iva) 🚻⨀①(karman) ⏏️(ca)  
+promissory note | as | the non-perishing | so | debt | like | action | and
+
+218.2 caturvidho dhātutaḥ sa prakṛtyâvyākṛtaś ca saḥ || 17.14  
+🚹⨀①🆎(catur+vidha) ⏏️(dhātutas) *️⃣🤟🚹⨀①(tad) 🚺⨀③(prakṛti) 🚹⨀①🔽(ta)🆎(na+vyākṛta) ⏏️(ca) *️⃣🤟🚹⨀①(tad)  
+fourfold | in terms of component | it | by nature | indeterminate | and | it
+
+219.1 prahāṇato na praheyo bhāvanāheya eva vā |  
+⏏️(prahāṇatas) ⏏️(na) 🚹⨀①🔽(ya)(praheya) 🚹⨀①🔽(ya)🆎(bhāvanā+heya) ⏏️(eva) ⏏️(vā)  
+by abandonment | not | to be abandoned | to be abandoned by cultivation | only | or
+
+219.2 tasmād avipraṇāśena jāyate karmaṇāṃ phalam || 17.15  
+⏏️(tasmāt) 🚹⨀③🆎(na+vipraṇāśa) 🔵⨀🤟▶️(jāyate) 🚻⨂⑥(karman) 🚻⨀①(phala)  
+therefore | by the non-perishing | is born | of actions | fruit
+
+220.1 prahāṇataḥ praheyaḥ syāt karmaṇaḥ saṃkrameṇa vā |  
+⏏️(prahāṇatas) 🚹⨀①🔽(ya)(praheya) 🟢⨀🤟⏯(asti) 🚻⨀⑤(karman) 🚹⨀③(saṃkrama) ⏏️(vā)  
+by abandonment | to be abandoned | were | of action | by transference | or
+
+220.2 yadi doṣāḥ prasajyeraṃs tatra karmavadhādayaḥ || 17.16  
+⏏️(yadi) 🚹⨂①(doṣa) 🔴⨂🤟⏯(prasajyate) ⏏️(tatra) 🚹⨂①🆎(karmavat+hādi)  
+if | faults | would follow | in that case | destruction of action and so forth
+
+221.1 sarveṣāṃ visabhāgānāṃ sabhāgānāṃ ca karmaṇām |  
+*️⃣🤟🚹⨂⑥(sarva) 🚹⨂⑥(visabhāga) 🚹⨂⑥🆎(sa+bhāga) ⏏️(ca) 🚻⨂⑥(karman)  
+of all | of dissimilar | of similar | and | of actions
+
+221.2 pratisaṃdhau sadhātūnām eka utpadyate tu saḥ || 17.17  
+🚹⨀⑦(pratisaṃdhi) 🚹⨂⑥🆎(sa+dhātu) *️⃣🤟🚹⨀①(eka) 🔵⨀🤟▶️(utpadyate) ⏏️(tu) *️⃣🤟🚹⨀①(tad)  
+at rebirth | of those with the same component | one | arises | but | it
+
+222.1 karmaṇaḥ karmaṇo dṛṣṭe dharma utpadyate tu saḥ |  
+🚻⨀⑤(karman) 🚻⨀⑤(karman) 🚹⨀⑦🔽(ta)(dṛṣṭa) 🚹⨀①(dharma) 🔵⨀🤟▶️(utpadyate) ⏏️(tu) *️⃣🤟🚹⨀①(tad)  
+of action | of action | in the present | in the life | arises | but | it
+
+222.2 dviprakārasya sarvasya vipakve ’pi ca tiṣṭhati || 17.18  
+🚹⨀⑥🆎(dvi+prakāra) *️⃣🤟🚹⨀⑥(sarva) 🚹⨀⑦🔽(ta)(vipakva) ⏏️(api) ⏏️(ca) 🟢⨀🤟▶️(tiṣṭhati)  
+of two kinds | of every | when ripened | even | and | remains
+
+223.1 phalavyatikramād vā sa maraṇād vā nirudhyate |  
+🚹⨀⑤🆎(phala+vyatikrama) ⏏️(vā) *️⃣🤟🚹⨀①(tad) 🚻⨀⑤(maraṇa) ⏏️(vā) 🔵⨀🤟▶️(nirudhyate)  
+from the passing beyond of the fruit | or | it | from death | or | ceases
+
+223.2 anāsravaṃ sāsravaṃ ca vibhāgaṃ tatra lakṣayet || 17.19  
+🚻⨀①🆎(na+āsrava) 🚻⨀①(sāsrava) ⏏️(ca) 🚹⨀②(vibhāga) ⏏️(tatra) 🟢⨀🤟⏯(lakṣayati)  
+without defilement | with defilement | and | division | there | one should discern
+
+224.1 śūnyatā ca na côcchedaḥ saṃsāraś ca na śāśvatam |  
+🚺⨀①(śūnyatā) ⏏️(ca) ⏏️(na) ⏏️(ca) 🚹⨀⑤(ucched) 🚹⨀①(saṃsāra) ⏏️(ca) ⏏️(na) 🚻⨀①(śāśvata)  
+emptiness | and | not | and | annihilation | cycle of rebirth | and | not | eternal
+
+224.2 karmaṇo ’vipraṇāśaś ca dharmo buddhena deśitaḥ || 17.20  
+🚻⨀⑤(karman) 🚹⨀①🆎(na+vipraṇāśa) ⏏️(ca) 🚹⨀①(dharma) 🚹⨀③(buddha) 🚹⨀①🔽(ta)(deśita)  
+of action | the non-perishing | and | teaching | by the Buddha | taught
+
+225.1 karma nôtpadyate kasmān niḥsvabhāvaṃ yatas tataḥ |  
+🚻⨀①(karman) ⏏️(na) 🔵⨀🤟▶️(utpadyate) *️⃣🤟🚹⨀⑤(kim) 🚻⨀①(niḥsvabhāva) ⏏️(yatas) ⏏️(tatas)  
+action | not | arises | why | without intrinsic nature | because | hence
+
+225.2 yasmāc ca tad anutpannaṃ na tasmād vipraṇaśyati || 17.21  
+⏏️(yasmāt) ⏏️(ca) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)🆎(na+utpanna) ⏏️(na) ⏏️(tasmāt) 🟢⨀🤟▶️(vipraṇaśyati)  
+since | and | that | unarisen | not | therefore | perishes
+
+226.1 karma svabhāvataś cet syāc chāśvataṃ syād asaṃśayam |  
+🚻⨀①(karman) ⏏️(svabhāvatas) ⏏️(cet) 🟢⨀🤟⏯(asti) 🚻⨀①(śāśvata) 🟢⨀🤟⏯(asti) 🚹⨀②🆎(na+saṃśaya)  
+action | by intrinsic nature | if | were | eternal | would be | without doubt
+
+226.2 akṛtaṃ ca bhavet karma kriyate na hi śāśvatam || 17.22  
+🚻⨀①🔽(ta)🆎(na+kṛta) ⏏️(ca) 🟢⨀🤟⏯(bhavati) 🚻⨀①(karman) 🔵⨀🤟▶️(kriyate) ⏏️(na) ⏏️(hi) 🚻⨀①(śāśvata)  
+not done | and | would be | action | is done | not | for | the eternal
+
+227.1 akṛtābhyāgamabhayaṃ syāt karmâkṛtakaṃ yadi |  
+🚻⨀①🆎(na+kṛta+abhyāgama+bhaya) 🟢⨀🤟⏯(asti) 🚻⨀①(karman) 🚻⨀①🆎(na+kṛtaka) ⏏️(yadi)  
+fear of meeting with what was not done | there would be | action | unmade | if
+
+227.2 abrahmacaryavāsaś ca doṣas tatra prasajyate || 17.23  
+🚹⨀①🆎(na+brahma+carya+vāsa) ⏏️(ca) 🚹⨀①(doṣa) ⏏️(tatra) 🔵⨀🤟▶️(prasajyate)  
+not dwelling in the optimal life | and | fault | in that case | follows
+
+228.1 vyavahārā virudhyante sarva eva na saṃśayaḥ |  
+🚹⨂①(vyavahāra) 🔵⨂🤟▶️(virudhyate) *️⃣🤟🚹⨀①(sarva) ⏏️(eva) ⏏️(na) 🚹⨀①🆎(sam+śaya)  
+conventions | are contradicted | all | indeed | no | doubt
+
+228.2 puṇyapāpakṛtāṃ naîva pravibhāgaś ca yujyate || 17.24  
+🚺⨀②🆎(puṇya+pāpa+kṛta) ⏏️(na) ⏏️(eva) 🚹⨀①(pravibhāga) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
+of the doers of merit and evil | not | indeed | differentiation | and | is tenable
+
+229.1 tad vipakvavipākaṃ ca punar eva vipakṣyati |  
+*️⃣🤟🚻⨀①(tad) 🚹⨀②🆎(vipakva+vipāka) ⏏️(ca) ⏏️(punar) ⏏️(eva) 🟢⨀🤟⏭(vipacati)  
+that | whose ripening has ripened | and | again | indeed | will ripen
+
+229.2 karma vyavasthitaṃ yasmāt tasmāt svābhāvikaṃ yadi || 17.25  
+🚻⨀①(karman) 🚻⨀①🔽(ta)(vyavasthita) ⏏️(yasmāt) ⏏️(tasmāt) 🚻⨀①(svābhāvika) ⏏️(yadi)  
+action | fixed | because | therefore | having intrinsic nature | if
+
+230.1 karma kleśātmakaṃ cêdaṃ te ca kleśā na tattvataḥ |  
+🚻⨀①(karman) 🚻⨀①🆎(kleśa+ātmaka) ⏏️(ca) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚹⨂①(tad) ⏏️(ca) 🚹⨂①(kleśa) ⏏️(na) ⏏️(tattvatas)  
+action | having the nature of defilement | and | this | those | and | defilements | not | in reality
+
+230.2 na cet te tattvataḥ kleśāḥ karma syāt tattvataḥ katham || 17.26  
+⏏️(na) ⏏️(cet) *️⃣🤟🚹⨂①(tad) ⏏️(tattvatas) 🚹⨂①(kleśa) 🚻⨀①(karman) 🟢⨀🤟⏯(asti) ⏏️(tattvatas) ⏏️(katham)  
+not | if | those | in reality | defilements | action | would be | in reality | how
+
+231.1 karma kleśāś ca dehānāṃ pratyayāḥ samudāhṛtāḥ |  
+🚻⨀①(karman) 🚹⨀⑤(kleśa) ⏏️(ca) 🚹⨂⑥(deha) 🚹⨂①(pratyaya) 🚹⨂①🔽(ta)(samudāhṛta)  
+action | defilements | and | of bodies | causes | declared
+
+231.2 karma kleśāś ca te śūnyā yadi deheṣu kā kathā || 17.27  
+🚻⨀①(karman) 🚹⨀⑤(kleśa) ⏏️(ca) *️⃣🤟🚹⨂①(tad) 🚺⨀①(śūnya) ⏏️(yadi) 🚹⨂⑦(deha) *️⃣🤟🚺⨀①(kim) ⏏️(kathā)  
+action | defilements | and | those | empty | if | about bodies | what | talk
+
+232.1 avidyānivṛto jantus tṛṣṇāsaṃyojanaś ca yaḥ |  
+🚹⨀①🔽(ta)🆎(avidyā+nivṛta) 🚹⨀①(jantu) 🚹⨀①🆎(tṛṣṇā+saṃyojana) ⏏️(ca) *️⃣🤟🚹⨀①(yad)  
+obscured by ignorance | creature | having the fetter of craving | and | who
+
+232.2 sa bhoktā sa ca no kartur anyo na ca sa eva saḥ ||  
+*️⃣🤟🚹⨀①(tad) 🚹⨀①(bhoktṛ) *️⃣🤟🚹⨀①(tad) ⏏️(ca) *️⃣👆⚧⨂②(asmad) 🚹⨀①(kartu) *️⃣🤟🚹⨀①(anya) ⏏️(na) ⏏️(ca) *️⃣🤟🚹⨀①(tad) ⏏️(eva) *️⃣🤟🚹⨀①(tad)  
+he | experiencer | he | and | not | than the agent | other | not | and | he | very | that one
+
+233.1 na pratyayasamutpannaṃ nâpratyayasamutthitam |  
+⏏️(na) 🚻⨀①🆎(pratyaya+samutpanna) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+pratyaya+samutthita)  
+not | arisen from causes | not | sprung up from non-causes
+
+233.2 asti yasmād idaṃ karma tasmāt kartâpi nâsty ataḥ || 17.29  
+🟢⨀🤟▶️(asti) ⏏️(yasmāt) *️⃣🤟🚻⨀①(idam) 🚻⨀①(karman) ⏏️(tasmāt) 🚹⨀①(kartṛ) ⏏️(api) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(atas)  
+exists | since | this | action | therefore | agent | too | not | exists | hence
+
+234.1 karma cen nâsti kartā ca kutaḥ syāt karmajaṃ phalam |  
+🚻⨀①(karman) ?(cen) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(kartṛ) ⏏️(ca) ⏏️(kutas) 🟢⨀🤟⏯(asti) 🚻⨀①(karmaja) 🚻⨀①(phala)  
+action | if | not | exists | agent | and | whence | would be | born of action | fruit
+
+234.2 asaty atha phale bhoktā kuta eva bhaviṣyati || 17.30  
+🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(atha) 🚻⨀⑦(phala) 🚹⨀①(bhoktṛ) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
+not existing | then | when the fruit | experiencer | from where | indeed | will be
+
+235.1 yathā nirmitakaṃ śāstā nirmimītârddhisaṃpadā |  
+⏏️(yathā) 🚹⨀②🔽(ka)🆎(nirmita+ka) 🚹⨀①(śāstṛ) 🟢⨀🤟⏯(nirmimīte) 🚺⨀③🆎(ṛddhi+sampad)  
+as | conjured figure | Śāstṛ | might conjure | by accomplishment of supernatural power
+
+235.2 nirmito nirmimītânyaṃ sa ca nirmitakaḥ punaḥ || 17.31  
+🚹⨀①🔽(ta)(nirmita) 🟢⨀🤟⏯(nirmimīte) *️⃣🤟🚹⨀②(anya) *️⃣🤟🚹⨀①(tad) ⏏️(ca) 🚹⨀①🔽(ka)🆎(nirmita+ka) ⏏️(punar)  
+conjured one | might conjure | another | that | and | conjured figure | again
+
+236.1 tathā nirmitakākāraḥ kartā yat karma tatkṛtam |  
+⏏️(tathā) 🚹⨀①🆎(nirmita+kākāra) 🚹⨀①(kartṛ) *️⃣🤟🚻⨀①(yad) 🚻⨀①(karman) 🚻⨀①🔽(ta)🆎(tad+kṛta)  
+so | having the form of a conjured figure | agent | which | action | done by that one
+
+236.2 tadyathā nirmitenânyo nirmito nirmitas tathā || 17.32  
+⏏️🆎(tad+yathā) 🚹⨀③🔽(ta)(nirmita) *️⃣🤟🚹⨀①(anya) 🚹⨀①🔽(ta)(nirmita) 🚹⨀①🔽(ta)(nirmita) ⏏️(tathā)  
+just as | by a conjured one | another | conjured one | conjured | so
+
+237.1 kleśāḥ karmāṇi dehāś ca kartāraś ca phalāni ca |  
+🚹⨂①(kleśa) 🚻⨂①(karman) 🚹⨀⑤(deha) ⏏️(ca) 🚹⨂①(kartṛ) ⏏️(ca) 🚻⨂①(phala) ⏏️(ca)  
+defilements | actions | bodies | and | agents | and | fruits | and
+
+237.2 gandharvanagarākārā marīcisvapnasaṃnibhāḥ || 17.33  
+🚹⨂①🆎(gandharva+nagara+ākāra) 🚺⨂①🆎(marīci+svapna+sa+nibhā)  
+having the form of a city of gandharvas | resembling a mirage and a dream
+
+
+## *Ātmadharmaparīkṣā nāmâṣṭādaśamaṃ prakaraṇam
+
+238.1 ātmā skandhā yadi bhaved udayavyayabhāg bhavet |  
+🚹⨀①(ātman) 🚹⨂①(skandha) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🚹⨀①🆎(udaya+vyaya+bhāj) 🟢⨀🤟⏯(bhavati)  
+self | collections | if | were | partaking of rise and fall | would be
+
+238.2 skandhebhyo ’nyo yadi bhaved bhaved askandhalakṣaṇaḥ || 18.1  
+🚹⨂④(skandha) *️⃣🤟🚹⨀①(anya) ⏏️(yadi) 🟢⨀🤟⏯(bhavati) 🟢⨀🤟⏯(bhavati) 🚹⨀①🆎(na+skandha+lakṣaṇa)  
+from the collections | other | if | were | would be | not having the characteristic of the collections
+
+239.1 ātmany asati câtmīyaṃ kuta eva bhaviṣyati |  
+🚹⨀⑦(ātman) 🚹⨀⑦🔽(at)🆎(na+sat) ⏏️(ca) 🚻⨀①(ātmīya) ⏏️(kutas) ⏏️(eva) 🟢⨀🤟⏭(bhavati)  
+when the self | not existing | and | what belongs to the self | from where | indeed | will be
+
+239.2 nirmamo nirahaṃkāraḥ śamād ātmātmanīyayoḥ || 18.2  
+🚹⨀①(nirmama) 🚹⨀①(nirahaṃkāra) 🚹⨀⑤(śama) 🚹⨁⑥🆎(ātman+ātmanīya)  
+without sense of mine | without I-making | from the calming | of self and what belongs to self
+
+240.1 nirmamo nirahaṃkāro yaś ca so ’pi na vidyate |  
+🚹⨀①(nirmama) 🚹⨀①(nirahaṃkāra) *️⃣🤟🚹⨀①(yad) ⏏️(ca) *️⃣🤟🚹⨀①(tad) ⏏️(api) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+without sense of mine | without I-making | who | and | he | too | not | is found
+
+240.2 nirmamaṃ nirahaṃkāraṃ yaḥ paśyati na paśyati || 18.3  
+🚻⨀①(nirmama) 🚻⨀①(nirahaṃkāra) *️⃣🤟🚹⨀①(yad) 🟢⨀🤟▶️(paśyati) ⏏️(na) 🟢⨀🤟▶️(paśyati)  
+one without sense of mine | without I-making | who | sees | not | sees
+
+241.1 mamêty aham iti kṣīṇe bahiś câdhyātmam eva ca |  
+*️⃣👆⚧⨀⑥(asmad) ⏏️(iti) *️⃣👆⚧⨀①(asmad) ⏏️(iti) 🚹⨀⑦🔽(ta)(kṣīṇa) ⏏️(bahis) ⏏️(ca) 🚻⨀①(adhyātma) ⏏️(eva) ⏏️(ca)  
+mine | thus | I | thus | when exhausted | outwardly | and | inwardly | indeed | and
+
+241.2 nirudhyata upādānaṃ tatkṣayāj janmanaḥ kṣayaḥ || 18.4  
+🔵⨀🤟▶️(nirudhyate) 🚻⨀①(upādāna) 🚹⨀⑤🆎(tad+kṣaya) 🚻⨀⑤(janman) 🚹⨀①(kṣaya)  
+ceases | fuel | from the exhaustion of that | of birth | exhaustion
+
+242.1 karmakleśakṣayān mokṣaḥ karmakleśā vikalpataḥ |  
+🚹⨂②🆎(karman+kleśa+kṣaya) 🚹⨀①(mokṣa) 🚹⨂①🆎(karman+kleśa) ⏏️(vikalpatas)  
+from the exhaustion of action and defilement | release | actions and defilements | from conceptualisation
+
+242.2 te prapañcāt prapañcas tu śūnyatāyāṃ nirudhyate || 18.5  
+*️⃣🤟🚹⨂①(tad) 🚹⨀⑤(prapañca) 🚹⨀①(prapañca) ⏏️(tu) 🚺⨀⑦(śūnyatā) 🔵⨀🤟▶️(nirudhyate)  
+those | from proliferation | proliferation | but | in emptiness | ceases
+
+243.1 ātmêty api prajñapitam anātmêty api deśitam |  
+🚹⨀①(ātman) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(ta)(prajñapita) 🚹⨀①(anātman) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(ta)(deśita)  
+self | thus | too | made known | not-self | thus | too | taught
+
+243.2 buddhair nâtmā na cânātmā kaścid ity api deśitam || 18.6  
+🚹⨂③(buddha) ⏏️(na) 🚹⨀①(ātman) ⏏️(na) ⏏️(ca) 🚹⨀①(anātman) *️⃣🤟🚹⨀①(kaścit) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(ta)(deśita)  
+by the Buddhas | not | self | not | and | not-self | any | thus | too | taught
+
+244.1 nivṛttam abhidhātavyaṃ nivṛttaś cittagocaraḥ |  
+🚻⨀①🔽(ta)(nivṛtta) 🚻⨀①🔽(tavya)(abhidhātavya) 🚹⨀①🔽(ta)(nivṛtta) 🚹⨀①🆎(citta+gocara)  
+stopped | what is to be expressed | stopped | range of the mind
+
+244.2 anutpannâniruddhā hi nirvāṇam iva dharmatā || 18.7  
+🚺⨀①🔽(ta)🆎(na+utpanna) 🚺⨀①🔽(ta)🆎(na+niruddha) ⏏️(hi) 🚻⨀①(nirvāṇa) ⏏️(iva) 🚺⨀①🔽(tā)(dharmatā)  
+unarisen | unceased | for | extinguishment | like | nature of phenomena
+
+245.1 sarvaṃ tathyaṃ na vā tathyaṃ tathyaṃ câtathyam eva ca |  
+*️⃣🤟🚻⨀①(sarva) 🚻⨀①(tathya) ⏏️(na) ⏏️(vā) 🚻⨀①(tathya) 🚻⨀①(tathya) ⏏️(ca) 🚻⨀①🆎(na+tathya) ⏏️(eva) ⏏️(ca)  
+everything | true | not | or | true | true | and | untrue | indeed | and
+
+245.2 naîvâtathyaṃ naîva tathyam etad buddhānuśāsanam || 18.8  
+⏏️(na) ⏏️(eva) 🚻⨀①🆎(na+tathya) ⏏️(na) ⏏️(eva) 🚻⨀①(tathya) *️⃣🤟🚻⨀①(etad) 🚻⨀①🆎(buddha+anuśāsana)  
+not | indeed | untrue | not | indeed | true | this | instruction of the Buddha
+
+246.1 aparapratyayaṃ śāntaṃ prapañcair aprapañcitam |  
+🚻⨀①🆎(na+para+pratyaya) 🚻⨀①🔽(ta)(śānta) 🚹⨂③(prapañca) 🚻⨀①🆎(na+prapañcita)  
+not having another as cause | peaceful | by proliferations | not proliferated
+
+246.2 nirvikalpam anānārtham etat tattvasya lakṣaṇam || 18.9  
+🚻⨀①(nirvikalpa) 🚻⨀①🆎(na+nānārtha) *️⃣🤟🚻⨀①(etad) 🚻⨀⑥🔽(tva)(tattva) 🚻⨀①(lakṣaṇa)  
+free from conceptualisation | not of diverse meanings | this | of reality | characteristic
+
+247.1 pratītya yad yad bhavati na hi tāvat tad eva tat |  
+🔽(ya)(pratyeti) *️⃣🤟🚻⨀①(yad) *️⃣🤟🚻⨀①(yad) 🟢⨀🤟▶️(bhavati) ⏏️(na) ⏏️(hi) ⏏️(tāvat) *️⃣🤟🚻⨀①(tad) ⏏️(eva) *️⃣🤟🚻⨀①(tad)  
+depending on | what | whatever | comes to be | not | indeed | to begin with | that | just | that
+
+247.2 na cânyad api tat tasmān nôcchinnaṃ nâpi śāśvatam || 18.10  
+⏏️(na) ⏏️(ca) *️⃣🤟🚻⨀①(anya) ⏏️(api) *️⃣🤟🚻⨀①(tad) ⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(ta)(ucchinna) ⏏️(na) ⏏️(api) 🚻⨀①(śāśvata)  
+not | and | other | either | that | therefore | not | cut off | not | either | eternal
+
+248.1 anekārtham anānārtham anucchedam aśāśvatam |  
+🚻⨀①(anekārtha) 🚻⨀①🆎(na+nānārtha) 🚹⨀②🆎(na+uccheda) 🚻⨀①🆎(na+śāśvata)  
+not of one meaning | not of diverse meanings | without annihilation | not eternal
+
+248.2 etat tal lokanāthānāṃ buddhānāṃ śāsanāmṛtam || 18.11  
+*️⃣🤟🚻⨀①(etad) *️⃣🤟🚻⨀①(tad) 🚹⨂⑥🆎(loka+nātha) 🚹⨂⑥(buddha) 🚻⨀①🔽(ta)🆎(śāsana+na+mṛta)  
+this | that | of the lokanātha | of the Buddhas | nectar of the teaching
+
+249.1 saṃbuddhānām anutpāde śrāvakāṇāṃ punaḥ kṣaye |  
+🚹⨂⑥(sambuddha) 🚹⨀⑦🆎(na+utpāda) 🚹⨂⑥(śrāvaka) ⏏️(punar) 🚹⨀⑦(kṣaya)  
+of the fully awakened ones | in the non-arising | of the śrāvaka | moreover | in the exhaustion
+
+249.2 jñānaṃ pratyekabuddhānām asaṃsargāt pravartate || 18.12  
+🚻⨀①(jñāna) 🚹⨂⑥🆎(pratyeka+buddha) 🚹⨀⑤🆎(na+saṃsarga) 🔵⨀🤟▶️(pravartate)  
+knowledge | of the pratyekabuddha | from non-conjunction | proceeds
+
+
+## Kālaparīkṣā nāmâikonaviṃśatitamaṃ prakaraṇam
+
+250.1 pratyutpanno ’nāgataś ca yady atītam apekṣya hi |  
+🚹⨀①🔽(ta)(pratyutpanna) 🚹⨀①🔽(ta)🆎(na+āgata) ⏏️(ca) ⏏️(yadi) 🚻⨀①🔽(ta)(atīta) 🔽(ya)(apekṣate) ⏏️(hi)  
+the present | the future | and | if | the past | in relation to | indeed
+
+250.2 pratyutpanno ’nāgataś ca kāle ’tīte bhaviṣyataḥ || 19.1  
+🚹⨀①🔽(ta)(pratyutpanna) 🚹⨀①🔽(ta)🆎(na+āgata) ⏏️(ca) 🚻⨀⑦(kāla) 🚹⨀⑦🔽(ta)(atīta) 🟢⨁🤟⏭(bhavati)  
+the present | the future | and | in time | past | both will be
+
+251.1 pratyutpanno ’nāgataś ca na stas tatra punar yadi |  
+🚹⨀①🔽(ta)(pratyutpanna) 🚹⨀①🔽(ta)🆎(na+āgata) ⏏️(ca) ⏏️(na) 🟢⨁🤟▶️(asti) ⏏️(tatra) ⏏️(punar) ⏏️(yadi)  
+the present | the future | and | not | both exist | there | moreover | if
+
+251.2 pratyutpanno ’nāgataś ca syātāṃ katham apekṣya tam || 19.2  
+🚹⨀①🔽(ta)(pratyutpanna) 🚹⨀①🔽(ta)🆎(na+āgata) ⏏️(ca) 🟢⨁🤟⏯(asti) ⏏️(katham) 🔽(ya)(apekṣate) *️⃣🤟🚹⨀②(tad)  
+the present | the future | and | both would be | how | in relation to | that
+
+252.1 anapekṣya punaḥ siddhir nâtītaṃ vidyate tayoḥ |  
+🔽(ya)(anapekṣate) ⏏️(punar) 🚺⨀①(siddhi) ⏏️(na) 🚻⨀①🔽(ta)(atīta) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚹⨁⑥(tad)  
+without relation to | moreover | establishment | not | the past | is found | of those two
+
+252.2 pratyutpanno ’nāgataś ca tasmāt kālo na vidyate || 19.3  
+🚹⨀①🔽(ta)(pratyutpanna) 🚹⨀①🔽(ta)🆎(na+āgata) ⏏️(ca) ⏏️(tasmāt) 🚹⨀①(kāla) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+the present | the future | and | therefore | time | not | is found
+
+253.1 etenaîvâvaśiṣṭau dvau krameṇa parivartakau |  
+*️⃣🤟🚹⨀③(etad) ⏏️(eva) 🚹⨁①🔽(ta)(avaśiṣṭa) 🚹⨁①(dvi) ⏏️(krameṇa) 🚹⨁①(parivartaka)  
+by this | very | remaining | two | by procedure | transposed
+
+253.2 uttamādhamamadhyādīn ekatvādīṃś ca lakṣayet || 19.4  
+🚹⨂②🆎(uttamādhama+madhya+ādi) 🚹⨂②🆎(ekatva+ādi) ⏏️(ca) 🟢⨀🤟⏯(lakṣayati)  
+highest, lowest, middle and the rest | oneness and the rest | and | one should observe
+
+254.1 nâsthito gṛhyate kālaḥ sthitaḥ kālo na vidyate |  
+⏏️(na) 🚹⨀①🔽(ta)🆎(na+sthita) 🔵⨀🤟▶️(gṛhyate) 🚹⨀①(kāla) 🚹⨀①🔽(ta)(sthita) 🚹⨀①(kāla) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not | not abiding | is grasped | time | abiding | time | not | is found
+
+254.2 yo gṛhyetâgṛhītaś ca kālaḥ prajñapyate katham || 19.5  
+*️⃣🤟🚹⨀①(yad) 🔴⨀🤟⏯(gṛhyate) 🚹⨀①🔽(ta)🆎(na+gṛhīta) ⏏️(ca) 🚹⨀①(kāla) 🔵⨀🤟▶️(prajñapyate) ⏏️(katham)  
+which | could be grasped | not grasped | and | time | is designated | how
+
+255.1 bhāvaṃ pratītya kālaś cet kālo bhāvād ṛte kutaḥ |  
+🚹⨀②(bhāva) 🔽(ya)(pratyeti) 🚹⨀①(kāla) ⏏️(cet) 🚹⨀①(kāla) 🚹⨀⑤(bhāva) ⏏️(ṛte) ⏏️(kutas)  
+an existent | depending on | time | if | time | from an existent | apart | from where
+
+255.2 na ca kaścana bhāvo ’sti kutaḥ kālo bhaviṣyati || 19.6  
+⏏️(na) ⏏️(ca) *️⃣🤟🚹⨀①(kaścana) 🚹⨀①(bhāva) 🟢⨀🤟▶️(asti) ⏏️(kutas) 🚹⨀①(kāla) 🟢⨀🤟⏭(bhavati)  
+not | and | any | existent | exists | from where | time | will be
+
+
+## *Hetuphalaparīkṣā nāma viṃśatitamaṃ prakaraṇam
+
+256.1 hetoś ca pratyayānāṃ ca sāmagryā jāyate yadi |  
+🚹⨀⑤(hetu) ⏏️(ca) 🚹⨂⑥(pratyaya) ⏏️(ca) 🚺⨀③(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(yadi)  
+of the primary primary cause | and | of the causes | and | from the assemblage | is born | if
+
+256.2 phalam asti ca sāmagryāṃ sāmagryā jāyate katham || 20.1  
+🚻⨀①(phala) 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀⑦(sāmagrī) 🚺⨀③(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(katham)  
+fruit | exists | and | in the assemblage | from the assemblage | is born | how
+
+257.1 hetoś ca pratyayānāṃ ca sāmagryā jāyate yadi |  
+🚹⨀⑤(hetu) ⏏️(ca) 🚹⨂⑥(pratyaya) ⏏️(ca) 🚺⨀③(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(yadi)  
+of the primary primary cause | and | of the causes | and | from the assemblage | is born | if
+
+257.2 phalaṃ nâsti ca sāmagryāṃ sāmagryā jāyate katham || 20.2  
+🚻⨀①(phala) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(ca) 🚺⨀⑦(sāmagrī) 🚺⨀③(sāmagrī) 🔵⨀🤟▶️(jāyate) ⏏️(katham)  
+fruit | not | exists | and | in the assemblage | from the assemblage | is born | how
+
+258.1 hetoś ca pratyayānāṃ ca sāmagryām asti cet phalam |  
+🚹⨀⑤(hetu) ⏏️(ca) 🚹⨂⑥(pratyaya) ⏏️(ca) 🚺⨀⑦(sāmagrī) 🟢⨀🤟▶️(asti) ⏏️(cet) 🚻⨀①(phala)  
+of the primary primary cause | and | of the causes | and | in the assemblage | exists | if | fruit
+
+258.2 gṛhyeta nanu sāmagryāṃ sāmagryāṃ ca na gṛhyate || 20.3  
+🔴⨀🤟⏯(gṛhyate) ⏏️(nanu) 🚺⨀⑦(sāmagrī) 🚺⨀⑦(sāmagrī) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(gṛhyate)  
+would be grasped | surely | in the assemblage | in the assemblage | and | not | is grasped
+
+259.1 hetoś ca pratyayānāṃ ca sāmagryāṃ nâsti cet phalam |  
+🚹⨀⑤(hetu) ⏏️(ca) 🚹⨂⑥(pratyaya) ⏏️(ca) 🚺⨀⑦(sāmagrī) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(cet) 🚻⨀①(phala)  
+of the primary primary cause | and | of the causes | and | in the assemblage | not | exists | if | fruit
+
+259.2 hetavaḥ pratyayāś ca syur ahetupratyayaiḥ samāḥ || 20.4  
+🚹⨂①(hetu) 🟢⨀🤘↩️(pratiyāti) ⏏️(ca) 🟢⨂🤟⏯(asti) 🚹⨂③🆎(na+hetu+pratyaya) *️⃣🤟🚹⨂①(sama)  
+primary primary cause | causes | and | would be | with what are not primary primary cause and primary cause | equal
+
+260.1 hetuṃ phalasya dattvā ca yadi hetur nirudhyate |  
+🚹⨀②(hetu) 🚻⨀⑥(phala) 🔽(tvā)(yacchati) ⏏️(ca) ⏏️(yadi) 🚹⨀①(hetu) 🔵⨀🤟▶️(nirudhyate)  
+primary primary cause | to the fruit | having given | and | if | primary primary cause | ceases
+
+260.2 yad dattaṃ yan nirudhaṃ ca hetor ātmadvayaṃ bhavet || 20.5  
+*️⃣🤟🚻⨀①(yad) 🚻⨀①🔽(ta)(datta) 🚹⨀①🔽(at)(yat) 🚹⨀②(nirudh) ⏏️(ca) 🚹⨀⑤(hetu) 🚻⨀①🆎(ātman+dvaya) 🟢⨀🤟⏯(bhavati)  
+what | given | what | ceased | and | of the primary primary cause | pair of selves | would be
+
+261.1 hetuṃ phalasyâdattvā ca yadi hetur nirudhyate |  
+🚹⨀②(hetu) 🚻⨀⑥(phala) 🔽(tvā)🆎(na+yacchati+tvā) ⏏️(ca) ⏏️(yadi) 🚹⨀①(hetu) 🔵⨀🤟▶️(nirudhyate)  
+primary primary cause | to the fruit | not having given | and | if | primary primary cause | ceases
+
+261.2 hetau niruddhe jātaṃ tat phalam āhetukaṃ bhavet || 20.6  
+🚺⨀⑦(heti) 🚹⨀⑦🔽(ta)(niruddha) 🚻⨀①🔽(ta)(jāta) *️⃣🤟🚻⨀①(tad) 🚻⨀①(phala) 🚻⨀①(āhetuka) 🟢⨀🤟⏯(bhavati)  
+when the primary cause | has ceased | born | that | fruit | without a primary cause | would be
+
+262.1 phalaṃ sahaîva sāmagryā yadi prādurbhavet punaḥ |  
+🚻⨀①(phala) ⏏️(saha) ⏏️(eva) 🚺⨀③(sāmagrī) ⏏️(yadi) 🟢⨀🤟⏯(prādurbhavati) ⏏️(punar)  
+fruit | together | indeed | with the assemblage | if | were to appear | moreover
+
+262.2 ekakālau prasajyete janako yaś ca janyate || 20.7  
+🚹⨁①🆎(eka+kāla) 🔵⨁🤟▶️(prasajyate) 🚹⨀①(janaka) *️⃣🤟🚹⨀①(yad) ⏏️(ca) 🔵⨀🤟▶️(jāyate)  
+of one time | follow as a consequence | producer | which | and | is produced
+
+263.1 pūrvam eva ca sāmagryāḥ phalaṃ prādurbhaved yadi |  
+*️⃣🤟🚻⨀①(pūrva) ⏏️(eva) ⏏️(ca) 🚺⨀⑤(sāmagrī) 🚻⨀①(phala) 🟢⨀🤟⏯(prādurbhavati) ⏏️(yadi)  
+earlier | indeed | and | than the assemblage | fruit | were to appear | if
+
+263.2 hetupratyayanirmuktaṃ phalam āhetukaṃ bhavet || 20.8  
+🚻⨀①🔽(ta)🆎(hetu+pratyaya+nirmukta) 🚻⨀①(phala) 🚻⨀①(āhetuka) 🟢⨀🤟⏯(bhavati)  
+freed from primary primary cause and primary cause | fruit | without a primary cause | would be
+
+264.1 niruddhe cet phalaṃ hetau hetoḥ saṃkramaṇaṃ bhavet |  
+🚹⨀⑦🔽(ta)(niruddha) ⏏️(cet) 🚻⨀①(phala) 🚺⨀⑦(heti) 🚹⨀⑤(hetu) 🚻⨀①(saṃkramaṇa) 🟢⨀🤟⏯(bhavati)  
+has ceased | if | fruit | when the primary cause | of the primary primary cause | transference | would be
+
+264.2 pūrvajātasya hetoś ca punarjanma prasajyate || 20.9  
+🚹⨀⑥🔽(ta)🆎(pūrva+jāta) 🚹⨀⑤(hetu) ⏏️(ca) 🚻⨀①🆎(punar+janman) 🔵⨀🤟▶️(prasajyate)  
+of the previously born | of the primary primary cause | and | birth again | follows as a consequence
+
+265.1 janayet phalam utpannaṃ niruddho ’staṃgataḥ katham |  
+🟢⨀🤟⏯(janayati) 🚻⨀①(phala) 🚻⨀①🔽(ta)(utpanna) 🚹⨀①🔽(ta)(niruddha) 🚹⨀①🔽(ta)🆎(asta+gata) ⏏️(katham)  
+could produce | fruit | arisen | ceased | gone to its setting | how
+
+265.2 hetus tiṣṭhann api kathaṃ phalena janayed vṛtaḥ || 20.10  
+🚹⨀①(hetu) 🚹⨀①🔽(at)(tiṣṭhat) ⏏️(api) ⏏️(katham) 🚻⨀③(phala) 🟢⨀🤟⏯(janayati) 🚹⨀①🔽(ta)(vṛta)  
+primary primary cause | remaining | even | how | by the fruit | could produce | enveloped
+
+266.1 athâvṛtaḥ phalenâsau katamaj janayet phalam |  
+⏏️(atha) 🚹⨀①🔽(ta)🆎(na+vṛta) 🚻⨀③(phala) *️⃣🤟🚹⨀①(adas) *️⃣🤟🚻⨀①(katama) 🟢⨀🤟⏯(janayati) 🚻⨀①(phala)  
+then | not enveloped | by the fruit | that | which | could produce | fruit
+
+266.2 na hy adṛṣṭvā ca dṛṣṭvā ca hetur janayate phalam || 20.11  
+⏏️(na) ⏏️(hi) 🔽(tvā)🆎(na+paśyati) ⏏️(ca) 🔽(tvā)(paśyati) ⏏️(ca) 🚹⨀①(hetu) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+not | for | not having seen | and | having seen | and | primary primary cause | produces | fruit
+
+267.1 nâtītasya hy atītena phalasya saha hetunā |  
+⏏️(na) 🚹⨀⑥🔽(ta)(atīta) ⏏️(hi) 🚹⨀③🔽(ta)(atīta) 🚻⨀⑥(phala) ⏏️(saha) 🚹⨀③(hetu)  
+not | past | for | past | of a fruit | together | with a primary primary cause
+
+267.2 nâjātena na jātena saṃgatir jātu vidyate || 20.12  
+⏏️(na) 🚹⨀③🔽(ta)🆎(na+jāta) ⏏️(na) 🚹⨀③🔽(ta)(jāta) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
+not | with an unborn one | not | with a born one | meeting | ever | is found
+
+268.1 nâjātasya hy ajātena phalasya saha hetunā |  
+⏏️(na) 🚹⨀⑥🔽(ta)🆎(na+jāta) ⏏️(hi) 🚹⨀③🔽(ta)🆎(na+jāta) 🚻⨀⑥(phala) ⏏️(saha) 🚹⨀③(hetu)  
+not | unborn | for | unborn | of a fruit | together | with a primary primary cause
+
+268.2 nâtītena na jātena saṃgatir jātu vidyate || 20.13  
+⏏️(na) 🚹⨀③🔽(ta)(atīta) ⏏️(na) 🚹⨀③🔽(ta)(jāta) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
+not | with a past one | not | with a born one | meeting | ever | is found
+
+269.1 na jātasya hi jātena phalasya saha hetunā |  
+⏏️(na) 🚹⨀⑥🔽(ta)(jāta) ⏏️(hi) 🚹⨀③🔽(ta)(jāta) 🚻⨀⑥(phala) ⏏️(saha) 🚹⨀③(hetu)  
+not | born | for | born | of a fruit | together | with a primary primary cause
+
+269.2 nâjātena na naṣṭena saṃgatir jātu vidyate || 20.14  
+⏏️(na) 🚹⨀③🔽(ta)🆎(na+jāta) ⏏️(na) 🚹⨀③🔽(ta)(naṣṭa) 🚺⨀①(saṃgati) ⏏️(jātu) 🔵⨀🤟▶️(vidyate)  
+not | with an unborn one | not | with a perished one | meeting | ever | is found
+
+270.1 asatyāṃ saṃgatau hetuḥ kathaṃ janayate phalam |  
+🚺⨂⑥🔽(at)🆎(na+sat) 🚹⨁①🔽(ta)(saṃgata) 🚹⨀①(hetu) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+not existing | when the meeting | primary primary cause | how | produces | fruit
+
+270.2 satyāṃ vā saṃgatau hetuḥ kathaṃ janayate phalam || 20.15  
+🚺⨂⑥🔽(at)(sat) ⏏️(vā) 🚹⨁①🔽(ta)(saṃgata) 🚹⨀①(hetu) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+existing | or | when the meeting | primary primary cause | how | produces | fruit
+
+271.1 hetuḥ phalena śūnyaś cet kathaṃ janayate phalam |  
+🚹⨀①(hetu) 🚻⨀③(phala) 🚹⨀①(śūnya) ⏏️(cet) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+primary primary cause | of the fruit | empty | if | how | produces | fruit
+
+271.2 hetuḥ phalenâśūnyaś cet kathaṃ janayate phalam || 20.16  
+🚹⨀①(hetu) 🚻⨀③(phala) 🚹⨀①🆎(na+śūnya) ⏏️(cet) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+primary primary cause | of the fruit | not empty | if | how | produces | fruit
+
+272.1 phalaṃ nôtpatsyate ’śūnyam aśūnyaṃ na nirotsyate |  
+🚻⨀①(phala) ⏏️(na) 🔵⨀🤟⏭(utpadyate) 🚻⨀①🆎(na+śūnya) 🚻⨀①🆎(na+śūnya) ⏏️(na) 🔵⨀🤟⏭(nirundhe)  
+fruit | not | will arise | not empty | not empty | not | will cease
+
+272.2 aniruddham anutpannam aśūnyaṃ tad bhaviṣyati || 20.17  
+🚻⨀①🔽(ta)🆎(na+niruddha) 🚻⨀①🔽(ta)🆎(na+utpanna) 🚻⨀①🆎(na+śūnya) *️⃣🤟🚻⨀①(tad) 🟢⨀🤟⏭(bhavati)  
+unceased | unarisen | not empty | that | will be
+
+273.1 katham utpatsyate śūnyaṃ kathaṃ śūnyaṃ nirotsyate |  
+⏏️(katham) 🔵⨀🤟⏭(utpadyate) 🚻⨀①(śūnya) ⏏️(katham) 🚻⨀①(śūnya) 🔵⨀🤟⏭(nirundhe)  
+how | will arise | empty | how | empty | will cease
+
+273.2 śūnyam apy aniruddhaṃ tad anutpannaṃ prasajyate || 20.18  
+🚻⨀①(śūnya) ⏏️(api) 🚻⨀①🔽(ta)🆎(na+niruddha) *️⃣🤟🚻⨀①(tad) 🚻⨀①🔽(ta)🆎(na+utpanna) 🔵⨀🤟▶️(prasajyate)  
+empty | too | unceased | that | unarisen | follows as a consequence
+
+274.1 hetoḥ phalasya caîkatvaṃ na hi jātûpapadyate |  
+🚹⨀⑤(hetu) 🚻⨀⑥(phala) ⏏️(ca) 🚻⨀①🔽(tva)(aikatva) ⏏️(na) ⏏️(hi) ⏏️(jātu) 🔵⨀🤟▶️(upapadyate)  
+of the primary primary cause | of the fruit | and | oneness | not | indeed | ever | is tenable
+
+274.2 hetoḥ phalasya cânyatvaṃ na hi jātûpapadyate || 20.19  
+🚹⨀⑤(hetu) 🚻⨀⑥(phala) ⏏️(ca) 🚻⨀①🔽(tva)(anyatva) ⏏️(na) ⏏️(hi) ⏏️(jātu) 🔵⨀🤟▶️(upapadyate)  
+of the primary primary cause | of the fruit | and | otherness | not | indeed | ever | is tenable
+
+275.1 ekatve phalahetvoḥ syād aikyaṃ janakajanyayoḥ |  
+🚻⨀⑦(ekatva) 🚹⨁⑥🆎(phala+hetu) 🟢⨀🤟⏯(asti) 🚻⨀①(aikya) 🚹⨁⑥🔽(ya)🆎(janaka+janya)  
+in the oneness | of fruit and primary primary cause | there would be | identity | of producer and produced
+
+275.2 pṛthaktve phalahetvoḥ syāt tulyo hetur ahetunā || 20.20  
+🚻⨀⑦🔽(tva)(pṛthaktva) 🚹⨁⑥🆎(phala+hetu) 🟢⨀🤟⏯(asti) 🚹⨀①(tulya) 🚹⨀①(hetu) 🚹⨀③🆎(na+hetu)  
+in separateness | of fruit and primary primary cause | would be | equal | primary primary cause | with what is not a primary primary cause
+
+276.1 phalaṃ svabhāvasadbhūtaṃ kiṃ hetur janayiṣyati |  
+🚻⨀①(phala) 🚻⨀①🆎(sva+bhāva+sad+bhūta) *️⃣🤟🚻⨀①(kim) 🚹⨀①(hetu) 🟢⨀🤟⏭(janayati)  
+fruit | really existing by intrinsic nature | what | primary primary cause | will produce
+
+276.2 phalaṃ svabhāvāsadbhūtaṃ kiṃ hetur janayiṣyati || 20.21  
+🚻⨀①(phala) 🚻⨀①🔽(ta)🆎(sva+bhāva+na+sat+bhūta) *️⃣🤟🚻⨀①(kim) 🚹⨀①(hetu) 🟢⨀🤟⏭(janayati)  
+fruit | not really existing by intrinsic nature | what | primary primary cause | will produce
+
+277.1 na câjanayamānasya hetutvam upapadyate |  
+⏏️(na) ⏏️(ca) 🚹⨀⑥🔽(māna)🆎(na+janayamāna) 🚻⨀①🔽(tva)(hetutva) 🔵⨀🤟▶️(upapadyate)  
+not | and | of one not producing | state of being a primary primary cause | is tenable
+
+277.2 hetutvānupapattau ca phalaṃ kasya bhaviṣyati || 20.22  
+🚺⨀⑦🆎(hetutva+na+upapatti) ⏏️(ca) 🚻⨀①(phala) *️⃣🤟🚹⨀⑥(kim) 🟢⨀🤟⏭(bhavati)  
+in the untenability of the state of being a primary cause | and | fruit | of what | will be
+
+278.1 na ca pratyayahetūnām iyam ātmānam ātmanā |  
+⏏️(na) ⏏️(ca) 🚹⨂⑥🆎(pratyaya+hetu) *️⃣🤟🚺⨀①(idam) 🚹⨀②(ātman) 🚹⨀③(ātman)  
+not | and | of primary cause and primary primary cause | this | its own self | by its own self
+
+278.2 yā sāmagrī janayate kathaṃ janayate phalam || 20.23  
+*️⃣🤟🚺⨀①(yad) 🚺⨀①(sāmagrī) 🟢⨀🤟▶️(janayati) ⏏️(katham) 🟢⨀🤟▶️(janayati) 🚻⨀①(phala)  
+which | assemblage | produces | how | produces | fruit
+
+279.1 na sāmagrīkṛtaṃ tasmān nâsāmagrīkṛtaṃ phalam |  
+⏏️(na) 🚻⨀①🔽(ta)🆎(sāmagrī+kṛta) ⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(ta)🆎(na+sāmagrī+kṛta) 🚻⨀①(phala)  
+not | made by an assemblage | therefore | not | made by a non-assemblage | fruit
+
+279.2 asti pratyayasāmagrī kuta eva phalaṃ vinā || 20.24  
+🟢⨀🤟▶️(asti) 🚺⨀①🆎(pratyaya+sāmagrī) ⏏️(kutas) ⏏️(eva) 🚻⨀①(phala) ⏏️(vinā)  
+exists | assemblage of causes | whence | indeed | fruit | without
+
+
+## Saṃbhavavibhavaparīkṣā nāmâikaviṃśatitamaṃ prakaraṇam
+
+280.1 vinā vā saha vā nâsti vibhavaḥ saṃbhavena vai |  
+⏏️(vinā) ⏏️(vā) ⏏️(saha) ⏏️(vā) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨂①(vibhu) 🚹⨀③(saṃbhava) ⏏️(vai)  
+without | or | together | or | not | exists | passing away | with coming to be | surely
+
+280.2 vinā vā saha vā nâsti saṃbhavo vibhavena vai || 21.1  
+⏏️(vinā) ⏏️(vā) ⏏️(saha) ⏏️(vā) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(saṃbhava) 🚹⨀③(vibhava) ⏏️(vai)  
+without | or | together | or | not | exists | coming to be | with passing away | surely
+
+281.1 bhaviṣyati kathaṃ nāma vibhavaḥ saṃbhavaṃ vinā |  
+🟢⨀🤟⏭(bhavati) ⏏️(katham) ⏏️(nāma) 🚹⨂①(vibhu) 🚹⨀②(saṃbhava) ⏏️(vinā)  
+will be | how | indeed | passing away | coming to be | without
+
+281.2 vinaîva janma maraṇaṃ vibhavo nôdbhavaṃ vinā || 21.2  
+⏏️(vinā) ⏏️(eva) 🚻⨀①(janman) 🚻⨀①(maraṇa) 🚹⨂①(vibhu) ⏏️(na) 🚹⨀②(udbhava) ⏏️(vinā)  
+without | indeed | birth | death | passing away | not | arising | without
+
+282.1 saṃbhavenaîva vibhavaḥ kathaṃ saha bhaviṣyati |  
+🚹⨀③(saṃbhava) ⏏️(eva) 🚹⨂①(vibhu) ⏏️(katham) ⏏️(saha) 🟢⨀🤟⏭(bhavati)  
+with coming to be | indeed | passing away | how | together | will be
+
+282.2 na janma maraṇaṃ caîva tulyakālaṃ hi vidyate || 21.3  
+⏏️(na) 🚻⨀①(janman) 🚻⨀①(maraṇa) ⏏️(ca) ⏏️(eva) 🚻⨀①🆎(tulya+kāla) ⏏️(hi) 🔵⨀🤟▶️(vidyate)  
+not | birth | death | and | indeed | of the same time | for | is found
+
+283.1 bhaviṣyati kathaṃ nāma saṃbhavo vibhavaṃ vinā |  
+🟢⨀🤟⏭(bhavati) ⏏️(katham) ⏏️(nāma) 🚹⨀①(saṃbhava) 🚹⨀②(vibhava) ⏏️(vinā)  
+will be | how | indeed | coming to be | passing away | without
+
+283.2 anityatā hi bhāveṣu na kadācin na vidyate || 21.4  
+🚺⨀①🆎(na+nityatā) ⏏️(hi) 🚹⨂⑦(bhāva) ⏏️(na) 🚹⨀①🆎(kadā+na+cit) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+impermanence | for | in existents | not | ever | not | is found
+
+284.1 saṃbhavo vibhavenaîva kathaṃ saha bhaviṣyati |  
+🚹⨀①(saṃbhava) 🚹⨀③(vibhava) ⏏️(eva) ⏏️(katham) ⏏️(saha) 🟢⨀🤟⏭(bhavati)  
+coming to be | with passing away | indeed | how | together | will be
+
+284.2 na janma maraṇaṃ caîva tulyakālaṃ hi vidyate || 21.5  
+⏏️(na) 🚻⨀①(janman) 🚻⨀①(maraṇa) ⏏️(ca) ⏏️(eva) 🚻⨀①🆎(tulya+kāla) ⏏️(hi) 🔵⨀🤟▶️(vidyate)  
+not | birth | death | and | indeed | of the same time | for | is found
+
+285.1 sahânyonyena vā siddhir vinânyonyena vā yayoḥ |  
+⏏️(saha) 🚹⨀③(anyonya) ⏏️(vā) 🚺⨀①(siddhi) ⏏️(vinā) 🚹⨀③(anyonya) ⏏️(vā) *️⃣🤟🚹⨁⑥(yad)  
+together | with each other | or | establishment | without | each other | or | of which two
+
+285.2 na vidyate tayoḥ siddhiḥ kathaṃ nu khalu vidyate || 21.6  
+⏏️(na) 🔵⨀🤟▶️(vidyate) *️⃣🤟🚹⨁⑥(tad) 🚺⨀①(siddhi) ⏏️(katham) ⏏️(nu) ⏏️(khalu) 🔵⨀🤟▶️(vidyate)  
+not | is found | of those two | establishment | how | now | indeed | is found
+
+286.1 kṣayasya saṃbhavo nâsti nâkṣayasyâsti saṃbhavaḥ |  
+🚹⨀⑥(kṣaya) 🚹⨀①(saṃbhava) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) 🚹⨀⑥🆎(na+kṣaya) 🟢⨀🤟▶️(asti) 🚹⨀①(saṃbhava)  
+of the perishing | coming to be | not | exists | not | of the non-perishing | exists | coming to be
+
+286.2 kṣayasya vibhavo nâsti vibhavo nâkṣayasya ca || 21.7  
+🚹⨀⑥(kṣaya) 🚹⨂①(vibhu) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨂①(vibhu) ⏏️(na) 🚹⨀⑥🆎(na+kṣaya) ⏏️(ca)  
+of the perishing | passing away | not | exists | passing away | not | of the non-perishing | and
+
+287.1 saṃbhavaṃ vibhavaṃ caîva vinā bhāvo na vidyate |  
+🚹⨀②(saṃbhava) 🚹⨀②(vibhava) ⏏️(ca) ⏏️(eva) ⏏️(vinā) 🚹⨀①(bhāva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+coming to be | passing away | and | indeed | without | existent | not | is found
+
+287.2 saṃbhavo vibhavaś caîva vinā bhāvān na vidyate || 21.8  
+🚹⨀①(saṃbhava) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(eva) ⏏️(vinā) 🚹⨂②(bhāva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+coming to be | passing away | and | indeed | without | an existent | not | is found
+
+288.1 saṃbhavo vibhavaś caîva na śūnyasyôpapadyate |  
+🚹⨀①(saṃbhava) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(eva) ⏏️(na) 🚹⨀⑥(śūnya) 🔵⨀🤟▶️(upapadyate)  
+coming to be | passing away | and | indeed | not | of the empty | is tenable
+
+288.2 saṃbhavo vibhavaś caîva nâśūnyasyôpapadyate || 21.9  
+🚹⨀①(saṃbhava) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(eva) ⏏️(na) 🚹⨀⑥🆎(na+śūnya) 🔵⨀🤟▶️(upapadyate)  
+coming to be | passing away | and | indeed | not | of the non-empty | is tenable
+
+289.1 saṃbhavo vibhavaś caîva naîka ity upapadyate |  
+🚹⨀①(saṃbhava) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(eva) ⏏️(na) *️⃣🤟🚹⨀①(eka) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
+coming to be | passing away | and | indeed | not | one | thus | is tenable
+
+289.2 saṃbhavo vibhavaś caîva na nānêty upapadyate || 21.10  
+🚹⨀①(saṃbhava) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(eva) ⏏️(na) ⏏️(nānā) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
+coming to be | passing away | and | indeed | not | different | thus | is tenable
+
+290.1 dṛśyate saṃbhavaś caîva vibhavaś cêti te bhavet |  
+🔵⨀🤟▶️(dṛśyate) 🚹⨀①(saṃbhava) ⏏️(ca) ⏏️(eva) 🚹⨂①(vibhu) ⏏️(ca) ⏏️(iti) *️⃣🤟🚹⨂①(tad) 🟢⨀🤟⏯(bhavati)  
+is seen | coming to be | and | indeed | passing away | and | thus | to you | might be
+
+290.2 dṛśyate saṃbhavaś caîva mohād vibhava eva ca || 21.11  
+🔵⨀🤟▶️(dṛśyate) 🚹⨀①(saṃbhava) ⏏️(ca) ⏏️(eva) 🚹⨀⑤(moha) 🚹⨀①(vibhava) ⏏️(eva) ⏏️(ca)  
+is seen | coming to be | and | indeed | from delusion | passing away | indeed | and
+
+291.1 na bhāvāj jāyate bhāvo ’bhāvo bhāvān na jāyate |  
+⏏️(na) 🚹⨀⑤(bhāva) 🔵⨀🤟▶️(jāyate) 🚹⨀①(bhāva) 🚹⨀①(abhāva) 🚹⨂②(bhāva) ⏏️(na) 🔵⨀🤟▶️(jāyate)  
+not | from an existent | is born | existent | non-existent | from an existent | not | is born
+
+291.2 nâbhāvāj jāyate bhāvo ’bhāvo ’bhāvān na jāyate || 21.12  
+⏏️(na) 🚹⨀⑤(abhāva) 🔵⨀🤟▶️(jāyate) 🚹⨀①(bhāva) 🚹⨀①(abhāva) 🚹⨂②(abhāva) ⏏️(na) 🔵⨀🤟▶️(jāyate)  
+not | from a non-existent | is born | existent | non-existent | from a non-existent | not | is born
+
+292.1 na svato jāyate bhāvaḥ parato naîva jāyate |  
+⏏️(na) ⏏️(svatas) 🔵⨀🤟▶️(jāyate) 🚹⨀①(bhāva) ⏏️(paratas) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(jāyate)  
+not | from itself | is born | existent | from another | not | indeed | is born
+
+292.2 na svataḥ parataś caîva jāyate jāyate kutaḥ || 21.13  
+⏏️(na) ⏏️(svatas) ⏏️(paratas) ⏏️(ca) ⏏️(eva) 🔵⨀🤟▶️(jāyate) 🔵⨀🤟▶️(jāyate) ⏏️(kutas)  
+not | from itself | from another | and | indeed | is born | is born | whence
+
+293.1 bhāvam abhyupapannasya śāśvatocchedadarśanam |  
+🚹⨀②(bhāva) 🚹⨀⑥🔽(ta)(abhyupapanna) 🚻⨀①🆎(śāśvata+uccheda+darśana)  
+existent | of one who has accepted | view of the eternal and of annihilation
+
+293.2 prasajyate sa bhāvo hi nityo ’nityo ’pi vā bhavet || 21.14  
+🔵⨀🤟▶️(prasajyate) *️⃣🤟🚹⨀①(tad) 🚹⨀①(bhāva) ⏏️(hi) 🚹⨀①(nitya) 🚹⨀①(anitya) ⏏️(api) ⏏️(vā) 🟢⨀🤟⏯(bhavati)  
+follows | that | existent | for | permanent | impermanent | too | or | would be
+
+294.1 bhāvam abhyupapannasya naîvôcchedo na śāśvatam |  
+🚹⨀②(bhāva) 🚹⨀⑥🔽(ta)(abhyupapanna) ⏏️(na) ⏏️(eva) 🚹⨀⑤(ucched) ⏏️(na) 🚻⨀①(śāśvata)  
+existent | of one who has accepted | not | indeed | annihilation | not | eternal
+
+294.2 udayavyayasaṃtānaḥ phalahetvor bhavaḥ sa hi || 21.15  
+🚹⨀①🆎(udaya+vyaya+saṃtāna) 🚹⨁⑥🆎(phala+hetu) 🚹⨀①(bhava) *️⃣🤟🚹⨀①(tad) ⏏️(hi)  
+continuum of rising and decay | of fruit and primary primary cause | existence | that | for
+
+295.1 udayavyayasaṃtānaḥ phalahetvor bhavaḥ sa cet |  
+🚹⨀①🆎(udaya+vyaya+saṃtāna) 🚹⨁⑥🆎(phala+hetu) 🚹⨀①(bhava) *️⃣🤟🚹⨀①(tad) ⏏️(cet)  
+continuum of rising and decay | of fruit and primary primary cause | existence | that | if
+
+295.2 vyayasyâpunarutpatter hetūcchedaḥ prasajyate || 21.16  
+🚹⨀⑥(vyaya) 🚺⨀⑤🆎(na+punar+utpatti) 🚹⨀①🆎(hetu+uccheda) 🔵⨀🤟▶️(prasajyate)  
+of decay | from not arising again | annihilation of the primary primary cause | follows
+
+296.1 sadbhāvasya svabhāvena nâsadbhāvaś ca yujyate |  
+🚹⨀⑥🆎(sad+bhāva) 🚹⨀③🆎(sva+bhāva) ⏏️(na) 🚹⨀①(asadbhāva) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
+of a real existent | by intrinsic nature | not | unreality | and | is fitting
+
+296.2 nirvāṇakāle côcchedaḥ praśamād bhavasaṃtateḥ || 21.17  
+🚻⨀⑦🆎(nirvāṇa+kāla) ⏏️(ca) 🚹⨀⑤(ucched) 🚹⨀⑤(praśama) 🚺⨀⑤🆎(bhava+saṃtati)  
+at the time of extinguishment | and | annihilation | from the stilling | of the continuity of existence
+
+297.1 carame na niruddhe ca prathamo yujyate bhavaḥ |  
+🚻⨀⑦(carama) ⏏️(na) 🚹⨀⑦🔽(ta)(niruddha) ⏏️(ca) 🚹⨀①(prathama) 🔵⨀🤟▶️(yujyate) 🚹⨀①(bhava)  
+in the last | not | having ceased | and | first | is fitting | existence
+
+297.2 carame nâniruddhe ca prathamo yujyate bhavaḥ || 21.18  
+🚻⨀⑦(carama) ⏏️(na) 🚻⨀⑦(aniruddha) ⏏️(ca) 🚹⨀①(prathama) 🔵⨀🤟▶️(yujyate) 🚹⨀①(bhava)  
+in the last | not | unceased | and | first | is fitting | existence
+
+298.1 nirudhyamāne carame prathamo yadi jāyate |  
+🚹⨀⑦🔽(māna)(nirundhāna) 🚻⨀⑦(carama) 🚹⨀①(prathama) ⏏️(yadi) 🔵⨀🤟▶️(jāyate)  
+while ceasing | in the last | first | if | is born
+
+298.2 nirudhyamāna ekaḥ syāj jāyamāno ’paro bhavet || 21.19  
+🚹⨀①🔽(māna)(nirundhāna) *️⃣🤟🚹⨀①(eka) 🟢⨀🤟⏯(asti) 🚹⨀①🔽(māna)(jāyamāna) *️⃣🤟🚹⨀①🆎(na+para) 🟢⨀🤟⏯(bhavati)  
+ceasing | one | would be | being born | another | would be
+
+299.1 na cen nirudhyamānaś ca jāyamānaś ca vidyate |  
+⏏️(na) ?(cen) 🚹⨀①🔽(māna)(nirundhāna) ⏏️(ca) 🚹⨀①🔽(māna)(jāyamāna) ⏏️(ca) 🔵⨀🤟▶️(vidyate)  
+not | if | ceasing | and | being born | and | is found
+
+299.2 sārdhaṃ ca mriyate yeṣu teṣu skandheṣu jāyate || 21.20  
+⏏️(sārdham) ⏏️(ca) 🔵⨀🤟▶️(mriyate) *️⃣🤟🚹⨂⑦(yad) *️⃣🤟🚹⨂⑦(tad) 🚹⨂⑦(skandha) 🔵⨀🤟▶️(jāyate)  
+together | and | dies | in which | in those | in collections | is born
+
+300.1 evaṃ triṣv api kāleṣu na yuktā bhavasaṃtatiḥ |  
+⏏️(evam) 🚹⨂⑦(tri) ⏏️(api) 🚻⨂⑦(kāla) ⏏️(na) 🚺⨀①🔽(ta)(yukta) 🚺⨀①🆎(bhava+saṃtati)  
+thus | in three | even | in times | not | fitting | continuity of existence
+
+300.2 yā nâsti triṣu kāleṣu kutaḥ sā bhavasaṃtatiḥ || 21.21  
+*️⃣🤟🚺⨀①(yad) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨂⑦(tri) 🚻⨂⑦(kāla) ⏏️(kutas) *️⃣🤟🚺⨀①(tad) 🚺⨀①🆎(bhava+saṃtati)  
+which | not | exists | in three | in times | whence | that | continuity of existence
+
+
+## Tathāgataparīkṣā nāma dvāviṃśatitamaṃ prakaraṇam
+
+301.1 skandhā na nânyaḥ skandhebhyo nâsmin skandhā na teṣu saḥ |  
+🚹⨂①(skandha) ⏏️(na) ⏏️(na) *️⃣🤟🚹⨀①(anya) 🚹⨂④(skandha) ⏏️(na) *️⃣🤟🚹⨀⑦(idam) 🚹⨂①(skandha) ⏏️(na) *️⃣🤟🚹⨂⑦(tad) *️⃣🤟🚹⨀①(tad)  
+collections | not | not | other | than the collections | not | in this one | collections | not | in those | he
+
+301.2 tathāgataḥ skandhavān na katamo nu tathāgataḥ || 22.1  
+🚹⨀①(tathāgata) 🚹⨀①(skandhavat) ⏏️(na) *️⃣🤟🚹⨀①(katama) ⏏️(nu) 🚹⨀①(tathāgata)  
+Tathāgata | possessing collections | not | which | now | Tathāgata
+
+302.1 buddhaḥ skandhān upādāya yadi nâsti svabhāvataḥ |  
+🚹⨀①(buddha) 🚹⨂②(skandha) 🔽(ya)(upādadāti) ⏏️(yadi) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(svabhāvatas)  
+Buddha | collections | having taken up | if | not | exists | by intrinsic nature
+
+302.2 svabhāvataś ca yo nâsti kutaḥ sa parabhāvataḥ || 22.2  
+⏏️(svabhāvatas) ⏏️(ca) *️⃣🤟🚹⨀①(yad) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(kutas) *️⃣🤟🚹⨀①(tad) ⏏️(parabhāvatas)  
+by intrinsic nature | and | who | not | exists | whence | he | by extrinsic nature
+
+303.1 pratītya parabhāvaṃ yaḥ sa nâtmêty upapadyate |  
+🔽(ya)(pratyeti) 🚹⨀②🆎(para+bhāva) *️⃣🤟🚹⨀①(yad) *️⃣🤟🚹⨀①(tad) ⏏️(na) 🚹⨀①(ātman) ⏏️(iti) 🔵⨀🤟▶️(upapadyate)  
+depending on | extrinsic nature | who | he | not | self | thus | is tenable
+
+303.2 yaś cânātmā sa ca kathaṃ bhaviṣyati tathāgataḥ || 22.3  
+*️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①(anātman) *️⃣🤟🚹⨀①(tad) ⏏️(ca) ⏏️(katham) 🟢⨀🤟⏭(bhavati) 🚹⨀①(tathāgata)  
+who | and | not-self | he | and | how | will be | Tathāgata
+
+304.1 yadi nâsti svabhāvaś ca parabhāvaḥ kathaṃ bhavet |  
+⏏️(yadi) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①🆎(sva+bhāva) ⏏️(ca) 🚹⨀①🆎(para+bhāva) ⏏️(katham) 🟢⨀🤟⏯(bhavati)  
+if | not | exists | intrinsic nature | and | extrinsic nature | how | would be
+
+304.2 svabhāvaparabhāvābhyām ṛte kaḥ sa tathāgataḥ || 22.4  
+🚹⨁③🆎(sva+bhāva+para+bhāva) ⏏️(ṛte) *️⃣🤟🚹⨀①(kim) *️⃣🤟🚹⨀①(tad) 🚹⨀①(tathāgata)  
+intrinsic nature and extrinsic nature | apart from | who | that | Tathāgata
+
+305.1 skandhān yady anupādāya bhavet kaścit tathāgataḥ |  
+🚹⨂②(skandha) ⏏️(yadi) 🔽(ya)🆎(na+upādadāti+tvā) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(tathāgata)  
+collections | if | not having taken up | would be | some | Tathāgata
+
+305.2 sa idānīm upādadyād upādāya tato bhavet || 22.5  
+*️⃣🤟🚹⨀①(tad) ⏏️(idānīm) 🟢⨀🤟⏯(upādadāti) 🔽(ya)(upādadāti) ⏏️(tatas) 🟢⨀🤟⏯(bhavati)  
+he | now | would take up | having taken up | then | would be
+
+306.1 skandhāṃś câpy anupādāya nâsti kaścit tathāgataḥ |  
+🚹⨂②(skandha) ⏏️(ca) ⏏️(api) 🔽(ya)🆎(na+upādadāti+tvā) ⏏️(na) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(tathāgata)  
+collections | and | too | not having taken up | not | exists | any | Tathāgata
+
+306.2 yaś ca nâsty anupādāya sa upādāsyate katham || 22.6  
+*️⃣🤟🚹⨀①(yad) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(asti) 🔽(ya)🆎(na+upādadāti+tvā) *️⃣🤟🚹⨀①(tad) 🔵⨀🤟⏭(upādadāti) ⏏️(katham)  
+who | and | not | exists | not having taken up | he | will take up | how
+
+307.1 na bhavaty anupādattam upādānaṃ ca kiṃcana |  
+⏏️(na) 🟢⨀🤟▶️(bhavati) 🚻⨀①🔽(ta)🆎(na+upādatta) 🚻⨀①(upādāna) ⏏️(ca) *️⃣🤟🚻⨀①(kaścana)  
+not | is | not taken up | fuel | and | any
+
+307.2 na câsti nirupādānaḥ kathaṃcana tathāgataḥ || 22.7  
+⏏️(na) ⏏️(ca) 🟢⨀🤟▶️(asti) 🚹⨀①(nirupādāna) ⏏️(kathaṃcana) 🚹⨀①(tathāgata)  
+not | and | exists | without fuel | in any way | Tathāgata
+
+308.1 tattvānyatvena yo nâsti mṛgyamāṇaś ca pañcadhā |  
+🚻⨀③🔽(tva)🆎(tattva+anya) *️⃣🤟🚹⨀①(yad) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①🔽(māna)(mṛgayamāṇa) ⏏️(ca) ⏏️(pañcadhā)  
+by identity or otherness | who | not | exists | being sought | and | in five ways
+
+308.2 upādānena sa kathaṃ prajñapyeta tathāgataḥ || 22.8  
+🚻⨀③(upādāna) *️⃣🤟🚹⨀①(tad) ⏏️(katham) 🔴⨀🤟⏯(prajñapyate) 🚹⨀①(tathāgata)  
+by fuel | that | how | would be designated | Tathāgata
+
+309.1 yad apîdam upādānaṃ tat svabhāvān na vidyate |  
+*️⃣🤟🚻⨀①(yad) ⏏️(api) *️⃣🤟🚻⨀①(idam) 🚻⨀①(upādāna) *️⃣🤟🚻⨀①(tad) 🚹⨂②🆎(sva+bhāva) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+which | too | this | fuel | that | from intrinsic nature | not | is found
+
+309.2 svabhāvataś ca yan nâsti kutas tat parabhāvataḥ || 22.9  
+⏏️(svabhāvatas) ⏏️(ca) 🚹⨀①🔽(at)(yat) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(kutas) *️⃣🤟🚻⨀①(tad) ⏏️(parabhāvatas)  
+by intrinsic nature | and | which | not | exists | whence | that | by extrinsic nature
+
+310.1 evaṃ śūnyam upādānam upādātā ca sarvaśaḥ |  
+⏏️(evam) 🚻⨀①(śūnya) 🚻⨀①(upādāna) 🟢⨀🤟⏩(upādadāti) ⏏️(ca) ⏏️(sarvaśas)  
+thus | empty | fuel | one who takes up | and | in every way
+
+310.2 prajñapyeta ca śūnyena kathaṃ śūnyas tathāgataḥ || 22.10  
+🔴⨀🤟⏯(prajñapyate) ⏏️(ca) 🚹⨀③(śūnya) ⏏️(katham) 🚹⨀①(śūnya) 🚹⨀①(tathāgata)  
+would be designated | and | by the empty | how | empty | Tathāgata
+
+311.1 śūnyam ity apy avaktavyam aśūnyam iti vā bhavet |  
+🚻⨀①(śūnya) ⏏️(iti) ⏏️(api) 🚻⨀①🔽(tavya)🆎(na+vaktavya) 🚻⨀①🆎(na+śūnya) ⏏️(iti) ⏏️(vā) 🟢⨀🤟⏯(bhavati)  
+empty | thus | even | not to be said | non-empty | thus | or | would be
+
+311.2 ubhayaṃ nôbhayaṃ cêti prajñaptyarthaṃ tu kathyate || 22.11  
+*️⃣🤟🚻⨀①(ubhaya) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) 🚻⨀①🆎(prajñapti+artha) ⏏️(tu) 🔵⨀🤟▶️(kathyate)  
+both | not | both | and | thus | for the purpose of designation | but | is stated
+
+312.1 śāśvatāśāśvatādy atra kutaḥ śānte catuṣṭayam |  
+🚹⨁①🆎(śāśvata+na+śāśvata+ādi) ⏏️(atra) ⏏️(kutas) 🚹⨀⑦🔽(ta)(śānta) 🚻⨀①(catuṣṭaya)  
+eternal, non-eternal and so on | here | whence | in the tranquil one | set of four
+
+312.2 antānantādi câpy atra kutaḥ śānte catuṣṭayam || 22.12  
+🚻⨀①🆎(anta+na+anta+ādi) ⏏️(ca) ⏏️(api) ⏏️(atra) ⏏️(kutas) 🚹⨀⑦🔽(ta)(śānta) 🚻⨀①(catuṣṭaya)  
+extreme, non-extreme and so on | and | too | here | whence | in the tranquil one | set of four
+
+313.1 ghanagrāho gṛhītas tu yenâstîti tathāgataḥ |  
+🚹⨀①🆎(ghana+grāha) 🚹⨀①🔽(ta)(gṛhīta) ⏏️(tu) *️⃣🤟🚹⨀③(yad) 🟢⨀🤟▶️(asti) ⏏️(iti) 🚹⨀①(tathāgata)  
+dense grasping | grasped | but | by whom | exists | thus | Tathāgata
+
+313.2 nâstîti vā vikalpayan sa nirvṛtasya vikalpayet || 22.13  
+⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(iti) ⏏️(vā) 🚹⨀①🔽(at)(vikalpayat) *️⃣🤟🚹⨀①(tad) 🚹⨀⑥🔽(ta)(nirvṛta) 🟢⨀🤟⏯(vikalpayati)  
+not | exists | thus | or | conceptualising | he | of the extinguished one | would conceptualise
+
+314.1 svabhāvataś ca śūnye ’smiṃś cintā naîvôpapadyate |  
+⏏️(svabhāvatas) ⏏️(ca) 🚹⨀⑦(śūnya) *️⃣🤟🚹⨀⑦(idam) 🚺⨀①(cintā) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+by intrinsic nature | and | in the empty | in this one | thought | not | indeed | is tenable
+
+314.2 paraṃ nirodhād bhavati buddho na bhavatîti vā || 22.14  
+*️⃣🤟🚻⨀①(para) 🚹⨀⑤(nirodha) 🟢⨀🤟▶️(bhavati) 🚹⨀①(buddha) ⏏️(na) 🟢⨀🤟▶️(bhavati) ⏏️(iti) ⏏️(vā)  
+after | cessation | is | Buddha | not | is | thus | or
+
+315.1 prapañcayanti ye buddhaṃ prapañcātītam avyayam |  
+🟢⨂🤟▶️(prapañcati) *️⃣🤟🚺⨀⓪(yad) 🚹⨀②(buddha) 🚻⨀①🔽(ta)🆎(prapañca+atīta) 🚻⨀①🆎(na+vyaya)  
+they proliferate | who | Buddha | gone beyond proliferation | undecaying
+
+315.2 te prapañcahatāḥ sarve na paśyanti tathāgatam || 22.15  
+*️⃣🤟🚹⨂①(tad) 🚹⨂①🔽(ta)🆎(prapañca+hata) *️⃣🤟🚹⨀⑦(sarva) ⏏️(na) 🟢⨂🤟▶️(paśyati) 🚹⨀②(tathāgata)  
+they | struck down by proliferation | all | not | see | Tathāgata
+
+316.1 tathāgato yatsvabhāvas tatsvabhāvam idaṃ jagat |  
+🚹⨀①(tathāgata) 🚹⨀①🆎(yat+svabhāva) 🚹⨀②🆎(tad+sva+bhāva) *️⃣🤟🚻⨀①(idam) 🚻⨀①(jagat)  
+Tathāgata | of which intrinsic nature | of that intrinsic nature | this | world
+
+316.2 tathāgato niḥsvabhāvo niḥsvabhāvam idaṃ jagat || 22.16  
+🚹⨀①(tathāgata) 🚹⨀①(niḥsvabhāva) 🚻⨀①(niḥsvabhāva) *️⃣🤟🚻⨀①(idam) 🚻⨀①(jagat)  
+Tathāgata | without intrinsic nature | without intrinsic nature | this | world
+
+
+## Viparyāsaparīkṣā nāma trayoviṃśatitamaṃ prakaraṇam
+
+317.1 saṃkalpaprabhavo rāgo dveṣo mohaś ca kathyate |  
+🚹⨀①🆎(saṃkalpa+prabhava) 🚹⨀①(rāga) 🚹⨀①(dveṣa) 🚹⨀①(moha) ⏏️(ca) 🔵⨀🤟▶️(kathyate)  
+arising from conceptual thought | passion | hatred | delusion | and | is said
+
+317.2 śubhāśubhaviparyāsān saṃbhavanti pratītya hi || 23.1  
+🚹⨂②🆎(śubhāśubha+viparyāsa) 🟢⨂🤟▶️(saṃbhavati) 🔽(ya)(pratyeti) ⏏️(hi)  
+the pleasant, the unpleasant and distortions | they arise | depending on | for
+
+318.1 śubhāśubhaviparyāsān saṃbhavanti pratītya ye |  
+🚹⨂②🆎(śubhāśubha+viparyāsa) 🟢⨂🤟▶️(saṃbhavati) 🔽(ya)(pratyeti) *️⃣🤟🚺⨀⓪(yad)  
+the pleasant, the unpleasant and distortions | arise | depending on | which
+
+318.2 te svabhāvān na vidyante tasmāt kleśā na tattvataḥ || 23.2  
+*️⃣🤟🚹⨂①(tad) 🚹⨂②🆎(sva+bhāva) ⏏️(na) 🔵⨂🤟▶️(vidyate) ⏏️(tasmāt) 🚹⨂①(kleśa) ⏏️(na) ⏏️(tattvatas)  
+they | by intrinsic nature | not | are found | therefore | defilements | not | in reality
+
+319.1 ātmano ’stitvanāstitve na kathaṃcic ca sidhyataḥ |  
+🚹⨀⑤(ātman) 🚻⨀⑦🔽(tva)🆎(astitva+nāsti) ⏏️(na) 🚹⨀①🆎(katham+cit) ⏏️(ca) 🟢⨁🤟▶️(sidhyati)  
+of the self | existence and non-existence | not | in any way | and | are established
+
+319.2 taṃ vinâstitvanāstitve kleśānāṃ sidhyataḥ katham || 23.3  
+*️⃣🤟🚹⨀②(tad) ⏏️(vinā) 🚻⨀⑦🔽(tva)🆎(astitva+nāsti) 🚹⨂⑥(kleśa) 🟢⨁🤟▶️(sidhyati) ⏏️(katham)  
+that | without | existence and non-existence | of the defilements | are established | how
+
+320.1 kasyacid dhi bhavantîme kleśāḥ sa ca na sidhyati |  
+*️⃣🤟🚹⨀⑥(kaścit) 🚺⨀⓪(dhī) 🟢⨂🤟▶️(bhavati) *️⃣🤟🚹⨂①(idam) 🚹⨂①(kleśa) *️⃣🤟🚹⨀①(tad) ⏏️(ca) ⏏️(na) 🟢⨀🤟▶️(sidhyati)  
+of someone | for | come to be | these | defilements | he | and | not | is established
+
+320.2 kaścid āho vinā kaṃcit santi kleśā na kasyacit || 23.4  
+*️⃣🤟🚹⨀①(kaścit) ⏏️(āho) ⏏️(vinā) *️⃣🤟🚹⨀②(kaścit) 🟢⨂🤟▶️(asti) 🚹⨂①(kleśa) ⏏️(na) *️⃣🤟🚹⨀⑥(kaścit)  
+someone | or else | without | anyone | exist | defilements | not | of anyone
+
+321.1 svakāyadṛṣṭivat kleśāḥ kliṣṭe santi na pañcadhā |  
+🚻⨀①🔽(ta)🆎(sva+kāya+dṛṣṭi+vas) 🚹⨂①(kleśa) 🚹⨀⑦🔽(ta)(kliṣṭa) 🟢⨂🤟▶️(asti) ⏏️(na) ⏏️(pañcadhā)  
+like the view of one's own body | defilements | in the defiled | exist | not | in five ways
+
+321.2 svakāyadṛṣṭivat kliṣṭaṃ kleśeṣv api na pañcadhā || 23.5  
+🚻⨀①🔽(ta)🆎(sva+kāya+dṛṣṭi+vas) 🚻⨀①🔽(ta)(kliṣṭa) 🚹⨂⑦(kleśa) ⏏️(api) ⏏️(na) ⏏️(pañcadhā)  
+like the view of one's own body | the defiled | in the defilements | also | not | in five ways
+
+322.1 svabhāvato na vidyante śubhāśubhaviparyayāḥ |  
+🚹⨀⑤🆎(sva+bhāva) ⏏️(na) 🔵⨂🤟▶️(vidyate) 🚹⨂①🆎(śubhāśubha+viparyaya)  
+by intrinsic nature | not | are found | the pleasant, the unpleasant and errors
+
+322.2 pratītya katamān kleśāḥ śubhāśubhaviparyayān || 23.6  
+🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(katama) 🚹⨂①(kleśa) 🚹⨂②🆎(śubhāśubha+viparyaya)  
+depending on | which | defilements | the pleasant, the unpleasant and errors
+
+323.1 rūpaśabdarasasparśā gandhā dharmāś ca ṣaḍvidham |  
+🚹⨂①🆎(rūpa+śabda+rasa+sparśa) 🚺⨀①(gandhā) 🚹⨀⑤(dharma) ⏏️(ca) 🚻⨀①(ṣaḍvidha)  
+forms, sounds, tastes and contacts | smells | mental objects | and | sixfold
+
+323.2 vastu rāgasya doṣasya mohasya ca vikalpyate || 23.7  
+🚻⨀①(vastu) 🚹⨀⑥(rāga) 🚹⨀⑥(doṣa) 🚹⨀⑥(moha) ⏏️(ca) 🔵⨀🤟▶️(vikalpyate)  
+object | of passion | of aversion | of delusion | and | is imagined
+
+324.1 rūpaśabdarasasparśā gandhā dharmāś ca kevalāḥ |  
+🚹⨂①🆎(rūpa+śabda+rasa+sparśa) 🚺⨀①(gandhā) 🚹⨀⑤(dharma) ⏏️(ca) 🚹⨂①(kevala)  
+forms, sounds, tastes and contacts | smells | mental objects | and | mere
+
+324.2 gandharvanagarākārā marīcisvapnasaṃnibhāḥ || 23.8  
+🚹⨂①🆎(gandharva+nagara+ākāra) 🚺⨂①🆎(marīci+svapna+sa+nibhā)  
+having the aspect of a city of gandharvas | resembling a mirage and a dream
+
+325.1 aśubhaṃ vā śubhaṃ vâpi kutas teṣu bhaviṣyati |  
+🚻⨀①🆎(na+śubha) ⏏️(vā) 🚻⨀①(śubha) ⏏️(vā) ⏏️(api) ⏏️(kutas) *️⃣🤟🚹⨂⑦(tad) 🟢⨀🤟⏭(bhavati)  
+the unpleasant | or | the pleasant | or | also | from where | in those | will be
+
+325.2 māyāpuruṣakalpeṣu pratibimbasameṣu ca || 23.9  
+🚹⨂⑦🆎(māyā+puruṣa+kalpa) *️⃣🤟🚹⨂⑦🆎(pratibimba+sama) ⏏️(ca)  
+in those like a man of illusion | in those equal to a reflection | and
+
+326.1 anapekṣya śubhaṃ nâsty aśubhaṃ prajñapayemahi |  
+🔽(ya)(anapekṣate) 🚻⨀①(śubha) ⏏️(na) 🟢⨀🤟▶️(asti) 🚻⨀①🆎(na+śubha) 🔵⨂👆⏯(prajñapayati)  
+without regard to | the pleasant | not | exists | the unpleasant | we might designate
+
+326.2 yat pratītya śubhaṃ tasmāc chubhaṃ naîvôpapadyate || 23.10  
+*️⃣🤟🚻⨀①(yad) 🔽(ya)(pratyeti) 🚻⨀①(śubha) ⏏️(tasmāt) 🚻⨀①(śubha) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+which | depending on | the pleasant | therefore | the pleasant | not | indeed | is possible
+
+327.1 anapekṣyâśubhaṃ nâsti śubhaṃ prajñapayemahi |  
+🔽(ya)(anapekṣate) 🚻⨀①🆎(na+śubha) ⏏️(na) 🟢⨀🤟▶️(asti) 🚻⨀①(śubha) 🔵⨂👆⏯(prajñapayati)  
+without regard to | the unpleasant | not | exists | the pleasant | we might designate
+
+327.2 yat pratītyâśubhaṃ tasmād aśubhaṃ naîva vidyate || 23.11  
+*️⃣🤟🚻⨀①(yad) 🔽(ya)(pratyeti) 🚻⨀①🆎(na+śubha) ⏏️(tasmāt) 🚻⨀①🆎(na+śubha) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(vidyate)  
+which | depending on | the unpleasant | therefore | the unpleasant | not | indeed | is found
+
+328.1 avidyamāne ca śubhe kuto rāgo bhaviṣyati |  
+🚹⨀⑦🔽(māna)🆎(na+vidyamāna) ⏏️(ca) 🚹⨀⑦(śubha) ⏏️(kutas) 🚹⨀①(rāga) 🟢⨀🤟⏭(bhavati)  
+when not found | and | the pleasant | from where | passion | will be
+
+328.2 aśubhe ’vidyamāne ca kuto dveṣo bhaviṣyati || 23.12  
+🚹⨀⑦🆎(na+śubha) 🚹⨀⑦🔽(māna)🆎(na+vidyamāna) ⏏️(ca) ⏏️(kutas) 🚹⨀①(dveṣa) 🟢⨀🤟⏭(bhavati)  
+the unpleasant | when not found | and | from where | hatred | will be
+
+329.1 anitye nityam ity evaṃ yadi grāho viparyayaḥ |  
+🚹⨀⑦(anitya) 🚻⨀①(nitya) ⏏️(iti) ⏏️(evam) ⏏️(yadi) 🚹⨀①(grāha) 🚹⨀①(viparyaya)  
+in the impermanent | permanent | thus | in this way | if | grasping | error
+
+329.2 nânityaṃ vidyate śūnye kuto grāho viparyayaḥ || 23.13  
+⏏️(na) 🚻⨀①(anitya) 🔵⨀🤟▶️(vidyate) 🚹⨀⑦(śūnya) ⏏️(kutas) 🚹⨀①(grāha) 🚹⨀①(viparyaya)  
+not | the impermanent | is found | in the empty | from where | grasping | error
+
+330.1 anitye nityam ity evaṃ yadi grāho viparyayaḥ |  
+🚹⨀⑦(anitya) 🚻⨀①(nitya) ⏏️(iti) ⏏️(evam) ⏏️(yadi) 🚹⨀①(grāha) 🚹⨀①(viparyaya)  
+in the impermanent | permanent | thus | in this way | if | grasping | error
+
+330.2 anityam ity api grāhaḥ śūnye kiṃ na viparyayaḥ || 23.14  
+🚻⨀①(anitya) ⏏️(iti) ⏏️(api) 🚹⨀①(grāha) 🚹⨀⑦(śūnya) *️⃣🤟🚻⨀①(kim) ⏏️(na) 🚹⨀①(viparyaya)  
+impermanent | thus | also | grasping | in the empty | why | not | error
+
+331.1 yena gṛhṇāti yo grāho grahītā yac ca gṛhyate |  
+*️⃣🤟🚹⨀③(yad) 🟢⨀🤟▶️(gṛhṇāti) *️⃣🤟🚹⨀①(yad) 🚹⨀①(grāha) 🟢⨀🤟⏩(gṛhṇāti) *️⃣🤟🚻⨀①(yad) ⏏️(ca) 🔵⨀🤟▶️(gṛhyate)  
+by which | one grasps | which | grasping | grasper | what | and | is grasped
+
+331.2 upaśāntāni sarvāṇi tasmād grāho na vidyate || 23.15  
+🚻⨂①🔽(ta)(upaśānta) *️⃣🤟🚻⨂①(sarva) ⏏️(tasmāt) 🚹⨀①(grāha) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+stilled | all | therefore | grasping | not | is found
+
+332.1 avidyamāne grāhe ca mithyā vā samyag eva vā |  
+🚹⨀⑦🔽(māna)🆎(na+vidyamāna) 🚹⨀⑦(grāha) ⏏️(ca) ⏏️(mithyā) ⏏️(vā) ⏏️(samyak) ⏏️(eva) ⏏️(vā)  
+when not found | grasping | and | wrongly | or | rightly | indeed | or
+
+332.2 bhaved viparyayaḥ kasya bhavet kasyâviparyayaḥ || 23.16  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(viparyaya) *️⃣🤟🚹⨀⑥(kim) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚹⨀⑥(kim) 🚹⨀①🆎(na+viparyaya)  
+would be | error | of whom | would be | of whom | non-error
+
+333.1 na câpi viparītasya saṃbhavanti viparyayāḥ |  
+⏏️(na) ⏏️(ca) ⏏️(api) 🚹⨀⑥🔽(ta)(viparīta) 🟢⨂🤟▶️(saṃbhavati) 🚹⨂①(viparyaya)  
+not | and | also | of one who has erred | arise | errors
+
+333.2 na câpy aviparītasya saṃbhavanti viparyayāḥ || 23.17  
+⏏️(na) ⏏️(ca) ⏏️(api) 🚹⨀⑥🔽(ta)🆎(na+viparīta) 🟢⨂🤟▶️(saṃbhavati) 🚹⨂①(viparyaya)  
+not | and | also | of one who has not erred | arise | errors
+
+334.1 na viparyasyamānasya saṃbhavanti viparyayāḥ |  
+⏏️(na) 🚹⨀⑥🔽(māna)(viparyasyamāna) 🟢⨂🤟▶️(saṃbhavati) 🚹⨂①(viparyaya)  
+not | of one who is erring | arise | errors
+
+334.2 vimṛśasva svayaṃ kasya saṃbhavanti viparyayāḥ || 23.18  
+*️⃣🤟🚹⨀①🆎(vimṛśa+sva) ⏏️(svayam) *️⃣🤟🚹⨀⑥(kim) 🟢⨂🤟▶️(saṃbhavati) 🚹⨂①(viparyaya)  
+reflect | by yourself | of whom | arise | errors
+
+335.1 anutpannāḥ kathaṃ nāma bhaviṣyanti viparyayāḥ |  
+🚹⨂①🔽(ta)🆎(na+utpanna) ⏏️(katham) ⏏️(nāma) 🟢⨂🤟⏭(bhavati) 🚹⨂①(viparyaya)  
+unarisen | how | indeed | will be | errors
+
+335.2 viparyayeṣv ajāteṣu viparyayagataḥ kutaḥ || 23.19  
+🚹⨂⑦(viparyaya) 🚹⨂⑦🔽(ta)🆎(na+jāta) 🚹⨀①🔽(ta)🆎(viparyaya+gata) ⏏️(kutas)  
+errors | when unborn | one who has gone into error | from where
+
+336.1 ātmā ca śuci nityaṃ ca sukhaṃ ca yadi vidyate |  
+🚹⨀①(ātman) ⏏️(ca) 🚻⨀①(śuci) 🚻⨀①(nitya) ⏏️(ca) 🚻⨀①(sukha) ⏏️(ca) ⏏️(yadi) 🔵⨀🤟▶️(vidyate)  
+self | and | pure | permanent | and | happiness | and | if | is found
+
+336.2 ātmā ca śuci nityaṃ ca sukhaṃ ca na viparyayāḥ || 23.20  
+🚹⨀①(ātman) ⏏️(ca) 🚻⨀①(śuci) 🚻⨀①(nitya) ⏏️(ca) 🚻⨀①(sukha) ⏏️(ca) ⏏️(na) 🚹⨂①(viparyaya)  
+self | and | pure | permanent | and | happiness | and | not | errors
+
+337.1 nâtmā ca śuci nityaṃ ca sukhaṃ ca yadi vidyate |  
+⏏️(na) 🚹⨀①(ātman) ⏏️(ca) 🚻⨀①(śuci) 🚻⨀①(nitya) ⏏️(ca) 🚻⨀①(sukha) ⏏️(ca) ⏏️(yadi) 🔵⨀🤟▶️(vidyate)  
+not | self | and | pure | permanent | and | happiness | and | if | is found
+
+337.2 anātmā ’śucy anityaṃ ca naîva duḥkhaṃ ca vidyate || 23.21  
+🚹⨀①(anātman) 🚻⨀①🆎(na+śuci) 🚻⨀①(anitya) ⏏️(ca) ⏏️(na) ⏏️(eva) 🚻⨀①(duḥkha) ⏏️(ca) 🔵⨀🤟▶️(vidyate)  
+not-self | impure | impermanent | and | not | indeed | dissatisfaction | and | is found
+
+338.1 evaṃ nirudhyate ’vidyā viparyayanirodhanāt |  
+⏏️(evam) 🔵⨀🤟▶️(nirudhyate) 🚺⨀①(avidyā) 🚻⨀⑤🆎(viparyaya+nirodhana)  
+thus | ceases | ignorance | from the cessation of errors
+
+338.2 avidyāyāṃ niruddhāyāṃ saṃskārādyaṃ nirudhyate || 23.22  
+🚺⨀⑦(avidyā) 🚺⨀⑦🔽(ta)(niruddha) 🚻⨀①🔽(ya)🆎(saṃskāra+ādya) 🔵⨀🤟▶️(nirudhyate)  
+ignorance | when ceased | what begins with mental constructions | ceases
+
+339.1 yadi bhūtāḥ svabhāvena kleśāḥ kecid dhi kasyacit |  
+⏏️(yadi) 🚹⨂①🔽(ta)(bhūta) 🚹⨀③🆎(sva+bhāva) 🚹⨂①(kleśa) *️⃣🤟🚺⨀⓪(kaścit) 🚺⨀⓪(dhī) *️⃣🤟🚹⨀⑥(kaścit)  
+if | real | by intrinsic nature | defilements | some | indeed | of someone
+
+339.2 kathaṃ nāma prahīyeran kaḥ svabhāvaṃ prahāsyati || 23.23  
+⏏️(katham) ⏏️(nāma) 🔵⨂🤟⏯(prahīyate) *️⃣🤟🚹⨀①(kim) 🚹⨀②🆎(sva+bhāva) 🟢⨀🤟⏭(prajahāti)  
+how | indeed | would be abandoned | who | intrinsic nature | will abandon
+
+340.1 yady abhūtāḥ svabhāvena kleśāḥ kecid dhi kasyacit |  
+⏏️(yadi) 🚹⨂①🔽(ta)🆎(na+bhūta) 🚹⨀③🆎(sva+bhāva) 🚹⨂①(kleśa) *️⃣🤟🚺⨀⓪(kaścit) 🚺⨀⓪(dhī) *️⃣🤟🚹⨀⑥(kaścit)  
+if | unreal | by intrinsic nature | defilements | some | indeed | of someone
+
+340.2 kathaṃ nāma prahīyeran ko ’sadbhāvaṃ prahāsyati || 23.24  
+⏏️(katham) ⏏️(nāma) 🔵⨂🤟⏯(prahīyate) *️⃣🤟🚹⨀①(kim) 🚹⨀②(asadbhāva) 🟢⨀🤟⏭(prajahāti)  
+how | indeed | would be abandoned | who | unreal existent | will abandon
+
+
+## Āryasatyaparīkṣā nāma caturviṃśatitamaṃ prakaraṇam
+
+341.1 yadi śūnyam idaṃ sarvam udayo nâsti na vyayaḥ |  
+⏏️(yadi) 🚻⨀①(śūnya) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚻⨀①(sarva) 🚹⨀①(udaya) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) 🚹⨀①(vyaya)  
+if | empty | this | all | arising | not | exists | not | passing away
+
+341.2 caturṇām āryasatyānām abhāvas te prasajyate || 24.1  
+🚹⨂⑥(catur) 🚻⨂⑥🆎(ārya+satya) 🚹⨀①(abhāva) *️⃣🤟🚹⨂①(tad) 🔵⨀🤟▶️(prasajyate)  
+of the four | of the realisations | non-existent | for you | follows
+
+342.1 parijñā ca prahāṇaṃ ca bhāvanā sākṣikarma ca |  
+🚺⨀①(parijñā) ⏏️(ca) 🚻⨀①(prahāṇa) ⏏️(ca) 🚺⨀①(bhāvanā) 🚻⨀①🆎(sākṣi+karman) ⏏️(ca)  
+full understanding | and | abandonment | and | cultivation | action of witnessing | and
+
+342.2 caturṇām āryasatyānām abhāvān nôpapadyate || 24.2  
+🚹⨂⑥(catur) 🚻⨂⑥🆎(ārya+satya) 🚹⨂②(abhāva) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+of the four | of the realisations | because of the non-existent | not | is possible
+
+343.1 tadabhāvān na vidyante catvāry api phalāni ca |  
+🚹⨂②🆎(tad+abhāva) ⏏️(na) 🔵⨂🤟▶️(vidyate) 🚹⨀⑦🆎(catu+ār) ⏏️(api) 🚻⨂①(phala) ⏏️(ca)  
+because of the non-existent of that | not | are found | four | also | fruits | and
+
+343.2 phalābhāve phalasthā no na santi pratipannakāḥ || 24.3  
+🚹⨀⑦🆎(phala+abhāva) 🚺⨀①🆎(phala+stha) *️⃣👆⚧⨂②(asmad) ⏏️(na) 🟢⨂🤟▶️(asti) 🚹⨂①(pratipannaka)  
+in the non-existent of the fruits | those abiding in the fruits | and not | not | exist | those who have entered upon the path
+
+344.1 saṃgho nâsti na cet santi te ’ṣṭau puruṣapudgalāḥ |  
+🚹⨀①(saṃgha) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) ⏏️(cet) 🟢⨂🤟▶️(asti) *️⃣🤟🚹⨂①(tad) 🚹⨂①(aṣṭan) 🚹⨂①🆎(puruṣa+pudgala)  
+the community | not | exists | not | if | exist | those | eight | human persons
+
+344.2 abhāvāc câryasatyānāṃ saddharmo ’pi na vidyate || 24.4  
+🚹⨀⑤(abhāva) ⏏️(ca) 🚻⨂⑥🆎(ārya+satya) 🚹⨀①🆎(sad+dharma) ⏏️(api) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+because of the non-existent | and | of the realisations | True Dharma | also | not | is found
+
+345.1 dharme câsati saṃghe ca kathaṃ buddho bhaviṣyati |  
+🚹⨀⑦(dharma) ⏏️(ca) 🚹⨀⑦🔽(at)🆎(na+sat) 🚹⨀⑦(saṃgha) ⏏️(ca) ⏏️(katham) 🚹⨀①(buddha) 🟢⨀🤟⏭(bhavati)  
+the Dharma | and | when not existing | the community | and | how | Buddha | will be
+
+345.2 evaṃ trīṇy api ratnāni bruvāṇaḥ pratibādhase || 24.5  
+⏏️(evam) ?(trīṇy) ⏏️(api) 🚻⨂①(ratna) 🚹⨀①🔽(māna)(bruvāṇa) 🔵⨀🤘▶️(pratibādhate)  
+thus | three | even | jewels | speaking | you reject
+
+346.1 śūnyatāṃ phalasadbhāvam adharmaṃ dharmam eva ca |  
+🚺⨀②(śūnyatā) 🚹⨀②🆎(phala+sad+bhāva) 🚹⨀②🆎(na+dharma) 🚹⨀②(dharma) ⏏️(eva) ⏏️(ca)  
+emptiness | real existent of the fruit | unrighteousness | righteousness | indeed | and
+
+346.2 sarvasaṃvyavahārāṃś ca laukikān pratibādhase || 24.6  
+🚹⨂②🆎(sarva+saṃvyavahāra) ⏏️(ca) 🚹⨂②(laukika) 🔵⨀🤘▶️(pratibādhate)  
+all conventional practices | and | worldly | you reject
+
+347.1 atra brūmaḥ śūnyatāyāṃ na tvaṃ vetsi prayojanam |  
+⏏️(atra) 🟢⨂👆▶️(bravīti) 🚺⨀⑦(śūnyatā) ⏏️(na) *️⃣🤘⚧⨀①(yuṣmad) 🟢⨀🤘▶️(vetti) 🚻⨀①(prayojana)  
+here | we say | in emptiness | not | you | know | purpose
+
+347.2 śūnyatāṃ śūnyatārthaṃ ca tata evaṃ vihanyase || 24.7  
+🚺⨀②(śūnyatā) 🚻⨀①🆎(śūnyatā+artha) ⏏️(ca) ⏏️(tatas) ⏏️(evam) 🔵⨀🤘▶️(vihanyate)  
+emptiness | meaning of emptiness | and | therefore | thus | you are frustrated
+
+348.1 dve satye samupāśritya buddhānāṃ dharmadeśanā |  
+🚺⨁①(dvi) 🚻⨀⑦(satya) 🔽(ya)(samupāśrayati) 🚹⨂⑥(buddha) 🚺⨀①🆎(dharma+deśanā)  
+two | truths | relying on | of the Buddhas | teaching of the Dharma
+
+348.2 lokasaṃvṛtisatyaṃ ca satyaṃ ca paramārthataḥ || 24.8  
+🚻⨀①🆎(loka+saṃvṛti+satya) ⏏️(ca) 🚻⨀①(satya) ⏏️(ca) ⏏️(paramārthatas)  
+truth of the convention of the world | and | truth | and | in the ultimate sense
+
+349.1 ye ’nayor na vijānanti vibhāgaṃ satyayor dvayoḥ |  
+*️⃣🤟🚺⨀⓪(yad) *️⃣🤟🚹⨁⑥(idam) ⏏️(na) 🟢⨂🤟▶️(vijānāti) 🚹⨀②(vibhāga) 🚻⨁⑥(satya) 🚹⨁⑥(dvi)  
+those who | of these | not | understand | distinction | of the truths | of the two
+
+349.2 te tattvaṃ na vijānanti gambhīre buddhaśāsane || 24.9  
+*️⃣🤟🚹⨂①(tad) 🚻⨀①🔽(tva)(tattva) ⏏️(na) 🟢⨂🤟▶️(vijānāti) 🚹⨀⑦(gambhīra) 🚻⨀⑦🆎(buddha+śāsana)  
+they | reality | not | understand | in the profound | in the teaching of the Buddha
+
+350.1 vyavahāram anāśritya paramārtho na deśyate |  
+🚹⨀②(vyavahāra) 🔽(ya)🆎(na+āśrayati) 🚹⨀①(paramārtha) ⏏️(na) 🔵⨀🤟▶️(deśyate)  
+convention | without relying on | the ultimate | not | is taught
+
+350.2 paramārtham anāgamya nirvāṇaṃ nâdhigamyate || 24.10  
+🚹⨀②(paramārtha) 🚹⨀①🔽(ya)🆎(na+āgamya) 🚻⨀①(nirvāṇa) ⏏️(na) 🔵⨀🤟▶️(adhigamyate)  
+the ultimate | without reaching | extinguishment | not | is attained
+
+351.1 vināśayati durdṛṣṭā śūnyatā mandamedhasam |  
+🟢⨀🤟▶️(vināśayati) 🚺⨀①(durdṛṣṭa) 🚺⨀①(śūnyatā) 🚹⨀②🆎(manda+medhas)  
+destroys | wrongly seen | emptiness | one of dull intelligence
+
+351.2 sarpo yathā durgṛhīto vidyā vā duṣprasādhitā || 24.11  
+🚹⨀①(sarpa) ⏏️(yathā) 🚹⨀①🔽(ta)(durgṛhīta) 🚺⨀①(vidyā) ⏏️(vā) 🚺⨀①🔽(ta)(duṣprasādhita)  
+snake | like | wrongly grasped | magical knowledge | or | wrongly accomplished
+
+352.1 ataś ca pratyudāvṛttaṃ cittaṃ deśayituṃ muneḥ |  
+⏏️(atas) ⏏️(ca) 🚻⨀①🔽(ta)(pratyudāvṛtta) 🚻⨀①(citta) 🔽(tum)(deśayati) 🚹⨀⑤(muni)  
+hence | and | turned back | mind | to teach | of the sage
+
+352.2 dharmaṃ matvâsya dharmasya mandair duravagāhatām || 24.12  
+🚹⨀②(dharma) 🔽(tvā)(manyate) *️⃣🤟🚹⨀⑥(idam) 🚹⨀⑥(dharma) 🚹⨂③(manda) 🟢⨀🤟⏹(duravagāhate)  
+the Dharma | having considered | of this | of the Dharma | by the dull | difficulty of fathoming
+
+353.1 śūnyatāyām adhilayaṃ yaṃ punaḥ kurute bhavān |  
+🚺⨀⑦(śūnyatā) 🚹⨀②(adhilaya) *️⃣🤟🚹⨀②(yad) ⏏️(punar) 🔵⨀🤟▶️(karoti) 🚹⨂②(bhava)  
+regarding emptiness | objection | which | again | makes | existence
+
+353.2 doṣaprasaṅgo nâsmākaṃ sa śūnye nôpapadyate || 24.13  
+🚹⨀①🆎(doṣa+prasaṅga) ⏏️(na) *️⃣👆⚧⨂⑥(asmad) *️⃣🤟🚹⨀①(tad) 🚹⨀⑦(śūnya) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+consequence of fault | not | of us | that | in the empty | not | is possible
+
+354.1 sarvaṃ ca yujyate tasya śūnyatā yasya yujyate |  
+*️⃣🤟🚻⨀①(sarva) ⏏️(ca) 🔵⨀🤟▶️(yujyate) *️⃣🤟🚹⨀⑥(tad) 🚺⨀①(śūnyatā) *️⃣🤟🚹⨀⑥(yad) 🔵⨀🤟▶️(yujyate)  
+everything | and | is tenable | for him | emptiness | for whom | is tenable
+
+354.2 sarvaṃ na yujyate tasya śūnyaṃ yasya na yujyate || 24.14  
+*️⃣🤟🚻⨀①(sarva) ⏏️(na) 🔵⨀🤟▶️(yujyate) *️⃣🤟🚹⨀⑥(tad) 🚻⨀①(śūnya) *️⃣🤟🚹⨀⑥(yad) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+everything | not | is tenable | for him | the empty | for whom | not | is tenable
+
+355.1 sa tvaṃ doṣān ātmanīyān asmāsu paripātayan |  
+*️⃣🤟🚹⨀①(tad) *️⃣🤘⚧⨀①(yuṣmad) 🚹⨂②(doṣa) 🚹⨂②(ātmanīya) *️⃣👆⚧⨂⑦(asmad) 🚹⨀①🔽(at)(paripātayat)  
+that | you | faults | one's own | upon us | casting down
+
+355.2 aśvam evâbhirūḍhaḥ sann aśvam evâsi vismṛtaḥ || 24.15  
+🚹⨀②(aśva) ⏏️(eva) 🚹⨀①🔽(ta)(abhirūḍha) 🚹⨀①🔽(at)(sat) 🚹⨀②(aśva) ⏏️(eva) 🟢⨀🤘▶️(asti) 🚹⨀①🔽(ta)(vismṛta)  
+horse | indeed | mounted | being | horse | indeed | you are | having forgotten
+
+356.1 svabhāvād yadi bhāvānāṃ sadbhāvam anupaśyasi |  
+🚹⨀⑤🆎(sva+bhāva) ⏏️(yadi) 🚹⨂⑥(bhāva) 🚹⨀②🆎(sad+bhāva) 🟢⨀🤘▶️(anupaśyati)  
+from intrinsic nature | if | of existents | real existent | you see
+
+356.2 ahetupratyayān bhāvāṃs tvam evaṃ sati paśyasi || 24.16  
+🚹⨀⑤🆎(na+hetu+pratyaya) 🚹⨂②(bhāva) *️⃣🤘⚧⨀①(yuṣmad) ⏏️(evam) 🚹⨀⑦🔽(at)(sat) 🟢⨀🤘▶️(paśyati)  
+without primary primary cause or primary cause | existents | you | thus | being | you see
+
+357.1 kāryaṃ ca kāraṇaṃ caîva kartāraṃ karaṇaṃ kriyām |  
+🚻⨀①(kārya) ⏏️(ca) 🚻⨀①(kāraṇa) ⏏️(ca) ⏏️(eva) 🚹⨀②(kartṛ) 🚻⨀①(karaṇa) 🚺⨀②(kriyā)  
+effect | and | cause | and | indeed | agent | instrument | activity
+
+357.2 utpādaṃ ca nirodhaṃ ca phalaṃ ca pratibādhase || 24.17  
+🚹⨀②(utpāda) ⏏️(ca) 🚹⨀②(nirodha) ⏏️(ca) 🚻⨀①(phala) ⏏️(ca) 🔵⨀🤘▶️(pratibādhate)  
+arising | and | cessation | and | fruit | and | you reject
+
+358.1 yaḥ pratītyasamutpādaḥ śūnyatāṃ tāṃ pracakṣmahe |  
+*️⃣🤟🚹⨀①(yad) 🚹⨀①🆎(pratītya+samutpāda) 🚺⨀②(śūnyatā) *️⃣🤟🚺⨀②(tad) 🔵⨂👆▶️(pracaṣṭe)  
+which | contingent coarising | emptiness | that | we declare
+
+358.2 sā prajñaptir upādāya pratipat saîva madhyamā || 24.18  
+*️⃣🤟🚺⨀①(tad) 🚺⨀①(prajñapti) 🔽(ya)(upādadāti) 🚺⨀①(pratipad) *️⃣🤟🚺⨀①(tad) ⏏️(eva) 🚹⨂①(madhyama)  
+that | designation | depending | way | that | indeed | middle
+
+359.1 apratītyasamutpanno dharmaḥ kaścin na vidyate |  
+🚹⨀①🆎(na+pratītya+samutpanna) 🚹⨀①(dharma) ?(kaścin) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+not contingently coarisen | phenomenon | any | not | exists
+
+359.2 yasmāt tasmād aśūnyo ’pi dharmaḥ kaścin na vidyate || 24.19  
+⏏️(yasmāt) ⏏️(tasmāt) 🚹⨀①🆎(na+śūnya) ⏏️(api) 🚹⨀①(dharma) ?(kaścin) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+since | therefore | not empty | even | phenomenon | any | not | exists
+
+360.1 yady aśūnyam idaṃ sarvam udayo nâsti na vyayaḥ |  
+⏏️(yadi) 🚻⨀①🆎(na+śūnya) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚻⨀①(sarva) 🚹⨀①(udaya) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) 🚹⨀①(vyaya)  
+if | not empty | this | all | rising | not | there is | not | falling away
+
+360.2 caturṇām āryasatyānām abhāvas te prasajyate || 24.20  
+🚹⨂⑥(catur) 🚻⨂⑥🆎(ārya+satya) 🚹⨀①(abhāva) *️⃣🤟🚹⨂①(tad) 🔵⨀🤟▶️(prasajyate)  
+of the four | of the realisations | non-existent | for you | is entailed
+
+361.1 apratītyasamutpannaṃ kuto duḥkhaṃ bhaviṣyati |  
+🚻⨀①🆎(na+pratītya+samutpanna) ⏏️(kutas) 🚻⨀①(duḥkha) 🟢⨀🤟⏭(bhavati)  
+not contingently coarisen | from where | dissatisfaction | will be
+
+361.2 anityam uktaṃ duḥkhaṃ hi tat svābhāvye na vidyate || 24.21  
+🚻⨀①(anitya) 🚻⨀①🔽(ta)(ukta) 🚻⨀①(duḥkha) ⏏️(hi) *️⃣🤟🚻⨀①(tad) 🚹⨀⑦(svābhāvya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+impermanent | said | dissatisfaction | for | that | in intrinsic naturedness | not | exists
+
+362.1 svabhāvato vidyamānaṃ kiṃ punaḥ samudeṣyate |  
+🚹⨀⑤🆎(sva+bhāva) 🚻⨀①🔽(māna)(vidyamāna) *️⃣🤟🚻⨀①(kim) ⏏️(punar) 🔵⨀🤟⏭(samudīyate)  
+through intrinsic nature | existing | how | again | will originate
+
+362.2 tasmāt samudayo nâsti śūnyatāṃ pratibādhataḥ || 24.22  
+⏏️(tasmāt) 🚹⨀①(samudaya) ⏏️(na) 🟢⨀🤟▶️(asti) 🚺⨀②(śūnyatā) 🚹⨀①🆎(pratibādha+ta)  
+therefore | origin | not | there is | emptiness | for one who rejects
+
+363.1 na nirodhaḥ svabhāvena sato duḥkhasya vidyate |  
+⏏️(na) 🚹⨀①(nirodha) 🚹⨀③🆎(sva+bhāva) 🚹⨀⑤🔽(at)(sat) 🚻⨀⑥(duḥkha) 🔵⨀🤟▶️(vidyate)  
+not | cessation | by intrinsic nature | of existing | of dissatisfaction | exists
+
+363.2 svabhāvaparyavasthānān nirodhaṃ pratibādhase || 24.23  
+🚹⨂②🆎(sva+bhāva+paryavasthāna) 🚹⨀②(nirodha) 🔵⨀🤘▶️(pratibādhate)  
+from persistence of intrinsic nature | cessation | you reject
+
+364.1 svābhāvye sati mārgasya bhāvanā nôpapadyate |  
+🚹⨀⑦(svābhāvya) 🚹⨀⑦🔽(at)(sat) 🚹⨀⑥(mārga) 🚺⨀①(bhāvanā) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+intrinsic naturedness | existing | of the path | cultivation | not | is possible
+
+364.2 athâsau bhāvyate mārgaḥ svābhāvyaṃ te na vidyate || 24.24  
+⏏️(atha) *️⃣🤟🚹⨀①(adas) 🔵⨀🤟▶️(bhāvyate) 🚹⨀①(mārga) 🚻⨀①(svābhāvya) *️⃣🤟🚹⨂①(tad) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+but if | that | is cultivated | path | intrinsic naturedness | for you | not | exists
+
+365.1 yadā duḥkhaṃ samudayo nirodhaś ca na vidyate |  
+⏏️(yadā) 🚻⨀①(duḥkha) 🚹⨀①(samudaya) 🚹⨀①(nirodha) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+when | dissatisfaction | origin | cessation | and | not | exists
+
+365.2 mārgo duḥkhanirodhaṃ tvāṃ katamaṃ prāpayiṣyati || 24.25  
+🚹⨀①(mārga) 🚹⨀②🆎(duḥkha+nirodha) *️⃣🤘⚧⨀②(yuṣmad) *️⃣🤟🚹⨀②(katama) 🟢⨀🤟⏭(prāpayati)  
+path | cessation of dissatisfaction | you | which | will make obtain
+
+366.1 svabhāvenâparijñānaṃ yadi tasya punaḥ katham |  
+🚹⨀③🆎(sva+bhāva) 🚺⨂⑥🆎(na+parijñā) ⏏️(yadi) *️⃣🤟🚹⨀⑥(tad) ⏏️(punar) ⏏️(katham)  
+by intrinsic nature | non-comprehension | if | of that | again | how
+
+366.2 parijñānaṃ nanu kila svabhāvaḥ samavasthitaḥ || 24.26  
+🚺⨂⑥(parijñā) ⏏️(nanu) ⏏️(kila) 🚹⨀①🆎(sva+bhāva) 🚹⨀①(samavasthita)  
+comprehension | surely | so it is said | intrinsic nature | firmly fixed
+
+367.1 prahāṇasākṣātkaraṇe bhāvanā caîvam eva te |  
+🚻⨀⑦🆎(prahāṇa+sākṣātkaraṇa) 🚺⨀①(bhāvanā) ⏏️(ca) ⏏️(evam) ⏏️(eva) *️⃣🤟🚹⨂①(tad)  
+giving up and direct witnessing | cultivation | and | so | just | for you
+
+367.2 parijñāvan na yujyante catvāry api phalāni ca || 24.27  
+🚹⨀⓪🔽(ta)🆎(parijñā+vas+vas) ⏏️(na) 🔵⨂🤟▶️(yujyate) 🚹⨀⑦🆎(catu+ār) ⏏️(api) 🚻⨂①(phala) ⏏️(ca)  
+like comprehension | not | are reasonable | four | too | fruits | and
+
+368.1 svabhāvenânadhigataṃ yat phalaṃ tat punaḥ katham |  
+🚹⨀③🆎(sva+bhāva) 🚻⨀①🔽(ta)🆎(na+adhigata) *️⃣🤟🚻⨀①(yad) 🚻⨀①(phala) *️⃣🤟🚻⨀①(tad) ⏏️(punar) ⏏️(katham)  
+by intrinsic nature | not attained | which | fruit | that | again | how
+
+368.2 śakyaṃ samadhigantuṃ syāt svabhāvaṃ parigṛhṇataḥ || 24.28  
+🚻⨀①🔽(ya)(śakya) 🔽(tum)(samadhigacchati) 🟢⨀🤟⏯(asti) 🚹⨀②🆎(sva+bhāva) 🚹⨀⑤🔽(at)(parigṛhṇat)  
+possible | to attain fully | would be | intrinsic nature | for one who grasps
+
+369.1 phalābhāve phalasthā no na santi pratipannakāḥ |  
+🚹⨀⑦🆎(phala+abhāva) 🚺⨀①🆎(phala+stha) *️⃣👆⚧⨂②(asmad) ⏏️(na) 🟢⨂🤟▶️(asti) 🚹⨂①(pratipannaka)  
+in the non-existent of fruit | those abiding in the fruit | not | not | exist | those who have entered
+
+369.2 saṃgho nâsti na cet santi te ’ṣṭau puruṣapudgalāḥ || 24.29  
+🚹⨀①(saṃgha) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) ⏏️(cet) 🟢⨂🤟▶️(asti) *️⃣🤟🚹⨂①(tad) 🚹⨂①(aṣṭan) 🚹⨂①🆎(puruṣa+pudgala)  
+community | not | there is | not | if | exist | those | eight | human persons
+
+370.1 abhāvāc câryasatyānāṃ saddharmo ’pi na vidyate |  
+🚹⨀⑤(abhāva) ⏏️(ca) 🚻⨂⑥🆎(ārya+satya) 🚹⨀①🆎(sad+dharma) ⏏️(api) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+from the non-existent | and | of the realisations | True Dharma | too | not | exists
+
+370.2 dharme câsati saṃghe ca kathaṃ buddho bhaviṣyati || 24.30  
+🚹⨀⑦(dharma) ⏏️(ca) 🚹⨀⑦🔽(at)🆎(na+sat) 🚹⨀⑦(saṃgha) ⏏️(ca) ⏏️(katham) 🚹⨀①(buddha) 🟢⨀🤟⏭(bhavati)  
+the Dharma | and | not existing | the community | and | how | Buddha | will there be
+
+371.1 apratītyâpi bodhiṃ ca tava buddhaḥ prasajyate |  
+🔽(ya)🆎(na+pratyeti+tvā) ⏏️(api) 🚺⨀②(bodhi) ⏏️(ca) *️⃣🤘⚧⨀⑥(yuṣmad) 🚹⨀①(buddha) 🔵⨀🤟▶️(prasajyate)  
+not contingent on | even | awakening | and | for you | Buddha | is entailed
+
+371.2 apratītyâpi buddhaṃ ca tava bodhiḥ prasajyate || 24.31  
+🔽(ya)🆎(na+pratyeti+tvā) ⏏️(api) 🚹⨀②(buddha) ⏏️(ca) *️⃣🤘⚧⨀⑥(yuṣmad) 🚺⨀①(bodhi) 🔵⨀🤟▶️(prasajyate)  
+not contingent on | even | Buddha | and | for you | awakening | is entailed
+
+372.1 yaś câbuddhaḥ svabhāvena sa bodhāya ghaṭann api |  
+*️⃣🤟🚹⨀①(yad) ⏏️(ca) 🚹⨀①🆎(na+buddha) 🚹⨀③🆎(sva+bhāva) *️⃣🤟🚹⨀①(tad) 🚹⨀④(bodha) 🚹⨀①🔽(at)(ghaṭat) ⏏️(api)  
+who | and | not a Buddha | by intrinsic nature | he | for awakening | striving | even
+
+372.2 na bodhisattvacaryāyāṃ bodhiṃ te ’dhigamiṣyati || 24.32  
+⏏️(na) 🚺⨀⑦🆎(bodhi+sattva+caryā) 🚺⨀②(bodhi) *️⃣🤟🚹⨂①(tad) 🟢⨀🤟⏭(adhigacchati)  
+not | in the conduct of a bodhisattva | awakening | for you | will attain
+
+373.1 na ca dharmam adharmaṃ vā kaścij jātu kariṣyati |  
+⏏️(na) ⏏️(ca) 🚹⨀②(dharma) 🚹⨀②🆎(na+dharma) ⏏️(vā) ?(kaścij) ⏏️(jātu) 🟢⨀🤟⏭(karoti)  
+not | and | right | wrong | or | anyone | ever | will do
+
+373.2 kim aśūnyasya kartavyaṃ svabhāvaḥ kriyate na hi || 24.33  
+*️⃣🤟🚻⨀①(kim) 🚹⨀⑥🆎(na+śūnya) 🚻⨀①(kartavya) 🚹⨀①🆎(sva+bhāva) 🔵⨀🤟▶️(kriyate) ⏏️(na) ⏏️(hi)  
+what | for what is not empty | to be done | intrinsic nature | is made | not | for
+
+374.1 vinā dharmam adharmaṃ ca phalaṃ hi tava vidyate |  
+⏏️(vinā) 🚹⨀②(dharma) 🚹⨀②🆎(na+dharma) ⏏️(ca) 🚻⨀①(phala) ⏏️(hi) *️⃣🤘⚧⨀⑥(yuṣmad) 🔵⨀🤟▶️(vidyate)  
+without | right | wrong | and | fruit | indeed | for you | exists
+
+374.2 dharmādharmanimittaṃ ca phalaṃ tava na vidyate || 24.34  
+🚻⨀①🆎(dharmādharma+nimitta) ⏏️(ca) 🚻⨀①(phala) *️⃣🤘⚧⨀⑥(yuṣmad) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+occasioned by right and wrong | and | fruit | for you | not | exists
+
+375.1 dharmādharmanimittaṃ vā yadi te vidyate phalam |  
+🚻⨀①🆎(dharmādharma+nimitta) ⏏️(vā) ⏏️(yadi) *️⃣🤟🚹⨂①(tad) 🔵⨀🤟▶️(vidyate) 🚻⨀①(phala)  
+occasioned by right and wrong | or | if | for you | exists | fruit
+
+375.2 dharmādharmasamutpannam aśūnyaṃ te kathaṃ phalam || 24.35  
+🚻⨀①🆎(dharmādharma+samutpanna) 🚻⨀①🆎(na+śūnya) *️⃣🤟🚹⨂①(tad) ⏏️(katham) 🚻⨀①(phala)  
+coarisen from right and wrong | not empty | for you | how | fruit
+
+376.1 sarvasaṃvyavahārāṃś ca laukikān pratibādhase |  
+🚹⨂②🆎(sarva+saṃvyavahāra) ⏏️(ca) 🚹⨂②(laukika) 🔵⨀🤘▶️(pratibādhate)  
+all conventional dealings | and | worldly | you reject
+
+376.2 yat pratītyasamutpādaṃ śūnyatāṃ pratibādhase || 24.36  
+*️⃣🤟🚻⨀①(yad) 🚹⨀②🆎(pratītya+samutpāda) 🚺⨀②(śūnyatā) 🔵⨀🤘▶️(pratibādhate)  
+in that | contingent coarising | emptiness | you reject
+
+377.1 na kartavyaṃ bhavet kiṃcid anārabdhā bhavet kriyā |  
+⏏️(na) 🚻⨀①(kartavya) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚻⨀①(kaścit) 🚹⨂①🔽(ta)🆎(na+ārabdha) 🟢⨀🤟⏯(bhavati) 🚺⨀①(kriyā)  
+not | to be done | would be | anything | not begun | would be | activity
+
+377.2 kārakaḥ syād akurvāṇaḥ śūnyatāṃ pratibādhataḥ || 24.37  
+🚹⨀①(kāraka) 🟢⨀🤟⏯(asti) 🚹⨀①🔽(māna)🆎(na+kurvāṇa) 🚺⨀②(śūnyatā) 🚹⨀①🆎(pratibādha+ta)  
+agent | would be | not doing | emptiness | for one who rejects
+
+378.1 ajātam aniruddhaṃ ca kūṭasthaṃ ca bhaviṣyati |  
+🚻⨀①🔽(ta)🆎(na+jāta) 🚻⨀①🔽(ta)🆎(na+niruddha) ⏏️(ca) 🚻⨀①🆎(kūṭa+stha) ⏏️(ca) 🟢⨀🤟⏭(bhavati)  
+unborn | unceased | and | standing firm like a peak | and | will be
+
+378.2 vicitrābhir avasthābhiḥ svabhāve rahitaṃ jagat || 24.38  
+🚺⨂③(vicitra) 🚺⨂③(avasthā) 🚹⨀⑦🆎(sva+bhāva) 🚻⨀①🔽(ta)(rahita) 🚻⨀①(jagat)  
+of various | of states | in intrinsic nature | devoid | world
+
+379.1 asaṃprāptasya ca prāptir duḥkhaparyantakarma ca |  
+🚹⨀⑥🔽(ta)🆎(na+saṃprāpta) ⏏️(ca) 🚺⨀①(prāpti) 🚻⨀①🆎(duḥkha+par+anta+karman) ⏏️(ca)  
+of what is not obtained | and | obtaining | action of ending dissatisfaction | and
+
+379.2 sarvakleśaprahāṇaṃ ca yady aśūnyaṃ na vidyate || 24.39  
+🚻⨀①🆎(sarva+kleśa+prahāṇa) ⏏️(ca) ⏏️(yadi) 🚻⨀①🆎(na+śūnya) ⏏️(na) 🔵⨀🤟▶️(vidyate)  
+giving up of all defilements | and | if | not empty | not | exists
+
+380.1 yaḥ pratītyasamutpādaṃ paśyatîdaṃ sa paśyati |  
+*️⃣🤟🚹⨀①(yad) 🚹⨀②🆎(pratītya+samutpāda) 🟢⨀🤟▶️(paśyati) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟▶️(paśyati)  
+who | contingent coarising | sees | this | he | sees
+
+380.2 duḥkhaṃ samudayaṃ caîva nirodhaṃ mārgam eva ca || 24.40  
+🚻⨀①(duḥkha) 🚹⨀②(samudaya) ⏏️(ca) ⏏️(eva) 🚹⨀②(nirodha) 🚹⨀②(mārga) ⏏️(eva) ⏏️(ca)  
+dissatisfaction | origin | and | indeed | cessation | path | indeed | and
+
+
+## Nirvāṇaparīkṣā nāma pañcaviṃśatitamaṃ prakaraṇam
+
+381.1 yadi śūnyam idaṃ sarvam udayo nâsti na vyayaḥ |  
+⏏️(yadi) 🚻⨀①(śūnya) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚻⨀①(sarva) 🚹⨀①(udaya) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) 🚹⨀①(vyaya)  
+if | empty | this | all | rising | not | there is | not | falling away
+
+381.2 prahāṇād vā nirodhād vā kasya nirvāṇam iṣyate || 25.1  
+🚻⨀⑤(prahāṇa) ⏏️(vā) 🚹⨀⑤(nirodha) ⏏️(vā) *️⃣🤟🚹⨀⑥(kim) 🚻⨀①(nirvāṇa) 🔵⨀🤟▶️(iṣyate)  
+from giving up | or | from cessation | or | of what | extinguishment | is accepted
+
+382.1 yady aśūnyam idaṃ sarvam udayo nâsti na vyayaḥ |  
+⏏️(yadi) 🚻⨀①🆎(na+śūnya) *️⃣🤟🚻⨀①(idam) *️⃣🤟🚻⨀①(sarva) 🚹⨀①(udaya) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(na) 🚹⨀①(vyaya)  
+if | not empty | this | all | rising | not | there is | not | falling away
+
+382.2 prahāṇād vā nirodhād vā kasya nirvāṇam iṣyate || 25.2  
+🚻⨀⑤(prahāṇa) ⏏️(vā) 🚹⨀⑤(nirodha) ⏏️(vā) *️⃣🤟🚹⨀⑥(kim) 🚻⨀①(nirvāṇa) 🔵⨀🤟▶️(iṣyate)  
+from giving up | or | from cessation | or | of what | extinguishment | is accepted
+
+383.1 aprahīṇam asaṃprāptam anucchinnam aśāśvatam |  
+🚻⨀①🔽(ta)🆎(na+prahīṇa) 🚻⨀①🔽(ta)🆎(na+saṃprāpta) 🚻⨀①🔽(ta)🆎(na+ucchinna) 🚻⨀①🆎(na+śāśvata)  
+not given up | not obtained | not cut off | not eternal
+
+383.2 aniruddham anutpannam etan nirvāṇam ucyate || 25.3  
+🚻⨀①🔽(ta)🆎(na+niruddha) 🚻⨀①🔽(ta)🆎(na+utpanna) *️⃣🤟🚻⨀①(etad) 🚻⨀①(nirvāṇa) 🔵⨀🤟▶️(ucyate)  
+unceased | unarisen | this | extinguishment | is called
+
+384.1 bhāvas tāvan na nirvāṇaṃ jarāmaraṇalakṣaṇam |  
+🚹⨀①(bhāva) ⏏️(tāvat) ⏏️(na) 🚻⨀①(nirvāṇa) 🚻⨀①🆎(jarā+maraṇa+lakṣaṇa)  
+existent | to begin with | not | extinguishment | having the characteristic of ageing and death
+
+384.2 prasajyetâsti bhāvo hi na jarāmaraṇaṃ vinā || 25.4  
+🔴⨀🤟⏯(prasajyate) 🟢⨀🤟▶️(asti) 🚹⨀①(bhāva) ⏏️(hi) ⏏️(na) 🚻⨀①🆎(jarā+maraṇa) ⏏️(vinā)  
+would be entailed | there is | existent | for | not | ageing and death | without
+
+385.1 bhāvaś ca yadi nirvāṇaṃ nirvāṇaṃ saṃskṛtaṃ bhavet |  
+🚹⨀①(bhāva) ⏏️(ca) ⏏️(yadi) 🚻⨀①(nirvāṇa) 🚻⨀①(nirvāṇa) 🚻⨀①🔽(ta)(saṃskṛta) 🟢⨀🤟⏯(bhavati)  
+existent | and | if | extinguishment | extinguishment | constructed | would be
+
+385.2 nâsaṃskṛto vidyate hi bhāvaḥ kvacana kaścana || 25.5  
+⏏️(na) 🚹⨀①🔽(ta)🆎(na+saṃskṛta) 🔵⨀🤟▶️(vidyate) ⏏️(hi) 🚹⨀①(bhāva) ⏏️(kvacana) *️⃣🤟🚹⨀①(kaścana)  
+not | unconstructed | exists | for | existent | anywhere | any
+
+386.1 bhāvaś ca yadi nirvāṇam anupādāya tat katham |  
+🚹⨀①(bhāva) ⏏️(ca) ⏏️(yadi) 🚻⨀①(nirvāṇa) 🔽(ya)🆎(na+upādadāti+tvā) *️⃣🤟🚻⨀①(tad) ⏏️(katham)  
+existent | and | if | extinguishment | not depending | that | how
+
+386.2 nirvāṇaṃ nânupādāya kaścid bhāvo hi vidyate || 25.6  
+🚻⨀①(nirvāṇa) ⏏️(na) 🔽(ya)🆎(na+upādadāti+tvā) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(bhāva) ⏏️(hi) 🔵⨀🤟▶️(vidyate)  
+extinguishment | not | not depending | any | existent | for | exists
+
+387.1 bhāvo yadi na nirvāṇam abhāvaḥ kiṃ bhaviṣyati |  
+🚹⨀①(bhāva) ⏏️(yadi) ⏏️(na) 🚻⨀①(nirvāṇa) 🚹⨀①(abhāva) *️⃣🤟🚻⨀①(kim) 🟢⨀🤟⏭(bhavati)  
+existent | if | not | extinguishment | non-existent | how | will be
+
+387.2 nirvāṇaṃ yatra bhāvo na nâbhāvas tatra vidyate || 25.7  
+🚻⨀①(nirvāṇa) ⏏️(yatra) 🚹⨀①(bhāva) ⏏️(na) ⏏️(na) 🚹⨀①(abhāva) ⏏️(tatra) 🔵⨀🤟▶️(vidyate)  
+extinguishment | where | existent | not | not | non-existent | there | exists
+
+388.1 yady abhāvaś ca nirvāṇam anupādāya tat katham |  
+⏏️(yadi) 🚹⨀①(abhāva) ⏏️(ca) 🚻⨀①(nirvāṇa) 🔽(ya)🆎(na+upādadāti+tvā) *️⃣🤟🚻⨀①(tad) ⏏️(katham)  
+if | non-existent | and | extinguishment | not depending | that | how
+
+388.2 nirvāṇaṃ na hy abhāvo ’sti yo ’nupādāya vidyate || 25.8  
+🚻⨀①(nirvāṇa) ⏏️(na) ⏏️(hi) 🚹⨀①(abhāva) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(yad) 🔽(ya)🆎(na+upādadāti+tvā) 🔵⨀🤟▶️(vidyate)  
+extinguishment | not | for | non-existent | there is | which | not depending | exists
+
+389.1 ya ājavaṃjavībhāva upādāya pratītya vā |  
+*️⃣🤟🚹⨀①(yad) 🚹⨀⓪(ājavaṃjavībhāva) 🔽(ya)(upādadāti) 🔽(ya)(pratyeti) ⏏️(vā)  
+which | state of coming and going | depending | contingent | or
+
+389.2 so ’pratītyânupādāya nirvāṇam upadiśyate || 25.9  
+*️⃣🤟🚹⨀①(tad) 🔽(ya)🆎(na+pratyeti+tvā) 🔽(ya)🆎(na+upādadāti+tvā) 🚻⨀①(nirvāṇa) 🔵⨀🤟▶️(upadiśyate)  
+that | not contingent | not depending | extinguishment | is taught
+
+390.1 prahāṇaṃ câbravīc chāstā bhavasya vibhavasya ca |  
+🚻⨀①(prahāṇa) ⏏️(ca) 🟢⨀🤟↩️(bravīti) 🚹⨀①(śāstṛ) 🚹⨀⑥(bhava) 🚹⨀⑥(vibhava) ⏏️(ca)  
+giving up | and | declared | the Śāstṛ | of existence | of passing away | and
+
+390.2 tasmān na bhāvo nâbhāvo nirvāṇam iti yujyate || 25.10  
+⏏️(tasmāt) ⏏️(na) 🚹⨀①(bhāva) ⏏️(na) 🚹⨀①(abhāva) 🚻⨀①(nirvāṇa) ⏏️(iti) 🔵⨀🤟▶️(yujyate)  
+therefore | not | existent | not | non-existent | extinguishment | thus | is reasonable
+
+391.1 bhaved abhāvo bhāvaś ca nirvāṇam ubhayaṃ yadi |  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(abhāva) 🚹⨀①(bhāva) ⏏️(ca) 🚻⨀①(nirvāṇa) *️⃣🤟🚻⨀①(ubhaya) ⏏️(yadi)  
+would be | non-existent | existent | and | extinguishment | both | if
+
+391.2 bhaved abhāvo bhāvaś ca mokṣas tac ca na yujyate || 25.11  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(abhāva) 🚹⨀①(bhāva) ⏏️(ca) 🚹⨀①(mokṣa) *️⃣🤟🚻⨀①(tad) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+would be | non-existent | existent | and | release | that | and | not | is reasonable
+
+392.1 bhaved abhāvo bhāvaś ca nirvāṇam ubhayaṃ yadi |  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(abhāva) 🚹⨀①(bhāva) ⏏️(ca) 🚻⨀①(nirvāṇa) *️⃣🤟🚻⨀①(ubhaya) ⏏️(yadi)  
+would be | non-existent | existent | and | extinguishment | both | if
+
+392.2 nânupādāya nirvāṇam upādāyôbhayaṃ hi tat || 25.12  
+⏏️(na) 🔽(ya)🆎(na+upādadāti+tvā) 🚻⨀①(nirvāṇa) ⏏️(upādāya) *️⃣🤟🚻⨀①(ubhaya) ⏏️(hi) *️⃣🤟🚻⨀①(tad)  
+not | not depending | extinguishment | depending | both | for | that
+
+393.1 bhaved abhāvo bhāvaś ca nirvāṇam ubhayaṃ katham |  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(abhāva) 🚹⨀①(bhāva) ⏏️(ca) 🚻⨀①(nirvāṇa) *️⃣🤟🚻⨀①(ubhaya) ⏏️(katham)  
+would be | non-existent | existent | and | extinguishment | both | how
+
+393.2 asaṃskṛtaṃ hi nirvāṇaṃ bhāvābhāvau ca saṃskṛtau || 25.13  
+🚻⨀①🔽(ta)🆎(na+saṃskṛta) ⏏️(hi) 🚻⨀①(nirvāṇa) 🚹⨁①🆎(bhāva+abhāva) ⏏️(ca) 🚹⨁①🔽(ta)(saṃskṛta)  
+unconstructed | for | extinguishment | existent and non-existent | and | constructed
+
+394.1 bhaved abhāvo bhāvaś ca nirvāṇa ubhayaṃ katham |  
+🟢⨀🤟⏯(bhavati) 🚹⨀①(abhāva) 🚹⨀①(bhāva) ⏏️(ca) 🚻⨀⓪(nirvāṇa) *️⃣🤟🚻⨀①(ubhaya) ⏏️(katham)  
+would be | non-existent | existent | and | in extinguishment | both | how
+
+394.2 tayor abhāvo hy ekatra prakāśatamasor iva || 25.14  
+*️⃣🤟🚹⨁⑥(tad) 🚹⨀①(abhāva) ⏏️(hi) ⏏️(ekatra) 🚻⨁⑥🆎(prakāśa+tamas) ⏏️(iva)  
+of those two | non-existent | for | in one place | of light and darkness | like
+
+395.1 naîvâbhāvo naîva bhāvo nirvāṇam iti yâñjanā |  
+⏏️(na) ⏏️(eva) 🚹⨀①(abhāva) ⏏️(na) ⏏️(eva) 🚹⨀①(bhāva) 🚻⨀①(nirvāṇa) ⏏️(iti) *️⃣🤟🚺⨀①(yad) 🚹⨂①(añjana)  
+not | indeed | non-existent | not | indeed | existent | extinguishment | thus | which | making manifest
+
+395.2 abhāve caîva bhāve ca sā siddhe sati sidhyati || 25.15  
+🚹⨀⑦(abhāva) ⏏️(ca) ⏏️(eva) 🚹⨀⑦(bhāva) ⏏️(ca) *️⃣🤟🚺⨀①(tad) 🚹⨀⑦🔽(ta)(siddha) 🚹⨀⑦🔽(at)(sat) 🟢⨀🤟▶️(sidhyati)  
+the non-existent | and | indeed | the existent | and | that | established | being | is established
+
+396.1 naîvâbhāvo naîva bhāvo nirvāṇaṃ yadi vidyate |  
+⏏️(na) ⏏️(eva) 🚹⨀①(abhāva) ⏏️(na) ⏏️(eva) 🚹⨀①(bhāva) 🚻⨀①(nirvāṇa) ⏏️(yadi) 🔵⨀🤟▶️(vidyate)  
+not | indeed | non-existent | not | indeed | existent | extinguishment | if | is found
+
+396.2 naîvâbhāvo naîva bhāva iti kena tad ajyate || 25.16  
+⏏️(na) ⏏️(eva) 🚹⨀①(abhāva) ⏏️(na) ⏏️(eva) 🚹⨀①(bhāva) ⏏️(iti) *️⃣🤟🚹⨀③(kim) *️⃣🤟🚻⨀①(tad) 🔵⨀🤟▶️(ajyate)  
+not | indeed | non-existent | not | indeed | existent | thus | by what | that | is made manifest
+
+397.1 paraṃ nirodhād bhagavān bhavatîty eva nâjyate |  
+*️⃣🤟🚻⨀①(para) 🚹⨀⑤(nirodha) 🚹⨀①(bhagavat) 🟢⨀🤟▶️(bhavati) ⏏️(iti) ⏏️(eva) ⏏️(na) 🔵⨀🤟▶️(ajyate)  
+after | from cessation | Bhagavān | exists | thus | indeed | not | is made manifest
+
+397.2 na bhavaty ubhayaṃ cêti nôbhayaṃ cêti nâjyate || 25.17  
+⏏️(na) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(ajyate)  
+not | exists | both | and | thus | not | both | and | thus | not | is made manifest
+
+398.1 tiṣṭhamāno ’pi bhagavān bhavatîty eva nâjyate |  
+🚹⨀①🔽(māna)(tiṣṭhamāna) ⏏️(api) 🚹⨀①(bhagavat) 🟢⨀🤟▶️(bhavati) ⏏️(iti) ⏏️(eva) ⏏️(na) 🔵⨀🤟▶️(ajyate)  
+remaining | even | Bhagavān | exists | thus | indeed | not | is made manifest
+
+398.2 na bhavaty ubhayaṃ cêti nôbhayaṃ cêti nâjyate || 25.18  
+⏏️(na) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) 🔵⨀🤟▶️(ajyate)  
+not | exists | both | and | thus | not | both | and | thus | not | is made manifest
+
+399.1 na saṃsārasya nirvāṇāt kiṃcid asti viśeṣaṇam |  
+⏏️(na) 🚹⨀⑥(saṃsāra) 🚻⨀⑤(nirvāṇa) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟▶️(asti) 🚹⨀②(viśeṣaṇa)  
+not | of the cycle of rebirth | from extinguishment | any | there is | distinction
+
+399.2 na nirvāṇasya saṃsārāt kiṃcid asti viśeṣaṇam || 25.19  
+⏏️(na) 🚻⨀⑥(nirvāṇa) 🚹⨀⑤(saṃsāra) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟▶️(asti) 🚹⨀②(viśeṣaṇa)  
+not | of extinguishment | from the cycle of rebirth | any | there is | distinction
+
+400.1 nirvāṇasya ca yā koṭiḥ koṭiḥ saṃsaraṇasya ca |  
+🚻⨀⑥(nirvāṇa) ⏏️(ca) *️⃣🤟🚺⨀①(yad) 🚺⨀①(koṭi) 🚺⨀①(koṭi) 🚻⨀⑥(saṃsaraṇa) ⏏️(ca)  
+of extinguishment | and | which | limit | limit | of wandering on | and
+
+400.2 na tayor antaraṃ kiṃcit susūkṣmam api vidyate || 25.20  
+⏏️(na) *️⃣🤟🚹⨁⑥(tad) 🚻⨀①(antara) *️⃣🤟🚻⨀①(kaścit) 🚻⨀①(susūkṣma) ⏏️(api) 🔵⨀🤟▶️(vidyate)  
+not | of those two | interval | any | very subtle | even | is found
+
+401.1 paraṃ nirodhād antādyāḥ śāśvatādyāś ca dṛṣṭayaḥ |  
+*️⃣🤟🚻⨀①(para) 🚹⨀⑤(nirodha) 🚺⨀⑤(antādi) 🚹⨀⑤🔽(ya)🆎(śāśvata+ādya) ⏏️(ca) 🚺⨂①(dṛṣṭi)  
+after | from cessation | beginning with an extreme | beginning with the eternal | and | views
+
+401.2 nirvāṇam aparāntaṃ ca pūrvāntaṃ ca samāśritāḥ || 25.21  
+🚻⨀①(nirvāṇa) 🚹⨀②(aparānta) ⏏️(ca) 🚹⨀②(pūrvānta) ⏏️(ca) 🚹⨂①(samāśrita)  
+extinguishment | the later extreme | and | the former extreme | and | relying on
+
+402.1 śūnyeṣu sarvadharmeṣu kim anantaṃ kim antavat |  
+🚹⨂⑦(śūnya) 🚹⨂⑦🆎(sarva+dharma) *️⃣🤟🚻⨀①(kim) 🚻⨀①🆎(na+anta) *️⃣🤟🚻⨀①(kim) ⏏️(antavat)  
+being empty | when all dharmas | what | without an extreme | what | having an extreme
+
+402.2 kim anantaṃ cântavac ca nânantaṃ nântavac ca kim || 25.22  
+*️⃣🤟🚻⨀①(kim) 🚻⨀①🆎(na+anta) ⏏️(ca) ⏏️(antavat) ⏏️(ca) ⏏️(na) 🚻⨀①🆎(na+anta) ⏏️(na) ⏏️(antavat) ⏏️(ca) *️⃣🤟🚻⨀①(kim)  
+what | without an extreme | and | having an extreme | and | not | without an extreme | not | having an extreme | and | what
+
+403.1 kiṃ tad eva kim anyat kiṃ śāśvataṃ kim aśāśvatam |  
+*️⃣🤟🚻⨀①(kim) *️⃣🤟🚻⨀①(tad) ⏏️(eva) *️⃣🤟🚻⨀①(kim) *️⃣🤟🚻⨀①(anya) *️⃣🤟🚻⨀①(kim) 🚻⨀①(śāśvata) *️⃣🤟🚻⨀①(kim) 🚻⨀①🆎(na+śāśvata)  
+what | that | itself | what | other | what | eternal | what | not eternal
+
+403.2 aśāśvataṃ śāśvataṃ ca kiṃ vā nôbhayam apy atha || 25.23  
+🚻⨀①🆎(na+śāśvata) 🚻⨀①(śāśvata) ⏏️(ca) *️⃣🤟🚻⨀①(kim) ⏏️(vā) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(api) ⏏️(atha)  
+not eternal | eternal | and | what | or | not | both | also | then
+
+404.1 sarvopalambhopaśamaḥ prapañcopaśamaḥ śivaḥ |  
+🚹⨀①🆎(sarva+upalambha+upaśama) 🚹⨀①🆎(prapañca+upaśama) 🚹⨀①(śiva)  
+stilling of all apprehension | stilling of proliferation | auspicious
+
+404.2 na kvacit kasyacit kaścid dharmo buddhena deśitaḥ || 25.24  
+⏏️(na) ⏏️(kvacit) *️⃣🤟🚹⨀⑥(kaścit) *️⃣🤟🚹⨀①(kaścit) 🚹⨀①(dharma) 🚹⨀③(buddha) 🚹⨀①🔽(ta)(deśita)  
+not | anywhere | to anyone | any | dharma | by the Buddha | taught
+
+
+## Dvādaśāṅgaparīkṣā nāma ṣaḍviṃśatitamaṃ prakaraṇam
+
+405.1 punarbhavāya saṃskārān avidyānivṛtas tridhā |  
+🚹⨀④🆎(punar+bhava) 🚹⨂②(saṃskāra) 🚹⨀①🔽(ta)🆎(avidyā+nivṛta) ⏏️(tridhā)  
+for appearing again | mental constructions | obscured by ignorance | in three ways
+
+405.2 abhisaṃskurute yāṃs tair gatiṃ gacchati karmabhiḥ || 26.1  
+🔵⨀🤟▶️(abhisaṃskaroti) *️⃣🤟🚹⨂②(yad) *️⃣🤟🚹⨂③(tad) 🚺⨀②(gati) 🟢⨀🤟▶️(gacchati) 🚻⨂③(karman)  
+fashions | which | by those | a going | goes | by actions
+
+406.1 vijñānaṃ saṃniviśate saṃskārapratyayaṃ gatau |  
+🚻⨀①(vijñāna) 🔵⨀🤟▶️(saṃniviśate) 🚹⨀②🆎(saṃskāra+pratyaya) 🚹⨁①🔽(ta)(gata)  
+consciousness | settles in | with mental constructions as cause | in the going
+
+406.2 saṃniviṣṭe ’tha vijñāne nāmarūpaṃ niṣicyate || 26.2  
+🚹⨀⑦🔽(ta)(saṃniviṣṭa) ⏏️(atha) 🚻⨀⑦(vijñāna) 🚻⨀①🆎(nāma+rūpa) 🔵⨀🤟▶️(niṣicyate)  
+having settled in | then | when consciousness | phenomenal objects | is infused
+
+407.1 niṣikte nāmarūpe tu ṣaḍāyatanasaṃbhavaḥ |  
+🚹⨀⑦🔽(ta)(niṣikta) 🚻⨀⑦🆎(nāma+rūpa) ⏏️(tu) 🚹⨀①🆎(ṣaḍāyatana+saṃbhava)  
+having been infused | when phenomenal objects | but | coming to be of the six sense bases
+
+407.2 ṣaḍāyatanam āgamya saṃsparśaḥ saṃpravartate || 26.3  
+🚻⨀①(ṣaḍāyatana) 🔽(ya)(āgacchati) 🚹⨀①(saṃsparśa) 🔵⨀🤟▶️(saṃpravartate)  
+the six sense bases | having come to | close contact | comes about
+
+408.1 cakṣuḥ pratītya rūpaṃ ca samanvāhāram eva ca |  
+🚻⨀①(cakṣus) 🔽(ya)(pratyeti) 🚻⨀①(rūpa) ⏏️(ca) 🚹⨀②(samanvāhāra) ⏏️(eva) ⏏️(ca)  
+the eye | depending on | form | and | attention | indeed | and
+
+408.2 nāmarūpaṃ pratītyaîvaṃ vijñānaṃ saṃpravartate || 26.4  
+🚻⨀①🆎(nāma+rūpa) 🔽(ya)(pratyeti) ⏏️(evam) 🚻⨀①(vijñāna) 🔵⨀🤟▶️(saṃpravartate)  
+phenomenal objects | depending on | thus | consciousness | comes about
+
+409.1 saṃnipātas trayāṇāṃ yo rūpavijñānacakṣuṣām |  
+🚹⨀①(saṃnipāta) 🚹⨂⑥(tri) *️⃣🤟🚹⨀①(yad) 🚻⨂⑥🆎(rūpa+vijñāna+cakṣus)  
+coming together | of the three | which | of form, consciousness and the eye
+
+409.2 sparśaḥ sa tasmāt sparśāc ca vedanā saṃpravartate || 26.5  
+🚹⨀①(sparśa) *️⃣🤟🚹⨀①(tad) ⏏️(tasmāt) 🚹⨀⑤(sparśa) ⏏️(ca) 🚺⨀①(vedanā) 🔵⨀🤟▶️(saṃpravartate)  
+contact | that | from that | from contact | and | feeling | comes about
+
+410.1 vedanāpratyayā tṛṣṇā vedanārthaṃ hi tṛṣyate |  
+🚹⨂①🆎(vedanā+pratyaya) 🚺⨀①(tṛṣṇā) 🚻⨀①🆎(vedana+artha) ⏏️(hi) 🔵⨀🤟▶️(tṛṣyate)  
+with feeling as cause | craving | for the sake of feeling | for | one craves
+
+410.2 tṛṣyamāṇa upādānam upādatte caturvidham || 26.6  
+🚹⨀①🔽(māna)(tṛṣyamāṇa) 🚻⨀①(upādāna) 🔵⨀🤟▶️(upādadāti) 🚻⨀①🆎(catur+vidha)  
+while craving | fuel | takes up | fourfold
+
+411.1 upādāne sati bhava upādātuḥ pravartate |  
+🚻⨀⑦(upādāna) 🚹⨀⑦🔽(at)(sat) 🚹⨀①(bhava) 🚹⨀⑤(upādātṛ) 🔵⨀🤟▶️(pravartate)  
+when fuel | being present | existence | of the taker of fuel | proceeds
+
+411.2 syād dhi yady anupādāno mucyeta na bhaved bhavaḥ || 26.7  
+🟢⨀🤟⏯(asti) 🚺⨀⓪(dhī) ⏏️(yadi) 🚹⨀①🆎(na+upādāna) 🔴⨀🤟⏯(mucyate) ⏏️(na) 🟢⨀🤟⏯(bhavati) 🚹⨀①(bhava)  
+would be | for | if | without fuel | would be freed | not | would come to be | existence
+
+412.1 pañca skandhāḥ sa ca bhavo bhavāj jātiḥ pravartate |  
+🚹⨂①(pañcan) 🚹⨂①(skandha) *️⃣🤟🚹⨀①(tad) ⏏️(ca) 🚹⨀①(bhava) 🚹⨀⑤(bhava) 🚺⨀①(jāti) 🔵⨀🤟▶️(pravartate)  
+five | collections | that | and | existence | from existence | birth | proceeds
+
+412.2 jarāmaraṇaduḥkhādi śokāḥ saparidevanāḥ || 26.8  
+🚻⨀①🆎(jarā+maraṇa+duḥkha+ādi) 🚹⨂①(śoka) 🚹⨂①🆎(sa+paridevana)  
+ageing and death, dissatisfaction and so on | sorrows | together with lamentations
+
+413.1 daurmanasyam upāyāsā jāter etat pravartate |  
+🚻⨀①(daurmanasya) 🚹⨂①(upāyāsa) 🚺⨀⑤(jāti) *️⃣🤟🚻⨀①(etad) 🔵⨀🤟▶️(pravartate)  
+displeasure | despairs | from birth | this | proceeds
+
+413.2 kevalasyaîvam etasya duḥkhaskandhasya saṃbhavaḥ || 26.9  
+🚹⨀⑥(kevala) ⏏️(evam) *️⃣🤟🚹⨀⑥(etad) 🚹⨀⑥🆎(duḥkha+skandha) 🚹⨀①(saṃbhava)  
+of the entire | thus | of this | of the collection of dissatisfaction | coming to be
+
+414.1 saṃsāramūlaṃ saṃskārān avidvān saṃskaroty ataḥ |  
+🚹⨀②🆎(saṃsāra+mūla) 🚹⨂②(saṃskāra) 🚹⨀①🔽(at)🆎(na+vidvas) 🟢⨀🤟▶️(saṃskaroti) ⏏️(atas)  
+the root of the cycle of rebirth | mental constructions | the unknowing one | constructs | hence
+
+414.2 avidvān kārakas tasmān na vidvāṃs tattvadarśanāt || 26.10  
+🚹⨀①🔽(at)🆎(na+vidvas) 🚹⨀①(kāraka) ⏏️(tasmāt) ⏏️(na) 🚹⨀①🔽(at)(vidvas) 🚻⨀⑤🆎(tattva+darśana)  
+the unknowing one | agent | therefore | not | the knowing one | from the seeing of reality
+
+415.1 avidyāyāṃ niruddhāyāṃ saṃskārāṇām asaṃbhavaḥ |  
+🚺⨀⑦(avidyā) 🚺⨀⑦🔽(ta)(niruddha) 🚹⨂⑥(saṃskāra) 🚹⨀①🆎(na+saṃbhava)  
+when ignorance | having ceased | of mental constructions | no coming to be
+
+415.2 avidyāyā nirodhas tu jñānasyâsyaîva bhāvanāt || 26.11  
+🚺⨀⑤(avidyā) 🚹⨀①(nirodha) ⏏️(tu) 🚻⨀⑥(jñāna) *️⃣🤟🚹⨀⑥(idam) ⏏️(eva) 🚹⨀⑤🆎(bhā+vana)  
+of ignorance | cessation | but | of knowledge | of this | indeed | from the cultivation
+
+416.1 tasya tasya nirodhena tat tan nâbhipravartate |  
+*️⃣🤟🚹⨀⑥(tad) *️⃣🤟🚹⨀⑥(tad) 🚹⨀③(nirodha) *️⃣🤟🚻⨀①(tad) 🚹⨀⓪(tan) ⏏️(na) 🔵⨀🤟▶️(abhipravartate)  
+of this | of that | by the cessation | this | that | not | comes forth
+
+416.2 duḥkhaskandhaḥ kevalo ’yam evaṃ samyag nirudhyate || 26.12  
+🚹⨀①🆎(duḥkha+skandha) 🚹⨀①(kevala) *️⃣🤟🚹⨀①(idam) ⏏️(evam) ⏏️(samyak) 🔵⨀🤟▶️(nirudhyate)  
+collection of dissatisfaction | entire | this | thus | rightly | ceases
+
+
+## Dṛṣṭiparīkṣā nāma saptaviṃśatitamaṃ prakaraṇam
+
+417.1 abhūm atītam adhvānaṃ nâbhūvam iti dṛṣṭayaḥ |  
+🟢⨀👆⏮(bhavati) 🚻⨀①🔽(ta)(atīta) 🚹⨀②(adhvan) ⏏️(na) 🟢⨀👆⏮(bhavati) ⏏️(iti) 🚺⨂①(dṛṣṭi)  
+I existed | past | time | not | I existed | thus | views
+
+417.2 yās tāḥ śāśvatalokādyāḥ pūrvāntaṃ samupāśritāḥ || 27.1  
+*️⃣🤟🚺⨂①(yad) *️⃣🤟🚺⨂①(tad) 🚹⨂①🔽(ya)🆎(śāśvata+loka+ādya) 🚹⨀②(pūrvānta) 🚹⨂①(samupāśrita)  
+which | those | beginning with the eternal world | the former extreme | resting upon
+
+418.1 dṛṣṭayo na bhaviṣyāmi kim anye ’nāgate ’dhvani |  
+🚺⨂①(dṛṣṭi) ⏏️(na) 🟢⨀👆⏭(bhavati) *️⃣🤟🚻⨀①(kim) *️⃣🤟🚺⨀⓪(anya) 🚹⨀⑦🔽(ta)🆎(na+āgata) 🔴⨀🤟⏮(dhvanyate)  
+views | not | I shall exist | whether | in another | in the future | in time
+
+418.2 bhaviṣyāmîti cântādyā aparāntaṃ samāśritāḥ || 27.2  
+🟢⨀👆⏭(bhavati) ⏏️(iti) ⏏️(ca) 🚺⨀③(antādi) 🚹⨀②(aparānta) 🚹⨂①(samāśrita)  
+I shall exist | thus | and | beginning with an extreme | the later extreme | relying on
+
+419.1 abhūm atītam adhvānam ity etan nôpapadyate |  
+🟢⨀👆⏮(bhavati) 🚻⨀①🔽(ta)(atīta) 🚹⨀②(adhvan) ⏏️(iti) *️⃣🤟🚻⨀①(etad) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+I existed | past | time | thus | this | not | is tenable
+
+419.2 yo hi janmasu pūrveṣu sa eva na bhavaty ayam || 27.3  
+*️⃣🤟🚹⨀①(yad) ⏏️(hi) 🚻⨂⑦(janman) *️⃣🤟🚹⨂⑦(pūrva) *️⃣🤟🚹⨀①(tad) ⏏️(eva) ⏏️(na) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(idam)  
+who | for | in births | in former | he | very | not | is | this one
+
+420.1 sa evâtmêti tu bhaved upādānaṃ viśiṣyate |  
+*️⃣🤟🚹⨀①(tad) ⏏️(eva) 🚹⨀①(ātman) ⏏️(iti) ⏏️(tu) 🟢⨀🤟⏯(bhavati) 🚻⨀①(upādāna) 🔵⨀🤟▶️(viśiṣyate)  
+that | very | self | thus | but | might be | fuel | is distinct
+
+420.2 upādānavinirmukta ātmā te katamaḥ punaḥ || 27.4  
+🚹⨀①🆎(upādāna+vinirmukta) 🚹⨀①(ātman) *️⃣🤟🚹⨂①(tad) *️⃣🤟🚹⨀①(katama) ⏏️(punar)  
+freed from fuel | self | for you | which | again
+
+421.1 upādānavinirmukto nâsty ātmêti kṛte sati |  
+🚹⨀①🆎(upādāna+vinirmukta) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①(ātman) ⏏️(iti) 🚹⨀⑦🔽(ta)(kṛta) 🚹⨀⑦🔽(at)(sat)  
+freed from fuel | not | there is | self | thus | having been settled | being so
+
+421.2 syād upādānam evâtmā nâsti câtmêti vaḥ punaḥ || 27.5  
+🟢⨀🤟⏯(asti) 🚻⨀①(upādāna) ⏏️(eva) 🚹⨀①(ātman) ⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(ca) 🚹⨀①(ātman) ⏏️(iti) *️⃣🤘⚧⨂②(yuṣmad) ⏏️(punar)  
+would be | fuel | itself | self | not | there is | and | self | thus | of you | again
+
+422.1 na côpādānam evâtmā vyeti tat samudeti ca |  
+⏏️(na) ⏏️(ca) 🚻⨀①(upādāna) ⏏️(eva) 🚹⨀①(ātman) 🟢⨀🤟▶️(vyeti) *️⃣🤟🚻⨀①(tad) 🟢⨀🤟▶️(samudeti) ⏏️(ca)  
+not | and | fuel | itself | self | passes away | that | arises | and
+
+422.2 kathaṃ hi nāmôpādānam upādātā bhaviṣyati || 27.6  
+⏏️(katham) ⏏️(hi) ⏏️(nāma) 🚻⨀①(upādāna) 🟢⨀🤟⏩(upādadāti) 🟢⨀🤟⏭(bhavati)  
+how | for | indeed | fuel | taker of fuel | will be
+
+423.1 anyaḥ punar upādānād ātmā naîvôpapadyate |  
+*️⃣🤟🚹⨀①(anya) ⏏️(punar) 🚻⨀⑤(upādāna) 🚹⨀①(ātman) ⏏️(na) ⏏️(eva) 🔵⨀🤟▶️(upapadyate)  
+other | again | than fuel | self | not | indeed | is tenable
+
+423.2 gṛhyeta hy anupādāno yady anyo na ca gṛhyate || 27.7  
+🔴⨀🤟⏯(gṛhyate) ⏏️(hi) 🚹⨀①🆎(na+upādāna) ⏏️(yadi) *️⃣🤟🚹⨀①(anya) ⏏️(na) ⏏️(ca) 🔵⨀🤟▶️(gṛhyate)  
+would be grasped | for | without fuel | if | other | not | and | is grasped
+
+424.1 evaṃ nânya upādānān na côpādānam eva saḥ |  
+⏏️(evam) ⏏️(na) *️⃣🤟🚹⨀①(anya) 🚻⨀⑤(upādāna) ⏏️(na) ⏏️(ca) 🚻⨀①(upādāna) ⏏️(eva) *️⃣🤟🚹⨀①(tad)  
+thus | not | other | than fuel | not | and | fuel | itself | it
+
+424.2 ātmā nâsty anupādāno nâpi nâsty eṣa niścayaḥ || 27.8  
+🚹⨀①(ātman) ⏏️(na) 🟢⨀🤟▶️(asti) 🚹⨀①🆎(na+upādāna) ⏏️(na) ⏏️(api) ⏏️(na) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(etad) 🚹⨀①(niścaya)  
+self | not | there is | without fuel | not | also | not | there is | this | conclusion
+
+425.1 nâbhūm atītam adhvānam ity etan nôpapadyate |  
+⏏️(na) 🟢⨀👆⏮(bhavati) 🚻⨀①🔽(ta)(atīta) 🚹⨀②(adhvan) ⏏️(iti) *️⃣🤟🚻⨀①(etad) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+not | I existed | past | time | thus | this | not | is tenable
+
+425.2 yo hi janmasu pūrveṣu tato ’nyo na bhavaty ayam || 27.9  
+*️⃣🤟🚹⨀①(yad) ⏏️(hi) 🚻⨂⑦(janman) *️⃣🤟🚹⨂⑦(pūrva) ⏏️(tatas) *️⃣🤟🚹⨀①(anya) ⏏️(na) 🟢⨀🤟▶️(bhavati) *️⃣🤟🚹⨀①(idam)  
+who | for | in births | in former | than that | other | not | is | this one
+
+426.1 yadi hy ayaṃ bhaved anyaḥ pratyākhyāyâpi taṃ bhavet |  
+⏏️(yadi) ⏏️(hi) *️⃣🤟🚹⨀①(idam) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚹⨀①(anya) 🔽(ya)(pratyākhyāti) ⏏️(api) *️⃣🤟🚹⨀②(tad) 🟢⨀🤟⏯(bhavati)  
+if | for | this one | were | other | having set aside | even | that one | would exist
+
+426.2 tathaîva ca sa saṃtiṣṭhet tatra jāyeta câmṛtaḥ || 27.10  
+⏏️(tathā) ⏏️(eva) ⏏️(ca) *️⃣🤟🚹⨀①(tad) 🟢⨀🤟⏯(saṃtiṣṭhati) ⏏️(tatra) 🔴⨀🤟⏯(jāyate) ⏏️(ca) 🚹⨀①🔽(ta)🆎(na+mṛta)  
+so | just | and | that one | would remain | there | would be born | and | deathless
+
+427.1 ucchedaḥ karmaṇāṃ nāśaḥ kṛtam anyena karma ca |  
+🚹⨀⑤(ucched) 🚻⨂⑥(karman) 🚹⨀①(nāśa) 🚻⨀①🔽(ta)(kṛta) *️⃣🤟🚹⨀③(anya) 🚻⨀①(karman) ⏏️(ca)  
+annihilation | of actions | destruction | done | by another | action | and
+
+427.2 pratisaṃvedayaty anya evamādi prasajyate || 27.11  
+🟢⨀🤟▶️(pratisaṃvedayati) *️⃣🤟🚹⨀①(anya) 🚻⨀①🆎(evam+ādi) 🔵⨀🤟▶️(prasajyate)  
+experiences | another | such and so on | follows
+
+428.1 nâpy abhūtvā samudbhūto doṣo hy atra prasajyate |  
+⏏️(na) ⏏️(api) 🔽(tvā)🆎(na+bhavati+tvā) 🚹⨀①🔽(ta)(samudbhūta) 🚹⨀①(doṣa) ⏏️(hi) ⏏️(atra) 🔵⨀🤟▶️(prasajyate)  
+not | also | not having existed | sprung up | fault | for | here | follows
+
+428.2 kṛtako vā bhaved ātmā saṃbhūto vâpy ahetukaḥ || 27.12  
+🚹⨀①(kṛtaka) ⏏️(vā) 🟢⨀🤟⏯(bhavati) 🚹⨀①(ātman) 🚹⨀①(sambhūta) ⏏️(vā) ⏏️(api) 🚹⨀①🆎(na+hetuka)  
+fabricated | or | would be | self | come to be | or | also | without a reason
+
+429.1 evaṃ dṛṣtir atīte yā nâbhūm aham abhūm aham |  
+⏏️(evam) ?(dṛṣtir) 🚹⨀⑦🔽(ta)(atīta) *️⃣🤟🚺⨀①(yad) ⏏️(na) 🟢⨀👆⏮(bhavati) *️⃣👆⚧⨀①(asmad) 🟢⨀👆⏮(bhavati) *️⃣👆⚧⨀①(asmad)  
+thus | view | in the past | which | not | existed | I | existed | I
+
+429.2 ubhayaṃ nôbhayaṃ cêti naîṣā samupapadyate || 27.13  
+*️⃣🤟🚻⨀①(ubhaya) ⏏️(na) *️⃣🤟🚻⨀①(ubhaya) ⏏️(ca) ⏏️(iti) ⏏️(na) *️⃣🤟🚺⨀①(etad) 🔵⨀🤟▶️(samupapadyate)  
+both | not | both | and | thus | not | this | holds good
+
+430.1 adhvany anāgate kiṃ nu bhaviṣyāmîti darśanam |  
+🔴⨀🤟⏮(dhvanyate) 🚹⨀⑦🔽(ta)🆎(na+āgata) *️⃣🤟🚻⨀①(kim) ⏏️(nu) 🟢⨀👆⏭(bhavati) ⏏️(iti) 🚻⨀①(darśana)  
+in time | in the future | whether | now | I shall exist | thus | viewpoint
+
+430.2 na bhaviṣyāmi cêty etad atītenâdhvanā samam || 27.14  
+⏏️(na) 🟢⨀👆⏭(bhavati) ⏏️(ca) ⏏️(iti) *️⃣🤟🚻⨀①(etad) 🚹⨀③🔽(ta)(atīta) 🚹⨀③(adhvan) ⏏️(samam)  
+not | I shall exist | and | thus | this | with the past | with time | the same
+
+431.1 sa devaḥ sa manuṣyaś ced evaṃ bhavati śāśvatam |  
+*️⃣🤟🚹⨀①(tad) 🚹⨀①(deva) *️⃣🤟🚹⨀①(tad) 🚹⨀①(manuṣya) ⏏️(ced) ⏏️(evam) 🟢⨀🤟▶️(bhavati) 🚻⨀①(śāśvata)  
+that | deva | that | human being | if | thus | there is | the eternal
+
+431.2 anutpannaś ca devaḥ syāj jāyate na hi śāśvatam || 27.15  
+🚹⨀①🔽(ta)🆎(na+utpanna) ⏏️(ca) 🚹⨀①(deva) 🟢⨀🤟⏯(asti) 🔵⨀🤟▶️(jāyate) ⏏️(na) ⏏️(hi) 🚻⨀①(śāśvata)  
+unarisen | and | deva | would be | is born | not | for | the eternal
+
+432.1 devād anyo manuṣyaś ced aśāśvatam ato bhavet |  
+🚹⨀⑤(deva) *️⃣🤟🚹⨀①(anya) 🚹⨀①(manuṣya) ⏏️(ced) 🚻⨀①🆎(na+śāśvata) ⏏️(atas) 🟢⨀🤟⏯(bhavati)  
+deva | other | human being | if | the not eternal | hence | there would be
+
+432.2 devād anyo manuṣyaś cet saṃtatir nôpapadyate || 27.16  
+🚹⨀⑤(deva) *️⃣🤟🚹⨀①(anya) 🚹⨀①(manuṣya) ⏏️(cet) 🚺⨀①(saṃtati) ⏏️(na) 🔵⨀🤟▶️(upapadyate)  
+deva | other | human being | if | continuity | not | is tenable
+
+433.1 divyo yady ekadeśaḥ syād ekadeśaś ca mānuṣaḥ |  
+🚹⨀①(divya) ⏏️(yadi) 🚹⨀①🆎(eka+deśa) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(eka+deśa) ⏏️(ca) 🚹⨀①(mānuṣa)  
+divine | if | one part | were | one part | and | human
+
+433.2 aśāśvataṃ śāśvataṃ ca bhavet tac ca na yujyate || 27.17  
+🚻⨀①🆎(na+śāśvata) 🚻⨀①(śāśvata) ⏏️(ca) 🟢⨀🤟⏯(bhavati) *️⃣🤟🚻⨀①(tad) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+not eternal | eternal | and | it would be | that | and | not | is fitting
+
+434.1 aśāśvataṃ śāśvataṃ ca prasiddham ubhayaṃ yadi |  
+🚻⨀①🆎(na+śāśvata) 🚻⨀①(śāśvata) ⏏️(ca) 🚻⨀①🔽(ta)(prasiddha) *️⃣🤟🚻⨀①(ubhaya) ⏏️(yadi)  
+not eternal | eternal | and | established | both | if
+
+434.2 sidhyen na śāśvataṃ kāmaṃ naîvâśāśvatam ity api || 27.18  
+🟢⨀🤟⏯(sidhyati) ⏏️(na) 🚻⨀①(śāśvata) 🚻⨀①(kāma) ⏏️(na) ⏏️(eva) 🚻⨀①🆎(na+śāśvata) ⏏️(iti) ⏏️(api)  
+would be established | not | eternal | admittedly | not | indeed | not eternal | thus | also
+
+435.1 kutaścid āgataḥ kaścit kiṃcid gacchet punaḥ kvacit |  
+⏏️(kutaścit) 🚹⨀①🔽(ta)(āgata) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚻⨀①(kaścit) 🟢⨀🤟⏯(gacchati) ⏏️(punar) ⏏️(kvacit)  
+from somewhere | having come | someone | something | would go | again | somewhere
+
+435.2 yadi tasmād anādis tu saṃsāraḥ syān na câsti saḥ || 27.19  
+⏏️(yadi) ⏏️(tasmāt) 🚹⨀①🆎(na+ādi) ⏏️(tu) 🚹⨀①(saṃsāra) 🟢⨀🤟⏯(asti) ⏏️(na) ⏏️(ca) 🟢⨀🤟▶️(asti) *️⃣🤟🚹⨀①(tad)  
+if | therefore | without beginning | but | cycle of rebirth | would be | not | and | exists | that one
+
+436.1 nâsti cec chāśvataḥ kaścit ko bhaviṣyaty aśāśvataḥ |  
+⏏️(na) 🟢⨀🤟▶️(asti) ⏏️(cet) 🚹⨀①(śāśvata) *️⃣🤟🚹⨀①(kaścit) *️⃣🤟🚹⨀①(kim) 🟢⨀🤟⏭(bhavati) 🚹⨀①🆎(na+śāśvata)  
+not | there is | if | eternal | anyone | who | will be | not eternal
+
+436.2 śāśvato ’śāśvataś câpi dvābhyām ābhyāṃ tiraskṛtaḥ || 27.20  
+🚹⨀①(śāśvata) 🚹⨀①🆎(na+śāśvata) ⏏️(ca) ⏏️(api) 🚹⨁③(dvi) *️⃣🤟🚹⨁③(idam) 🚹⨀①🆎(tiras+kṛta)  
+eternal | not eternal | and | also | by the two | by these | set apart
+
+437.1 antavān yadi lokaḥ syāt paralokaḥ kathaṃ bhavet |  
+🚹⨀①(antavat) ⏏️(yadi) 🚹⨀①(loka) 🟢⨀🤟⏯(asti) 🚹⨀①🆎(para+loka) ⏏️(katham) 🟢⨀🤟⏯(bhavati)  
+having an end | if | world | would be | other world | how | would come to be
+
+437.2 athâpy anantavāṃl lokaḥ paralokaḥ kathaṃ bhavet || 27.21  
+⏏️(atha) ⏏️(api) 🚹⨂②(anantava) 🚹⨀①(loka) 🚹⨀①🆎(para+loka) ⏏️(katham) 🟢⨀🤟⏯(bhavati)  
+then | even | not having an end | world | other world | how | would come to be
+
+438.1 skandhānām eṣa saṃtāno yasmād dīpārciṣām iva |  
+🚹⨂⑥(skandha) *️⃣🤟🚹⨀①(etad) 🚹⨀①(saṃtāna) ⏏️(yasmāt) 🚻⨂⑥🆎(dīpa+arcis) ⏏️(iva)  
+of the collections | this | continuity | because | of the flames of a lamp | like
+
+438.2 tasmān nânantavattvaṃ ca nântavattvaṃ ca yujyate || 27.22  
+⏏️(tasmāt) ⏏️(na) 🚻⨀①🔽(tva)🆎(na+antavat) ⏏️(ca) ⏏️(na) 🚻⨀①🔽(tva)(antavattva) ⏏️(ca) 🔵⨀🤟▶️(yujyate)  
+therefore | not | the state of not having an end | and | not | the state of having an end | and | is tenable
+
+439.1 pūrve yadi ca bhajyerann utpadyeran na câpy amī |  
+*️⃣🤟🚹⨀⑦(pūrva) ⏏️(yadi) ⏏️(ca) 🔴⨂🤟⏯(bhajyate) 🔵⨂🤟⏯(utpadyate) ⏏️(na) ⏏️(ca) ⏏️(api) *️⃣🤟🚹⨂①(adas)  
+the earlier ones | if | and | would be broken up | would arise | not | and | too | those
+
+439.2 skandhāḥ skandhān pratītyêmān atha loko ’ntavān bhavet || 27.23  
+🚹⨂①(skandha) 🚹⨂②(skandha) 🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(idam) ⏏️(atha) 🚹⨀①(loka) 🚹⨀①(antavat) 🟢⨀🤟⏯(bhavati)  
+collections | collections | depending on | these | then | world | having an end | would come to be
+
+440.1 pūrve yadi na bhajyerann utpadyeran na câpy amī |  
+*️⃣🤟🚹⨀⑦(pūrva) ⏏️(yadi) ⏏️(na) 🔴⨂🤟⏯(bhajyate) 🔵⨂🤟⏯(utpadyate) ⏏️(na) ⏏️(ca) ⏏️(api) *️⃣🤟🚹⨂①(adas)  
+the earlier ones | if | not | would be broken up | would arise | not | and | too | those
+
+440.2 skandhāḥ skandhān pratītyêmāṃl loko ’nanto bhaved atha || 27.24  
+🚹⨂①(skandha) 🚹⨂②(skandha) 🔽(ya)(pratyeti) *️⃣🤟🚹⨂②(idam) 🚹⨀①(loka) 🚹⨀①🆎(na+anta) 🟢⨀🤟⏯(bhavati) ⏏️(atha)  
+collections | collections | depending on | these | world | without an extreme | would come to be | then
+
+441.1 antavān ekadeśaś ced ekadeśas tv anantavān |  
+🚹⨀①(antavat) 🚹⨀①🆎(eka+deśa) ⏏️(ced) 🚹⨀①🆎(eka+deśa) ⏏️(tu) 🚹⨀⑤(anantava)  
+having an end | one part | if | one part | but | not having an end
+
+441.2 syād antavān anantaś ca lokas tac ca na yujyate || 27.25  
+🟢⨀🤟⏯(asti) 🚹⨀①(antavat) 🚹⨀①🆎(na+anta) ⏏️(ca) 🚹⨀①(loka) *️⃣🤟🚻⨀①(tad) ⏏️(ca) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+would be | having an end | without an extreme | and | world | that | and | not | is tenable
+
+442.1 kathaṃ tāvad upādātur ekadeśo vinaṅkṣyate |  
+⏏️(katham) ⏏️(tāvat) 🚹⨀⑤(upādātṛ) 🚹⨀①🆎(eka+deśa) 🔵⨀🤟⏭(vinaśyate)  
+how | to begin with | of the taker of fuel | one part | will be destroyed
+
+442.2 na naṅkṣyate caîkadeśa evaṃ caîtan na yujyate || 27.26  
+⏏️(na) 🔵⨀🤟⏭(naśyate) ⏏️(ca) 🚹⨀①🆎(eka+deśa) ⏏️(evam) ⏏️(ca) *️⃣🤟🚻⨀①(etad) ⏏️(na) 🔵⨀🤟▶️(yujyate)  
+not | will perish | and | one part | thus | and | this | not | is tenable
+
+443.1 upādānaikadeśaś ca kathaṃ nāma vinaṅkṣyate |  
+🚹⨀①🆎(upādāna+eka+deśa) ⏏️(ca) ⏏️(katham) ⏏️(nāma) 🔵⨀🤟⏭(vinaśyate)  
+one part of the fuel | and | how | indeed | will be destroyed
+
+443.2 na naṅkṣyate caîkadeśo naîtad apy upapadyate || 27.27  
+⏏️(na) 🔵⨀🤟⏭(naśyate) ⏏️(ca) 🚹⨀①🆎(eka+deśa) ⏏️(na) *️⃣🤟🚻⨀①(etad) ⏏️(api) 🔵⨀🤟▶️(upapadyate)  
+not | will perish | and | one part | not | this | too | is possible
+
+444.1 antavac câpy anantaṃ ca prasiddham ubhayaṃ yadi |  
+⏏️(antavat) ⏏️(ca) ⏏️(api) 🚻⨀①🆎(na+anta) ⏏️(ca) 🚻⨀①🔽(ta)(prasiddha) *️⃣🤟🚻⨀①(ubhaya) ⏏️(yadi)  
+having an end | and | too | without an extreme | and | fully established | both | if
+
+444.2 sidhyen naîvântavat kāmaṃ naîvânantavad ity api || 27.28  
+🟢⨀🤟⏯(sidhyati) ⏏️(na) ⏏️(eva) ⏏️(antavat) 🚻⨀①(kāma) ⏏️(na) ⏏️(eva) 🚻⨀①🆎(na+antavat) ⏏️(iti) ⏏️(api)  
+would be established | not | indeed | having an end | if you will | not | indeed | not having an end | thus | too
+
+445.1 atha vā sarvabhāvānāṃ śūnyatvāc chāśvatādayaḥ |  
+⏏️(atha) ⏏️(vā) 🚹⨂⑥🆎(sarva+bhāva) 🚻⨀⑤🔽(tva)(śūnyatva) ?(chāśvatādayaḥ)  
+then | or | of all existents | because of being empty | beginning with the eternal
+
+445.2 kva kasya katamāḥ kasmāt saṃbhaviṣyanti dṛṣṭayaḥ || 27.29  
+⏏️(kva) *️⃣🤟🚹⨀⑥(kim) *️⃣🤟🚺⨂①(katama) *️⃣🤟🚹⨀⑤(kim) 🟢⨂🤟⏭(saṃbhavati) 🚺⨂①(dṛṣṭi)  
+where | of whom | which | why | will come about | views
+
+446.1 sarvadṛṣṭiprahāṇāya yaḥ saddharmam adeśayat |  
+🚻⨀④🆎(sarva+dṛṣṭi+prahāṇa) *️⃣🤟🚹⨀①(yad) 🚹⨀②🆎(sad+dharma) 🟢⨀🤟↩️(deśayati)  
+for the abandoning of all views | who | True Dharma | taught
+
+446.2 anukampām upādāya taṃ namasyāmi gautamam || 27.30  
+🚺⨀②(anukampa) 🔽(ya)(upādadāti) *️⃣🤟🚹⨀②(tad) 🚹⨀⑦(namasya) 🚹⨀②(gautama)  
+compassion | having taken up | him | I pay homage | Gautama

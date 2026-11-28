@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "gemma4:26b-mlx",
+      "2": "gemma4:26b-mlx",
+      "3": "gemma4:26b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage1.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage2.json"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "lexicon",
+      "model_departures": 0,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 21,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "draft_calls": 1,
+      "refine_passes": 2,
+      "judge_calls": 2,
+      "reasks": 0,
+      "halvings": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "improved": 3,
+      "fallback": 0,
+      "seconds": 3721.56,
+      "warnings": 4,
+      "calls": 3,
+      "prompt_tokens": 21583,
+      "tokens": 40329,
+      "thinking_chars": 126155,
+      "finish": {
+        "stop": 3
+      }
+    },
+    "stage3.judge": {
+      "calls": 2,
+      "prompt_tokens": 3798,
+      "tokens": 7541,
+      "seconds": 315.51,
+      "thinking_chars": 25661,
+      "finish": {
+        "stop": 2
+      }
+    }
+  },
+  "total": {
+    "calls": 5,
+    "prompt_tokens": 25381,
+    "tokens": 47870,
+    "seconds": 4037.07,
+    "thinking_chars": 151816,
+    "finish": {
+      "stop": 5
+    }
+  },
+  "seconds": 4048.57,
+  "units": 21,
+  "model_calls": 5,
+  "thinking_overruns": 0
+}

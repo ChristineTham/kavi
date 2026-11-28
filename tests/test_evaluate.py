@@ -2,7 +2,7 @@ from kavi.evaluate import align, chrf, paragraphs, plain, word_f1
 
 
 def test_plain_and_metrics():
-    ref = "3. “And what, bhikkhave, is `paṭiccasamuppādo` (dependent origination)?”"
+    ref = "3. “And what, bhikkhave, is `paṭiccasamuppādo` (contingent coarising)?”"
     same = chrf(ref, ref)
     assert 99.9 < same <= 100.0 and word_f1(ref, ref) == 100.0
     assert plain("`a` **b** [c](x)") == "a b c"

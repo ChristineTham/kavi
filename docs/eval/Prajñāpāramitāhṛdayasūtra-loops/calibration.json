@@ -1,0 +1,146 @@
+{
+ "stem": "Prajñāpāramitāhṛdayasūtra",
+ "language": "sa",
+ "source": "/Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md",
+ "loops_dir": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops",
+ "timing_log": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/timing.jsonl",
+ "reference": {
+  "translation": "docs/eval/Prajñāpāramitāhṛdayasūtra-ref.md",
+  "dir": "docs/eval/Prajñāpāramitāhṛdayasūtra-ref"
+ },
+ "author_reference": {
+  "translation": "data/reference_heart_sutra.md",
+  "interlinear": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/author-reference/author-interlinear.json",
+  "interlinear_note": "the corrected interlinear on the buddhavacana site is of Jayarava Attwood's revised edition, a different edition from the dsbc text calibrated here: usable as a partial reference for the words the two editions share"
+ },
+ "models": {
+  "gemma-26b": "gemma4:26b-mlx",
+  "qwen-27b": "qwen3.8:27b-mlx"
+ },
+ "calibration_model": "gemma-26b",
+ "final_model": "qwen-27b",
+ "thinking": {
+  "gemma-26b": true,
+  "qwen-27b": "medium"
+ },
+ "stage3_passes": 3,
+ "delivery": {
+  "interlinear": "/Users/christie/Repositories/Sanskrit/meobtis-en/interlinear/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md",
+  "en": "/Users/christie/Repositories/Sanskrit/meobtis-en/en/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md"
+ },
+ "regression_texts": [],
+ "thinking_by_stage": {
+  "gemma-26b": {
+   "stage1": true,
+   "stage2": false,
+   "stage3": "to be decided by the Stage 3 loop"
+  },
+  "qwen-27b": {
+   "stage1": "on (kavi sends true: the model's default level, medium), as calibrated on gemma; used in the final run",
+   "stage2": "off, as calibrated on gemma (measured 2026-11-15, qwen-j1/: the lexicon's first candidate kept for every word)",
+   "stage3": "on (true = medium), with --thinking-headroom 65536; used in the final run",
+   "measured": "final-qwen/measurements/README.md (2026-11-22): context 262,144; a cold load 3.5 s; 18.5 GB on the GPU; levels off, low, medium (default), xhigh, each with and without a JSON schema; the levels were measured, not tuned"
+  },
+  "note": "Stage 2 thinking OFF on gemma4:26b-mlx since 2026-11-14 22:28: iterations 4 and 5 of the Stage 2 loop (the same code, off and on) gave PARSE 17 and 17, GLOSS 8 and 8, CONV 0 and 0, for 246 s and 721 s. Stage 1 on: on (sampled) 221 s against off 9 s at the baseline, read as better in F2; to be confirmed by the Stage 1 loop's reviewer."
+ },
+ "parse_policy": "auto: lexicon for Sanskrit (the dictionary's first candidate for every word; the model's number is kept in calls.jsonl and counted: it named another candidate for 3 to 14 words in each of iterations 6 to 12 and was right for none, and right twice in about seventy departures over eight runs); model for Pāḷi (not measured)",
+ "stage2_final": {
+  "frozen": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage2.json",
+  "from_run": "stage2/gemma-26b/i12",
+  "frozen_on": "2026-11-15",
+  "settings": {
+   "thinking": "off",
+   "parse_policy": "auto = lexicon (strict) for Sanskrit",
+   "compound_check": true,
+   "temperature": 0.0
+  },
+  "grade": "PARSE 0, GLOSS 7, CONV 0 of 137 graded words; symbols 94.2%, meaning 94.9%, both lines right 89.8%",
+  "marks_unreliable": [
+   "aniruddhā (6.1)",
+   "tadrūpam (4.3)",
+   "cittāvaraṇanāstitvādatrasto chain: astitvāt, atrasto (8.2)",
+   "pārasaṃgate (9.2)",
+   "…mārgā (7.1)",
+   "…dharmāḥ (6.3.5)",
+   "śūnyatālakṣaṇā (6.1)"
+  ]
+ },
+ "stage3_final": {
+  "design": "D6, frozen at iteration 5 (surgical edits, each grounded on a Stage 2 entry)",
+  "code": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage3/gemma-26b/D6/stage3.py.D6.i5",
+  "reviewed_run": "stage3/gemma-26b/D6/i5/run",
+  "grade": "PASS: 17 passing units against Stage 1's 12; accuracy 6 better / 15 same / 0 worse; comprehensibility 0 / 21 / 0; the audit: the run keeps the author's definition of a surgical edit",
+  "frozen_on": "2026-11-22",
+  "settings": {
+   "stage3_passes": 3,
+   "stage3_align": false
+  },
+  "later": "iteration 6 (2026-11-23, the author: \"Yes, mend them\"): two mends of the copy step and of sentences divided between numbered sentences; code stage3/gemma-26b/D6/stage3.py.D6.i6; the recorded replies of iteration 5's reviewed run give the same lines through it; not reviewed by a reviewer"
+ },
+ "final_run": {
+  "model": "qwen3.8:27b-mlx",
+  "dir": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/run",
+  "made_of": "Stage 1 of attempt 3 (2026-11-21), Stage 2 of attempt 4 and Stage 3 of attempt 6 (2026-11-22), each a single pass; the other attempts are kept beside it",
+  "seconds": {
+   "stage1": 1311,
+   "stage2": 715,
+   "stage3": 2281
+  },
+  "reading": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/reading.md",
+  "grade": "my own reading, no reviewer: 19 of 21 sentences pass (Stage 1 alone 18); not worse than the calibration model's page (17 by its reviewer); failing 8.1 (by the edition's text) and 8.3"
+ },
+ "delivered": {
+  "on": "2026-11-23T15:36:00+11:00",
+  "what": "the pages of kavi-translate's first run (claude-as-model/2026-11-23/run: interlinear.md, english.md), byte for byte: Claude as the model of all three stages, six more glossary lines, 8.1 emended in a copy of the source, Stage 3 D6 iteration 6",
+  "author": "\"copy into meobtis-en\"",
+  "script": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/deliver-claude-2026-11-23.sh",
+  "record": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/claude-as-model/2026-11-23/delivery",
+  "backup_of_the_pages_there": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/previous-meobtis/delivered-2026-11-23-rerun-qwen",
+  "committed": false,
+  "earlier": [
+   {
+    "on": "2026-11-23T07:24:09+11:00",
+    "what": "the rerun's interlinear.md and english.md (rerun-2026-11-22/run-stage3-mended), byte for byte: qwen3.8:27b-mlx, six more glossary lines, 8.1 emended in a copy of the source, Stage 3 D6 iteration 6 (not reviewed)",
+    "script": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/deliver-rerun-2026-11-23.sh",
+    "record": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/rerun-2026-11-22/delivery"
+   },
+   {
+    "on": "2026-11-22T17:10:49+11:00",
+    "what": "the final run's interlinear.md and english.md, byte for byte",
+    "script": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/deliver-final-qwen.sh",
+    "record": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/final-qwen/delivery"
+   },
+   "2026-11-15 17:28: D4 iteration 1 on gemma4:26b-mlx, at the author's word (\"output current best version to meobtis-en\")"
+  ]
+ },
+ "glossary_lines_added": {
+  "on": "2026-11-22",
+  "file": "src/kavi/glossaries/sanskrit.txt",
+  "lines": [
+   "anutpanna: unarisen",
+   "aniruddha: unceased",
+   "amala: unstained",
+   "vimala: pure",
+   "ūna: deficient",
+   "paripūrṇa: complete"
+  ],
+  "author": "\"I would have liked to see the sanskrit terms for these\"; \"Yes, rerun it\"",
+  "committed": false,
+  "applied_to_site_pages": false
+ },
+ "rerun": {
+  "dir": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/rerun-2026-11-22",
+  "what": "all three stages on qwen3.8:27b-mlx with the six glossary lines and 8.1 emended in a copy of the source (run/, 2026-11-22, 2,993 s); then Stage 3 alone on the same Stage 1 and Stage 2 with D6 iteration 6 (run-stage3-mended/, 2026-11-23, 1,470 s)",
+  "pages": "run-stage3-mended/english.md and interlinear.md",
+  "delivered": true,
+  "reading": "reading.md (my own; no reviewer)"
+ },
+ "claude_as_model": {
+  "skill": ".claude/skills/kavi-translate",
+  "author": "\"Create a skill version of kavi, but with you acting as the model for stage 1-3\"; effort: \"High\"",
+  "first_run": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/claude-as-model/2026-11-23",
+  "calls": 5,
+  "subagent_tokens": 429568,
+  "note": "Stage 1 at max effort (before the ruling), the other four calls at high; Stage 3 gave no edit; my own reading: 21 of 21 sentences right; copied to meobtis-en on 2026-11-23 at the author's word"
+ }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "n": "2.3",
+    "word": "tirobhāvaṃ",
+    "issue": "meaning",
+    "fault": "'disappearance': the sentence writes 'the vanishing of an existent', misreading -bhāva as 'existent' rather than the abstract noun in tirobhāva ('disappearance')",
+    "sentence": "Namely, having been one, he becomes many; having been many, he becomes one; he becomes manifest, and through knowledge and vision he experiences disappearance.",
+    "pass": 1,
+    "ground": "`tirobhāvaṃ` (tirobhāva (masculine, accusative, singular, compound of tiras + bhāva) — disappearance)",
+    "status": "applied",
+    "find": "the vanishing of an existent.",
+    "replace": "disappearance.",
+    "words_replaced": 5,
+    "judged": "kept"
+  },
+  {
+    "n": "2.7",
+    "word": "mahānubhāvau",
+    "issue": "meaning",
+    "fault": "accusative dual adjective modified by evaṃ ('so'), meaning 'of great might': the sentence leaves it untranslated as a noun ('such mahānubhāvas')",
+    "sentence": "Even these moon and sun, so greatly powerful, of such great might, he touches and strokes with his hand, and he exercises mastery with his body even up to the world of Brahmā.",
+    "pass": 1,
+    "ground": "`mahānubhāvau` (mahānubhāva (masculine, accusative, dual) — of mahānubhāvau)",
+    "status": "applied",
+    "find": "such mahānubhāvas,",
+    "replace": "of such great might,",
+    "words_replaced": 1,
+    "judged": "reverted"
+  }
+]

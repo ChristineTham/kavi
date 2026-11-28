@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "gemma4:26b-mlx",
+      "2": "gemma4:26b-mlx",
+      "3": "gemma4:26b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": false
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 6,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/baseline/run/stage1.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/baseline/run/stage2.json"
+  },
+  "stages": {
+    "stage2": {
+      "units": 22,
+      "asked": 22,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 22,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "draft_calls": 1,
+      "refine_passes": 0,
+      "judge_calls": 0,
+      "reasks": 1,
+      "halvings": 0,
+      "converged": false,
+      "oscillation": 0,
+      "backstop": false,
+      "improved": 0,
+      "fallback": 0,
+      "seconds": 31.72,
+      "warnings": 10,
+      "calls": 2,
+      "prompt_tokens": 13003,
+      "tokens": 763,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 2
+      }
+    }
+  },
+  "total": {
+    "calls": 2,
+    "prompt_tokens": 13003,
+    "tokens": 763,
+    "seconds": 31.72,
+    "thinking_chars": 0,
+    "finish": {
+      "stop": 2
+    }
+  },
+  "seconds": 36.03,
+  "units": 22,
+  "model_calls": 2,
+  "thinking_overruns": 0
+}

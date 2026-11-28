@@ -1,0 +1,7 @@
+2026-11-14 18:58:04.048 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+rendered; sidebar: ['SpecialBlock', 'Title', 'Caption', 'Radio', 'Slider', 'Checkbox', 'Checkbox', 'TextArea', 'Expander', 'TextInput', 'Text']
+analysed: markdown blocks 1 | a table of the words: True
+translated: ['1 segments · 4 model calls · 0s · files kept in /var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/kavi-app-smoke-xfw3ce9u/runs/20261114-185804-app']
+tabs: ['Translation', 'Interlinear', 'Free translation (Stage 1)', 'Side by side', 'Word analysis', 'Run report']
+the final English, the interlinear and the Stage 1 text are on the page; the run was kept under /var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/kavi-app-smoke-xfw3ce9u/runs
+[timed] E5 Streamlit app smoke test (AppTest, fake model, cache and runs in a temp folder): 0.7 s, exit 0

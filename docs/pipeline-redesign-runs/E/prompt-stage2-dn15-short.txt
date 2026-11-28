@@ -1,0 +1,482 @@
+You are a Pāli grammarian and lexicographer. You analyse; you do not translate. For every word of every numbered sentence you choose the one dictionary parse that the sentence requires and give the word's meaning in that form. You answer with JSON only.
+
+The whole text, for context:
+2.1 Paṭiccasamuppāda
+
+Mahānidānasutta
+
+Paṭiccasamuppāda
+
+Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kurūsu viharati kammāsadhammaṁ nāma kurūnaṁ nigamo. Atha kho āyasmā ānando yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā ānando bhagavantaṁ etadavoca— “acchariyaṁ, bhante, abbhutaṁ, bhante. Yāva gambhīro cāyaṁ, bhante, paṭiccasamuppādo gambhīrāvabhāso ca, atha ca pana me uttānakuttānako viya khāyatī”ti. “Mā hevaṁ, ānanda, avaca, mā hevaṁ, ānanda, avaca. Gambhīro cāyaṁ, ānanda, paṭiccasamuppādo gambhīrāvabhāso ca. Etassa, ānanda, dhammassa ananubodhā appaṭivedhā evamayaṁ pajā tantākulakajātā kulagaṇṭhikajātā muñjapabbajabhūtā apāyaṁ duggatiṁ vinipātaṁ saṁsāraṁ nātivattati.
+
+‘Atthi idappaccayā jarāmaraṇan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṁ. ‘Kiṁpaccayā jarāmaraṇan’ti iti ce vadeyya, ‘jātipaccayā jarāmaraṇan’ti iccassa vacanīyaṁ.
+
+Below are numbered sentences. Every word of a sentence is listed with the candidate parses the dictionary allows (a word written together with another in the sentence is listed as its parts). Analyse every word of every sentence.
+
+[L.4] Evaṃ me sutaṃ— ekaṃ samayaṃ bhagavā kurūsu viharati kammāsadhammaṃ nāma kurūnaṃ nigamo. Atha kho āyasmā ānando yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi. Ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca— “acchariyaṃ, bhante, abbhutaṃ, bhante. Yāva gambhīro cāyaṃ, bhante, paṭiccasamuppādo gambhīrāvabhāso ca, atha ca pana me uttānakuttānako viya khāyatī”ti. “Mā hevaṃ, ānanda, avaca, mā hevaṃ, ānanda, avaca. Gambhīro cāyaṃ, ānanda, paṭiccasamuppādo gambhīrāvabhāso ca. Etassa, ānanda, dhammassa ananubodhā appaṭivedhā evamayaṃ pajā tantākulakajātā kulagaṇṭhikajātā muñjapabbajabhūtā apāyaṃ duggatiṃ vinipātaṃ saṃsāraṃ nātivattati.
+  1. Evaṁ
+     1. evaṁ (indeclinable) — thus; this; like this
+  2. me
+     1. ahaṁ (pronoun, 1st person, accusative, singular) — myself; me (object)
+     2. ahaṁ (pronoun, 1st person, instrumental, singular) — by me
+     3. ahaṁ (pronoun, 1st person, dative, singular) — to me; for me
+     4. ahaṁ (pronoun, 1st person, ablative, singular) — from me
+     5. ahaṁ (pronoun, 1st person, genitive, singular) — my; mine
+  3. sutaṁ
+     1. suta (neuter, nominative, singular, past participle) — heard
+     2. suta (masculine, accusative, singular, past participle) — 〃
+     3. suta (feminine, accusative, singular, past participle) — 〃
+     4. suta (neuter, accusative, singular, past participle) — 〃
+     5. suta (neuter, nominative, singular) — son
+     6. suta (neuter, accusative, singular) — 〃
+     7. suta (neuter, vocative, singular) — 〃
+     8. suta (masculine, accusative, singular) — 〃
+     9. sutā (feminine, accusative, singular) — daughter
+  4. ekaṁ
+     1. eka (pronoun, 3rd person, neuter, nominative, singular) — a; a certain; a single
+     2. eka (pronoun, 3rd person, masculine, accusative, singular) — 〃
+     3. eka (pronoun, 3rd person, feminine, accusative, singular) — 〃
+     4. eka (pronoun, 3rd person, neuter, accusative, singular) — 〃
+     5. eka (pronoun, 3rd person, neuter, vocative, singular) — one thing; single thing; a certain thing
+  5. samayaṁ
+     1. samaya (masculine, accusative, singular) — time; occasion
+  6. bhagavā
+     1. bhagavant (masculine, nominative, singular) — Sublime One; Blessed One; Fortunate One
+     2. bhagavant (masculine, nominative, plural) — fortunate
+     3. bhagavant (masculine, vocative, singular) — 〃
+  7. kurūsu
+     1. kuru (masculine, locative, plural) — name of a country
+     2. kurū (masculine, locative, plural) — people of Kuru; Kurus
+  8. viharati
+     1. viharati (singular, present, 3rd person) — lives; dwells; stays (in)
+  9. kammāsadhammaṁ
+     1. kammāsadhamma (neuter, nominative, singular) — name of a town in the Kuru country
+     2. kammāsadhamma (neuter, accusative, singular) — 〃
+     3. kammāsadhamma (neuter, vocative, singular) — 〃
+  10. nāma
+     1. nāma (masculine, vocative, singular) — called; named
+     2. nāma (neuter, vocative, singular) — 〃
+     3. nāma (indeclinable) — certainly; truly; for sure
+  11. kurūnaṁ
+     1. kuru (masculine, dative, plural) — name of a country
+     2. kuru (masculine, genitive, plural) — 〃
+     3. kurū (masculine, dative, plural) — people of Kuru; Kurus
+     4. kurū (masculine, genitive, plural) — 〃
+  12. nigamo
+     1. nigama (masculine, nominative, singular) — town; market town
+  13. Atha
+     1. atha (indeclinable) — then; also; and so
+  14. kho
+     1. kho (indeclinable) — indeed; surely; certainly
+  15. āyasmā
+     1. āyasmant (masculine, nominative, singular) — venerable
+     2. āyasmant (masculine, nominative, plural) — sir; venerable; reverend
+     3. āyasmant (masculine, vocative, singular) — 〃
+     4. āya (masculine, ablative, singular) — income; revenue; profit
+  16. ānando
+     1. ānanda (masculine, nominative, singular) — happiness; joy
+  17. yena
+     1. ya (pronoun, 3rd person, masculine, instrumental, singular) — by which; with whichever
+     2. ya (pronoun, 3rd person, neuter, instrumental, singular) — 〃
+     3. yena (indeclinable) — because of; because of which
+     4. ya (masculine, instrumental, singular) — because of; because of which
+     5. ya (indeclinable) — (gram) letter y; 34th letter of the alphabet; palatal semi-vowel
+  18. bhagavā
+     1. bhagavant (masculine, nominative, singular) — Sublime One; Blessed One; Fortunate One
+     2. bhagavant (masculine, nominative, plural) — fortunate
+     3. bhagavant (masculine, vocative, singular) — 〃
+  19. tenupasaṅkami
+     1. tenupasaṅkami (singular, aorist (past), 3rd person, compound of tena + upasaṅkami) — approached there; went to that place
+     2. tenupasaṅkami (singular, aorist (past), 2nd person, compound of tena + upasaṅkami) — 〃
+  21. upasaṅkamitvā
+     1. upasaṅkamati (absolutive) — having approached; having gone; having drawn near (to)
+  22. bhagavantaṁ
+     1. bhagavant (neuter, nominative, singular) — fortunate
+     2. bhagavant (masculine, accusative, singular) — 〃
+     3. bhagavant (neuter, accusative, singular) — 〃
+  23. abhivādetvā
+     1. abhivādeti (absolutive) — having bowed down; having paid high respect (to)
+  24. ekamantaṁ
+     1. ekamantaṁ (indeclinable, compound of ekaṁ + anta) — to one side; aside
+     2. ekamanta (masculine, accusative, singular, compound of ekaṁ + anta) — to one side; aside
+  25. nisīdi
+     1. nisīdati (singular, aorist (past), 3rd person) — sat (on); sat down (in)
+     2. nisīdati (singular, aorist (past), 2nd person) — 〃
+  26. Ekamantaṁ
+     1. ekamantaṁ (indeclinable, compound of ekaṁ + anta) — to one side; aside
+     2. ekamanta (masculine, accusative, singular, compound of ekaṁ + anta) — to one side; aside
+  27. nisinno
+     1. nisinna (masculine, nominative, singular, affix na) — seated (in)
+  28. kho
+     1. kho (indeclinable) — indeed; surely; certainly
+  29. āyasmā
+     1. āyasmant (masculine, nominative, singular) — venerable
+     2. āyasmant (masculine, nominative, plural) — sir; venerable; reverend
+     3. āyasmant (masculine, vocative, singular) — 〃
+     4. āya (masculine, ablative, singular) — income; revenue; profit
+  30. ānando
+     1. ānanda (masculine, nominative, singular) — happiness; joy
+  31. bhagavantaṁ
+     1. bhagavant (neuter, nominative, singular) — fortunate
+     2. bhagavant (masculine, accusative, singular) — 〃
+     3. bhagavant (neuter, accusative, singular) — 〃
+  32. etadavoca
+     1. etadavoca (singular, aorist (past), 3rd person, reflexive, compound of etad + avoca) — said this (to)
+  33. acchariyaṁ
+     1. acchariyaṁ (indeclinable) — wonderful!; marvellous!; unbelievable!
+     2. acchariya (neuter, nominative, singular) — wonderful; marvellous
+     3. acchariya (masculine, accusative, singular) — 〃
+     4. acchariya (feminine, accusative, singular) — 〃
+     5. acchariya (neuter, accusative, singular) — 〃
+     6. acchariya (neuter, vocative, singular) — marvel; wonder; amazing quality (of)
+  35. bhante
+     1. bhavant (masculine, vocative, singular) — sir; sirs; lord
+     2. bhavant (masculine, vocative, plural) — master; sir; respected man
+     3. bhāti (plural, present, 3rd person, reflexive) — illuminates; lights up
+     4. bhanta (masculine, accusative, plural, past participle) — (of a human) staggering; swaying; spinning
+     5. bhanta (neuter, accusative, plural, past participle) — 〃
+     6. bhanta (masculine, locative, singular, past participle) — 〃
+     7. bhanta (neuter, locative, singular, past participle) — 〃
+     8. bhanta (feminine, vocative, singular, past participle) — 〃
+  37. abbhutaṁ
+     1. abbhutaṁ (indeclinable) — wonderful!; marvellous!; extraordinary!
+     2. abbhuta (neuter, nominative, singular) — marvellous; extraordinary; unbelievable
+     3. abbhuta (masculine, accusative, singular) — 〃
+     4. abbhuta (feminine, accusative, singular) — 〃
+     5. abbhuta (neuter, accusative, singular) — 〃
+     6. abbhuta (neuter, vocative, singular) — bet; wager; stake
+  39. bhante
+     1. bhavant (masculine, vocative, singular) — sir; sirs; lord
+     2. bhavant (masculine, vocative, plural) — master; sir; respected man
+     3. bhāti (plural, present, 3rd person, reflexive) — illuminates; lights up
+     4. bhanta (masculine, accusative, plural, past participle) — (of a human) staggering; swaying; spinning
+     5. bhanta (neuter, accusative, plural, past participle) — 〃
+     6. bhanta (masculine, locative, singular, past participle) — 〃
+     7. bhanta (neuter, locative, singular, past participle) — 〃
+     8. bhanta (feminine, vocative, singular, past participle) — 〃
+  40. Yāva
+     1. yāva (indeclinable) — as long as; as far as; so much so
+     2. yāvant (masculine, vocative, singular) — as many as; however many
+     3. yāvant (neuter, vocative, singular) — 〃
+  41. gambhīro
+     1. gambhīra (masculine, nominative, singular) — deep
+  42. ca
+     1. ca (indeclinable) — and; both
+  43. ayaṁ
+     1. ima (pronoun, 3rd person, feminine, nominative, singular) — this; this person; this thing
+     2. ima (pronoun, 3rd person, masculine, nominative, singular) — this
+     3. ayas (masculine, accusative, singular) — iron
+     4. aya (masculine, accusative, singular) — good luck; good fortune
+     5. aya (neuter, nominative, singular) — 〃
+     6. aya (neuter, accusative, singular) — 〃
+     7. aya (neuter, vocative, singular) — 〃
+  45. bhante
+     1. bhavant (masculine, vocative, singular) — sir; sirs; lord
+     2. bhavant (masculine, vocative, plural) — master; sir; respected man
+     3. bhāti (plural, present, 3rd person, reflexive) — illuminates; lights up
+     4. bhanta (masculine, accusative, plural, past participle) — (of a human) staggering; swaying; spinning
+     5. bhanta (neuter, accusative, plural, past participle) — 〃
+     6. bhanta (masculine, locative, singular, past participle) — 〃
+     7. bhanta (neuter, locative, singular, past participle) — 〃
+     8. bhanta (feminine, vocative, singular, past participle) — 〃
+  47. paṭiccasamuppādo
+     1. paṭiccasamuppāda (masculine, nominative, singular, compound of paṭicca + samuppāda) — arising together from a cause; chain of causation; dependent origination
+  48. gambhīrāvabhāso
+     1. gambhīrāvabhāsa (masculine, nominative, singular, compound of gambhīra + avabhāsa) — deep in appearance; appearing profound
+  49. ca
+     1. ca (indeclinable) — and; both
+  51. atha
+     1. atha (indeclinable) — then; also; and so
+  52. ca
+     1. ca (indeclinable) — and; both
+  53. pana
+     1. pana (indeclinable) — moreover; and so; but
+  54. me
+     1. ahaṁ (pronoun, 1st person, accusative, singular) — myself; me (object)
+     2. ahaṁ (pronoun, 1st person, instrumental, singular) — by me
+     3. ahaṁ (pronoun, 1st person, dative, singular) — to me; for me
+     4. ahaṁ (pronoun, 1st person, ablative, singular) — from me
+     5. ahaṁ (pronoun, 1st person, genitive, singular) — my; mine
+  55. uttānakuttānako
+     1. uttānakuttānaka (masculine, nominative, singular, compound of uttānaka + uttānaka) — very clear; plainly obvious
+  56. viya
+     1. viya (indeclinable) — like; as
+  57. khāyatī
+     1. √khā (singular, present, 3rd person, passive) — appears (to be); seems (to be); is seen (as)
+     2. khādati (singular, present, 3rd person, passive) — is eaten
+     3. khāyati (singular, present, 3rd person) — wears down; wastes away
+  58. ti
+     1. iti (indeclinable) — (end of direct speech) ' '
+     2. ti (indeclinable) — (gram) ti; verbal ending of the present tense 3rd person singular
+  59. Mā
+     1. mā (indeclinable) — do not; may one not; don't let
+     2. mā (feminine, nominative, singular) — moon
+     3. mā (feminine, nominative, plural) — 〃
+     4. mā (feminine, accusative, plural) — 〃
+     5. mā (feminine, instrumental, singular) — 〃
+     6. mā (feminine, vocative, plural) — 〃
+     7. mā (masculine, nominative, singular) — (gram) √mā (measure)
+     8. mā (masculine, nominative, plural) — 〃
+     9. mā (masculine, ablative, singular) — 〃
+     10. mā (masculine, vocative, singular) — 〃
+  60. hi
+     1. hi (indeclinable) — indeed; certainly; truly
+  61. evaṁ
+     1. evaṁ (indeclinable) — thus; this; like this
+  63. ānanda
+     1. ānanda (masculine, vocative, singular) — happiness; joy
+     2. ānandati (singular, imperative, 2nd person) — is happy; is joyful
+  65. avaca
+     1. vacati (singular, imperfect, 3rd person) — said; told; spoke
+     2. vacati (singular, aorist (past), 2nd person) — said (something to)
+     3. avaca (masculine, vocative, singular, compound of ava + ca) — low
+     4. avaca (neuter, vocative, singular, compound of ava + ca) — 〃
+  67. mā
+     1. mā (indeclinable) — do not; may one not; don't let
+     2. mā (feminine, nominative, singular) — moon
+     3. mā (feminine, nominative, plural) — 〃
+     4. mā (feminine, accusative, plural) — 〃
+     5. mā (feminine, instrumental, singular) — 〃
+     6. mā (feminine, vocative, plural) — 〃
+     7. mā (masculine, nominative, singular) — (gram) √mā (measure)
+     8. mā (masculine, nominative, plural) — 〃
+     9. mā (masculine, ablative, singular) — 〃
+     10. mā (masculine, vocative, singular) — 〃
+  68. hi
+     1. hi (indeclinable) — indeed; certainly; truly
+  69. evaṁ
+     1. evaṁ (indeclinable) — thus; this; like this
+  71. ānanda
+     1. ānanda (masculine, vocative, singular) — happiness; joy
+     2. ānandati (singular, imperative, 2nd person) — is happy; is joyful
+  73. avaca
+     1. vacati (singular, imperfect, 3rd person) — said; told; spoke
+     2. vacati (singular, aorist (past), 2nd person) — said (something to)
+     3. avaca (masculine, vocative, singular, compound of ava + ca) — low
+     4. avaca (neuter, vocative, singular, compound of ava + ca) — 〃
+  74. Gambhīro
+     1. gambhīra (masculine, nominative, singular) — deep
+  75. ca
+     1. ca (indeclinable) — and; both
+  76. ayaṁ
+     1. ima (pronoun, 3rd person, feminine, nominative, singular) — this; this person; this thing
+     2. ima (pronoun, 3rd person, masculine, nominative, singular) — this
+     3. ayas (masculine, accusative, singular) — iron
+     4. aya (masculine, accusative, singular) — good luck; good fortune
+     5. aya (neuter, nominative, singular) — 〃
+     6. aya (neuter, accusative, singular) — 〃
+     7. aya (neuter, vocative, singular) — 〃
+  78. ānanda
+     1. ānanda (masculine, vocative, singular) — happiness; joy
+     2. ānandati (singular, imperative, 2nd person) — is happy; is joyful
+  80. paṭiccasamuppādo
+     1. paṭiccasamuppāda (masculine, nominative, singular, compound of paṭicca + samuppāda) — arising together from a cause; chain of causation; dependent origination
+  81. gambhīrāvabhāso
+     1. gambhīrāvabhāsa (masculine, nominative, singular, compound of gambhīra + avabhāsa) — deep in appearance; appearing profound
+  82. ca
+     1. ca (indeclinable) — and; both
+  83. Etassa
+     1. eta (pronoun, 3rd person, masculine, dative, singular) — for this; to him
+     2. eta (pronoun, 3rd person, neuter, dative, singular) — 〃
+     3. eta (pronoun, 3rd person, masculine, genitive, singular) — of this
+     4. eta (pronoun, 3rd person, neuter, genitive, singular) — 〃
+  85. ānanda
+     1. ānanda (masculine, vocative, singular) — happiness; joy
+     2. ānandati (singular, imperative, 2nd person) — is happy; is joyful
+  87. dhammassa
+     1. dhamma (masculine, dative, singular) — of such nature; liable (to); prone (to)
+     2. dhamma (neuter, dative, singular) — 〃
+     3. dhamma (masculine, genitive, singular) — 〃
+     4. dhamma (neuter, genitive, singular) — 〃
+  88. ananubodhā
+     1. ananubodha (masculine, nominative, plural, compound of na + anubodha) — non-comprehension; misunderstanding (of)
+     2. ananubodha (masculine, instrumental, singular, compound of na + anubodha) — 〃
+     3. ananubodha (masculine, ablative, singular, compound of na + anubodha) — 〃
+     4. ananubodha (masculine, vocative, singular, compound of na + anubodha) — 〃
+     5. ananubodha (masculine, vocative, plural, compound of na + anubodha) — 〃
+  89. appaṭivedhā
+     1. appaṭivedha (masculine, nominative, plural, compound of na + paṭivedha) — non-penetration; non-understanding; non-comprehension
+     2. appaṭivedha (masculine, instrumental, singular, compound of na + paṭivedha) — 〃
+     3. appaṭivedha (masculine, ablative, singular, compound of na + paṭivedha) — 〃
+     4. appaṭivedha (masculine, vocative, singular, compound of na + paṭivedha) — 〃
+     5. appaṭivedha (masculine, vocative, plural, compound of na + paṭivedha) — 〃
+  90. evaṁ
+     1. evaṁ (indeclinable) — thus; this; like this
+  91. ayaṁ
+     1. ima (pronoun, 3rd person, feminine, nominative, singular) — this; this person; this thing
+     2. ima (pronoun, 3rd person, masculine, nominative, singular) — this
+     3. ayas (masculine, accusative, singular) — iron
+     4. aya (masculine, accusative, singular) — good luck; good fortune
+     5. aya (neuter, nominative, singular) — 〃
+     6. aya (neuter, accusative, singular) — 〃
+     7. aya (neuter, vocative, singular) — 〃
+  92. pajā
+     1. pajā (feminine, nominative, singular) — offspring; progeny; child
+     2. pajā (feminine, nominative, plural) — 〃
+     3. pajā (feminine, accusative, plural) — 〃
+     4. pajā (feminine, instrumental, singular) — 〃
+     5. pajā (feminine, vocative, plural) — 〃
+  93. tantākulakajātā
+     1. tantākulakajāta (masculine, nominative, plural, compound of tanta + ākulaka + jāta) — like a tangled ball of thread
+     2. tantākulakajāta (feminine, nominative, singular, compound of tanta + ākulaka + jāta) — 〃
+     3. tantākulakajāta (feminine, nominative, plural, compound of tanta + ākulaka + jāta) — 〃
+     4. tantākulakajāta (neuter, nominative, plural, compound of tanta + ākulaka + jāta) — 〃
+     5. tantākulakajāta (feminine, accusative, plural, compound of tanta + ākulaka + jāta) — 〃
+     6. tantākulakajāta (masculine, instrumental, singular, compound of tanta + ākulaka + jāta) — 〃
+     7. tantākulakajāta (neuter, instrumental, singular, compound of tanta + ākulaka + jāta) — 〃
+     8. tantākulakajāta (masculine, ablative, singular, compound of tanta + ākulaka + jāta) — 〃
+     9. tantākulakajāta (neuter, ablative, singular, compound of tanta + ākulaka + jāta) — 〃
+     10. tantākulakajāta (masculine, vocative, singular, compound of tanta + ākulaka + jāta) — 〃
+  94. kulagaṇṭhikajātā
+     1. kulagaṇṭhikajāta (masculine, nominative, plural, compound of kula + gaṇṭhikā + jāta) — tangled like bird's nest; (comm) (or) like a sticky ball of thread
+     2. kulagaṇṭhikajāta (feminine, nominative, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+     3. kulagaṇṭhikajāta (feminine, nominative, plural, compound of kula + gaṇṭhikā + jāta) — 〃
+     4. kulagaṇṭhikajāta (neuter, nominative, plural, compound of kula + gaṇṭhikā + jāta) — 〃
+     5. kulagaṇṭhikajāta (feminine, accusative, plural, compound of kula + gaṇṭhikā + jāta) — 〃
+     6. kulagaṇṭhikajāta (masculine, instrumental, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+     7. kulagaṇṭhikajāta (neuter, instrumental, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+     8. kulagaṇṭhikajāta (masculine, ablative, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+     9. kulagaṇṭhikajāta (neuter, ablative, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+     10. kulagaṇṭhikajāta (masculine, vocative, singular, compound of kula + gaṇṭhikā + jāta) — 〃
+  95. muñjapabbajabhūtā
+     1. muñjapabbajabhūta (masculine, nominative, plural, compound of muñja + pabbaja + bhūta) — (entwined) like muñja grass and reeds
+     2. muñjapabbajabhūta (feminine, nominative, singular, compound of muñja + pabbaja + bhūta) — 〃
+     3. muñjapabbajabhūta (feminine, nominative, plural, compound of muñja + pabbaja + bhūta) — 〃
+     4. muñjapabbajabhūta (neuter, nominative, plural, compound of muñja + pabbaja + bhūta) — 〃
+     5. muñjapabbajabhūta (feminine, accusative, plural, compound of muñja + pabbaja + bhūta) — 〃
+     6. muñjapabbajabhūta (masculine, instrumental, singular, compound of muñja + pabbaja + bhūta) — 〃
+     7. muñjapabbajabhūta (neuter, instrumental, singular, compound of muñja + pabbaja + bhūta) — 〃
+     8. muñjapabbajabhūta (masculine, ablative, singular, compound of muñja + pabbaja + bhūta) — 〃
+     9. muñjapabbajabhūta (neuter, ablative, singular, compound of muñja + pabbaja + bhūta) — 〃
+     10. muñjapabbajabhūta (masculine, vocative, singular, compound of muñja + pabbaja + bhūta) — 〃
+  96. apāyaṁ
+     1. apāyanta (masculine, nominative, singular, present participle, compound of na + pāyanta) — not breastfeeding
+     2. apāyanta (neuter, nominative, singular, present participle, compound of na + pāyanta) — 〃
+     3. apāyanta (masculine, vocative, singular, present participle, compound of na + pāyanta) — 〃
+     4. apāyanta (neuter, vocative, singular, present participle, compound of na + pāyanta) — 〃
+     5. apeti (singular, aorist (past), 1st person, reflexive) — retreated; fled
+     6. apāya (masculine, accusative, singular) — state of loss; state of misery
+     7. pivati (singular, aorist (past), 1st person, reflexive) — drank; sipped
+  97. duggatiṁ
+     1. duggati (feminine, accusative, singular, compound of dur + gati) — state of misery; bad destination; hell
+  98. vinipātaṁ
+     1. vinipāta (masculine, accusative, singular) — state of suffering; lower realm; underworld
+  99. saṁsāraṁ
+     1. saṁsāra (masculine, accusative, singular) — wandering on; moving on continuously; transmigration
+     2. saṁsāra (neuter, nominative, singular) — 〃
+     3. saṁsāra (neuter, accusative, singular) — 〃
+     4. saṁsāra (neuter, vocative, singular) — 〃
+  100. nātivattati
+     1. nātivattati (singular, present, 3rd person) — does not overstep; does not cross; does not go over
+
+[L.5] ‘Atthi idappaccayā jarāmaraṇan’ti iti puṭṭhena satā, ānanda, atthītissa vacanīyaṃ. ‘Kiṃpaccayā jarāmaraṇan’ti iti ce vadeyya, ‘jātipaccayā jarāmaraṇan’ti iccassa vacanīyaṃ.
+  1. Atthi
+     1. atthi (singular, present, 3rd person) — there is; there exists
+     2. atthi (plural, present, 3rd person) — 〃
+     3. atthi (masculine, nominative, singular) — seeker; who wants; who needs
+     4. atthi (masculine, vocative, singular) — 〃
+     5. atthī (neuter, nominative, singular) — wanting; seeking; needing
+     6. atthī (neuter, accusative, singular) — 〃
+     7. atthī (neuter, vocative, singular) — 〃
+  2. idappaccayā
+     1. idappaccayā (indeclinable, compound of idaṁ + paccaya) — due to this; on account of this; because of this
+     2. idappaccaya (masculine, ablative, singular, compound of idaṁ + paccaya) — due to this; on account of this; because of this
+  3. jarāmaraṇan
+     (not in the dictionary: gloss it as best you can)
+  4. ti
+     1. iti (indeclinable) — (end of direct speech) ' '
+     2. ti (indeclinable) — (gram) ti; verbal ending of the present tense 3rd person singular
+  5. iti
+     1. iti (indeclinable) — thus; like this; this is
+  6. puṭṭhena
+     1. puṭṭha (masculine, instrumental, singular, past participle) — asked; questioned (about)
+     2. puṭṭha (neuter, instrumental, singular, past participle) — 〃
+  7. satā
+     1. santa (masculine, instrumental, singular, present participle) — with being; by being
+     2. santa (neuter, instrumental, singular, present participle) — existing; being; there is
+     3. santa (masculine, ablative, singular, present participle) — 〃
+     4. santa (neuter, ablative, singular, present participle) — 〃
+     5. santa (masculine, instrumental, singular) — virtuous man; good person; wise person
+     6. santa (masculine, ablative, singular) — 〃
+     7. sata (masculine, nominative, plural, past participle) — mindful; present; attentive
+     8. sata (feminine, nominative, singular, past participle) — 〃
+     9. sata (feminine, nominative, plural, past participle) — 〃
+     10. sata (neuter, nominative, plural, past participle) — 〃
+  9. ānanda
+     1. ānanda (masculine, vocative, singular) — happiness; joy
+     2. ānandati (singular, imperative, 2nd person) — is happy; is joyful
+  11. atthi
+     1. atthi (singular, present, 3rd person) — there is; there exists
+     2. atthi (plural, present, 3rd person) — 〃
+     3. atthi (masculine, nominative, singular) — seeker; who wants; who needs
+     4. atthi (masculine, vocative, singular) — 〃
+     5. atthī (neuter, nominative, singular) — wanting; seeking; needing
+     6. atthī (neuter, accusative, singular) — 〃
+     7. atthī (neuter, vocative, singular) — 〃
+  12. iti
+     1. iti (indeclinable) — thus; like this; this is
+  13. assa
+     1. atthi (singular, optative, 3rd person) — may be; could be; should be
+     2. atthi (singular, optative, 2nd person) — 〃
+     3. assa (masculine, vocative, singular) — horse
+     4. ima (pronoun, 3rd person, masculine, dative, singular) — to him; for him
+     5. ima (pronoun, 3rd person, neuter, dative, singular) — 〃
+     6. ima (pronoun, 3rd person, masculine, genitive, singular) — his; of him; its
+     7. ima (pronoun, 3rd person, neuter, genitive, singular) — 〃
+  14. vacanīyaṁ
+     1. vacanīya (neuter, nominative, singular, potential participle) — should be said; should be answered
+     2. vacanīya (masculine, accusative, singular, potential participle) — 〃
+     3. vacanīya (feminine, accusative, singular, potential participle) — 〃
+     4. vacanīya (neuter, accusative, singular, potential participle) — 〃
+     5. vacanīya (neuter, nominative, singular) — speech; address; oration
+     6. vacanīya (neuter, accusative, singular) — 〃
+     7. vacanīya (neuter, vocative, singular) — 〃
+  15. Kiṁpaccayā
+     1. kiṁpaccayā (indeclinable, compound of kiṁ + paccaya) — dependent on what?; due to what condition?; with what as prerequisite?
+     2. kiṁpaccaya (masculine, ablative, singular, compound of kiṁ + paccaya) — dependent on what?; due to what condition?; with what as prerequisite?
+  16. jarāmaraṇan
+     (not in the dictionary: gloss it as best you can)
+  17. ti
+     1. iti (indeclinable) — (end of direct speech) ' '
+     2. ti (indeclinable) — (gram) ti; verbal ending of the present tense 3rd person singular
+  18. iti
+     1. iti (indeclinable) — thus; like this; this is
+  19. ce
+     1. ce (indeclinable) — if
+     2. ca (indeclinable) — (gram) letter c; 14th letter of the alphabet; palatal consonant
+  20. vadeyya
+     1. vadati (singular, optative, 3rd person) — would say; could speak; could tell
+  22. jātipaccayā
+     1. jātipaccayā (indeclinable, compound of jāti + paccaya) — dependent on birth; due to birth
+     2. jātipaccaya (masculine, ablative, singular, compound of jāti + paccaya) — dependent on birth; due to birth
+  23. jarāmaraṇan
+     (not in the dictionary: gloss it as best you can)
+  24. ti
+     1. iti (indeclinable) — (end of direct speech) ' '
+     2. ti (indeclinable) — (gram) ti; verbal ending of the present tense 3rd person singular
+  25. iti
+     1. iti (indeclinable) — thus; like this; this is
+  26. assa
+     1. atthi (singular, optative, 3rd person) — may be; could be; should be
+     2. atthi (singular, optative, 2nd person) — 〃
+     3. assa (masculine, vocative, singular) — horse
+     4. ima (pronoun, 3rd person, masculine, dative, singular) — to him; for him
+     5. ima (pronoun, 3rd person, neuter, dative, singular) — 〃
+     6. ima (pronoun, 3rd person, masculine, genitive, singular) — his; of him; its
+     7. ima (pronoun, 3rd person, neuter, genitive, singular) — 〃
+  27. vacanīyaṁ
+     1. vacanīya (neuter, nominative, singular, potential participle) — should be said; should be answered
+     2. vacanīya (masculine, accusative, singular, potential participle) — 〃
+     3. vacanīya (feminine, accusative, singular, potential participle) — 〃
+     4. vacanīya (neuter, accusative, singular, potential participle) — 〃
+     5. vacanīya (neuter, nominative, singular) — speech; address; oration
+     6. vacanīya (neuter, accusative, singular) — 〃
+     7. vacanīya (neuter, vocative, singular) — 〃
+
+Rules:
+1. For every word choose the candidate whose grammatical form the sentence requires: an adjective or participle agrees with its noun in gender, number and case; the verb's person and number are its subject's; a locative absolute takes the locative participle. A word in the accusative is the object of its verb or participle and never the subject of the sentence.
+2. The gloss renders only that word in that form, in one to four English words, with the preposition the case needs where English needs one ("by me", "in the night", "of the week"), and no explanation.
+3. Names stay in their Pāli stem form; honorifics and titles stay as they stand in the text (Bhagavā, bhikkhave, bhante). Every word of address (a word in the vocative case) is written in one of two ways only: a name, a title, a kinship word or a customary form of address as the bare Pāli word; any other vocative, one that describes the one addressed, as `source-word` (English), like `anagha` (faultless one), where the backticks hold the Pāli word copied letter for letter as it stands and the parentheses hold the English, never the reverse. Never turn a word of address into plain English, a relative clause or square brackets, and never supply words such as '[you who are]'; its word gloss is the English alone.
+4. These technical terms take these glosses: paṭiccasamuppāda = dependent origination; paccaya = cause; bhava = existence; jāti = birth; saṁsāra = cycle of rebirth.
+
+Answer with JSON only: one entry per numbered sentence above, and in it one entry per numbered word, in this form: {"units": [{"n": "L.4", "words": [{"n": 1, "parse": 2, "gloss": "thus"}, {"n": 2, "parse": 1, "gloss": "by me"}]}]}

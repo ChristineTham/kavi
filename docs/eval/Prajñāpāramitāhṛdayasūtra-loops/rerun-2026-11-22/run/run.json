@@ -1,0 +1,206 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "qwen3.8:27b-mlx",
+      "2": "qwen3.8:27b-mlx",
+      "3": "qwen3.8:27b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": false,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 65536,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt"
+  },
+  "stages": {
+    "stage1": {
+      "units": 21,
+      "blocks": 11,
+      "passes": 1,
+      "continuations": 0,
+      "tails": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "words_source": 118,
+      "words_english": 318,
+      "paragraphs": 13,
+      "complete": true,
+      "matched": false,
+      "seconds": 893.42,
+      "calls": 1,
+      "prompt_tokens": 3403,
+      "tokens": 14858,
+      "thinking_chars": 41616,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 1,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "1.2",
+          "2.1",
+          "3.1",
+          "3.2",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5.1",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4",
+          "7.1",
+          "8.1",
+          "8.2",
+          "8.3",
+          "9.1",
+          "9.2",
+          "10.1"
+        ]
+      ],
+      "whole_source": "included",
+      "parse_policy": "lexicon",
+      "model_departures": 0,
+      "kept_first": 0,
+      "compound_asks": 2,
+      "compound_changed": 0,
+      "seconds": 530.17,
+      "calls": 2,
+      "prompt_tokens": 22843,
+      "tokens": 8979,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3": {
+      "units": 21,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "copy_calls": 2,
+      "baselines": 17,
+      "missing": 4,
+      "written": 4,
+      "edit_passes": 2,
+      "edit_calls": 2,
+      "edits_proposed": 6,
+      "edits_applied": 6,
+      "edits_refused": 0,
+      "ungrounded": 0,
+      "grammar_edits": 0,
+      "meaning_edits": 2,
+      "align_calls": 0,
+      "no_english": 0,
+      "sentences_edited": 0,
+      "sentences_replaced": 0,
+      "judge_calls": 2,
+      "kept": 4,
+      "reverted": 2,
+      "reasks": 1,
+      "halvings": 0,
+      "unreadable": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "fallback": 0,
+      "problems_at_start": 4,
+      "problems_at_end": 0,
+      "translation_words": 225,
+      "words_replaced": 0,
+      "divisions_settled": 0,
+      "unchanged": 17,
+      "seconds": 1248.29,
+      "warnings": 3,
+      "calls": 2,
+      "prompt_tokens": 19202,
+      "tokens": 26014,
+      "thinking_chars": 86193,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3.judge": {
+      "calls": 2,
+      "prompt_tokens": 3739,
+      "tokens": 2923,
+      "seconds": 166.99,
+      "thinking_chars": 11134,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3.copy": {
+      "calls": 2,
+      "prompt_tokens": 3386,
+      "tokens": 3519,
+      "seconds": 141.32,
+      "thinking_chars": 0,
+      "finish": {
+        "length": 2
+      }
+    }
+  },
+  "total": {
+    "calls": 9,
+    "prompt_tokens": 52573,
+    "tokens": 56293,
+    "seconds": 2980.19,
+    "thinking_chars": 138943,
+    "finish": {
+      "stop": 7,
+      "length": 2
+    }
+  },
+  "seconds": 2991.94,
+  "units": 21,
+  "model_calls": 9,
+  "thinking_overruns": 0
+}

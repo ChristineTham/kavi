@@ -1,0 +1,17 @@
+# Lexicon changes 6 to 8 (made 2026-11-14, Stage 2 loop, after iteration 3)
+
+Source: the reviewer's iteration 1 change 6(a) and its iteration 3 changes 3(c) and N8 (`../stage2/gemma-26b/i3/review.md`). Before: `after-5.json`; after: `after-8.json`; the difference: `diff-6-to-8.md`; the test run: `tests-3.txt` (181 pass). The prototype scans are in `proto/diff-6-*.md`.
+
+First candidates matching the author's tokens, `after-5` to `after-8`: **Heart 58 of 69 compared to 94 of 106** (the Heart's unit 4.1 becomes aligned with the author's page: 36 of its 37 words match); Diamond 2,808 to 2,806; MMK 3,951 unchanged. **1 improvement, 2 regressions that are the author's page, 1 neutral.**
+
+## Change 6: a member that is a rare dictionary word with a visarga inside it counts as two members (`sanskrit._compound_splits`, `weak_members`)
+`cakṣuḥśrotraghrāṇajihvākāyamanāṃsi` was read as a five-member compound whose first member is the dictionary word `cakṣuḥśrotra` (one Monier-Williams entry, in none of the corpus lists), which `_poor_compound` then judged poor, so a two-word cut `cakṣuḥ + śrotra…` won and the model was shown two words. A non-final member with a visarga inside it (not duḥ- or niḥ-, which are prefixes), a Cologne weight below 3 and no place in the corpus lists now counts as an extra member, so that its better-known parts (`cakṣus`, `śrotra`) are not outranked by it: the dvandva is one word, `🚻⨂①🆎(cakṣus+śrotra+ghrāṇa+jihvā+kāya+manas)`, as in the reference. A first version that gave an extra count to every member of weight below 3 and nine letters or more was rejected (9 regressions: `saptaratna`, `śubhāśubha`, `gamyamāna` were cut in pieces). A second version without the duḥ-/niḥ- exception cut `duḥkhamahetukaṃ` in two (MMK 12.9: one regression), so the prefixes are excepted. **Scan:** the Heart's 4.1 unit (the author's page writes the word as one hyphenated compound `cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi`): 36 of 37 words now match; nothing else changes.
+
+## Change 7: a perfect of a rare root no longer stands before the noun (`sanskrit._rank`)
+`cakṣuḥ` read first as the perfect of √kṣai (`kṣāyati`, "they spoke"), because a third-person verb ranks before a noun. A perfect of a verb outside the common list is now no such verb, so `cakṣus` (21 dictionary entries) comes first. **Scan:** MMK 26.4.1 `cakṣuḥ` neutral (the noun now; the author has the accusative); **two regressions by the script that are the author's page:** Diamond 9.2#2.8 and .19 (`tathāgatasya divyaṃ cakṣuḥ prajñācakṣur dharmacakṣur buddhacakṣuḥ`, a list of eyes), where the author's token for `cakṣuḥ` is still the machine's verb reading `🟢⨂🤟🔄(kṣāyati)` ("for the author": it looks uncorrected).
+
+## Change 8: a name that is a member of a written word has no word after it of its own (`interlinear._context_order`)
+Lexicon change 1 moved a name's vocative first when the next word began with a consonant; `avalokiteśvara`, a member of `āryāvalokiteśvarabodhisattvo` (the lexicon cuts a compound of names and titles), had `bodhisattva` after it and became a vocative, and the form mapping carried it into the interlinear. A member whose next token comes from the same written word (`Token.src`) is left alone. The scans cannot see it (the author's page is of the other edition, one token for the whole word); the test does.
+
+## Points for the author, from this set
+Diamond 9.2#2.8 and .19: the token for `cakṣuḥ` is a verb ("they spoke") in a list of eyes; the Heart-like word is the noun `cakṣus`.

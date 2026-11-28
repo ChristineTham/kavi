@@ -1,0 +1,63 @@
+{
+ "calls_asked": [
+  "copy",
+  "edit",
+  "judge",
+  "edit",
+  "edit"
+ ],
+ "judge": "B",
+ "stats": {
+  "units": 21,
+  "passes_planned": 1,
+  "plan": [
+   [
+    "0.1",
+    "1.1",
+    "2.1",
+    "3.1",
+    "4.1",
+    "5.1",
+    "6.1",
+    "7.1",
+    "8.1",
+    "9.1",
+    "10.1"
+   ]
+  ],
+  "copy_calls": 1,
+  "baselines": 21,
+  "missing": 0,
+  "written": 0,
+  "edit_passes": 3,
+  "edit_calls": 3,
+  "edits_proposed": 9,
+  "edits_applied": 9,
+  "edits_refused": 0,
+  "ungrounded": 0,
+  "grammar_edits": 8,
+  "meaning_edits": 1,
+  "align_calls": 0,
+  "no_english": 0,
+  "sentences_edited": 5,
+  "sentences_replaced": 0,
+  "judge_calls": 1,
+  "kept": 5,
+  "reverted": 4,
+  "reasks": 0,
+  "halvings": 0,
+  "unreadable": 0,
+  "converged": true,
+  "oscillation": 0,
+  "backstop": false,
+  "fallback": 0,
+  "problems_at_start": 5,
+  "problems_at_end": 1,
+  "translation_words": 308,
+  "words_replaced": 9,
+  "divisions_settled": 0,
+  "unchanged": 16,
+  "seconds": 0.1,
+  "warnings": 3
+ }
+}

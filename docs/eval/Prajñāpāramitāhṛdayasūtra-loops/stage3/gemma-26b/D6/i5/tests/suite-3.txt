@@ -1,0 +1,15 @@
+........................................................................ [ 31%]
+......................F................................................. [ 62%]
+........................................................................ [ 93%]
+...............                                                          [100%]
+=================================== FAILURES ===================================
+____________ test_the_prompt_builders_are_the_ones_the_stages_send _____________
+tests/test_pipeline.py:317: in test_the_prompt_builders_are_the_ones_the_stages_send
+    assert passes1 == passes2 == passes3 == 1 and len(shown1) == len(shown2) == 1 and len(shown3) == 2      # Stage 3: its copy call, then its edit call
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert (1 == 1 and 1 == 1 and 3 == 2)
+E    +  where 1 = len([[{'role': 'system', 'content': "You are a Pāli grammarian and lexicographer. You analyse; you do not translate. For e..., {"n": 2, "word": "mayā", "form": "pronoun, 1st person, instrumental, singular", "parse": 1, "gloss": "by me"}]}]}'}]])
+E    +  and   3 = len([[{'role': 'system', 'content': 'You are a careful copyist of English translations of classical Pāli Buddhist texts.'}...w5\n  Translation: (none)\n  Problem: the free translation has no sentence for this one: write it from its analysis'}]])
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_the_prompt_builders_are_the_ones_the_stages_send
+1 failed, 230 passed in 12.86s

@@ -1,0 +1,49 @@
+.................................F...................................... [ 47%]
+........................................................................ [ 94%]
+.........                                                                [100%]
+=================================== FAILURES ===================================
+_______________________ test_document_with_a_fake_model ________________________
+
+dpd = <kavi.dpd.DPD object at 0x10b286ff0>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-165/test_document_with_a_fake_mode0')
+
+    @needs_dpd
+    def test_document_with_a_fake_model(dpd, tmp_path):
+        text = ('---\ntitle: x\n---\n\n:::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n## Paṭhamabodhisutta\n\n'
+                '>Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati.\n\n>“Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n')
+        model = FakeModel(
+            {"0.2": [("first awakening discourse", 1)],
+             "1.1": [("thus", 1), ("by me", 2), ("heard", 1)],
+             "1.2": [("one", 1), ("time", 1), ("the Blessed One", 1), ("at Uruvelā", 1), ("dwells", 1)],
+             "2.1": [("when", 1), ("indeed", 1), ("appear", 1), ("phenomena", 1)],
+             "2.2": [("ardent", 1), ("meditating", 1), ("to the brahmin", 1)]},
+            {"0.2": "Paṭhamabodhisutta", "1.1": "Thus heard by me—", "1.2": "At one time the Blessed One dwells at Uruvelā.",
+             "2.1": "When indeed phenomena appear,", "2.2": "to the ardent, meditating brahmin."})
+        st = Settings()
+        st.cache_dir = tmp_path
+        st.stage3_passes = 0
+        inter = Translator(st, dpd, FakePool(model), progress=lambda m: None, use_cache=False)
+        segments = [("0.2", "Paṭhamabodhisutta"), ("1.1", "Evaṁ me sutaṁ—"), ("1.2", "ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati. ")]
+        res = inter.translate_markdown(text, segments, interlinear=True)
+        out = res.markdown
+        assert out.startswith("---\ntitle: x\n---")
+        assert 'Part of "A Beginner' in out and "## Paṭhamabodhisutta" in out
+        assert "1.1 Evaṁ me sutaṁ—  \n⏏️(evaṁ) *️⃣👆⚧⨀③(ahaṁ) " in out                      # parse 2 of "me": instrumental
+        assert "thus | by me | heard  \n" in out
+        assert "the Bhagavā" in out and "Blessed One" not in out                              # the checker's convention on line 4
+        assert "the Bhagavā | at Uruvelā | dwells" in out                                      # the honorific on line 3 too
+        assert "2.1 “Yadā have pātubhavanti dhammā,  " in out and "2.2 Ātāpino" in out      # the quotation mark stays
+        assert out.rstrip().endswith("When indeed phenomena appear,  \nto the ardent, meditating brahmin.")
+        assert ">" not in out.split("## Paṭhamabodhisutta")[1]                                # the blockquotes are replaced
+>       assert len(model.calls) == 3                                                          # Stage 1, Stage 2 and Stage 3: one pass each
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 5 == 3
+E        +  where 5 = len([[{'role': 'system', 'content': 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic...ingular, present participle) — meditating\n  brāhmaṇassa — brāhmaṇa (masculine, dative, singular) — to the brāhmaṇa'}]])
+E        +    where [[{'role': 'system', 'content': 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic...ingular, present participle) — meditating\n  brāhmaṇassa — brāhmaṇa (masculine, dative, singular) — to the brāhmaṇa'}]] = <test_interlinear.FakeModel object at 0x10b290440>.calls
+
+tests/test_interlinear.py:153: AssertionError
+----------------------------- Captured stderr call -----------------------------
+mx.metal.clear_cache is deprecated and will be removed in a future version. Use mx.clear_cache instead.
+=========================== short test summary info ============================
+FAILED tests/test_interlinear.py::test_document_with_a_fake_model - Assertion...
+1 failed, 152 passed in 9.23s

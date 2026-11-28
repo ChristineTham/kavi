@@ -1,5 +1,6 @@
-"""Streamlit interface: paste Pāḷi or Sanskrit (Markdown or plain text), get a literal English translation, the
-word-by-word table and the review log.  Run with ``kavi app`` or ``streamlit run src/kavi/app.py``."""
+"""Streamlit interface: paste Pāḷi or Sanskrit (Markdown or plain text) and get the three stages' results: the final English,
+the four-line interlinear, the free translation of Stage 1, the word-by-word table and the run report. Every run keeps its
+files, as ``kavi translate`` does.  Run with ``kavi app`` or ``streamlit run src/kavi/app.py``."""
 
 from __future__ import annotations
 
@@ -25,16 +26,16 @@ def get_dpd(lang: str, db: str, decon_db: str, decon_json: str, data_dir: str):
     return DPD(Path(db), Path(decon_db), Path(decon_json))
 
 
-@st.cache_resource(show_spinner="Loading models (first time takes a minute) …")
-def get_pool(translate_model: str, review_model: str):
+@st.cache_resource(show_spinner="Loading the model (first time takes a minute) …")
+def get_pool(model: str):
     from kavi.models import ModelPool
-    return ModelPool(translate_model, review_model, log=lambda m: None)
+    return ModelPool.for_settings(Settings(model=model), log=lambda m: None)
 
 
 @st.cache_data(ttl=15, show_spinner=False)
-def current_problems(lang: str, translate_model: str, review_model: str, data_dir: str) -> list[str]:
+def current_problems(lang: str, model: str, data_dir: str) -> list[str]:
     """What is missing, asked of the disk and the model server at most every few seconds, not on every rerun."""
-    s = Settings()
+    s = Settings(model=model)
     s.use_language(lang)
     return s.check()
 
@@ -43,21 +44,19 @@ settings = Settings()
 
 with st.sidebar:
     st.title("📜 Kavi")
-    st.caption("Literal Pāḷi or Sanskrit → English. Dictionary word analysis, a discourse draft grounded word by word, and review. Runs locally, on Ollama or MLX.")
+    st.caption("Literal Pāḷi or Sanskrit → English in three stages: a free translation of the whole text, a grammatical analysis from the dictionaries, and the final English, from the two. Runs locally, on Ollama or MLX.")
     language = st.radio("Language", ["Pāḷi", "Sanskrit (and Buddhist Hybrid Sanskrit)"], horizontal=False)
     lang = "sa" if language.startswith("Sanskrit") else "pi"
     settings.use_language(lang)
-    rounds = st.slider("Review rounds", 0, 5, settings.max_rounds, help="0 = translate only")
-    batch_words = st.slider("Review batch size (words)", 100, 1200, settings.eval_batch_words, step=50)
-    thinking = st.checkbox("Let the reviewer think (slower)", value=settings.thinking)
+    passes = st.slider("Stage 3 refine passes (at most)", 0, 6, settings.stage3_passes, help="0 = Stage 3's first draft only; a pass that improves nothing ends the loop")
+    thinking = st.checkbox("Let the model think (better, slower)", value=bool(settings.think1))
     use_cache = st.checkbox("Use translation cache", value=True)
     glossary_text = st.text_area("Glossary (term: gloss per line)", value="", height=80,
                                  help="Terms to keep in the source language with a gloss, e.g. `sandhi: junction`")
     with st.expander("Models and data"):
-        translate_model = st.text_input("Translate model", settings.translate_model)
-        review_model = st.text_input("Review model", settings.eval_model)
+        model = st.text_input("Model (every stage)", settings.model)
         st.text(f"vidyut + Cologne: {settings.sanskrit_db}" if lang == "sa" else f"DPD: {settings.dpd_db}")
-        problems = current_problems(lang, settings.translate_model, settings.eval_model, str(settings.data_dir))
+        problems = current_problems(lang, model, str(settings.data_dir))
         if problems:
             for p in problems:
                 st.warning(p)
@@ -90,16 +89,19 @@ if (do_analyse or do_translate) and text.strip():
     else:
         from kavi.pipeline import Translator
 
-        s = Settings()
+        import time
+        from kavi.runlog import RunLog
+
+        s = Settings(model=model)
         s.use_language(lang)
-        s.max_rounds, s.eval_batch_words, s.thinking = rounds, batch_words, thinking
-        s.translate_model, s.eval_model = translate_model, review_model
+        s.stage3_passes = passes
+        s.think1 = s.think2 = s.think3 = thinking
         if glossary_text.strip():
             gpath = Path(s.cache_dir) / "streamlit-glossary.txt"
             gpath.parent.mkdir(parents=True, exist_ok=True)
             gpath.write_text(glossary_text, encoding="utf-8")
             s.glossary = gpath
-        pool = get_pool(translate_model, review_model)
+        pool = get_pool(model)
         log = st.empty()
         messages: list[str] = []
 
@@ -108,24 +110,30 @@ if (do_analyse or do_translate) and text.strip():
             log.code("\n".join(messages[-8:]), language=None)
 
         with st.spinner("Translating …"):
-            tr = Translator(s, dpd, pool, progress=progress, use_cache=use_cache)
-            result = tr.translate_markdown(text, review=rounds > 0)
+            keep = s.cache_dir / "runs" / f"{time.strftime('%Y%m%d-%H%M%S')}-app"
+            tr = Translator(s, dpd, pool, progress=progress, use_cache=use_cache, runlog=RunLog(keep))
+            result = tr.translate_markdown(text)
         log.empty()
-        st.success(f"{len(result.units)} segments · {result.model_calls} model calls · {result.seconds:.0f}s")
-        tab1, tab2, tab3, tab4 = st.tabs(["Translation", "Side by side", "Word analysis", "Review log"])
+        st.success(f"{len(result.units)} segments · {result.model_calls} model calls · {result.seconds:.0f}s · files kept in {keep}")
+        tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(["Translation", "Interlinear", "Free translation (Stage 1)", "Side by side", "Word analysis", "Run report"])
         with tab1:
-            st.markdown(result.markdown)
-            st.download_button("Download translation (.md)", result.markdown, file_name="translation.md")
+            st.markdown(result.en_markdown)
+            st.download_button("Download translation (.md)", result.en_markdown, file_name="translation.md")
         with tab2:
+            st.markdown(result.interlinear_markdown)
+            st.download_button("Download interlinear (.md)", result.interlinear_markdown, file_name="interlinear.md")
+        with tab3:
+            st.markdown(result.first_pass_en)
+        with tab4:
             for u in result.units:
                 a, b = st.columns(2)
                 a.markdown(u.source)
                 b.markdown(u.final)
                 st.divider()
-        with tab3:
+        with tab5:
             st.markdown(result.table())
             st.download_button("Download table (.md)", result.table(), file_name="word-analysis.md")
-        with tab4:
+        with tab6:
             st.markdown(result.report())
 elif do_translate or do_analyse:
     st.warning("Paste or upload some Sanskrit first." if lang == "sa" else "Paste or upload some Pāḷi first.")

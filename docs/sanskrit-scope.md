@@ -4,6 +4,12 @@ Written 2026-11-03 after reviewing the sources the author named (Edgerton's gram
 dictionary at gandhari.org, vidyut, the ambuda data repository, the Cologne Digital Sanskrit Dictionaries) and testing
 the tools on this Mac. Every fact below was checked in the source itself; the licences are quoted from the data files.
 
+**Status (2026-11-14).** This document predates the pipeline redesign (`docs/pipeline-redesign-plan.md`). The pipeline its
+section 1 describes (a translation model fed the analysis, an instruction-tuned reviewer, a deterministic checker) and the
+MITRA models of its second paragraph are superseded: the pipeline is the three stages of the plan, and the models are
+served by Ollama (default `qwen3.8:27b-mlx`). The Sanskrit scope, the sources, the lexicon design and the lessons of
+section 6 stand.
+
 ## 1. What Kavi does today, and what is Pāḷi-specific
 
 Kavi's pipeline is: Markdown segmentation → word analysis → a translation model fed the analysis as reference →
@@ -362,6 +368,24 @@ mistakes.
   Aśvaghoṣa's *Saundarananda* in ``ambuda-org/dcs`` (CC-BY 4.0); extends model-stem ending length to seven characters
   (``-ebhyaḥ``, ``-ībhyaḥ``, ``-ābhyām``), filters root-only and single-letter entries out of nominal and compound
   member checks, and resolves ``kiṃcit``, ``kasya``, ``parakṛtam``, ``tad eva`` and ``utpādotpādam utpādo``.
+- **An edition's junction marks** (2026-11-28; Ye Shaoyong's edition of the Mūlamadhyamakakārikā, 2011; the record is
+  `docs/eval/mulamadhyamakakarika-ye-2011-claude/2026-11-25/checks/README.md`). Some critical editions print a
+  circumflex on a vowel in which two words have met (`nâpi`, `itîme`, `pratītyêmān`, `nôtpadyate`, `naîva`,
+  `nirmimītârddhisaṃpadā`), leave compounds unmarked and write every other word apart. A text that writes macrons and
+  circumflexes is read so (`language.junction_marked`, `SanskritLexicon.junction_marks`): a marked word is cut at its
+  marks, the vowels on either side chosen among the few a mark allows by the ranking of unmarked chains
+  (`marked_cuts`, `_marked_parts`; the first word is never `sa` or `eṣa`, which stand in hiatus); a part between two
+  marks, and a word without a mark, is never cut into words (one word or a compound, else left unread). Of the
+  edition's 328 marked words the plain spelling was cut right for 288; with the marks all 328 are, and 52 unmarked
+  words that were cut into two (`buddhānuśāsanam`, `nāstitvaṃ`) are whole. A text with circumflexes and no macrons (an
+  old romanisation) is only read with the plain vowel. The mark does not say a or ā: where the ranking errs there it
+  still errs (`nâkāśaṃ` as na + akāśaṃ, `caîkatvaṃ` as ca + aikatvaṃ, `aprāpyaîva` as aprāpyā + eva). Two rules came
+  with it, scanned on the author's three pages (3 improvements, no regression): a compound's last member is ranked by
+  a reading a compound can end in (`darśanādi`: ādi, not the chance aorist of ādyate, so darśana + ādi and not
+  darśana + adi), and a name read only as a vocative gives way to a far better-known common word that the same
+  letters spell in the nominative (`pakṣo`: pakṣa, not an address to the nāga king Pakṣu). Still unread there: a final
+  changed before the next word in a particle or an indefinite (`cen`, `kaścin`, `kaścic`, `kāṃścin`, `trīṇy`), and ś
+  written ch after a final c at the start of a word written apart (`chāśvatādayaḥ`).
 - **Still open**: the rest of Edgerton's tables (verbs of chapters 25–43, the pronoun and numeral chapters) as
   rules; the Dharmamitra analyser as an alternative segmenter; an evaluation harness; the kosha's junk stems
   (`vastum` as a masculine, `rūp`) are suppressed by rank, not removed.

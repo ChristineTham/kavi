@@ -1,0 +1,25 @@
+....F..                                                                  [100%]
+=================================== FAILURES ===================================
+___ test_the_prompt_command_prints_what_a_stage_would_send_and_runs_no_model ___
+
+dpd = <kavi.dpd.DPD object at 0x107092480>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-168/test_the_prompt_command_prints0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x107aaccb0>
+capsys = <_pytest.capture.CaptureFixture object at 0x107aac620>
+
+    def test_the_prompt_command_prints_what_a_stage_would_send_and_runs_no_model(dpd, tmp_path, monkeypatch, capsys):
+        from kavi import cli, models, ollama
+        monkeypatch.setattr(ollama, "context_length", lambda m: 262144)
+        monkeypatch.setattr(models, "OllamaModel", lambda *a, **k: pytest.fail("a model was loaded"))
+        src = tmp_path / "t.md"
+        src.write_text("Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati.\n", encoding="utf-8")
+        assert cli.main(["prompt", "--stage", "1", str(src)]) == 0
+        out = capsys.readouterr().out
+>       assert "Translate the whole of the following Pāli text" in out and "Ekaṃ samayaṃ" in out and "=== pass" not in out
+E       AssertionError: assert ('Translate the whole of the following Pāli text' in 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic English.\n\nTranslate the whole... from, in) is still written. The marks are not copied.\n\nPāli text:\nEkaṁ samayaṁ «bhagavā» «sāvatthiyaṁ» viharati.\n' and 'Ekaṃ samayaṃ' in 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic English.\n\nTranslate the whole... from, in) is still written. The marks are not copied.\n\nPāli text:\nEkaṁ samayaṁ «bhagavā» «sāvatthiyaṁ» viharati.\n')
+
+tests/test_pipeline.py:714: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_the_prompt_command_prints_what_a_stage_would_send_and_runs_no_model
+1 failed, 6 passed, 45 deselected in 0.32s
+[timed] E5 new tests: prompt builders, CLI translate and prompt, flags: 0.4 s, exit 1

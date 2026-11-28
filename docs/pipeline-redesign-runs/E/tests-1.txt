@@ -1,0 +1,1068 @@
+.................................F.................................FFF.F [ 45%]
+FFFFF.FF..FFF...FFFF..FFFF.........................FF....FF...F.......F. [ 90%]
+.......F.......                                                          [100%]
+=================================== FAILURES ===================================
+_______________________ test_document_with_a_fake_model ________________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5842f0>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_document_with_a_fake_mode0')
+
+    @needs_dpd
+    def test_document_with_a_fake_model(dpd, tmp_path):
+        text = ('---\ntitle: x\n---\n\n:::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n## Paṭhamabodhisutta\n\n'
+                '>Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati.\n\n>“Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n')
+        model = FakeModel([
+            ("Sentence: Evaṁ me sutaṁ", '{"words": [{"n": 1, "parse": 1, "gloss": "thus"}, {"n": 2, "parse": 2, "gloss": "by me"}, {"n": 3, "parse": 1, "gloss": "heard"}], "translation": "Thus heard by me—"}'),
+            ("Sentence: ekaṁ samayaṁ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}, {"n": 2, "parse": 1, "gloss": "time"}, {"n": 3, "parse": 1, "gloss": "the Blessed One"}, {"n": 4, "parse": 1, "gloss": "at Uruvelā"}, {"n": 5, "parse": 1, "gloss": "dwells"}], "translation": "At one time the Blessed One dwells at Uruvelā."}'),
+            ("Yadā have pātubhavanti", '{"words": [{"n": 1, "parse": 1, "gloss": "when"}, {"n": 2, "parse": 1, "gloss": "indeed"}, {"n": 3, "parse": 1, "gloss": "appear"}, {"n": 4, "parse": 1, "gloss": "phenomena"}], "translation": "When indeed phenomena appear,"}'),
+            ("Ātāpino jhāyato", '{"words": [{"n": 1, "parse": 1, "gloss": "ardent"}, {"n": 2, "parse": 1, "gloss": "meditating"}, {"n": 3, "parse": 1, "gloss": "to the brahmin"}], "translation": "to the ardent, meditating brahmin."}'),
+        ])
+        st = Settings()
+        st.cache_dir = tmp_path
+        st.max_rounds = 0
+        inter = Translator(st, dpd, FakePool(model), progress=lambda m: None, use_cache=False)
+        segments = [("0.2", "Paṭhamabodhisutta"), ("1.1", "Evaṁ me sutaṁ—"), ("1.2", "ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati. ")]
+        res = inter.translate_markdown(text, segments, interlinear=True)
+        out = res.markdown
+        assert out.startswith("---\ntitle: x\n---")
+        assert 'Part of "A Beginner' in out and "## Paṭhamabodhisutta" in out
+>       assert "1.1 Evaṁ me sutaṁ—  \n⏏️(evaṁ) *️⃣👆⚧⨀③(ahaṁ) " in out                      # parse 2 of "me": instrumental
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert '1.1 Evaṁ me sutaṁ—  \n⏏️(evaṁ) *️⃣👆⚧⨀③(ahaṁ) ' in '---\ntitle: x\n---\n\n:::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n## Paṭhamabodh...🚹⨀④(brāhmaṇa)  \navid | meditating | brāhmaṇa\n\nWhen truly appears (to) of such nature  \navid meditating brāhmaṇa.\n'
+
+tests/test_interlinear.py:137: AssertionError
+----------------------------- Captured stderr call -----------------------------
+mx.metal.clear_cache is deprecated and will be removed in a future version. Use mx.clear_cache instead.
+______________________________ test_offline_loop _______________________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_offline_loop0')
+
+    def test_offline_loop(dpd, tmp_path):
+        text = "# Paṭiccasamuppāda\n\n95. Ekaṃ samayaṃ bhagavā kurūsu viharati. Atha kho āyasmā ānando bhagavantaṃ etadavoca.\n\n> Namo tassa.\n"
+        translate = FakeModel("mitra-qwen35-translate-mlx-bf16", [
+            ("Ekaṃ samayaṃ", "At one time the Blessed One was dwelling among the Kurus. The Venerable Ānanda said this to the Blessed One."),
+            ("Namo tassa", "Homage to him."),
+        ])
+        review = FakeModel("mitra-qwen35-it-mlx-bf16", [
+            ("Segments to check", "ISSUES:\n- Segment [1]: 'kho' not rendered\n\nREVISED:\n[1] At one time the Bhagavā dwells among the Kurus. Then indeed the Venerable Ānanda said this to the Bhagavā.\n[2] Homage to him.\nEND"),
+        ])
+        st = Settings()
+        st.max_rounds = 3
+        st.model_review = True
+        st.cache_dir = tmp_path
+        tr = Translator(st, dpd, FakePool(translate, review), progress=lambda m: None, use_cache=False)
+>       result = tr.translate_markdown(text)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:61: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5fd400>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+___________________ test_agentic_loop_with_instruction_model ___________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_agentic_loop_with_instruc0')
+
+    def test_agentic_loop_with_instruction_model(dpd, tmp_path):
+        text = "95. Ekaṃ samayaṃ bhagavā kurūsu viharati. Atha kho āyasmā ānando bhagavantaṃ etadavoca.\n"
+        translate = FakeModel("Qwen3.8-27B-bf16", [
+            ("Sentence: ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}], "translation": "At one time the Bhagavā was dwelling among the Kurus. Ānanda said this to the Bhagavā."}'),
+            ("Revise the translation", "At one time the Bhagavā was dwelling among the Kurus. Then indeed the āyasmā Ānanda said this to the Bhagavā."),
+        ])
+        review = FakeModel("Qwen3.8-27B-bf16", [
+            ("Segments to check", '{"issues": [{"segment": 1, "word": "kho", "problem": "\'kho\' (\'indeed\') and \'āyasmā\' were omitted", "fix": "add them"}]}'),
+        ])
+        st = Settings()
+        st.max_rounds = 2
+        st.model_review = True
+        st.cache_dir = tmp_path
+        tr = Translator(st, dpd, FakePool(translate, review), progress=lambda m: None, use_cache=False)
+>       result = tr.translate_markdown(text)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b60b8f0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+____________ test_contextual_macro_pass_and_interlinear_refinement _____________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_contextual_macro_pass_and0')
+
+    def test_contextual_macro_pass_and_interlinear_refinement(dpd, tmp_path):
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati. Tatra kho bhagavā bhikkhū āmantesi.\n"
+        translate = FakeModel("Qwen3.8-27B-bf16", [
+            ("Translate the following", "[1] At one time the Bhagavā was dwelling at Sāvatthī.\n[2] There indeed the Bhagavā addressed the monks."),
+            ("Sentence: Ekaṃ samayaṃ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}, {"n": 2, "parse": 1, "gloss": "time"}], "translation": "At one time the Bhagavā was dwelling at Sāvatthī."}'),
+            ("Sentence: Tatra kho", '{"words": [{"n": 1, "parse": 1, "gloss": "there"}, {"n": 2, "parse": 1, "gloss": "indeed"}], "translation": "There indeed the Bhagavā addressed the monks."}'),
+        ])
+        review = FakeModel("Qwen3.8-27B-bf16", [])
+        st = Settings()
+        st.max_rounds = 0
+        st.cache_dir = tmp_path
+        tr = Translator(st, dpd, FakePool(translate, review), progress=lambda m: None, use_cache=False)
+>       result = tr.translate_markdown(text)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:107: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5e1df0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_________________ test_a_context_dependent_term_is_not_wrapped _________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_context_dependent_term_0')
+
+    def test_a_context_dependent_term_is_not_wrapped(dpd, tmp_path):
+        # `dhamma:` has an empty gloss in the glossary: the translator's rendering stands, with no `dhamma` () span
+        text = "Yadā have pātubhavanti dhammā ātāpino jhāyato brāhmaṇassa.\n\nAthassa kaṅkhā vapayanti sabbā.\n"
+>       res, _, _ = _fake_run(dpd, tmp_path, text, [
+            ("Translate the following", "[1] When indeed phenomena appear to the ardent brahmin.\n[2] Then all his doubts vanish."),
+            ("Sentence: Yadā have", '{"words": [{"n": 1, "parse": 1, "gloss": "when"}], "translation": "When indeed phenomena appear to the ardent brahmin."}'),
+            ("Sentence: Athassa", '{"words": [{"n": 1, "parse": 1, "gloss": "then"}], "translation": "Then all his doubts vanish."}'),
+        ])
+
+tests/test_pipeline.py:170: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5e2330>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+___________________________ test_a_table_is_rendered ___________________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_table_is_rendered0')
+
+    def test_a_table_is_rendered(dpd, tmp_path):
+        text = "| Pāḷi | x |\n| --- | --- |\n| Namo tassa | y |\n"
+>       res, _, _ = _fake_run(dpd, tmp_path, text, [])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b60aea0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+___________ test_a_gloss_is_not_rewritten_by_a_substring_of_the_key ____________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_gloss_is_not_rewritten_0')
+
+    def test_a_gloss_is_not_rewritten_by_a_substring_of_the_key(dpd, tmp_path):
+        # bhava's alternatives (becoming, being) are for the word bhava, not for the verb bhavati
+        text = "Saṅkhārā bhavanti.\n"
+>       res, _, _ = _fake_run(dpd, tmp_path, text, [
+            ("Sentence: Saṅkhārā", '{"words": [{"n": 1, "parse": 1, "gloss": "constructions"}, {"n": 2, "parse": 1, "gloss": "come into being"}], "translation": "Mental constructions come into being."}'),
+        ])
+
+tests/test_pipeline.py:187: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b4f7aa0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+____________________ test_an_unparsed_answer_is_not_cached _____________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_an_unparsed_answer_is_not0')
+
+    def test_an_unparsed_answer_is_not_cached(dpd, tmp_path):
+        st = Settings()
+        st.max_rounds = 0
+        st.cache_dir = tmp_path
+        bad = FakeModel("Qwen3.8-27B-bf16", [("Sentence: Namo", "garbage with no json")])
+        tr = Translator(st, dpd, FakePool(bad, bad), progress=lambda m: None)
+>       tr.translate_markdown("Namo tassa bhagavato.\n")
+
+tests/test_pipeline.py:199: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b604890>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+____________ test_other_languages_and_inline_markup_are_left_alone _____________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_other_languages_and_inlin0')
+
+    def test_other_languages_and_inline_markup_are_left_alone(dpd, tmp_path):
+        text = (':::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n'
+                'This page is part of the guide; see [the source](https://example.org/a_b) for the details.\n\n'
+                'Akkharāpi akārādayo ekacattālīsaṃ suttantopakārā.\n\n'
+                'Evaṃ me sutaṃ[^1] <span id="x">ekaṃ</span> samayaṃ.\n')
+>       res, translate, _ = _fake_run(dpd, tmp_path, text, [
+            ("Translate the following", "[1] The letters too, beginning with a, are forty-one.\n[2] Thus heard by me%%2%% at %%0%%one%%1%% time."),
+            ("Sentence: Akkharāpi", '{"words": [{"n": 1, "parse": 1, "gloss": "letters"}], "translation": "The letters too, beginning with a, are forty-one."}'),
+            ("Sentence: Evaṃ me sutaṃ", '{"words": [{"n": 1, "parse": 1, "gloss": "thus"}], "translation": "Thus heard by me at one time."}'),
+        ])
+
+tests/test_pipeline.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b606510>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_________ test_the_discourse_prompt_takes_its_terms_from_the_glossary __________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_discourse_prompt_take0')
+
+    def test_the_discourse_prompt_takes_its_terms_from_the_glossary(dpd, tmp_path):
+        text = "Avijjāpaccayā saṅkhārā. Dukkhaṃ ariyasaccaṃ.\n"
+>       _, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] x\n[2] y")])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:225: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b60abd0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_____ test_the_grounded_sentence_stands_unless_something_is_wrong_with_it ______
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_grounded_sentence_sta0')
+
+    def test_the_grounded_sentence_stands_unless_something_is_wrong_with_it(dpd, tmp_path):
+        # Stage 2 differs widely from the draft and calls the Bhagavā "the Blessed One": the checker mends that, and the
+        # grounded sentence (the one the word glosses belong to) is kept; a sentence with grammatical tags is not
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati.\n\nTatra kho bhagavā bhikkhū āmantesi.\n"
+>       res, _, _ = _fake_run(dpd, tmp_path, text, [
+            ("Translate the following", "[1] Once the Bhagavā stayed near Sāvatthī.\n[2] There the Bhagavā spoke to the bhikkhū."),
+            ("Sentence: Ekaṃ samayaṃ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}], "translation": "At one time the Blessed One dwells in Sāvatthī."}'),
+            ("Sentence: Tatra kho", '{"words": [{"n": 1, "parse": 1, "gloss": "there"}], "translation": "There [indeclinable] indeed the Bhagavā [masculine nominative singular] addressed the bhikkhū."}'),
+        ])
+
+tests/test_pipeline.py:244: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b60b710>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_____ test_a_verse_line_is_read_with_its_verse_and_a_meaning_is_said_once ______
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_verse_line_is_read_with0')
+
+    def test_a_verse_line_is_read_with_its_verse_and_a_meaning_is_said_once(dpd, tmp_path):
+        text = "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n"
+>       _, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] x\n[2] y")])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:255: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b82a330>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_________________ test_the_backtick_curb_belongs_to_stage_one __________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_backtick_curb_belongs0')
+
+    def test_the_backtick_curb_belongs_to_stage_one(dpd, tmp_path):
+        from kavi.interlinear import analyse_tokens, backtick_curb, prompt_for
+        from kavi.language import set_language
+        from kavi.models import review_rules
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati. Tatra kho bhagavā bhikkhū āmantesi.\n"
+>       _, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] x\n[2] y")])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:290: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b60b440>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_______ test_a_backticked_word_with_no_vocative_reading_is_plain_english _______
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_backticked_word_with_no0')
+
+    def test_a_backticked_word_with_no_vocative_reading_is_plain_english(dpd, tmp_path):
+        from kavi.pipeline import address_keys, unwrap_unlisted
+        assert address_keys("'mite") == {"mite", "amite"}                  # the avagraha is often written out
+        voc = address_keys("kalyāṇi") | address_keys("'mite")
+        text = "You, `kalyāṇi` (good one), are `vatsalā` (tender) and `amite` (immeasurable)."
+        assert unwrap_unlisted(text, voc) == "You, `kalyāṇi` (good one), are tender and `amite` (immeasurable)."
+>       res, _, _ = _fake_run(dpd, tmp_path, "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n", [
+            ("Translate the following", "[1] When indeed phenomena appear,\n[2] to the ardent `jhāyato` (meditating) brahmin.")])
+
+tests/test_pipeline.py:305: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b82a480>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+___________ test_the_discourse_prompt_glosses_each_particle_in_place ___________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_discourse_prompt_glos0')
+
+    def test_the_discourse_prompt_glosses_each_particle_in_place(dpd, tmp_path):
+        text = "Atha kho bhagavā evaṃ eva bhikkhū āmantesi.\n\nSo pi gacchati.\n\nIdaṃ vuccati nāmaṃ.\n"
+>       _, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] x\n[2] y\n[3] z")])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:312: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b605e50>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+____ test_the_last_line_of_a_verse_is_stopped_and_the_first_is_capitalised _____
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_last_line_of_a_verse_0')
+
+    def test_the_last_line_of_a_verse_is_stopped_and_the_first_is_capitalised(dpd, tmp_path):
+        text = "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n"
+>       res, _, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] when indeed phenomena appear,\n[2] to the ardent brahmin")])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:361: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10d410bf0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_the_discourse_prompt_ends_with_the_source_text_and_forbids_o_before_a_word_of_address _
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_discourse_prompt_ends0')
+
+    def test_the_discourse_prompt_ends_with_the_source_text_and_forbids_o_before_a_word_of_address(dpd, tmp_path):
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati. Tatra kho bhagavā bhikkhū āmantesi.\n"
+>       _, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] x\n[2] y")])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:367: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10d43ff80>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+___ test_a_model_that_copies_the_source_is_told_once_and_a_copy_is_no_draft ____
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_model_that_copies_the_s0')
+
+    def test_a_model_that_copies_the_source_is_told_once_and_a_copy_is_no_draft(dpd, tmp_path):
+        from kavi.pipeline import echo_of
+        assert echo_of("Yadā have pātubhavanti dhammā", "Yadā have pātubhavanti dhammā,") and not echo_of("Thus heard by me.", "Evaṃ me sutaṃ")
+        assert not echo_of("Rāhulabhadra: Prajñāpāramitāstotra", "Rāhulabhadra: Prajñāpāramitāstotra")     # a name or title stays as it is
+        text = "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n"
+        copy = "[1] Yadā have pātubhavanti dhammā,\n[2] Ātāpino jhāyato brāhmaṇassa."
+>       res, translate, _ = _fake_run(dpd, tmp_path, text, [
+            ("copies the Pāli text", "[1] When indeed phenomena appear,\n[2] to the ardent meditating brahmin"), ("Translate the following", copy)])
+
+tests/test_pipeline.py:379: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5f92e0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_the_sanskrit_discourse_prompt_marks_words_of_address_and_splits_fused_function_words _
+
+sa = <kavi.sanskrit.SanskritLexicon object at 0x10bc4a150>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_sanskrit_discourse_pr0')
+
+    @needs_sanskrit
+    def test_the_sanskrit_discourse_prompt_marks_words_of_address_and_splits_fused_function_words(sa, tmp_path):
+        st = Settings()
+        st.use_language("sa")
+        st.max_rounds = 0
+        st.cache_dir = tmp_path
+        translate = FakeModel("Qwen3.8-27B-bf16", [("Translate the following", "[1] x\n[2] y\n[3] z\n[4] for him, `amba` (mother), how\n[5] w")])
+        tr = Translator(st, sa, FakePool(translate, FakeModel("x", [])), progress=lambda m: None, use_cache=False)
+>       res = tr.translate_markdown("kalyāṇi nāgacchasi kutaś cit tvaṃ\nsukhenāyānti māyeva dṛśyase\ntvannāthasya na vidyate\ntasyāmba katham\n"
+                                    "me tvāṃ paśyati\nyā tvaṃ nirīkṣyase\nsa paśyati tathāgatam\nprajñāpāramite 'mite\n")
+
+tests/test_pipeline.py:394: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10d435790>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+__ test_words_of_address_are_marked_in_the_text_and_the_marks_are_not_copied ___
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_words_of_address_are_mark0')
+
+    def test_words_of_address_are_marked_in_the_text_and_the_marks_are_not_copied(dpd, tmp_path):
+        from kavi.pipeline import gloss_particles, mark_words, split_fused
+        assert gloss_particles("tena·api niyataṃ sakṛd apy āśaye", [("api", "too / even"), ("apy", "too / even")]) == "tena·api{too / even} niyataṃ sakṛd apy{too / even} āśaye"
+        assert split_fused("tenāpi niyataṃ siddhiḥ", [("tenāpi", ["tena", "api"])]) == "tena·api niyataṃ siddhiḥ"
+        assert mark_words("namas tubhyaṃ prajñāpāramite 'mite", {"prajñāpāramite", "amite"}) == "namas tubhyaṃ ‹prajñāpāramite› ‹amite›"
+        assert mark_words("kalyāṇinām kalyāṇi", {"kalyāṇi"}) == "kalyāṇinām ‹kalyāṇi›"       # a whole word only
+        assert mark_words("sa paśyati tathāgatam kalyāṇi", {"kalyāṇi"}, {"tathāgatam"}) == "sa paśyati «tathāgatam» ‹kalyāṇi›"    # two kinds of mark
+        text = "Acchariyaṃ bhante abbhutaṃ bhante.\n\nEvaṃ me sutaṃ.\n"
+>       res, translate, _ = _fake_run(dpd, tmp_path, text, [("Translate the following", "[1] Wonderful, «bhante», marvellous.\n[2] Thus heard by me {indeed}.")])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:443: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5f22d0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+______________ test_a_thinking_model_gets_room_for_its_reasoning _______________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_thinking_model_gets_roo0')
+
+    def test_a_thinking_model_gets_room_for_its_reasoning(dpd, tmp_path):
+        from kavi.pipeline import THINKING_HEADROOM
+        caps = {}
+        for thinking in (False, True):
+            class Recording(FakeModel):
+                def chat(self, messages, **kw):
+                    if "Translate the following" in messages[-1]["content"]:
+                        caps[thinking] = kw["max_tokens"]
+                    return super().chat(messages, **kw)
+            st = Settings()
+            st.max_rounds = 0
+            st.cache_dir = tmp_path
+            st.thinking = thinking
+            model = Recording("Qwen3.8-27B-bf16", [("Translate the following", "[1] x\n[2] y")])
+>           Translator(st, dpd, FakePool(model, FakeModel("x", [])), progress=lambda m: None, use_cache=False).translate_markdown(
+                "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati. Tatra kho bhagavā bhikkhū āmantesi.\n")
+
+tests/test_pipeline.py:463: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10edeb4d0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+____ test_one_addressed_by_a_word_that_is_also_a_name_is_addressed_by_name _____
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_one_addressed_by_a_word_t0')
+
+    def test_one_addressed_by_a_word_that_is_also_a_name_is_addressed_by_name(dpd, tmp_path):
+        from kavi.language import set_language
+        set_language(dpd)
+        u = _unit(dpd, "Mā hevaṃ, ānanda, avaca.")                         # ānanda: "joy" by the dictionary's first reading, and Ānanda
+        kept = Translator._kept_words([u])
+        assert kept.get("ānanda") == "Ānanda" and Translator._address_words([u], kept) == []
+        town = _unit(dpd, "Kammāsadhammaṃ nāma kurūnaṃ nigamo.")           # nāma: a vocative by its form, and a particle
+        assert "nāma" not in Translator._address_words([town], Translator._kept_words([town]))
+        assert Translator._address_words([_unit(dpd, "Phassaṃ paṭicca vedanā.")], {}) == []       # paṭicca: an absolutive in the dictionary
+        assert "ānanda" not in Translator._kept_words([_unit(dpd, "Ānando jāyati.")])        # not in the vocative: the sentence decides
+>       _, translate, _ = _fake_run(dpd, tmp_path, "Mā hevaṃ, ānanda, avaca, mā hevaṃ, ānanda, avaca. Kammāsadhammaṃ nāma kurūnaṃ nigamo.\n",
+                                    [("Translate the following", "[1] x\n[2] y")])
+
+tests/test_pipeline.py:478: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b584590>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+________________ test_stage1_only_redrafts_what_the_cache_holds ________________
+
+dpd = <kavi.dpd.DPD object at 0x10b5fc470>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_stage1_only_redrafts_what0')
+
+    def test_stage1_only_redrafts_what_the_cache_holds(dpd, tmp_path):
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati. Tatra kho bhagavā bhikkhū āmantesi.\n"
+        answers = [("Translate the following", "[1] At one time the Bhagavā was dwelling at Sāvatthī.\n[2] There indeed the Bhagavā addressed the monks."),
+                   ("Sentence: Ekaṃ samayaṃ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}], "translation": "At one time the Bhagavā was dwelling at Sāvatthī."}'),
+                   ("Sentence: Tatra kho", '{"words": [{"n": 1, "parse": 1, "gloss": "there"}], "translation": "There indeed the Bhagavā addressed the monks."}')]
+        st = Settings()
+        st.max_rounds = 0
+        st.cache_dir = tmp_path
+        tr = Translator(st, dpd, FakePool(FakeModel("Qwen3.8-27B-bf16", answers), FakeModel("x", [])), progress=lambda m: None)
+>       tr.translate_markdown(text)                                        # a full run fills the cache
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pipeline.py:494: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10ee19610>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+__________ test_the_review_changes_a_line_only_for_an_issue_it_lists ___________
+
+dpd = <kavi.dpd.DPD object at 0x11dccd790>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_review_changes_a_line0')
+
+    @needs_dpd
+    def test_the_review_changes_a_line_only_for_an_issue_it_lists(dpd, tmp_path):
+        text = "Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati.\n\nTatra kho bhagavā bhikkhū āmantesi.\n"
+        def words(*glosses):
+            return ", ".join(f'{{"n": {i}, "parse": 1, "gloss": "{g}"}}' for i, g in enumerate(glosses, 1))
+        answers = [
+            ("Translate the following", "[1] At one time the Bhagavā was dwelling at Sāvatthī.\n[2] There the Bhagavā addressed the monks."),
+            ("Sentence: Ekaṃ samayaṃ", '{"words": [' + words("one", "time", "Bhagavā", "Sāvatthī", "dwells") + '], "translation": "At one time the Bhagavā dwells at Sāvatthī."}'),
+            ("Sentence: Tatra kho", '{"words": [' + words("there", "indeed", "Bhagavā", "bhikkhū", "addressed") + '], "translation": "There the Bhagavā addressed the bhikkhū."}'),
+            ("Revise the translation", "There indeed the Bhagavā addressed the bhikkhū."),
+        ]
+        # the reviewer's own REVISED lines, with no issue listed, are not used; the program's own finding (the gloss of kho, "indeed",
+        # is not rendered in the second sentence) is: it alone sends that segment to the translator, and the revision is a verified improvement
+>       res, translate, _ = _fake_run(dpd, tmp_path, text, answers, rounds=2, review_answers=[
+            ("Segments to check", "ISSUES:\n- none\n\nREVISED:\n[1] Something else entirely.\n[2] Nor this.\nEND")])
+
+tests/test_stage23.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10b5fda30>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+__ test_stage_two_and_the_review_ask_for_a_reply_in_the_shape_of_their_answer __
+
+dpd = <kavi.dpd.DPD object at 0x11dccd790>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_stage_two_and_the_review_0')
+
+    @needs_dpd
+    def test_stage_two_and_the_review_ask_for_a_reply_in_the_shape_of_their_answer(dpd, tmp_path):
+        from kavi.interlinear import ANSWER_SCHEMA
+        from kavi.models import REVIEW_SCHEMA
+        seen = {}
+    
+        class Recording(FakeModel):
+            def chat(self, messages, **kw):
+                seen.setdefault("Sentence" if "Sentence: " in messages[-1]["content"] else "Segments" if "Segments to check" in messages[-1]["content"] else "other", kw.get("schema"))
+                return super().chat(messages, **kw)
+    
+        answers = [("Sentence: ", '{"words": [{"n": 1, "parse": 1, "gloss": "one"}], "translation": "At one time the Bhagavā was dwelling."}')]
+        st = Settings()
+        st.max_rounds = 1
+        st.model_review = True
+        st.cache_dir = tmp_path
+        from kavi.pipeline import Translator
+        Translator(st, dpd, FakePool(Recording("m", answers), Recording("m", [("Segments to check", '{"issues": []}')])),
+>                  progress=lambda m: None, use_cache=False).translate_markdown("Ekaṃ samayaṃ bhagavā viharati.\n")
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_stage23.py:167: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10edea0c0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_without_the_review_model_the_programs_own_issues_still_reach_the_translator _
+
+dpd = <kavi.dpd.DPD object at 0x11dccd790>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_without_the_review_model_0')
+
+    @needs_dpd
+    def test_without_the_review_model_the_programs_own_issues_still_reach_the_translator(dpd, tmp_path):
+        def words(*glosses):
+            return ", ".join(f'{{"n": {i}, "parse": 1, "gloss": "{g}"}}' for i, g in enumerate(glosses, 1))
+        text = "Tatra kho bhagavā bhikkhū āmantesi.\n"
+        answers = [("Sentence: ", '{"words": [' + words("there", "indeed", "Bhagavā", "bhikkhū", "addressed") + '], "translation": "There the Bhagavā addressed the bhikkhū."}'),
+                   ("Revise the translation", '{"translation": "There indeed the Bhagavā addressed the bhikkhū."}')]      # a revision answers in JSON
+>       res, translate, review = _fake_run(dpd, tmp_path, text, answers, rounds=2, model_review=False)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_stage23.py:217: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10ee1a600>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_a_title_and_the_name_of_an_author_stay_as_they_are_whatever_parse_the_model_chose _
+
+sa = <kavi.sanskrit.SanskritLexicon object at 0x11cac8740>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_a_title_and_the_name_of_a0')
+
+    @needs_sanskrit
+    def test_a_title_and_the_name_of_an_author_stay_as_they_are_whatever_parse_the_model_chose(sa, tmp_path):
+        from kavi.interlinear import analyse_tokens
+        head = "Rāhulabhadra: Prajñāpāramitāstotra"
+        toks = analyse_tokens(sa, head)
+        voc = next((i for i, c in enumerate(toks[0].candidates, 1) if c.case == "voc"), None)
+        if voc is None:
+            pytest.skip("the lexicon no longer offers a vocative reading of the author's name")
+        words = ", ".join(f'{{"n": {i}, "parse": {voc if i == 1 else 1}, "gloss": "{g}"}}' for i, g in enumerate(["Rāhulabhadra", "hymn", "x"][:len([t for t in toks if not t.punct])], 1))
+        answers = [("Translate the following", f"[1] {head}\n[2] Homage to you."),
+                   ("Sentence: Rāhulabhadra", '{"words": [' + words + f'], "translation": "{head}"}}'),
+                   ("Sentence: namas", '{"words": [{"n": 1, "parse": 1, "gloss": "homage"}, {"n": 2, "parse": 1, "gloss": "to you"}], "translation": "Homage to you."}')]
+>       res, _, _ = _fake_run(sa, tmp_path, f"## {head}\n\nnamas tubhyam\n", answers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_stage23.py:235: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x10d4351f0>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_the_title_of_the_text_stays_as_the_source_writes_it_with_its_english_in_parentheses _
+
+sa = <kavi.sanskrit.SanskritLexicon object at 0x11cac8740>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_the_title_of_the_text_sta0')
+
+    @needs_sanskrit
+    def test_the_title_of_the_text_stays_as_the_source_writes_it_with_its_english_in_parentheses(sa, tmp_path):
+        answers = [("Translate the following", "[1] The Four Assemblies Sutra\n[2] Thus heard by me."),
+                   ("Sentence: catuṣpariṣat", '{"words": [{"n": 1, "parse": 1, "gloss": "four"}, {"n": 2, "parse": 1, "gloss": "assembly"}, {"n": 3, "parse": 1, "gloss": "sutra"}], "translation": "The Four Assemblies Sutra"}'),
+                   ("Sentence: evaṃ", '{"words": [{"n": 1, "parse": 1, "gloss": "thus"}, {"n": 2, "parse": 1, "gloss": "by me"}, {"n": 3, "parse": 1, "gloss": "heard"}], "translation": "Thus heard by me."}')]
+>       res, _, _ = _fake_run(sa, tmp_path, "# catuṣpariṣat sūtram\n\nevaṃ mayā śrutam\n", answers)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_stage23.py:270: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_pipeline.py:134: in _fake_run
+    return tr.translate_markdown(text), translate, review
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/pipeline.py:1749: in translate_markdown
+    result.stage1 = stage1.run(self, units_all, whole)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/kavi/stage1.py:279: in run
+    model = tr.models.get("stage1")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_pipeline.FakePool object at 0x11de44d10>, role = 'stage1'
+
+    def get(self, role):
+>       return self.models[role]
+               ^^^^^^^^^^^^^^^^^
+E       KeyError: 'stage1'
+
+tests/test_pipeline.py:36: KeyError
+_ test_stage_one_gives_the_model_the_whole_text_in_one_pass_with_no_numbering_and_no_schema _
+
+dpd = <kavi.dpd.DPD object at 0x11dccdd60>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_stage_one_gives_the_model0')
+
+    def test_stage_one_gives_the_model_the_whole_text_in_one_pass_with_no_numbering_and_no_schema(dpd, tmp_path):
+        model = FakeModel(lambda prompt, n: FREE)
+        tr, units = make(dpd, model, tmp_path)
+        result = stage1.run(tr, units)
+        assert len(model.calls) == 1 and result.stats["passes"] == 1 and result.stats["plan"] == [["1.1", "2.1", "3.1"]]
+        messages, kw = model.calls[0]
+        prompt = messages[-1]["content"]
+        assert prompt.index("Evaṁ me sutaṁ") < prompt.index("Ekaṁ samayaṁ") < prompt.index("Atha kho")   # the whole text, in order
+>       assert "[1]" not in prompt and "schema" not in kw and kw["thinking"] is True
+E       AssertionError: assert ('[1]' not in 'Translate t...» etadavoca.'
+E         
+E         '[1]' is contained here:
+E            etadavoca. and 'schema' not in {'max_tokens': 17161, 'temperature': 0.0, 'thinking': True, 'schema': None})
+
+tests/test_stages.py:174: AssertionError
+_ test_stage_three_is_given_the_whole_text_stage_one_and_every_sentences_analysis_and_writes_numbered_lines _
+
+dpd = <kavi.dpd.DPD object at 0x11dccdd60>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-161/test_stage_three_is_given_the_0')
+
+    def test_stage_three_is_given_the_whole_text_stage_one_and_every_sentences_analysis_and_writes_numbered_lines(dpd, tmp_path):
+        model = s3_model()
+        tr, units = staged(dpd, tmp_path, model, stage3_passes=0)
+        result = stage3.run(tr, units, FREE, whole_source="\n".join(TEXTS))
+        assert len(model.calls) == 1 and result.stats["draft_calls"] == 1 and result.stats["refine_passes"] == 0
+        messages, kw = model.calls[0]
+        prompt = messages[-1]["content"]
+        assert "Original text:\nEvaṃ me sutaṃ." in prompt and "Atha kho āyasmā ānando" in prompt        # the whole source
+        assert "Free translation:\n" + FREE in prompt                                                      # Stage 1's whole translation
+        assert all(unit_block(tr, u) in prompt for u in units) and "evaṁ (indeclinable) — g1" in prompt       # Stage 2's analysis of every unit
+>       assert "natural, idiomatic English" in prompt and "Rules:" in prompt and kw["thinking"] is True and "schema" not in kw
+E       AssertionError: assert ('natural, idiomatic English' in 'You are given the original Pāli text, a free translation of the whole text, and a grammatical analysis of every numbe...ar) — Bhagavā\n  etadavoca — etadavoca (singular, aorist (past), 3rd person, reflexive, compound of etad + avoca) — g6' and 'Rules:' in 'You are given the original Pāli text, a free translation of the whole text, and a grammatical analysis of every numbe...ar) — Bhagavā\n  etadavoca — etadavoca (singular, aorist (past), 3rd person, reflexive, compound of etad + avoca) — g6' and True is True and 'schema' not in {'max_tokens': 17251, 'temperature': 0.0, 'thinking': True, 'schema': None})
+
+tests/test_stages.py:317: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_interlinear.py::test_document_with_a_fake_model - assert '1...
+FAILED tests/test_pipeline.py::test_offline_loop - KeyError: 'stage1'
+FAILED tests/test_pipeline.py::test_agentic_loop_with_instruction_model - Key...
+FAILED tests/test_pipeline.py::test_contextual_macro_pass_and_interlinear_refinement
+FAILED tests/test_pipeline.py::test_a_context_dependent_term_is_not_wrapped
+FAILED tests/test_pipeline.py::test_a_table_is_rendered - KeyError: 'stage1'
+FAILED tests/test_pipeline.py::test_a_gloss_is_not_rewritten_by_a_substring_of_the_key
+FAILED tests/test_pipeline.py::test_an_unparsed_answer_is_not_cached - KeyErr...
+FAILED tests/test_pipeline.py::test_other_languages_and_inline_markup_are_left_alone
+FAILED tests/test_pipeline.py::test_the_discourse_prompt_takes_its_terms_from_the_glossary
+FAILED tests/test_pipeline.py::test_the_grounded_sentence_stands_unless_something_is_wrong_with_it
+FAILED tests/test_pipeline.py::test_a_verse_line_is_read_with_its_verse_and_a_meaning_is_said_once
+FAILED tests/test_pipeline.py::test_the_backtick_curb_belongs_to_stage_one - ...
+FAILED tests/test_pipeline.py::test_a_backticked_word_with_no_vocative_reading_is_plain_english
+FAILED tests/test_pipeline.py::test_the_discourse_prompt_glosses_each_particle_in_place
+FAILED tests/test_pipeline.py::test_the_last_line_of_a_verse_is_stopped_and_the_first_is_capitalised
+FAILED tests/test_pipeline.py::test_the_discourse_prompt_ends_with_the_source_text_and_forbids_o_before_a_word_of_address
+FAILED tests/test_pipeline.py::test_a_model_that_copies_the_source_is_told_once_and_a_copy_is_no_draft
+FAILED tests/test_pipeline.py::test_the_sanskrit_discourse_prompt_marks_words_of_address_and_splits_fused_function_words
+FAILED tests/test_pipeline.py::test_words_of_address_are_marked_in_the_text_and_the_marks_are_not_copied
+FAILED tests/test_pipeline.py::test_a_thinking_model_gets_room_for_its_reasoning
+FAILED tests/test_pipeline.py::test_one_addressed_by_a_word_that_is_also_a_name_is_addressed_by_name
+FAILED tests/test_pipeline.py::test_stage1_only_redrafts_what_the_cache_holds
+FAILED tests/test_stage23.py::test_the_review_changes_a_line_only_for_an_issue_it_lists
+FAILED tests/test_stage23.py::test_stage_two_and_the_review_ask_for_a_reply_in_the_shape_of_their_answer
+FAILED tests/test_stage23.py::test_without_the_review_model_the_programs_own_issues_still_reach_the_translator
+FAILED tests/test_stage23.py::test_a_title_and_the_name_of_an_author_stay_as_they_are_whatever_parse_the_model_chose
+FAILED tests/test_stage23.py::test_the_title_of_the_text_stays_as_the_source_writes_it_with_its_english_in_parentheses
+FAILED tests/test_stages.py::test_stage_one_gives_the_model_the_whole_text_in_one_pass_with_no_numbering_and_no_schema
+FAILED tests/test_stages.py::test_stage_three_is_given_the_whole_text_stage_one_and_every_sentences_analysis_and_writes_numbered_lines
+30 failed, 129 passed in 11.74s

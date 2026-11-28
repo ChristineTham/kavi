@@ -1,7 +1,7 @@
 [project]
 name = "kavi"
 version = "0.1.0"
-description = "Kavi — a literal Pāḷi-to-English translator: Digital Pāḷi Dictionary word analysis, Kaccāyana sandhi resolution, MITRA-QWEN translation and instruction-tuned review, all running locally under MLX."
+description = "Kavi — a literal Pāḷi and Sanskrit to English translator and word-by-word analyser: dictionary lookups (Digital Pāḷi Dictionary, Cologne), Kaccāyana and Pāṇini sandhi resolution, and a local model, all running on your own machine."
 readme = "README.md"
 license = "CC0-1.0"
 authors = [

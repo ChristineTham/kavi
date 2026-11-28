@@ -1,0 +1,83 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "gemma4:26b-mlx",
+      "2": "gemma4:26b-mlx",
+      "3": "gemma4:26b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage1.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage2.json",
+    "stage3_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/stage3/gemma-26b/D2/i1/model-lines.txt"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "lexicon",
+      "model_departures": 0,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 21,
+      "recorded": true,
+      "draft_calls": 0,
+      "refine_passes": 0,
+      "judge_calls": 0,
+      "reasks": 0,
+      "improved": 0,
+      "converged": false,
+      "oscillation": 0,
+      "backstop": false,
+      "fallback": 0,
+      "seconds": 0,
+      "warnings": 4,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    }
+  },
+  "total": {
+    "calls": 0,
+    "prompt_tokens": 0,
+    "tokens": 0,
+    "seconds": 0,
+    "thinking_chars": 0,
+    "finish": {}
+  },
+  "seconds": 9.85,
+  "units": 21,
+  "model_calls": 0,
+  "thinking_overruns": 0
+}

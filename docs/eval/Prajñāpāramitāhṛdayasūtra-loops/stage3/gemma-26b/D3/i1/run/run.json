@@ -1,0 +1,114 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "gemma4:26b-mlx",
+      "2": "gemma4:26b-mlx",
+      "3": "gemma4:26b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage1.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage2.json"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "lexicon",
+      "model_departures": 0,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 21,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "draft_calls": 1,
+      "refine_passes": 1,
+      "judge_calls": 1,
+      "reasks": 0,
+      "halvings": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "improved": 0,
+      "fallback": 0,
+      "problems_after_draft": 1,
+      "problems_at_end": 1,
+      "seconds": 1262.74,
+      "warnings": 4,
+      "calls": 2,
+      "prompt_tokens": 15985,
+      "tokens": 21474,
+      "thinking_chars": 66974,
+      "finish": {
+        "stop": 2
+      }
+    },
+    "stage3.judge": {
+      "calls": 1,
+      "prompt_tokens": 1668,
+      "tokens": 3346,
+      "seconds": 90.69,
+      "thinking_chars": 11081,
+      "finish": {
+        "stop": 1
+      }
+    }
+  },
+  "total": {
+    "calls": 3,
+    "prompt_tokens": 17653,
+    "tokens": 24820,
+    "seconds": 1353.43,
+    "thinking_chars": 78055,
+    "finish": {
+      "stop": 3
+    }
+  },
+  "seconds": 1359.57,
+  "units": 21,
+  "model_calls": 3,
+  "thinking_overruns": 0
+}

@@ -1,0 +1,951 @@
+{
+ "about": "the author's corrected interlinear of the Heart Sūtra (buddhavacana, src/content/docs/Sanskrit Texts/heart.mdx, tab Interlinear), on Jayarava Attwood's revised edition: a different edition from the dsbc text kavi is calibrated on",
+ "units": [
+  {
+   "n": "1.1",
+   "source": "āryāvalokiteśvaro bodhisatvo gambhīrāṃ prajñāpāramitācaryāṃ caramāṇo vyavalokayati sma pañcaskandhāṃs tāṃś ca svabhāvaśūnyān paśyati sma ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "āryāvalokiteśvaro",
+     "analysis": "🚹⨀①(āryāvalokiteśvara)",
+     "lemma": "āryāvalokiteśvara",
+     "gloss": "Āryāvalokiteśvara"
+    },
+    {
+     "n": 2,
+     "word": "bodhisatvo",
+     "analysis": "🚹⨀①(bodhisattva)",
+     "lemma": "bodhisattva",
+     "gloss": "the bodhisattva"
+    },
+    {
+     "n": 3,
+     "word": "gambhīrāṃ",
+     "analysis": "🚺⨀②(gambhīra)",
+     "lemma": "gambhīra",
+     "gloss": "profound"
+    },
+    {
+     "n": 4,
+     "word": "prajñāpāramitācaryāṃ",
+     "analysis": "🚺⨀②🆎(prajñā+pāramitā+caryā)",
+     "lemma": "prajñā+pāramitā+caryā",
+     "gloss": "the course of the perfection of wisdom"
+    },
+    {
+     "n": 5,
+     "word": "caramāṇo",
+     "analysis": "🚹⨀①🔽(māna)(caramāṇa)",
+     "lemma": "caramāṇa",
+     "gloss": "practising"
+    },
+    {
+     "n": 6,
+     "word": "vyavalokayati",
+     "analysis": "🟢⨀🤟▶️(vyavalokayati)",
+     "lemma": "vyavalokayati",
+     "gloss": "looks upon"
+    },
+    {
+     "n": 7,
+     "word": "sma",
+     "analysis": "⏏️(sma)",
+     "lemma": "sma",
+     "gloss": "(past)"
+    },
+    {
+     "n": 8,
+     "word": "pañcaskandhāṃs",
+     "analysis": "🚹⨂②🆎(pañca+skandha)",
+     "lemma": "pañca+skandha",
+     "gloss": "the five collections"
+    },
+    {
+     "n": 9,
+     "word": "tāṃś",
+     "analysis": "*️⃣🤟🚹⨂②(tad)",
+     "lemma": "tad",
+     "gloss": "them"
+    },
+    {
+     "n": 10,
+     "word": "ca",
+     "analysis": "⏏️(ca)",
+     "lemma": "ca",
+     "gloss": "and"
+    },
+    {
+     "n": 11,
+     "word": "svabhāvaśūnyān",
+     "analysis": "🚹⨂②🆎(sva+bhāva+śūnya)",
+     "lemma": "sva+bhāva+śūnya",
+     "gloss": "empty of self-nature"
+    },
+    {
+     "n": 12,
+     "word": "paśyati",
+     "analysis": "🟢⨀🤟▶️(paśyati)",
+     "lemma": "paśyati",
+     "gloss": "sees"
+    },
+    {
+     "n": 13,
+     "word": "sma",
+     "analysis": "⏏️(sma)",
+     "lemma": "sma",
+     "gloss": "(past)"
+    }
+   ],
+   "english": "Āryāvalokiteśvara, the `bodhisattva`, while practising the profound course of the `prajñāpāramitā` (perfection of wisdom), looked down and saw the five `skandhas` (collections) and saw that they were empty of self-nature.",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "2.1",
+   "source": "iha śāriputra rūpam eva śūnyatā śūnyataiva rūpaṃ rūpān na pṛthak śūnyatā śūnyatāyā na pṛthag rūpaṃ |",
+   "words": [
+    {
+     "n": 1,
+     "word": null,
+     "analysis": "⏏️(iha)",
+     "lemma": "iha",
+     "gloss": "here"
+    },
+    {
+     "n": 2,
+     "word": null,
+     "analysis": "🚹⨀⓪(śāriputra)",
+     "lemma": "śāriputra",
+     "gloss": "Śāriputra"
+    },
+    {
+     "n": 3,
+     "word": null,
+     "analysis": "🚻⨀①(rūpa)",
+     "lemma": "rūpa",
+     "gloss": "form"
+    },
+    {
+     "n": 4,
+     "word": null,
+     "analysis": "⏏️(eva)",
+     "lemma": "eva",
+     "gloss": "itself"
+    },
+    {
+     "n": 5,
+     "word": null,
+     "analysis": "🚺⨀①(śūnyatā)",
+     "lemma": "śūnyatā",
+     "gloss": "emptiness"
+    },
+    {
+     "n": 6,
+     "word": null,
+     "analysis": "🚺⨀①(śūnyatā)",
+     "lemma": "śūnyatā",
+     "gloss": "emptiness"
+    },
+    {
+     "n": 7,
+     "word": null,
+     "analysis": "⏏️(eva)",
+     "lemma": "eva",
+     "gloss": "itself"
+    },
+    {
+     "n": 8,
+     "word": null,
+     "analysis": "🚻⨀①(rūpa)",
+     "lemma": "rūpa",
+     "gloss": "form"
+    },
+    {
+     "n": 9,
+     "word": null,
+     "analysis": "🚻⨀⑤(rūpa)",
+     "lemma": "rūpa",
+     "gloss": "from form"
+    },
+    {
+     "n": 10,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "not"
+    },
+    {
+     "n": 11,
+     "word": null,
+     "analysis": "⏏️(pṛthak)",
+     "lemma": "pṛthak",
+     "gloss": "apart"
+    },
+    {
+     "n": 12,
+     "word": null,
+     "analysis": "🚺⨀①(śūnyatā)",
+     "lemma": "śūnyatā",
+     "gloss": "emptiness"
+    },
+    {
+     "n": 13,
+     "word": null,
+     "analysis": "🚺⨀⑤(śūnyatā)",
+     "lemma": "śūnyatā",
+     "gloss": "from emptiness"
+    },
+    {
+     "n": 14,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "not"
+    },
+    {
+     "n": 15,
+     "word": null,
+     "analysis": "⏏️(pṛthak)",
+     "lemma": "pṛthak",
+     "gloss": "apart"
+    },
+    {
+     "n": 16,
+     "word": null,
+     "analysis": "🚻⨀①(rūpa)",
+     "lemma": "rūpa",
+     "gloss": "form"
+    }
+   ],
+   "english": "Here, Śāriputra, `rūpa` (form) is `śūnyatā` (emptiness, or without substance), `śūnyatā` is `rūpa`. `śūnyatā` is none other than `rūpa`, `rūpa` is none other than `śūnyatā`.",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": false
+  },
+  {
+   "n": "2.2",
+   "source": "evam eva vedanā-saṃjñā-saṃskāra-vijñānaṃ ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "evam",
+     "analysis": "⏏️(evam)",
+     "lemma": "evam",
+     "gloss": "in the same way"
+    },
+    {
+     "n": 2,
+     "word": "eva",
+     "analysis": "⏏️(eva)",
+     "lemma": "eva",
+     "gloss": "just"
+    },
+    {
+     "n": 3,
+     "word": "vedanā-saṃjñā-saṃskāra-vijñānaṃ",
+     "analysis": "🚻⨀①🆎(vedanā+saṃjñā+saṃskāra+vijñāna)",
+     "lemma": "vedanā+saṃjñā+saṃskāra+vijñāna",
+     "gloss": "feeling, apperception, mental constructions and consciousness"
+    }
+   ],
+   "english": "The same is true for `vedanā` (feeling), `saṃjñā` (apperception), `saṃskāra` (mental constructions), and `vijñāna` (consciousness).",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "3.1",
+   "source": "iha śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā avimalā anūnā aparipūrṇāḥ ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "iha",
+     "analysis": "⏏️(iha)",
+     "lemma": "iha",
+     "gloss": "here"
+    },
+    {
+     "n": 2,
+     "word": "śāriputra",
+     "analysis": "🚹⨀⓪(śāriputra)",
+     "lemma": "śāriputra",
+     "gloss": "Śāriputra"
+    },
+    {
+     "n": 3,
+     "word": "sarvadharmāḥ",
+     "analysis": "🚹⨂①🆎(sarva+dharma)",
+     "lemma": "sarva+dharma",
+     "gloss": "all phenomena"
+    },
+    {
+     "n": 4,
+     "word": "śūnyatālakṣaṇā",
+     "analysis": "🚹⨂①🆎(śūnyatā+lakṣaṇa)",
+     "lemma": "śūnyatā+lakṣaṇa",
+     "gloss": "characterised by emptiness"
+    },
+    {
+     "n": 5,
+     "word": "anutpannā",
+     "analysis": "🚹⨂①🔽(ta)🆎(na+utpanna)",
+     "lemma": "na+utpanna",
+     "gloss": "not produced"
+    },
+    {
+     "n": 6,
+     "word": "aniruddhā",
+     "analysis": "🚹⨂①🔽(ta)🆎(na+niruddha)",
+     "lemma": "na+niruddha",
+     "gloss": "not stopped"
+    },
+    {
+     "n": 7,
+     "word": "amalā",
+     "analysis": "🚹⨂①🆎(na+mala)",
+     "lemma": "na+mala",
+     "gloss": "not defiled"
+    },
+    {
+     "n": 8,
+     "word": "avimalā",
+     "analysis": "🚹⨂①🆎(na+vimala)",
+     "lemma": "na+vimala",
+     "gloss": "not pure"
+    },
+    {
+     "n": 9,
+     "word": "anūnā",
+     "analysis": "🚹⨂①🆎(na+ūna)",
+     "lemma": "na+ūna",
+     "gloss": "not deficient"
+    },
+    {
+     "n": 10,
+     "word": "aparipūrṇāḥ",
+     "analysis": "🚹⨂①🔽(ta)🆎(na+paripūrṇa)",
+     "lemma": "na+paripūrṇa",
+     "gloss": "not complete"
+    }
+   ],
+   "english": "Here, Śāriputra, all `dharmas` (phenomena) are characterised by `śūnyatā`; they are not produced, not stopped, not defiled, not pure, not deficient, and not complete.",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "4.1",
+   "source": "tasmāc chāriputra śūnyatāyāṃ na rūpaṃ na vedanā na saṃjñā na saṃskārāḥ na vijñānaṃ, na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ na cakṣurdhātur yāvan na manovijñānadhātur nāvidyā nāvidyākṣayo yāvan na jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkha-samudaya-nirodha-mārgā na jñānaṃ na prāptiḥ ||",
+   "words": [
+    {
+     "n": 1,
+     "word": null,
+     "analysis": "⏏️(tasmāt)",
+     "lemma": "tasmāt",
+     "gloss": "therefore"
+    },
+    {
+     "n": 2,
+     "word": null,
+     "analysis": "🚹⨀⓪(śāriputra)",
+     "lemma": "śāriputra",
+     "gloss": "Śāriputra"
+    },
+    {
+     "n": 3,
+     "word": null,
+     "analysis": "🚺⨀⑦(śūnyatā)",
+     "lemma": "śūnyatā",
+     "gloss": "in emptiness"
+    },
+    {
+     "n": 4,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 5,
+     "word": null,
+     "analysis": "🚻⨀①(rūpa)",
+     "lemma": "rūpa",
+     "gloss": "form"
+    },
+    {
+     "n": 6,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 7,
+     "word": null,
+     "analysis": "🚺⨀①(vedanā)",
+     "lemma": "vedanā",
+     "gloss": "feeling"
+    },
+    {
+     "n": 8,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 9,
+     "word": null,
+     "analysis": "🚺⨀①(saṃjñā)",
+     "lemma": "saṃjñā",
+     "gloss": "apperception"
+    },
+    {
+     "n": 10,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 11,
+     "word": null,
+     "analysis": "🚹⨂①(saṃskāra)",
+     "lemma": "saṃskāra",
+     "gloss": "mental constructions"
+    },
+    {
+     "n": 12,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 13,
+     "word": null,
+     "analysis": "🚻⨀①(vijñāna)",
+     "lemma": "vijñāna",
+     "gloss": "consciousness"
+    },
+    {
+     "n": 14,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 15,
+     "word": null,
+     "analysis": "🚻⨂①🆎(cakṣus+śrotra+ghrāṇa+jihvā+kāya+manas)",
+     "lemma": "cakṣus+śrotra+ghrāṇa+jihvā+kāya+manas",
+     "gloss": "eye, ear, nose, tongue, body and mind"
+    },
+    {
+     "n": 16,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 17,
+     "word": null,
+     "analysis": "🚹⨂①🆎(rūpa+śabda+gandha+rasa+spraṣṭavya+dharma)",
+     "lemma": "rūpa+śabda+gandha+rasa+spraṣṭavya+dharma",
+     "gloss": "form, sound, smell, taste, touch and phenomena"
+    },
+    {
+     "n": 18,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 19,
+     "word": null,
+     "analysis": "🚹⨀①🆎(cakṣus+dhātu)",
+     "lemma": "cakṣus+dhātu",
+     "gloss": "eye-component"
+    },
+    {
+     "n": 20,
+     "word": null,
+     "analysis": "⏏️(yāvat)",
+     "lemma": "yāvat",
+     "gloss": "up to"
+    },
+    {
+     "n": 21,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 22,
+     "word": null,
+     "analysis": "🚹⨀①🆎(manas+vijñāna+dhātu)",
+     "lemma": "manas+vijñāna+dhātu",
+     "gloss": "mind-consciousness-component"
+    },
+    {
+     "n": 23,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 24,
+     "word": null,
+     "analysis": "🚺⨀①(avidyā)",
+     "lemma": "avidyā",
+     "gloss": "ignorance"
+    },
+    {
+     "n": 25,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 26,
+     "word": null,
+     "analysis": "🚹⨀①🆎(avidyā+kṣaya)",
+     "lemma": "avidyā+kṣaya",
+     "gloss": "extinction of ignorance"
+    },
+    {
+     "n": 27,
+     "word": null,
+     "analysis": "⏏️(yāvat)",
+     "lemma": "yāvat",
+     "gloss": "up to"
+    },
+    {
+     "n": 28,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 29,
+     "word": null,
+     "analysis": "🚻⨀①🆎(jarā+maraṇa)",
+     "lemma": "jarā+maraṇa",
+     "gloss": "ageing and death"
+    },
+    {
+     "n": 30,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 31,
+     "word": null,
+     "analysis": "🚹⨀①🆎(jarā+maraṇa+kṣaya)",
+     "lemma": "jarā+maraṇa+kṣaya",
+     "gloss": "extinction of ageing and death"
+    },
+    {
+     "n": 32,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 33,
+     "word": null,
+     "analysis": "🚹⨂①🆎(duḥkha+samudaya+nirodha+mārga)",
+     "lemma": "duḥkha+samudaya+nirodha+mārga",
+     "gloss": "suffering, its origin, its cessation and the path"
+    },
+    {
+     "n": 34,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 35,
+     "word": null,
+     "analysis": "🚻⨀①(jñāna)",
+     "lemma": "jñāna",
+     "gloss": "knowledge"
+    },
+    {
+     "n": 36,
+     "word": null,
+     "analysis": "⏏️(na)",
+     "lemma": "na",
+     "gloss": "no"
+    },
+    {
+     "n": 37,
+     "word": null,
+     "analysis": "🚺⨀①(prāpti)",
+     "lemma": "prāpti",
+     "gloss": "attainment"
+    }
+   ],
+   "english": "Therefore, Śāriputra, in `śūnyatā` there is no `rūpa`, no `vedanā`, no `saṃjñā`, no `saṃskārā`, no `vijñāna`; no eye, ear, nose, tongue, body, or mind; no form, sound, smell, taste, touch, or `dharmas`; no eye-component and so on up to no mind-consciousness-component; no `avidyā` (ignorance) and no extinction of `avidyā` (ignorance), and so on up to no ageing and death and no extinction of ageing and death; no `duḥkha, samudaya, nirodha, mārga` (suffering, its origin, its cessation, and the path); no `jñāna` (knowledge), no `prāpti` (attainment).",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": false
+  },
+  {
+   "n": "5.1",
+   "source": "tasmāc chāriputra aprāptitvād bodhisatvaḥ prajñāpāramitām āśritya viharaty acittāvaraṇaś cittāvaraṇanāstitvād atrasto viparyāsātikrānto niṣṭhanirvāṇaḥ |",
+   "words": [
+    {
+     "n": 1,
+     "word": "tasmāc",
+     "analysis": "⏏️(tasmāt)",
+     "lemma": "tasmāt",
+     "gloss": "therefore"
+    },
+    {
+     "n": 2,
+     "word": "chāriputra",
+     "analysis": "🚹⨀⓪(śāriputra)",
+     "lemma": "śāriputra",
+     "gloss": "Śāriputra"
+    },
+    {
+     "n": 3,
+     "word": "aprāptitvād",
+     "analysis": "🚻⨀⑤🔽(tva)🆎(na+prāpti)",
+     "lemma": "na+prāpti",
+     "gloss": "because there is no attainment"
+    },
+    {
+     "n": 4,
+     "word": "bodhisatvaḥ",
+     "analysis": "🚹⨀①(bodhisattva)",
+     "lemma": "bodhisattva",
+     "gloss": "a bodhisattva"
+    },
+    {
+     "n": 5,
+     "word": "prajñāpāramitām",
+     "analysis": "🚺⨀②🆎(prajñā+pāramitā)",
+     "lemma": "prajñā+pāramitā",
+     "gloss": "the perfection of wisdom"
+    },
+    {
+     "n": 6,
+     "word": "āśritya",
+     "analysis": "🔽(ya)(āśrayati)",
+     "lemma": "āśrayati",
+     "gloss": "relying on"
+    },
+    {
+     "n": 7,
+     "word": "viharaty",
+     "analysis": "🟢⨀🤟▶️(viharati)",
+     "lemma": "viharati",
+     "gloss": "dwells"
+    },
+    {
+     "n": 8,
+     "word": "acittāvaraṇaś",
+     "analysis": "🚹⨀①🆎(na+citta+āvaraṇa)",
+     "lemma": "na+citta+āvaraṇa",
+     "gloss": "without mental obscurations"
+    },
+    {
+     "n": 9,
+     "word": "cittāvaraṇanāstitvād",
+     "analysis": "🚻⨀⑤🔽(tva)🆎(citta+āvaraṇa+nāstitva)",
+     "lemma": "citta+āvaraṇa+nāstitva",
+     "gloss": "because there are no mental obscurations"
+    },
+    {
+     "n": 10,
+     "word": "atrasto",
+     "analysis": "🚹⨀①🔽(ta)🆎(na+trasta)",
+     "lemma": "na+trasta",
+     "gloss": "without fear"
+    },
+    {
+     "n": 11,
+     "word": "viparyāsātikrānto",
+     "analysis": "🚹⨀①🆎(viparyāsa+atikrānta)",
+     "lemma": "viparyāsa+atikrānta",
+     "gloss": "having passed beyond delusion"
+    },
+    {
+     "n": 12,
+     "word": "niṣṭhanirvāṇaḥ",
+     "analysis": "🚹⨀①🆎(niṣṭhā+nirvāṇa)",
+     "lemma": "niṣṭhā+nirvāṇa",
+     "gloss": "whose extinguishment is final"
+    }
+   ],
+   "english": "Therefore, Śāriputra, because there is no attainment, a `bodhisattva`, relying on `prajñāpāramitā`, dwells without mental obscurations. Because there are no mental obscurations, he is without fear. Having passed beyond all delusion, he attains final `nirvāṇa` (extinguishment).",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "5.2",
+   "source": "tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitām āśritya anuttarāṃ samyaksambodhim abhisambuddhāḥ ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "tryadhvavyavasthitāḥ",
+     "analysis": "🚹⨂①🆎(tri+adhvan+vyavasthita)",
+     "lemma": "tri+adhvan+vyavasthita",
+     "gloss": "abiding in the three times"
+    },
+    {
+     "n": 2,
+     "word": "sarvabuddhāḥ",
+     "analysis": "🚹⨂①🆎(sarva+buddha)",
+     "lemma": "sarva+buddha",
+     "gloss": "all Buddhas"
+    },
+    {
+     "n": 3,
+     "word": "prajñāpāramitām",
+     "analysis": "🚺⨀②🆎(prajñā+pāramitā)",
+     "lemma": "prajñā+pāramitā",
+     "gloss": "the perfection of wisdom"
+    },
+    {
+     "n": 4,
+     "word": "āśritya",
+     "analysis": "🔽(ya)(āśrayati)",
+     "lemma": "āśrayati",
+     "gloss": "relying on"
+    },
+    {
+     "n": 5,
+     "word": "anuttarāṃ",
+     "analysis": "🚺⨀②🆎(na+uttara)",
+     "lemma": "na+uttara",
+     "gloss": "unsurpassed"
+    },
+    {
+     "n": 6,
+     "word": "samyaksambodhim",
+     "analysis": "🚺⨀②🆎(samyak+sambodhi)",
+     "lemma": "samyak+sambodhi",
+     "gloss": "perfect awakening"
+    },
+    {
+     "n": 7,
+     "word": "abhisambuddhāḥ",
+     "analysis": "🚹⨂①🔽(ta)(abhisambuddha)",
+     "lemma": "abhisambuddha",
+     "gloss": "fully awakened"
+    }
+   ],
+   "english": "All Buddhas abiding in the three times (past, present and future), relying on `prajñāpāramitā`, are fully awakened to `anuttarā samyaksambodhi` (unexcelled, perfect awakening).",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "6.1",
+   "source": "tasmāj jñātavyaḥ prajñāpāramitā mahāmantro mahāvidyāmantro ‘nuttaramantro ‘samasamamantraḥ sarvaduḥkhapraśamanaḥ satyam amithyātvāt ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "tasmāj",
+     "analysis": "⏏️(tasmāt)",
+     "lemma": "tasmāt",
+     "gloss": "therefore"
+    },
+    {
+     "n": 2,
+     "word": "jñātavyaḥ",
+     "analysis": "🚹⨀①🔽(tavya)(jñātavya)",
+     "lemma": "jñātavya",
+     "gloss": "should be known"
+    },
+    {
+     "n": 3,
+     "word": "prajñāpāramitā",
+     "analysis": "🚺⨀①🆎(prajñā+pāramitā)",
+     "lemma": "prajñā+pāramitā",
+     "gloss": "the perfection of wisdom"
+    },
+    {
+     "n": 4,
+     "word": "mahāmantro",
+     "analysis": "🚹⨀①🆎(mahā+mantra)",
+     "lemma": "mahā+mantra",
+     "gloss": "the great mantra"
+    },
+    {
+     "n": 5,
+     "word": "mahāvidyāmantro",
+     "analysis": "🚹⨀①🆎(mahā+vidyā+mantra)",
+     "lemma": "mahā+vidyā+mantra",
+     "gloss": "the great mantra of knowledge"
+    },
+    {
+     "n": 6,
+     "word": "‘nuttaramantro",
+     "analysis": "🚹⨀①🆎(na+uttara+mantra)",
+     "lemma": "na+uttara+mantra",
+     "gloss": "the unsurpassed mantra"
+    },
+    {
+     "n": 7,
+     "word": "‘samasamamantraḥ",
+     "analysis": "🚹⨀①🆎(na+sama+sama+mantra)",
+     "lemma": "na+sama+sama+mantra",
+     "gloss": "the unequalled mantra"
+    },
+    {
+     "n": 8,
+     "word": "sarvaduḥkhapraśamanaḥ",
+     "analysis": "🚹⨀①🆎(sarva+duḥkha+praśamana)",
+     "lemma": "sarva+duḥkha+praśamana",
+     "gloss": "the allayer of all suffering"
+    },
+    {
+     "n": 9,
+     "word": "satyam",
+     "analysis": "🚻⨀①(satya)",
+     "lemma": "satya",
+     "gloss": "true"
+    },
+    {
+     "n": 10,
+     "word": "amithyātvāt",
+     "analysis": "🚻⨀⑤🔽(tva)🆎(na+mithyātva)",
+     "lemma": "na+mithyātva",
+     "gloss": "because it is not false"
+    }
+   ],
+   "english": "Therefore, one should know that `prajñāpāramitā` is the great `mantra` (incantation), the great `mantra` of knowledge, the unsurpassed `mantra`, the unequalled `mantra`, the allayer of all `duḥkha` (suffering); it is true because it is not false.",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "7.1",
+   "source": "prajñāpāramitāyām ukto mantraḥ tadyathā |",
+   "words": [
+    {
+     "n": 1,
+     "word": "prajñāpāramitāyām",
+     "analysis": "🚺⨀⑦🆎(prajñā+pāramitā)",
+     "lemma": "prajñā+pāramitā",
+     "gloss": "in the perfection of wisdom"
+    },
+    {
+     "n": 2,
+     "word": "ukto",
+     "analysis": "🚹⨀①🔽(ta)(ukta)",
+     "lemma": "ukta",
+     "gloss": "proclaimed"
+    },
+    {
+     "n": 3,
+     "word": "mantraḥ",
+     "analysis": "🚹⨀①(mantra)",
+     "lemma": "mantra",
+     "gloss": "the mantra"
+    },
+    {
+     "n": 4,
+     "word": "tadyathā",
+     "analysis": "⏏️🆎(tad+yathā)",
+     "lemma": "tad+yathā",
+     "gloss": "as follows"
+    }
+   ],
+   "english": "The `mantra` proclaimed in the `prajñāpāramitā` is this:",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "7.2",
+   "source": "gate gate pāragate pārasaṃgate bodhi svāhā ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "gate",
+     "analysis": "🚺⨀⓪🔽(ta)(gata)",
+     "lemma": "gata",
+     "gloss": "gone"
+    },
+    {
+     "n": 2,
+     "word": "gate",
+     "analysis": "🚺⨀⓪🔽(ta)(gata)",
+     "lemma": "gata",
+     "gloss": "gone"
+    },
+    {
+     "n": 3,
+     "word": "pāragate",
+     "analysis": "🚺⨀⓪🆎(pāra+gata)",
+     "lemma": "pāra+gata",
+     "gloss": "gone beyond"
+    },
+    {
+     "n": 4,
+     "word": "pārasaṃgate",
+     "analysis": "🚺⨀⓪🆎(pāra+saṃgata)",
+     "lemma": "pāra+saṃgata",
+     "gloss": "gone altogether beyond"
+    },
+    {
+     "n": 5,
+     "word": "bodhi",
+     "analysis": "🚺⨀⓪(bodhi)",
+     "lemma": "bodhi",
+     "gloss": "awakening"
+    },
+    {
+     "n": 6,
+     "word": "svāhā",
+     "analysis": "⏏️(svāhā)",
+     "lemma": "svāhā",
+     "gloss": "hail!"
+    }
+   ],
+   "english": "*(gone, gone, gone beyond, gone altogether beyond, wisdom, svāhā!)*",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  },
+  {
+   "n": "8.1",
+   "source": "iti prajñāpāramitāhṛdayaṃ samāptam ||",
+   "words": [
+    {
+     "n": 1,
+     "word": "iti",
+     "analysis": "⏏️(iti)",
+     "lemma": "iti",
+     "gloss": "thus"
+    },
+    {
+     "n": 2,
+     "word": "prajñāpāramitāhṛdayaṃ",
+     "analysis": "🚻⨀①🆎(prajñā+pāramitā+hṛdaya)",
+     "lemma": "prajñā+pāramitā+hṛdaya",
+     "gloss": "the Heart of the Perfection of Wisdom"
+    },
+    {
+     "n": 3,
+     "word": "samāptam",
+     "analysis": "🚻⨀①🔽(ta)(samāpta)",
+     "lemma": "samāpta",
+     "gloss": "concluded"
+    }
+   ],
+   "english": "**Thus concludes `prajñāpāramitāhṛdaya` (The Heart of the Perfection of Wisdom).**",
+   "tokens_match_glosses": true,
+   "source_words_match_tokens": true
+  }
+ ]
+}

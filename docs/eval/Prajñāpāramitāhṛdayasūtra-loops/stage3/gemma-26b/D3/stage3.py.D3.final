@@ -1,0 +1,577 @@
+"""Stage 3: line 4 of the interlinear, written from Stage 1's free translation and Stage 2's analysis, as an agentic loop.
+
+Design D3 (2026-11-15). D1 (a draft built from Stage 2's glosses) and D2 (a draft that kept Stage 1's sentence unless the analysis showed an error) were each
+rejected by their reviewer under the author's rule that Stage 3 must be objectively better than Stage 1: both tied Stage 1 at ten passing units. Neither joined
+Stage 2's grammar to Stage 1's English, because the model notes the grammar in its thinking and then keeps the free translation (D2) or the glosses (D1). The
+Stage 1 loop found why: a hint standing on the word is obeyed nearly every time, a prose rule is read or not by chance. So in D3 the code makes the checks and
+puts them where the model reads them:
+
+* each sentence's source line carries the hints Stage 1 was given (a particle's English in braces, a long word as its members, ``+`` for the items of a list,
+  ``yāvat{and so forth up to}``), and under its analysis stand ``Check:`` lines that line 2 and the lexicon make of what its English must show (a list's
+  number of items, the formula that closes an abbreviated list, two different words the analysis gives the same English);
+* a heading is a title: its words are not analysed for it, and its English is the free translation's;
+* after the draft the code tests each sentence's English for the checks it can settle (the formula, the number of items of a list, a lost negation, a source
+  word left, a describing word not in its form) and the refine writes again only the sentences with a problem, told what it is; a new version is kept only if it
+  has fewer problems and the judge (two questions: which a reader understands at once, which is the more faithful) does not prefer the old one, or if it has the
+  same number and the judge prefers it, and never if it has more;
+* the loop stops when no sentence has a problem or no new version was kept; ``Settings.stage3_passes`` is only a backstop, reported if hit, and 0 runs the
+  draft alone. Every pass's lines, problems and verdicts are kept.
+
+The model is given the whole source text, Stage 1's whole translation and, for every sentence, its hinted source line, Stage 2's analysis (each word with its
+dictionary form, its grammar and its meaning in that form) and the Check lines, and writes the final English: one numbered line for each sentence or verse
+line. Python reads the lines by their numbers, asks again for any it missed, and builds the interlinear from them. Nothing here reads a reference
+translation: Stage 3 needs only the text, Stage 1, Stage 2, the lexicon and the rules. Its checks are warnings in the report; only the problems of the loop
+above ask the model again, and only for the sentence that has one.
+"""
+
+from __future__ import annotations
+
+import re
+import time
+from dataclasses import dataclass, field
+
+from .chunks import CannotHalve, output_budget, pass_cost, plan, run_pass
+from .interlinear import modern
+from .language import LANGUAGE
+from .models import strip_wrapper
+from .segment import placeholders_ok
+from .stage1 import SECTIONS, block_groups, hints_for, marked_line, plain_line, plain_text, sections_text
+
+LEAD_RE = re.compile(r"^[\s>*\-•#]*\**\[?")                    # bullets, bold and a bracket before a line's number
+VERDICT_RE = re.compile(r"^\W*\[?([^\s\]:]+?)\]?\W*[:\-]?\s*\**(A|B|SAME)\**\b", re.I)
+
+
+# --------------------------------------------------------------------------------------
+# The prompts
+# --------------------------------------------------------------------------------------
+
+
+def mark_titles(units: list) -> None:
+    """A heading is a title, and so is a line that only repeats it (the title written again at the head of the text): ``Unit.title``. Such a line takes the free
+    translation's English for the title as it stands; the meanings of its words, which Stage 2 gives for them, are not wording for a title (D2's 0.1 and 1.2 copied
+    "the condensed matrix" for a bracketed subtitle where the free translation had "Shortened Version")."""
+    def letters(u) -> str:
+        return re.sub(r"[\W_]+", "", plain_line(u).lower())
+    heads = [letters(u) for u in units if u.block.kind == "heading"]
+    for u in units:
+        n = letters(u)
+        u.title = u.block.kind == "heading" or (len(n) >= 4 and any(n in h for h in heads))
+
+
+FORMULA_ENGLISH = "and so forth up to"       # the English the hints give the word that closes an abbreviated list (``Translator._glosses``)
+FORMULA_RE = re.compile(r"\bso forth\b|\bso on\b|\bup to\b|\bthrough to\b|\band the like\b", re.I)
+
+
+@dataclass(frozen=True)
+class Check:
+    """One thing line 2 and the lexicon say a sentence's English must show."""
+    kind: str                # "formula", "list" or "same"
+    word: str
+    line: str                # as the prompt shows it under the sentence
+    need: int = 0            # a list's number of items
+
+
+def unit_checks(u, hints) -> list[Check]:
+    """The checks a unit's analysis makes of its English, from line 2 and the lexicon alone (never from line 3's glosses, which can be wrong for a word): the formula that
+    closes an abbreviated list, the items of a list compound, and two different words that the analysis gives the same English (it has lost what tells them apart)."""
+    if hints is None or u.title:
+        return []
+    out: list[Check] = []
+    for word, english in hints.glossed.get(id(u), []):
+        if english == FORMULA_ENGLISH:
+            out.append(Check("formula", word, f"`{word}` closes an abbreviated list: write 'and so forth up to', and repeat the negation after it ('no A, and so forth up to no Z')."))
+    for word, parts in hints.fused.get(id(u), []):
+        for shown in parts:
+            if "+" in shown:
+                n = shown.count("+") + 1
+                out.append(Check("list", word, f"`{word}` is a list of {n} items: write {n} separate items, in the text's order, none left out, the last as one more item and not "
+                                               f"the thing the others describe.", n))
+    same: dict[str, list[str]] = {}
+    for t in u.tokens:
+        gloss = "" if t.punct else t.gloss.strip().lower()
+        if len(gloss.split()) >= 2:
+            same.setdefault(gloss, []).append(modern(t.surface))
+    for gloss, words in same.items():
+        distinct = list({w.lower(): w for w in reversed(words)}.values())[::-1]            # each different word once, in order
+        if len(distinct) >= 2:
+            out.append(Check("same", distinct[0], "the analysis gives " + " and ".join(f"`{w}`" for w in distinct) + f" the same English ('{gloss}'), but they are different words: "
+                                                  "look at them in the original and show how they differ."))
+    return out
+
+
+def list_sizes(text: str) -> list[int]:
+    """The number of items in each clause of a sentence, the largest first: the parts of a clause between commas, 'and' and 'or' (a lenient count: an item that holds an
+    'and' counts twice)."""
+    return sorted((len([p for p in re.split(r",|\band\b|\bor\b", clause) if re.search(r"\w", p)]) for clause in re.split(r"[;:.!?]", text)), reverse=True)
+
+
+def longest_list(text: str) -> int:
+    return (list_sizes(text) or [0])[0]
+
+
+def problems_of(tr, u, text: str, hints) -> list[str]:
+    """What a check finds wrong in a unit's English, each in words the refine can act on. Only what line 2 and the lexicon settle: the formula that closes an abbreviated
+    list is not said, a list has fewer items than its members, and the checks of ``warnings_for`` (a lost negation, a source word left, a describing word of address not in
+    its form …); not the particles' English, which a sentence may render by its tense (sma) and which the warnings report."""
+    if u.title:
+        return []
+    out = []
+    checks = unit_checks(u, hints)
+    sizes = list_sizes(text)
+    lists = sorted((c for c in checks if c.kind == "list"), key=lambda c: -c.need)
+    for c in checks:
+        if c.kind == "formula" and not FORMULA_RE.search(text):
+            out.append(f"the sentence does not say 'and so forth up to' for `{c.word}`: add it, and repeat the negation after it.")
+    for i, c in enumerate(lists):                      # each list compound needs a list of its own in the sentence, the longest for the longest
+        have = sizes[i] if i < len(sizes) else 0
+        if have < c.need:
+            out.append(f"`{c.word}` is a list of {c.need} items and the sentence has no list of that many for it (its longest remaining list has {have}): write all {c.need}, none left out.")
+    out += [w for w in warnings_for(tr, u, text) if not w.startswith("particle not rendered")]
+    return out
+
+
+def count_problems(problems: list[str]) -> int:
+    """How many things are wrong: a problem that names several source words left in the English counts each."""
+    return sum(len(p.split(": ", 1)[1].split(", ")) if p.startswith("source word left") else 1 for p in problems)
+
+
+def unit_block(tr, u, hints=None) -> str:
+    """One sentence as Stage 3 is shown it: its number (marked when it is a heading or a verse line) and its source line (with the hints that stand on the words, as Stage 1
+    had them), then each word with its dictionary form, its grammar and its meaning in that form, as Stage 2 chose them, then the Check lines. A heading is a title and
+    its words are not analysed for it."""
+    mark = " (heading)" if u.block.kind == "heading" else (" (title)" if u.title else (" (verse line)" if u.verse else ""))
+    shown = marked_line(u, hints, {"names", "address"}) if hints is not None and not u.kept and not u.title else tr._shown(u)
+    lines = [f"[{u.number}]{mark} {shown}"]
+    if u.title:
+        return lines[0]
+    for t in u.tokens:
+        if t.punct:
+            continue
+        p = t.parse
+        form = "not in the dictionary" if p.kind == "unknown" else f"{p.lemma} ({p.describe()})"
+        lines.append(f"  {modern(t.surface)} — {form} — {t.gloss}")
+    lines += ["  Check: " + c.line for c in unit_checks(u, hints)]
+    return "\n".join(lines)
+
+
+def rules_text(tr, units: list, hints=None) -> str:
+    """The rules of Stage 3's English, once for the whole prompt, and the legend of the hints that stand on the source lines."""
+    lang = LANGUAGE["name"]
+    rules = [
+        "Names, titles, honorifics and customary forms of address stay untranslated and bare, as the analysis shows them (never 'the Blessed One', 'venerable', 'O monks'); "
+        "a plural takes an English -s.",
+        "'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'. Never use 'enlightenment' or 'noble truth'. Use Australian spelling.",
+    ]
+    describing = list(dict.fromkeys(f"`{modern(t.surface)}` ({t.gloss})" for u in units for t in u.tokens if t.describing and t.gloss))
+    if describing:
+        rules.append("These words of address describe the one addressed. Write each as the word in backticks followed by its English in parentheses, set off by commas, and put "
+                     "no other word in backticks; where the free translation already writes a word so, keep its English, and otherwise the English listed is a guide: use the "
+                     "word's meaning in the sentence: " + "; ".join(describing) + ".")
+    else:
+        rules.append(f"Put no {lang} word in backticks.")
+    terms = tr._term_rules(units, skip=set(tr._kept_words([u for u in units if u.source.strip()])))     # a name or title kept bare is no glossary term: one word, one instruction
+    if terms:
+        rules.append("Doctrinal terms take these renderings (the English rendering alone, never the untranslated word): " + terms + ".")
+    if LANGUAGE.get("code") == "sa":
+        rules.append("Formulas: 'yāvat' closing an abbreviated list means 'and so forth up to', and a negation after it is repeated ('no A, and so forth up to no Z'). A relative word "
+                     "with its answering demonstrative ('yad ... tad') is 'whatever ... that' where the relative stands for a thing, and 'who ... he' for a person. A word in the "
+                     "nominative is never the object of an active verb; a nominative phrase with no verb of its own is a sentence by itself ('there are ...').")
+    rules.append("Where the original has no subject of its own, or its only nominative is a compound that describes a person ('one whose ...', 'one who has ...'), write the person "
+                 "as the subject ('he', 'one whose ...') and the description as what is said of him. A describing phrase never opens a sentence that has no one for it to describe, "
+                 "and a description is never written as a bare noun after the verb.")
+    if any(u.kept for u in units):
+        rules.append("A sentence may contain placeholder markers of the form %%number%% (links, footnote marks, tags): reproduce every one exactly, once, in the same "
+                     "position relative to the surrounding words, and never translate, renumber or drop one.")
+    text = "Rules:\n" + "\n".join(f"{i}. {r}" for i, r in enumerate(rules, 1))
+    if hints is not None:
+        legend = [v for v in sections_text(hints, set(SECTIONS) - {"particles", "fused"}).values() if v]
+        if legend:
+            text += "\n\nThe hints on the source lines:\n" + "\n".join(v.replace("In the text below, ", "In the source lines below, ") for v in legend)
+    return text
+
+
+DISAGREE = ("Where the analysis and the free translation disagree about a word, neither wins by default. Look at the original word: if the analysis divides it into the parts it "
+            "really has, and its negation, case and number are those of the word, the analysis is right and the free translation is changed; if the analysis cuts the word at "
+            "the wrong place or gives it a neighbour's meaning, the free translation's reading stays.")
+
+DRAFT = ("You are given the original {lang} text, a free translation of the whole text, and for every numbered sentence its source line (with hints on the words), a grammatical analysis "
+         "(each word with its dictionary form, its grammar and the dictionary's meaning for it in that form) and Check lines. Write the final translation of every numbered "
+         "sentence.\n\n"
+         "The free translation is a careful translation of the whole text and it is your base: keep its words wherever they are right. Change a sentence only where the analysis or "
+         "a Check line shows an error in it (a wrong subject or object, case relation, agreement, tense or number; a negation lost or added; a word or particle left out or "
+         "invented; an item of a list left out; a glossary rendering not used) or where its English is not natural. The analysis decides the grammar. Its meanings are "
+         "dictionary senses for each word in its form: use them to check the sense, never as the wording; never write a meaning in place of natural English, and never write "
+         "English in the order of the {lang} words. Under a sentence, the lines marked Check name what its English must show: before you keep the free translation's sentence, "
+         "see that it shows each of them, and if it does not, change it there and nowhere else.\n\n"
+         + DISAGREE + "\n\n"
+         "The result must be natural, idiomatic English that a reader who does not know {lang} understands at once: not a word-by-word rendering, with every word and particle of "
+         "the original accounted for and nothing added. A title (a sentence marked heading or title) is written with the free translation's English for it as it stands, not "
+         "with a title built from the meanings of its words. Each numbered sentence is a complete sentence of its own (only the lines marked verse line, which belong to one verse, share a sentence across their lines). "
+         "Give each numbered sentence its English on its own line, starting with its number exactly as shown (for example `2.1 English sentence`), and never write another number "
+         "inside a line. Write only the numbered lines.")
+
+REFINE = ("You are given the original {lang} text, a free translation of the whole text, for every numbered sentence its source line (with hints on the words), a grammatical analysis "
+          "and Check lines, the current translation, and the problems that a check found in some of its sentences. Write again only the sentences that have a problem, so that "
+          "each problem is solved: change what the problem names and nothing else, and never leave out something the current sentence had. The other sentences are final and are "
+          "not written again. " + DISAGREE + " Each numbered sentence is a complete sentence of its own, on its own line starting with its number exactly as shown, with no other "
+          "number inside a line. Write only the numbered sentences that had a problem, and nothing else.")
+
+JUDGE = ("For each numbered sentence below there are two English versions, A and B, of the same {lang} sentence, with the grammatical analysis of its words and the problems that "
+         "a check found in each version (none where it found none). You are also given the free translation of the whole text and the translation so far, for context. "
+         "Answer two questions about each sentence: which version would a reader who does not know {lang} understand at once? and which is the more faithful to the ORIGINAL "
+         "sentence (the right subject and object, case relations, tense, number and negation; nothing left out or added: a version that drops a word or an item of a list loses)? "
+         "B replaces A only if it is no worse than A on either question and better on at least one. If neither version says what the original says, keep the one that is natural "
+         "English. The analysis is a help, not the authority: where it contradicts a version that makes sense, that version wins, and a sense that follows a dictionary meaning "
+         "into nonsense loses. Answer one line per sentence, `number: A`, `number: B` or `number: SAME`, with the full number as shown, and nothing else.")
+
+
+def final_messages(tr, groups: list[list], stage1_text: str, whole_source: str, current: dict[str, str] | None = None, earlier: str = "",
+                   only: list[str] | None = None, hints=None, problems: dict[str, list[str]] | None = None) -> list[dict]:
+    """The prompt of a draft pass, or of a refine pass when ``current`` holds the translation so far. ``earlier`` is the final English of the passes before this one; ``only``
+    restricts the sentences to be written (a re-ask, or the sentences a refine is to write again) and ``problems`` says what a check found in each."""
+    lang = LANGUAGE["name"]
+    units = [u for g in groups for u in g]
+    parts = [(REFINE if current else DRAFT).format(lang=lang), rules_text(tr, units, hints)]
+    parts.append(f"Original text:\n{whole_source}")
+    parts.append(f"Free translation:\n{stage1_text}")
+    if earlier:
+        parts.append(f"Final English of the sentences before these, already written:\n{earlier}")
+    parts.append("Analysis:\n" + "\n\n".join(unit_block(tr, u, hints) for u in units))
+    if current:
+        parts.append("Current translation:\n" + "\n".join(f"{u.number} {current[u.number]}" for u in units if u.number in current))
+    if problems:
+        parts.append("Problems that a check found in the current translation:\n" + "\n".join(f"{n}: {p}" for n, ps in problems.items() for p in ps if not only or n in only))
+    if only:
+        parts.append("Write only these numbered sentences: " + ", ".join(only) + ".")
+    return [{"role": "system", "content": f"You are an expert translator of classical {lang} Buddhist texts into natural, idiomatic English."},
+            {"role": "user", "content": "\n\n".join(parts)}]
+
+
+def judge_messages(tr, items: list[tuple], stage1_text: str = "", current: dict[str, str] | None = None, hints=None) -> list[dict]:
+    """The judge's prompt: the free translation and the translation so far for context, then for each changed unit its analysis, the two versions (A the old, B the new) and
+    the problems a check found in each. ``items`` are (unit, old, new) or (unit, old, new, old problems, new problems)."""
+    lang = LANGUAGE["name"]
+    body = []
+    for item in items:
+        u, old, new = item[:3]
+        pa, pb = (item[3], item[4]) if len(item) > 3 else ([], [])
+        body.append(f"{unit_block(tr, u, hints)}\nA: {old}" + (f"  [check: {' / '.join(pa)}]" if pa else "") + f"\nB: {new}" + (f"  [check: {' / '.join(pb)}]" if pb else ""))
+    context = ""
+    if stage1_text:
+        context += f"Free translation:\n{stage1_text}\n\n"
+    if current:
+        context += "The translation so far:\n" + "\n".join(f"{k} {v}" for k, v in current.items()) + "\n\n"
+    return [{"role": "system", "content": f"You are an expert translator of classical {lang} Buddhist texts into natural, idiomatic English."},
+            {"role": "user", "content": JUDGE.format(lang=lang) + "\n\n" + context + "\n\n".join(body)}]
+
+
+# --------------------------------------------------------------------------------------
+# Reading the reply
+# --------------------------------------------------------------------------------------
+
+
+def parse_lines(text: str, numbers: list[str]) -> dict[str, str]:
+    """The numbered lines of a reply, by unit number. A line may carry a bullet, bold or brackets round its number; a sentence that
+    continues on the next line with no number belongs to the line before; a number the text has no unit for is ignored."""
+    known = set(numbers)
+    out: dict[str, str] = {}
+    current: str | None = None
+    inline = re.compile(r"(?<=\s)(?=(?:" + "|".join(sorted(map(re.escape, known), key=len, reverse=True)) + r")\s+\S)") if known else None
+    raws: list[str] = []
+    for raw in strip_wrapper(text).split("\n"):
+        raws.extend(inline.split(raw) if inline else [raw])         # a unit's number inside a line (3.1 … at 3.2 the five …) is where its own line starts
+    for raw in raws:
+        line = raw.strip()
+        if not line:
+            continue
+        head = LEAD_RE.sub("", line, count=1)
+        m = re.match(r"([^\s\]]+?)\]?\**[.:)]?\s+(\S.*)$", head)
+        token = m.group(1).rstrip(".:)") if m else ""
+        if m and token in known:
+            current = token
+            out[current] = m.group(2).strip().strip("*").strip()
+        elif current is not None and not re.match(r"^\[?[0-9LT][\w.]*\]?\s", head):
+            out[current] = (out[current] + " " + line.strip("*").strip()).strip()
+    return {k: v for k, v in out.items() if v}
+
+
+def parse_verdicts(text: str, numbers: list[str]) -> dict[str, str]:
+    """The judge's reply: for each unit number `A`, `B` or `SAME`; a unit it does not mention is SAME. A number the judge shortens to its block ("3" for 3.1) is read as the
+    one asked unit it begins, when there is only one (D2's judge wrote `3: A` for 3.1 and the verdict was lost)."""
+    known = set(numbers)
+    by_block: dict[str, list[str]] = {}
+    for n in numbers:
+        by_block.setdefault(n.split(".")[0], []).append(n)
+    out: dict[str, str] = {}
+    for line in strip_wrapper(text).split("\n"):
+        m = VERDICT_RE.match(line.strip())
+        if not m:
+            continue
+        token = m.group(1).rstrip(".:)")
+        if token not in known and len(by_block.get(token, [])) == 1:
+            token = by_block[token][0]
+        if token in known:
+            out[token] = m.group(2).upper()
+    return out
+
+
+# --------------------------------------------------------------------------------------
+# The checks: warnings for the report, never a retry
+# --------------------------------------------------------------------------------------
+
+
+def warnings_for(tr, u, text: str) -> list[str]:
+    """What is wrong or doubtful in a unit's final English, in words, for ``report.md``: a source word left in it, a lost negation, a
+    particle not rendered, a copy of the source, grammatical tags, a lost placeholder, a describing word of address not written as
+    one, an empty line."""
+    from .pipeline import GRAMMAR_TAG_RE, NEGATION_RE, _untranslated_words, echo_of, unrendered
+    out = []
+    if not text.strip():
+        return ["no English line"]
+    left = _untranslated_words(text, u.analyses, tr.s.glossary_map)
+    if left:
+        out.append("source word left in the English: " + ", ".join(sorted(left)))
+    if any(NEGATION_RE.search(t.gloss) for t in u.tokens if not t.punct) and not NEGATION_RE.search(text):
+        out.append("a negation of the analysis is not in the sentence")
+    missing = unrendered(text, u.tokens)
+    if missing:
+        out.append("particle not rendered: " + ", ".join(f"{w} ({e})" for w, e in missing))
+    if echo_of(text, u.source):
+        out.append("the line copies the source")
+    if GRAMMAR_TAG_RE.search(text):
+        out.append("grammatical tags in the English")
+    if u.kept and not placeholders_ok(text, u.masked):
+        out.append("placeholders lost or changed")
+    for t in u.tokens:
+        if t.describing and not re.search(rf"`{re.escape(modern(t.surface))}`", text, re.I):
+            out.append(f"describing word of address not written as `{modern(t.surface)}` (English)")
+    return out
+
+
+# --------------------------------------------------------------------------------------
+# The stage
+# --------------------------------------------------------------------------------------
+
+
+@dataclass
+class Stage3Result:
+    lines: dict = field(default_factory=dict)        # unit number -> the final English line, conventions applied
+    model_lines: dict = field(default_factory=dict)  # as the model's last accepted version wrote them
+    passes: list = field(default_factory=list)       # per pass: the lines it gave, the verdicts, what it changed
+    warnings: dict = field(default_factory=dict)     # unit number -> [warning]
+    stats: dict = field(default_factory=dict)
+
+
+def prompts(tr, units: list, stage1_text: str, whole_source: str, ctx: int) -> tuple[list[list[dict]], int]:
+    """The prompt of Stage 3's draft, exactly as ``run`` sends it, for the first pass the planner cuts (the whole text when it fits),
+    and how many passes the planner cuts the text into."""
+    active = [u for u in units if u.source.strip() and not u.kept_source]
+    mark_titles(active)
+    groups = block_groups(active)
+    hints = hints_for(tr, active)
+    think, headroom = tr.s.think_for(3), tr.s.thinking_headroom
+    unit_tokens = {id(u): tr._estimate(unit_block(tr, u, hints)) for u in active}
+    fixed = tr._estimate(whole_source) + tr._estimate(stage1_text) + tr._estimate(rules_text(tr, active, hints)) + 800
+    cost = lambda gs: pass_cost(fixed + sum(unit_tokens[id(u)] + 6 * u.words for g in gs for u in g),
+                                sum(6 * u.words + 24 for g in gs for u in g) + 128, think, headroom)
+    chunks = plan(groups, cost, ctx)
+    return ([final_messages(tr, chunks[0], stage1_text, whole_source, hints=hints)] if chunks else []), len(chunks)
+
+
+def run(tr, units: list, stage1_text: str, whole_source: str = "", refine: bool = True) -> Stage3Result:
+    """Run Stage 3. ``units`` already carry Stage 2's tokens (chosen parse and gloss). The final English of each unit is set on the
+    unit (``translation``) and returned in ``lines``."""
+    t0 = time.time()
+    active = [u for u in units if u.source.strip() and not u.kept_source]
+    mark_titles(active)
+    groups = block_groups(active)
+    whole = whole_source or plain_text(units)
+    hints = hints_for(tr, active)
+    model = tr.models.get("stage3")
+    ctx = tr._context_of(model)
+    think, headroom = tr.s.think_for(3), tr.s.thinking_headroom
+    unit_tokens = {id(u): tr._estimate(unit_block(tr, u, hints)) for u in active}
+    fixed = tr._estimate(whole) + tr._estimate(stage1_text) + tr._estimate(rules_text(tr, active, hints)) + 800
+
+    def reply_tokens(gs: list) -> int:
+        return sum(6 * u.words + 24 for g in gs for u in g) + 128
+
+    def cost(gs: list) -> int:
+        return pass_cost(fixed + sum(unit_tokens[id(u)] for g in gs for u in g) + sum(6 * u.words for g in gs for u in g), reply_tokens(gs), think, headroom)
+
+    chunks = plan(groups, cost, ctx)
+    stats = {"units": len(active), "passes_planned": len(chunks), "plan": [[g[0].number for g in c] for c in chunks], "draft_calls": 0,
+             "refine_passes": 0, "judge_calls": 0, "reasks": 0, "halvings": 0, "converged": False, "oscillation": 0, "backstop": False,
+             "improved": 0, "fallback": 0, "problems_after_draft": 0, "problems_at_end": 0}
+
+    def ask(messages: list[dict], reply_est: int, stage: str = "stage3"):
+        prompt = messages[-1]["content"]
+        budget = output_budget(reply_est, ctx, tr._estimate(prompt), think, headroom, tr.s.max_output_tokens)
+        return tr._chat(stage, model, messages, budget, think)
+
+    def write_pass(chunk_list: list[list[list]], current: dict[str, str] | None, only: list[str] | None = None,
+                   problems: dict[str, list[str]] | None = None) -> dict[str, str]:
+        """One pass over every planned chunk: a draft when ``current`` is None, else a refine of the sentences in ``only``."""
+        got: dict[str, str] = {}
+        for chunk in chunk_list:
+            def attempt(gs: list, chunk=chunk):
+                numbers = [u.number for g in gs for u in g if only is None or u.number in only]
+                if not numbers:                                    # nothing is asked of this part: no answer is the right answer
+                    return {}
+                earlier = "\n".join(f"{u.number} {got[u.number]}" for g in groups for u in g if u.number in got)
+                messages = final_messages(tr, gs, stage1_text, whole, current if current else None, earlier, only=numbers if only is not None else None,
+                                          hints=hints, problems=problems)
+                tr.progress(f"stage 3: {'refine' if current else 'draft'} {len(numbers)} sentence(s) [{gs[0][0].number}…{gs[-1][-1].number}]")
+                if current is None:
+                    stats["draft_calls"] += 1
+                reply = ask(messages, reply_tokens(gs))
+                found = parse_lines(reply.text, numbers)
+                return found or None
+
+            def halved(n: int, a: int, b: int) -> None:
+                stats["halvings"] += 1
+            try:
+                for found in run_pass(chunk, attempt, on_halve=halved):
+                    got.update(found)
+            except CannotHalve:
+                pass
+        wanted = [u for g in groups for u in g if only is None or u.number in only]
+        missing = [u.number for u in wanted if u.number not in got]
+        if missing:                                              # asked again once, with everything else as context
+            stats["reasks"] += 1
+            rest = [g for g in groups if any(u.number in missing for u in g)]
+            messages = final_messages(tr, rest, stage1_text, whole, current if current else None,
+                                      "\n".join(f"{u.number} {got[u.number]}" for u in wanted if u.number not in missing),
+                                      only=missing, hints=hints, problems=problems)
+            reply = ask(messages, reply_tokens(rest))
+            got.update({k: v for k, v in parse_lines(reply.text, missing).items()})
+        return got
+
+    # the draft pass
+    lines = write_pass(chunks, None)
+    for u in active:                                              # a unit the model never wrote: its glosses stand, said so
+        if u.number not in lines:
+            lines[u.number] = " ".join(t.gloss for t in u.tokens if not t.punct)
+            u.rejected.append("stage 3: the model wrote no line for this sentence; its glosses stand")
+            stats["fallback"] += 1
+    result = Stage3Result()
+    result.passes.append({"pass": 0, "kind": "draft", "lines": dict(lines),
+                          "problems": {u.number: problems_of(tr, u, lines[u.number], hints) for u in active if problems_of(tr, u, lines[u.number], hints)}})
+    tr.runlog.keep("stage3.pass0.txt", "\n".join(f"{u.number} {lines[u.number]}" for u in active) + "\n")
+
+    # the refine passes: the sentences a check finds a problem in are written again, told what it is
+    best = dict(lines)
+    history = {u.number: [best[u.number]] for u in active}
+    max_passes = tr.s.stage3_passes if refine else 0
+    found = {u.number: problems_of(tr, u, best[u.number], hints) for u in active}
+    stats["problems_after_draft"] = sum(count_problems(v) for v in found.values())
+    for k in range(1, max_passes + 1):
+        todo = [u for u in active if found[u.number]]
+        if not todo:
+            stats["converged"] = True
+            break
+        candidate = write_pass(chunks, best, only=[u.number for u in todo], problems={u.number: found[u.number] for u in todo})
+        stats["refine_passes"] = k
+        changed = [u for u in todo if candidate.get(u.number) and candidate[u.number] != best[u.number] and candidate[u.number] not in history[u.number]]
+        stats["oscillation"] += sum(1 for u in todo if candidate.get(u.number) and candidate[u.number] != best[u.number] and candidate[u.number] in history[u.number])
+        record = {"pass": k, "kind": "refine", "asked": [u.number for u in todo], "problems": {u.number: found[u.number] for u in todo}, "lines": dict(candidate),
+                  "changed": [u.number for u in changed], "verdicts": {}, "decisions": {}}
+        tr.runlog.keep(f"stage3.pass{k}.txt", "\n".join(f"{u.number} {candidate.get(u.number, best[u.number])}" for u in active) + "\n")
+        if not changed:
+            result.passes.append(record)
+            stats["converged"] = True
+            break
+        after = {u.number: problems_of(tr, u, candidate[u.number], hints) for u in changed}
+        verdicts: dict[str, str] = {}
+        items = [(u, best[u.number], candidate[u.number], found[u.number], after[u.number]) for u in changed
+                 if count_problems(after[u.number]) <= count_problems(found[u.number])]
+        for judged in plan(items, lambda xs: pass_cost(sum(tr._estimate(unit_block(tr, u, hints)) + tr._estimate(a) + tr._estimate(b) + 40 * (len(pa) + len(pb)) for u, a, b, pa, pb in xs) + 500
+                                                         + tr._estimate(stage1_text) + sum(tr._estimate(v) for v in best.values()),
+                                                         12 * len(xs) + 24, think, headroom), ctx):
+            stats["judge_calls"] += 1
+            messages = judge_messages(tr, judged, stage1_text, {u.number: best[u.number] for u in active if u.number in best}, hints)
+            reply = ask(messages, 12 * len(judged) + 24, stage="stage3.judge")
+            verdicts.update(parse_verdicts(reply.text, [item[0].number for item in judged]))
+        improved = 0
+        for u in changed:
+            history[u.number].append(candidate[u.number])
+            old_n, new_n, verdict = count_problems(found[u.number]), count_problems(after[u.number]), verdicts.get(u.number, "SAME")
+            if new_n > old_n:
+                keep, why = False, "the check finds more problems in the new version"
+            elif new_n < old_n:
+                keep, why = verdict != "A", "fewer problems" + ("" if verdict != "A" else ", but the judge prefers the old version")
+            else:
+                keep, why = verdict == "B", "as many problems; " + ("the judge prefers the new version" if verdict == "B" else "the judge does not prefer the new version")
+            record["decisions"][u.number] = ("B: " if keep else "A: ") + why
+            if keep:
+                best[u.number] = candidate[u.number]
+                improved += 1
+        record["verdicts"] = verdicts
+        record["improved"] = improved
+        result.passes.append(record)
+        stats["improved"] += improved
+        found = {u.number: problems_of(tr, u, best[u.number], hints) for u in active}
+        if improved == 0:
+            stats["converged"] = True
+            break
+        if k == max_passes:
+            stats["backstop"] = True                              # still improving when the passes ran out: reported, not hidden
+    stats["problems_at_end"] = sum(count_problems(v) for v in found.values())
+    tr.runlog.keep_json("stage3.passes.json", result.passes)
+
+    return finish(tr, units, best, result, stats, t0)
+
+
+def finish(tr, units: list, best: dict[str, str], result: Stage3Result, stats: dict, t0: float) -> Stage3Result:
+    """The conventions on each unit's line, in document order, then the warnings; sets each unit's ``translation`` and keeps the
+    stage's files."""
+    active = [u for u in units if u.source.strip() and not u.kept_source]
+    result.model_lines = dict(best)
+    for u in units:
+        if u.kept_source or not u.source.strip():
+            continue
+        result.lines[u.number] = tr._finish_line(u, best[u.number])
+    tr._title_forms(units)                                        # the title as the source writes it, with its English in parentheses
+    for u in units:
+        if u.number in result.lines:
+            result.lines[u.number] = u.translation
+    if not tr.s.plain_terms:
+        tr._enforce_first_use_conventions([u for u in units if not u.kept_source])
+        for u in units:
+            if u.number in result.lines:
+                result.lines[u.number] = u.translation
+    for u in units:
+        if u.number in result.lines:
+            found = warnings_for(tr, u, result.lines[u.number])
+            seen = [n for n, text in result.lines.items() if text == result.lines[u.number] and n != u.number and len(text.split()) >= 5]
+            if seen:
+                found.append("the same line as " + ", ".join(seen))
+            if found:
+                result.warnings[u.number] = found
+    stats.update(seconds=round(time.time() - t0, 2), warnings=sum(len(v) for v in result.warnings.values()))
+    result.stats = stats
+    tr.runlog.keep("stage3.txt", "\n".join(f"{u.number} {result.lines[u.number]}" for u in active) + "\n")
+    tr.runlog.keep_json("stage3.json", [{"n": u.number, "source": u.source, "model": result.model_lines.get(u.number, ""), "final": result.lines.get(u.number, ""),
+                                         "warnings": result.warnings.get(u.number, [])} for u in active])
+    tr.runlog.stage("stage3", **stats)
+    return result
+
+
+def from_text(tr, units: list, text: str) -> Stage3Result:
+    """Stage 3's lines read from a recorded text (``stage3.txt``: numbered lines): the same conventions and warnings, and no model call.
+    A unit the text has no line for keeps its glosses, as when the model leaves one out."""
+    t0 = time.time()
+    active = [u for u in units if u.source.strip() and not u.kept_source]
+    mark_titles(active)
+    lines = parse_lines(text, [u.number for u in active])
+    stats = {"units": len(active), "recorded": True, "draft_calls": 0, "refine_passes": 0, "judge_calls": 0, "reasks": 0, "improved": 0,
+             "converged": False, "oscillation": 0, "backstop": False, "fallback": 0}
+    for u in active:
+        if u.number not in lines:
+            lines[u.number] = " ".join(t.gloss for t in u.tokens if not t.punct)
+            u.rejected.append("stage 3: the recorded text has no line for this sentence; its glosses stand")
+            stats["fallback"] += 1
+    result = Stage3Result()
+    result.passes.append({"pass": 0, "kind": "recorded", "lines": dict(lines)})
+    tr.runlog.keep("stage3.pass0.txt", text if text.endswith("\n") else text + "\n")
+    return finish(tr, units, lines, result, stats, t0)

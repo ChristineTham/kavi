@@ -1,0 +1,101 @@
+.................................F.................................F.... [ 47%]
+..F......F.............................................................. [ 94%]
+........                                                                 [100%]
+=================================== FAILURES ===================================
+_______________________ test_document_with_a_fake_model ________________________
+
+dpd = <kavi.dpd.DPD object at 0x10b385a90>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-163/test_document_with_a_fake_mode0')
+
+    @needs_dpd
+    def test_document_with_a_fake_model(dpd, tmp_path):
+        text = ('---\ntitle: x\n---\n\n:::tip[Info]\nPart of "A Beginner (Non-Linguist) Guide to Learning Pali"\n:::\n\n## Paṭhamabodhisutta\n\n'
+                '>Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati.\n\n>“Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n')
+        model = FakeModel(
+            {"1.1": [("thus", 1), ("by me", 2), ("heard", 1)],
+             "1.2": [("one", 1), ("time", 1), ("the Blessed One", 1), ("at Uruvelā", 1), ("dwells", 1)],
+             "2.1": [("when", 1), ("indeed", 1), ("appear", 1), ("phenomena", 1)],
+             "2.2": [("ardent", 1), ("meditating", 1), ("to the brahmin", 1)]},
+            {"1.1": "Thus heard by me—", "1.2": "At one time the Blessed One dwells at Uruvelā.",
+             "2.1": "When indeed phenomena appear,", "2.2": "to the ardent, meditating brahmin."})
+        st = Settings()
+        st.cache_dir = tmp_path
+        st.stage3_passes = 0
+        inter = Translator(st, dpd, FakePool(model), progress=lambda m: None, use_cache=False)
+        segments = [("0.2", "Paṭhamabodhisutta"), ("1.1", "Evaṁ me sutaṁ—"), ("1.2", "ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati. ")]
+        res = inter.translate_markdown(text, segments, interlinear=True)
+        out = res.markdown
+        assert out.startswith("---\ntitle: x\n---")
+        assert 'Part of "A Beginner' in out and "## Paṭhamabodhisutta" in out
+        assert "1.1 Evaṁ me sutaṁ—  \n⏏️(evaṁ) *️⃣👆⚧⨀③(ahaṁ) " in out                      # parse 2 of "me": instrumental
+        assert "thus | by me | heard  \n" in out
+        assert "the Bhagavā" in out and "Blessed One" not in out                              # the checker's convention on line 4
+        assert "the Bhagavā | at Uruvelā | dwells" in out                                      # the honorific on line 3 too
+        assert "2.1 “Yadā have pātubhavanti dhammā,  " in out and "2.2 Ātāpino" in out      # the quotation mark stays
+        assert out.rstrip().endswith("When indeed phenomena appear,  \nto the ardent, meditating brahmin.")
+        assert ">" not in out.split("## Paṭhamabodhisutta")[1]                                # the blockquotes are replaced
+>       assert len(model.calls) == 3                                                          # Stage 1, Stage 2 and Stage 3: one pass each
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert 5 == 3
+E        +  where 5 = len([[{'role': 'system', 'content': 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic...ingular, present participle) — meditating\n  brāhmaṇassa — brāhmaṇa (masculine, dative, singular) — to the brāhmaṇa'}]])
+E        +    where [[{'role': 'system', 'content': 'You are an expert translator of classical Pāli Buddhist texts into natural, idiomatic...ingular, present participle) — meditating\n  brāhmaṇassa — brāhmaṇa (masculine, dative, singular) — to the brāhmaṇa'}]] = <test_interlinear.FakeModel object at 0x10b3918e0>.calls
+
+tests/test_interlinear.py:152: AssertionError
+----------------------------- Captured stderr call -----------------------------
+mx.metal.clear_cache is deprecated and will be removed in a future version. Use mx.clear_cache instead.
+_______ test_the_three_stages_run_over_a_document_and_build_three_pages ________
+
+dpd = <kavi.dpd.DPD object at 0x10b486c90>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-163/test_the_three_stages_run_over0')
+
+    def test_the_three_stages_run_over_a_document_and_build_three_pages(dpd, tmp_path):
+        text = "# Paṭiccasamuppāda\n\n95. Ekaṃ samayaṃ bhagavā kurūsu viharati. Atha kho āyasmā ānando bhagavantaṃ etadavoca.\n\n> Namo tassa.\n"
+        model = ThreeStage(free="Dependent origination\n\nAt one time the Blessed One was staying among the Kurus. Then the Venerable Ānanda spoke to him.\n\nHomage to him.",
+                           lines={"Paṭiccasamuppāda": "Dependent origination", "Ekaṃ samayaṃ": "At one time the Blessed One was staying among the Kurus. Then indeed the Venerable Ānanda said this to the Blessed One.",
+                                  "Namo tassa": "Homage to him."})
+        res, model = run(dpd, tmp_path, text, model, interlinear=False)
+        out = res.markdown
+        assert res.markdown == res.en_markdown and res.interlinear_markdown != res.en_markdown and res.first_pass_en
+        assert out.splitlines()[0] == "# `Paṭiccasamuppāda` (Dependent origination)" or out.splitlines()[0].startswith("# ")     # the title as the source writes it
+        assert "95. " in out and "Blessed One" not in out and "Bhagavā" in out                     # the checker's mends
+        assert "> Homage to him." in out                                                          # blockquote prefix preserved
+        assert any(f.word == "bhagavā" and f.severity == "fix" for u in res.units for f in u.lint)
+        assert len(model.of(1)) == 1 and model.of(2) and model.of(3)                              # a call for each stage
+        assert "Evaṃ" not in res.first_pass_en and "Blessed One" in res.first_pass_en            # the Stage 1 page is the free translation, per block
+        inter = res.interlinear_markdown
+>       assert "Ekaṃ samayaṃ bhagavā kurūsu viharati." in inter and "w1" in inter and "At one time" in inter     # source, glosses, English
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert ('Ekaṃ samayaṃ bhagavā kurūsu viharati.' in '# Paṭiccasamuppāda\n\n95. At one time the Bhagavā stays among the Kurus. Then indeed the Venerable Ānanda said this to the Bhagavā.\n\n1.1 Namo tassa.  \n⏏️(namo) *️⃣🤟🚹⨀④(ta)  \nw1 | w2  \nHomage to him.\n')
+
+tests/test_pipeline.py:152: AssertionError
+__ test_a_title_stays_as_the_source_writes_it_with_its_english_in_parentheses __
+
+dpd = <kavi.dpd.DPD object at 0x10b486c90>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-163/test_a_title_stays_as_the_sour0')
+
+    def test_a_title_stays_as_the_source_writes_it_with_its_english_in_parentheses(dpd, tmp_path):
+        res, _ = run(dpd, tmp_path, "# Mahānidānasutta\n\nNamo tassa.\n", ThreeStage(lines={"Mahānidānasutta": "The Great Discourse on Causation", "Namo tassa": "Homage to him."}))
+        first = res.markdown.splitlines()[0]
+>       assert first.startswith("# ") and "Mahānidānasutta" in first and "(The Great Discourse on Causation)" in first
+E       AssertionError: assert (True and 'Mahānidānasutta' in '# Mahānidānasutta' and '(The Great Discourse on Causation)' in '# Mahānidānasutta')
+E        +  where True = <built-in method startswith of str object at 0x10bbd6b50>('# ')
+E        +    where <built-in method startswith of str object at 0x10bbd6b50> = '# Mahānidānasutta'.startswith
+
+tests/test_pipeline.py:207: AssertionError
+_ test_a_verse_is_given_whole_to_stage_one_and_a_meaning_is_said_once_to_stage_two _
+
+dpd = <kavi.dpd.DPD object at 0x10b486c90>
+tmp_path = PosixPath('/private/var/folders/m1/7zlr1g9j5gv0lsl8v5kl7_r40000gn/T/pytest-of-christie/pytest-163/test_a_verse_is_given_whole_to0')
+
+    def test_a_verse_is_given_whole_to_stage_one_and_a_meaning_is_said_once_to_stage_two(dpd, tmp_path):
+        _, model = run(dpd, tmp_path, "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.\n")
+>       assert "Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa." in model.of(1)[0] or "Yadā have pātubhavanti dhammā\nĀtāpino" in model.of(1)[0]
+E       AssertionError: assert ('Yadā have pātubhavanti dhammā,\nĀtāpino jhāyato brāhmaṇassa.' in 'Translate the whole of the following Pāli text into natural idiomatic English. Translate it as a text, not line by li...still written. The marks are not copied.\n\nPāli text:\nYadā have pātubhavanti dhammā,\nĀtāpino jhāyato «brāhmaṇassa».' or 'Yadā have pātubhavanti dhammā\nĀtāpino' in 'Translate the whole of the following Pāli text into natural idiomatic English. Translate it as a text, not line by li...still written. The marks are not copied.\n\nPāli text:\nYadā have pātubhavanti dhammā,\nĀtāpino jhāyato «brāhmaṇassa».')
+
+tests/test_pipeline.py:295: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_interlinear.py::test_document_with_a_fake_model - Assertion...
+FAILED tests/test_pipeline.py::test_the_three_stages_run_over_a_document_and_build_three_pages
+FAILED tests/test_pipeline.py::test_a_title_stays_as_the_source_writes_it_with_its_english_in_parentheses
+FAILED tests/test_pipeline.py::test_a_verse_is_given_whole_to_stage_one_and_a_meaning_is_said_once_to_stage_two
+4 failed, 148 passed in 9.46s

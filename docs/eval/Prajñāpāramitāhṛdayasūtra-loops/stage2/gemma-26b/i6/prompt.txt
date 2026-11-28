@@ -1,0 +1,643 @@
+You are a Sanskrit grammarian and lexicographer. You analyse; you do not translate. For every word of every numbered sentence you choose the one dictionary parse that the sentence requires and give the word's meaning in that form. You answer with JSON only.
+
+The whole text, for context:
+Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā]
+
+prajñāpāramitāhṛdayasūtram
+[saṃkṣiptamātṛkā]
+
+namaḥ sarvajñāya
+
+āryāvalokiteśvarabodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma pañca skandhāḥ, tāṃśca svabhāvaśūnyān paśyati sma
+
+iha śāriputra rūpaṃ śūnyatā, śūnyataiva rūpam rūpānna pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam yadrūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+
+evameva vedanāsaṃjñāsaṃskāravijñānāni
+
+ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā nonā na paripūrṇāḥ tasmācchāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ na cakṣurdhāturyāvanna manodhātuḥ
+
+na vidyā nāvidyā na vidyākṣayo nāvidyākṣayo yāvanna jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+
+bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ cittāvaraṇanāstitvādatrasto viparyāsātikrānto niṣṭhanirvāṇaḥ tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitāmāśritya anuttarāṃ samyaksaṃbodhimabhisaṃbuddhāḥ
+
+tasmājjñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro'nuttaramantro'samasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyāmukto mantraḥ tadyathā- gate gate pāragate pārasaṃgate bodhi svāhā
+
+iti prajñāpāramitāhṛdayasūtraṃ samāptam
+
+Below are numbered sentences. Every word of a sentence is listed with the candidate parses the dictionary allows. Where the sentence writes two words together, the list gives them as separate numbered words: answer the list, not the sentence. Give every listed word its own entry, copying the word exactly as the list spells it, and gloss only that word, never a neighbour with it. Analyse every word of every sentence, the last word of a sentence included.
+
+[0.1] Prajñāpāramitāhṛdayasūtram saṃkṣiptamātṛkā
+  1. Prajñāpāramitāhṛdayasūtram
+     1. prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — prajñā (Skt., and Pali paññā), knowledge: three kinds, śruta; pāramitā (= Pali id., to prec. plus -tā; hṛdaya (ifc. (ā). ) the heart (or region of the heart as
+     2. prajñāpāramitāhṛdayasūtra (neuter, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+     3. prajñāpāramitāhṛdayasūtra (masculine, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+  2. saṃkṣiptamātṛkā
+     1. saṃkṣiptamātṛkā (feminine, nominative, singular, compound of saṃkṣipta + mātṛkā) — saṃ-kṣipta thrown or dashed or heaped together &c; mātṛkā (= Pali mātikā), (1) a name for the Abhidharma(piṭaka
+     2. saṃkṣiptamātṛkā (feminine, nominative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     3. saṃkṣiptamātṛkā (feminine, accusative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     4. saṃkṣiptamātṛkā (feminine, vocative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     5. saṃkṣiptamātṛkā (neuter, instrumental, singular, compound of saṃkṣipta + mātṛkā) — 〃
+
+[1.1] prajñāpāramitāhṛdayasūtram
+  1. prajñāpāramitāhṛdayasūtram
+     1. prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — prajñā (Skt., and Pali paññā), knowledge: three kinds, śruta; pāramitā (= Pali id., to prec. plus -tā; hṛdaya (ifc. (ā). ) the heart (or region of the heart as
+     2. prajñāpāramitāhṛdayasūtra (neuter, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+     3. prajñāpāramitāhṛdayasūtra (masculine, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+
+[1.2] saṃkṣiptamātṛkā
+  1. saṃkṣiptamātṛkā
+     1. saṃkṣiptamātṛkā (feminine, nominative, singular, compound of saṃkṣipta + mātṛkā) — saṃ-kṣipta thrown or dashed or heaped together &c; mātṛkā (= Pali mātikā), (1) a name for the Abhidharma(piṭaka
+     2. saṃkṣiptamātṛkā (feminine, nominative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     3. saṃkṣiptamātṛkā (feminine, accusative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     4. saṃkṣiptamātṛkā (feminine, vocative, plural, compound of saṃkṣipta + mātṛkā) — 〃
+     5. saṃkṣiptamātṛkā (neuter, instrumental, singular, compound of saṃkṣipta + mātṛkā) — 〃
+
+[2.1] namaḥ sarvajñāya
+  1. namaḥ
+     1. namas (neuter, nominative, singular) — bow, obeisance, reverential salutation, adoration (by gesture or word; often with dat., e.g. rāmāya namaḥ, salutation or glory to Rāma, often; namas-√ kṛ, to…
+     2. namas (neuter, accusative, singular) — 〃
+     3. namas (neuter, vocative, singular) — 〃
+     4. namas (masculine, vocative, singular) — 〃
+     5. nama (masculine, nominative, singular) — pasture-ground
+     6. nam (masculine, ablative, singular) — (naṃ = Pali naṃ, Pkt. ṇaṃ; variously regarded as from Skt. nanu or nūnam), asseverative particle, assuredly, certainly, of course; recognized by Senart only…
+     7. nam (masculine, genitive, singular) — 〃
+     8. nam (masculine, nominative, plural) — 〃
+     9. nam (masculine, accusative, plural) — 〃
+     10. nam (masculine, vocative, plural) — 〃
+  2. sarvajñāya
+     1. sarvajña (masculine, dative, singular, compound of sarva + jña) — sarvajña, omniscient, as ep. of a Buddha: Mvy 〔14〕 et al
+     2. sarvajña (neuter, dative, singular, compound of sarva + jña) — 〃
+
+[3.1] ārya avalokiteśvara bodhisattvo gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo vyavalokayati sma
+  1. ārya
+     1. ārya (masculine, nominative, singular) — (fr. arya, √ ṛ), a respectable or honourable or faithful man, an inhabitant of Āryāvarta
+     2. ārya (masculine, vocative, singular) — 〃
+     3. ārya (neuter, vocative, singular) — 〃
+     4. ārayati (absolutive) — ṝ the eighth vowel of the alphabet (the corresponding long vowel to ṛ and resembling the sound of ri in marine, but after labials more like ru; it generally…
+     5. āryā (neuter, nominative, singular) — a name of Pārvatī
+     6. āryā (neuter, accusative, singular) — 〃
+     7. āryā (neuter, vocative, singular) — 〃
+     8. ārī (masculine, ablative, singular) — ā-√ rī P. to pour, let drop: Ā. ā-rīyate, to trickle or flow upon; to flow over
+     9. ārī (masculine, genitive, singular) — 〃
+     10. ārī (masculine, nominative, plural) — 〃
+  2. avalokiteśvara
+     1. avalokiteśvara (masculine, nominative, singular) — Avalokiteśvara, of a celebrated Bodhisattva: first in lists of Bodhisattvas, SP 〔3.4〕; Mvy 〔645〕; cf. also Kv 〔1.2〕
+     2. avalokiteśvara (masculine, vocative, singular) — 〃
+     3. avalokiteśvara (neuter, vocative, singular) — 〃
+  3. bodhisattvo
+     1. bodhisattva (masculine, nominative, singular) — (= Pali ˚satta), person destined for enlightenment; Mvy 〔625〕, followed by list of standard epithets of such persons incl. …
+  4. gambhīrāyāṃ
+     1. gambhīra (feminine, locative, singular) — = gabh˚; the deepness of a man's navel, voice, and character are praised together, VarBṛS. …
+     2. gambhīrā (feminine, locative, singular) — (ā), a hiccup, violent singultus (with hikkā, Suśr.)
+  5. prajñāpāramitāyāṃ
+     1. prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — perfection in wisdom
+  6. caryāṃ
+     1. caryā (feminine, accusative, singular) — (Skt.) = cari, q.v., used like that form (regularly in prose, but also in verses) esp. of the course of conduct of Bodhisattvas, which has four aspects or st…
+     2. carya (feminine, accusative, singular, affix ya) — car carati, rarely ˚te (Subj. carat, 3. pl. carān; perf. cacāra , 2. sg. cacartha, BhP. iv, 28, 52; pl. cerur, &c
+     3. carī (feminine, locative, singular) — (ī), a young woman
+     4. carya (feminine, accusative, singular) — to be practised or performed, Mn. iii, 1
+  7. caramāṇo
+     1. caramāṇa (masculine, nominative, singular, present participle) — car carati, rarely ˚te (Subj. carat, 3. pl. carān; perf. cacāra , 2. sg. cacartha, BhP. iv, 28, 52; pl. cerur, &c
+  8. vyavalokayati
+     1. vyavalokayati (singular, present, 3rd person) — vyavalokayati, rarely ˚te (= Pali voloketi; cf. prec. and next, also vyapalo˚), looks closely (at), examines carefully, in physical or intellectual sense, th…
+     2. vyavalokayat (masculine, locative, singular, affix at) — vyavalokayati, rarely ˚te (= Pali voloketi; cf. prec. and next, also vyapalo˚), looks closely (at), examines carefully, in physical or intellectual sense, th…
+     3. vyavalokayat (neuter, locative, singular, affix at) — 〃
+  9. sma
+     1. sma (indeclinable) — sma, smā, (or ṣma, ṣmā), a particle perhaps originally equivalent to ‘ever’, ‘always’; and later to ‘indeed’, ‘certainly’, ‘verily’, ‘surely’ (it is often us…
+
+[3.2] pañca skandhāḥ, tān ca svabhāvaśūnyān paśyati sma
+  1. pañca
+     1. pañcan (masculine, nominative, plural) — pl. (said to be fr. √ 1. pac, to spread out the hand with its five fingers; nom. acc. pañca; instr. ˚cabhis
+     2. pañcan (neuter, nominative, plural) — 〃
+     3. pañcan (neuter, accusative, plural) — 〃
+     4. pañcan (masculine, accusative, plural) — 〃
+     5. pañca (masculine, nominative, singular) — spread out
+     6. pañca (masculine, vocative, singular) — 〃
+     7. pañcati (singular, imperative, 2nd person) — pac or pañc P. Ā. pacati, ˚te, or pañcati, ˚te, to spread out, make clear or evident, Dhātup. vi, 14 : Caus. -pañcayati, xxxii, 108 See pra-pañcaya
+     8. pañc (masculine, ablative, singular) — pac or pañc P. Ā. pacati, ˚te, or pañcati, ˚te, to spread out, make clear or evident, Dhātup. vi, 14 : Caus. -pañcayati, xxxii, 108 See pra-pañcaya
+     9. pañc (masculine, genitive, singular) — 〃
+     10. pañc (masculine, nominative, plural) — 〃
+  2. skandhāḥ
+     1. skandha (masculine, nominative, plural) — 1 skandha, (= Pali khandha; in mg. 1 = Skt. Lex. id., recorded also in BR once from Bhāg.P. puṇya-s˚, and once from Mbh. 〔12.449〕 = Crit. ed. 〔12.15.26〕, whe…
+     2. skandha (masculine, vocative, plural) — 〃
+     3. skandhā (feminine, nominative, plural) — (ā), a branch
+     4. skandhā (feminine, accusative, plural) — 〃
+     5. skandhā (feminine, vocative, plural) — 〃
+  3. tān
+     1. tad (pronoun, 3rd person, masculine, accusative, plural) — (nom. and acc. sg. of and base in comp. for 2. ta from which latter all the cases of this pron. are formed except nom. sg. sas or sa & sā; instr. pl. tais; V…
+     2. ta (masculine, accusative, plural) — a tail (esp. of a jackal), any tail except that of Bos gaurus
+     3. tān (masculine, nominative, singular) — —
+     4. tān (masculine, vocative, singular) — 〃
+     5. tām (masculine, nominative, singular) — —
+     6. tām (masculine, vocative, singular) — 〃
+  4. ca
+     1. ca (indeclinable) — and; (ca, as in normal Skt. (BR; Speyer, Skt. Synt. 〔§ 441b〕, VSS 〔§ 282〕), is used (1) in sentences where a contrast seems implied, = tu, but: te caivaṃ vācaṃ bh…
+  5. svabhāvaśūnyān
+     1. svabhāvaśūnya (masculine, accusative, plural, compound of sva + bhāva + śūnya) — sva own, one's own, my own, thy own, his own, her; bhāva (√ bhū) becoming, being, existing, occurring, appea; śūnya empty, void (with vājin = ‘a riderless ho…
+     2. svabhāvaśūnya (masculine, ablative, singular, compound of sva + bhāva + śūnya) — 〃
+     3. svabhāvaśūnya (neuter, ablative, singular, compound of sva + bhāva + śūnya) — 〃
+  6. paśyati
+     1. paśyati (singular, present, 3rd person) — dṛś (Pres. forms supplied by √ paś, q.v; pf. P. dadarśa; Ā. dadṛśe
+     2. paśyat (masculine, locative, singular, affix at) — dṛś (Pres. forms supplied by √ paś, q.v; pf. P. dadarśa; Ā. dadṛśe
+     3. paśyat (neuter, locative, singular, affix at) — 〃
+  7. sma
+     1. sma (indeclinable) — sma, smā, (or ṣma, ṣmā), a particle perhaps originally equivalent to ‘ever’, ‘always’; and later to ‘indeed’, ‘certainly’, ‘verily’, ‘surely’ (it is often us…
+
+[4.1] iha śāriputra rūpaṃ śūnyatā, śūnyatā eva rūpam
+  1. iha
+     1. iha (indeclinable) — (fr. pronom. base 3. i), in this place, here
+  2. śāriputra
+     1. śāriputra (masculine, vocative, singular) — Śāriputra (= Pali Sāriputta; also Śāli˚, Śāradvatī-p˚, Śārisuta), of one of Buddhaʼs two chief disciples, the other being (Mahā-)Maudgalyāyana; orig. named U…
+     2. śāriputra (masculine, nominative, singular) — 〃
+     3. śāriputra (neuter, vocative, singular, compound of śāri + putra) — śāri (L. also written śārī or sāri) a partic. bird (= śār; putra (etym. doubtful, perhaps fr. √ 2. puṣ
+  3. rūpaṃ
+     1. rūpa (neuter, nominative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (neuter, accusative, singular) — 〃
+     3. rūpa (masculine, accusative, singular) — 〃
+  4. śūnyatā
+     1. śūnyatā (feminine, nominative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, nominative, plural) — 〃
+     3. śūnyatā (feminine, accusative, plural) — 〃
+     4. śūnyatā (feminine, vocative, plural) — 〃
+  5. śūnyatā
+     1. śūnyatā (feminine, nominative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, nominative, plural) — 〃
+     3. śūnyatā (feminine, accusative, plural) — 〃
+     4. śūnyatā (feminine, vocative, plural) — 〃
+  6. eva
+     1. eva (indeclinable) — indeed; 1 eva after kaścid, has extreme indefinitizing force, some … or other (not only unnamed and unknown, but usually imaginary, as in a parable): kaścid eva puru…
+  7. rūpam
+     1. rūpa (neuter, nominative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (neuter, accusative, singular) — 〃
+     3. rūpa (masculine, accusative, singular) — 〃
+
+[4.2] rūpāt na pṛthak śūnyatā, śūnyatāyā na pṛthag rūpam
+  1. rūpāt
+     1. rūpa (neuter, ablative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (masculine, ablative, singular) — 〃
+  2. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  3. pṛthak
+     1. pṛthak (indeclinable) — (√ pṛth or prath + añc) widely apart, separately, differently, singly, severally, one by one (often repeated)
+  4. śūnyatā
+     1. śūnyatā (feminine, nominative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, nominative, plural) — 〃
+     3. śūnyatā (feminine, accusative, plural) — 〃
+     4. śūnyatā (feminine, vocative, plural) — 〃
+  5. śūnyatāyā
+     1. śūnyatā (feminine, ablative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, genitive, singular) — 〃
+  6. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  7. pṛthag
+     1. pṛthak (indeclinable) — (√ pṛth or prath + añc) widely apart, separately, differently, singly, severally, one by one (often repeated)
+  8. rūpam
+     1. rūpa (neuter, nominative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (neuter, accusative, singular) — 〃
+     3. rūpa (masculine, accusative, singular) — 〃
+
+[4.3] yat rūpaṃ sā śūnyatā, yā śūnyatā tadrūpam
+  1. yat
+     1. yad (pronoun, 3rd person, neuter, nominative, singular) — yad, see following items, also yac ca, yat khalu, yan nu, yan nūna()
+     2. yad (pronoun, 3rd person, neuter, accusative, singular) — 〃
+     3. yad (pronoun, 3rd person, neuter, vocative, singular) — 〃
+     4. yat (neuter, nominative, singular, affix at) — kuta eti (WT enti) ime śūrā(ḥ) SP 〔307.2〕 (vs)
+     5. yat (neuter, accusative, singular, affix at) — 〃
+     6. yat (neuter, vocative, singular, affix at) — 〃
+     7. yat (masculine, nominative, singular) — Ā. (prob. connected with √ yam and orig. meaning, ‘to stretch’, Dhātup. ii, 29) yatate (Ved. and ep. also P. ˚ti; p. yatamāna, yatāna and yatāna; pf. yete, 3…
+     8. yat (neuter, nominative, singular) — 〃
+     9. yat (feminine, nominative, singular) — 〃
+     10. yat (neuter, accusative, singular) — 〃
+  2. rūpaṃ
+     1. rūpa (neuter, nominative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (neuter, accusative, singular) — 〃
+     3. rūpa (masculine, accusative, singular) — 〃
+  3. sā
+     1. tad (pronoun, 3rd person, feminine, nominative, singular) — (nom. and acc. sg. of and base in comp. for 2. ta from which latter all the cases of this pron. are formed except nom. sg. sas or sa & sā; instr. pl. tais; V…
+     2. sīman (feminine, nominative, singular) — (see 2. sī and sītā) a separation or parting of the hair so as to leave a line
+     3. sīman (feminine, nominative, plural) — 〃
+     4. sīman (feminine, accusative, plural) — 〃
+     5. sīman (feminine, vocative, plural) — 〃
+     6. so (indeclinable) — so, indecl. (= Pali sū; c. for su, q.v.) = Skt. svid: kiṃ so … Mv 〔iii.370.1〕 (vs); same vs Pali Jāt. 〔v.141.10〕 kiṃ sū
+     7. sā (feminine, nominative, singular) — of 4. sa, q.v
+     8. sā (feminine, instrumental, singular) — 〃
+     9. sā (feminine, ablative, singular) — 〃
+     10. sā (feminine, genitive, singular) — 〃
+  4. śūnyatā
+     1. śūnyatā (feminine, nominative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, nominative, plural) — 〃
+     3. śūnyatā (feminine, accusative, plural) — 〃
+     4. śūnyatā (feminine, vocative, plural) — 〃
+  5. yā
+     1. yad (pronoun, 3rd person, feminine, nominative, singular) — yad, see following items, also yac ca, yat khalu, yan nu, yan nūna()
+     2. yad (pronoun, 3rd person, feminine, nominative, plural) — 〃
+     3. yad (pronoun, 3rd person, feminine, accusative, plural) — 〃
+     4. yad (pronoun, 3rd person, feminine, vocative, plural) — 〃
+     5. ya (masculine, nominative, plural) — the 1st semivowel (corresponding to the vowels i and ī, and having the sound of the English y, in Bengal usually pronounced j)
+     6. ya (masculine, vocative, plural) — 〃
+     7. yā (feminine, nominative, singular) — (ā), going; a car
+     8. yā (feminine, instrumental, singular) — 〃
+     9. yā (feminine, ablative, singular) — 〃
+     10. yā (feminine, genitive, singular) — 〃
+  6. śūnyatā
+     1. śūnyatā (feminine, nominative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+     2. śūnyatā (feminine, nominative, plural) — 〃
+     3. śūnyatā (feminine, accusative, plural) — 〃
+     4. śūnyatā (feminine, vocative, plural) — 〃
+  7. tadrūpam
+     1. tadrūpa (neuter, nominative, singular, compound of tad + rūpa) — thus shaped, so formed, looking thus, KapS. v, 19 and Jaim. vi, 5, 3 (-tva abstr.); Pāṇ. vii, 3, 86
+     2. tadrūpa (masculine, accusative, singular, compound of tad + rūpa) — 〃
+     3. tadrūpa (neuter, accusative, singular, compound of tad + rūpa) — 〃
+
+[5.1] evam eva vedanāsaṃjñāsaṃskāravijñānāni
+  1. evam
+     1. evam (indeclinable) — (fr. pronom. base e; probably connected with 1. eva), thus, in this way, in such a manner, such, (it is not found in the oldest hymns of the Veda, where its…
+  2. eva
+     1. eva (indeclinable) — indeed; 1 eva after kaścid, has extreme indefinitizing force, some … or other (not only unnamed and unknown, but usually imaginary, as in a parable): kaścid eva puru…
+  3. vedanāsaṃjñāsaṃskāravijñānāni
+     1. vedanāsaṃjñāsaṃskāravijñāna (neuter, nominative, plural, compound of vedanā + saṃjñā + saṃskāra + vijñāna) — vedanā, rarely ˚na (Pali only ˚nā recorded, so usually in Sk; saṃjñā, ifc. Bhvr. -saṃjña (cf. Skt. id; saṃskāra, (= Pali saṃkhāra
+     2. vedanāsaṃjñāsaṃskāravijñāna (neuter, accusative, plural, compound of vedanā + saṃjñā + saṃskāra + vijñāna) — 〃
+     3. vedanāsaṃjñāsaṃskāravijñāna (neuter, vocative, plural, compound of vedanā + saṃjñā + saṃskāra + vijñāna) — 〃
+
+[6.1] ihaṃ śāriputra sarvadharmāḥ śūnyatālakṣaṇā anutpannā aniruddhā amalā na vimalā na ūnā na paripūrṇāḥ
+  1. ihaṃ
+     1. iha (indeclinable) — (fr. pronom. base 3. i), in this place, here
+  2. śāriputra
+     1. śāriputra (masculine, vocative, singular) — Śāriputra (= Pali Sāriputta; also Śāli˚, Śāradvatī-p˚, Śārisuta), of one of Buddhaʼs two chief disciples, the other being (Mahā-)Maudgalyāyana; orig. named U…
+     2. śāriputra (masculine, nominative, singular) — 〃
+     3. śāriputra (neuter, vocative, singular, compound of śāri + putra) — śāri (L. also written śārī or sāri) a partic. bird (= śār; putra (etym. doubtful, perhaps fr. √ 2. puṣ
+  3. sarvadharmāḥ
+     1. sarvadharma (masculine, nominative, plural, compound of sarva + dharma) — sarva (Skt.), all; 2 dharma, normally as in Skt
+     2. sarvadharma (masculine, vocative, plural, compound of sarva + dharma) — 〃
+     3. sarvadharma (feminine, nominative, plural, compound of sarva + dharma) — 〃
+     4. sarvadharma (feminine, accusative, plural, compound of sarva + dharma) — 〃
+     5. sarvadharma (feminine, vocative, plural, compound of sarva + dharma) — 〃
+  4. śūnyatālakṣaṇā
+     1. śūnyatālakṣaṇa (masculine, nominative, plural, compound of śūnyatā + lakṣaṇa) — śūnyatā (Pali suññatā; lakṣaṇa, nt., mark (Skt.)
+     2. śūnyatālakṣaṇa (feminine, nominative, singular, compound of śūnyatā + lakṣaṇa) — 〃
+     3. śūnyatālakṣaṇa (feminine, nominative, plural, compound of śūnyatā + lakṣaṇa) — 〃
+     4. śūnyatālakṣaṇa (feminine, accusative, plural, compound of śūnyatā + lakṣaṇa) — 〃
+     5. śūnyatālakṣaṇa (masculine, vocative, plural, compound of śūnyatā + lakṣaṇa) — 〃
+     6. śūnyatālakṣaṇa (feminine, vocative, plural, compound of śūnyatā + lakṣaṇa) — 〃
+  5. anutpannā
+     1. anutpanna (masculine, nominative, plural, past participle, compound of na + utpanna) — unborn, unproduced
+     2. anutpanna (feminine, nominative, singular, past participle, compound of na + utpanna) — 〃
+     3. anutpanna (feminine, nominative, plural, past participle, compound of na + utpanna) — 〃
+     4. anutpanna (feminine, accusative, plural, past participle, compound of na + utpanna) — 〃
+     5. anutpanna (masculine, vocative, plural, past participle, compound of na + utpanna) — 〃
+     6. anutpanna (feminine, vocative, plural, past participle, compound of na + utpanna) — 〃
+  6. aniruddhā
+     1. aniruddha (masculine, nominative, plural, past participle, compound of na + niruddha) — unobstructed, ungovernable, self-willed
+     2. aniruddha (feminine, nominative, singular, past participle, compound of na + niruddha) — 〃
+     3. aniruddha (feminine, nominative, plural, past participle, compound of na + niruddha) — 〃
+     4. aniruddha (feminine, accusative, plural, past participle, compound of na + niruddha) — 〃
+     5. aniruddha (masculine, vocative, plural, past participle, compound of na + niruddha) — 〃
+     6. aniruddha (feminine, vocative, plural, past participle, compound of na + niruddha) — 〃
+  7. amalā
+     1. amala (masculine, nominative, plural, compound of na + mala) — spotless, stainless, clean, pure, shining
+     2. amala (feminine, nominative, singular, compound of na + mala) — 〃
+     3. amala (feminine, nominative, plural, compound of na + mala) — 〃
+     4. amala (feminine, accusative, plural, compound of na + mala) — 〃
+     5. amala (masculine, vocative, plural, compound of na + mala) — 〃
+     6. amala (feminine, vocative, plural, compound of na + mala) — 〃
+     7. amalā (feminine, nominative, singular, compound of na + malā) — (amarā, q.v.) the umbilical cord
+     8. amalā (feminine, nominative, plural, compound of na + malā) — 〃
+     9. amalā (feminine, accusative, plural, compound of na + malā) — 〃
+     10. amalā (feminine, vocative, plural, compound of na + malā) — 〃
+  8. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  9. vimalā
+     1. vimala (masculine, nominative, plural) — stainless, spotless, clean, bright, pure; Kāv. &c
+     2. vimala (feminine, nominative, singular) — 〃
+     3. vimala (feminine, nominative, plural) — 〃
+     4. vimala (feminine, accusative, plural) — 〃
+     5. vimala (masculine, vocative, plural) — 〃
+     6. vimala (feminine, vocative, plural) — 〃
+     7. vimalā (feminine, nominative, singular) — a species of Opuntia
+     8. vimalā (feminine, nominative, plural) — 〃
+     9. vimalā (feminine, accusative, plural) — 〃
+     10. vimalā (feminine, vocative, plural) — 〃
+  10. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  11. ūnā
+     1. ūna (masculine, nominative, plural) — (√ av, Uṇ. iii, 2; ? cf. Zd. ūna), wanting, deficient, defective, short of the right quantity, less than the right number, not sufficient
+     2. ūna (feminine, nominative, singular) — 〃
+     3. ūna (feminine, nominative, plural) — 〃
+     4. ūna (masculine, vocative, plural) — 〃
+     5. ūna (feminine, vocative, plural) — 〃
+     6. ūn (masculine, instrumental, singular) — —
+  12. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  13. paripūrṇāḥ
+     1. paripūrṇa (masculine, nominative, plural) — quite full
+     2. paripūrṇa (feminine, nominative, plural) — 〃
+     3. paripūrṇa (feminine, accusative, plural) — 〃
+     4. paripūrṇa (masculine, vocative, plural) — 〃
+     5. paripūrṇa (feminine, vocative, plural) — 〃
+
+[6.2] tasmāt śāriputra śūnyatāyāṃ na rūpam, na vedanā, na saṃjñā, na saṃskārāḥ, na vijñānāni
+  1. tasmāt
+     1. tasmāt (indeclinable) — (abl. of 2. ta) from that, on that account, therefore (correlative of yad, yasmāt)
+  2. śāriputra
+     1. śāriputra (masculine, vocative, singular) — Śāriputra (= Pali Sāriputta; also Śāli˚, Śāradvatī-p˚, Śārisuta), of one of Buddhaʼs two chief disciples, the other being (Mahā-)Maudgalyāyana; orig. named U…
+     2. śāriputra (masculine, nominative, singular) — 〃
+     3. śāriputra (neuter, vocative, singular, compound of śāri + putra) — śāri (L. also written śārī or sāri) a partic. bird (= śār; putra (etym. doubtful, perhaps fr. √ 2. puṣ
+  3. śūnyatāyāṃ
+     1. śūnyatā (feminine, locative, singular) — (Pali suññatā; in Pali an adj. suññata seems to have developed, see s.v. apraṇihita, but not in BHS as far as I know), emptiness, void, vacuité (S. Lévi, LaV…
+  4. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  5. rūpam
+     1. rūpa (neuter, nominative, singular) — used as quasi-suffix, in emphasizing sense prescribed by Pāṇ. 〔5.3.66〕 praśaṃsāyāṃ rūpam: ko nāma śaktaḥ pratikartu tubhyam udyuktarūpo bahukalpakoṭyaḥ SP 〔1…
+     2. rūpa (neuter, accusative, singular) — 〃
+     3. rūpa (masculine, accusative, singular) — 〃
+  6. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  7. vedanā
+     1. vedanā (feminine, nominative, singular) — vedanā, rarely ˚na (Pali only ˚nā recorded, so usually in Skt. in this mg. but rarely ˚na), feeling, sensation: as in Pali there are three, e.g. Mvy 〔1913〕,…
+     2. vedanā (feminine, nominative, plural) — 〃
+     3. vedanā (feminine, accusative, plural) — 〃
+     4. vedanā (feminine, vocative, plural) — 〃
+  8. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  9. saṃjñā
+     1. saṃjñā (feminine, nominative, singular) — saṃjñā, ifc. Bhvr. -saṃjña (cf. Skt. id; the Skt. mgs. sign, signal, and name, are also BHS; note esp. vaidya-saṃjñāṃ ghoṣayitvā Divy 〔109.21〕, proclaiming t…
+     2. saṃjñā (feminine, instrumental, singular) — 〃
+     3. saṃjñā (feminine, ablative, singular) — 〃
+     4. saṃjñā (feminine, genitive, singular) — 〃
+     5. saṃjñā (feminine, vocative, singular) — 〃
+     6. saṃjñā (feminine, nominative, plural) — 〃
+     7. saṃjñā (feminine, accusative, plural) — 〃
+     8. saṃjñā (feminine, vocative, plural) — 〃
+     9. saṃjña (feminine, nominative, singular) — saṃjña, ifc. Bhvr. = saṃjñā, q.v
+     10. saṃjña (masculine, nominative, plural) — 〃
+  10. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  11. saṃskārāḥ
+     1. saṃskāra (masculine, nominative, plural) — saṃskāra, (= Pali saṃkhāra; both mgs. clearly foreshadowed in Skt., but here technically specialized), (1) usually pl., predisposition(s), the effect of past…
+     2. saṃskāra (masculine, vocative, plural) — 〃
+  12. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  13. vijñānāni
+     1. vijñāna (neuter, nominative, plural) — vijñāna, nt. (in mgs. 3—5 = Pali viññāna; orig. in Skt., practical knowledge, opp. to jñāna, theoretical knowledge, see Edgerton, Festschrift Winternitz, 〔21…
+     2. vijñāna (neuter, accusative, plural) — 〃
+     3. vijñāna (neuter, vocative, plural) — 〃
+
+[6.3] na cakṣuḥśrotraghrāṇajihvākāyamanāṃsi, na rūpaśabdagandharasaspraṣṭavyadharmāḥ
+  1. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  2. cakṣuḥśrotraghrāṇajihvākāyamanāṃsi
+     1. cakṣuḥśrotraghrāṇajihvākāyamanas (neuter, nominative, plural, compound of cakṣus + śrotra + ghrāṇa + jihvā + kāya + manas) — cakṣus, in pañca-c˚ (= Pali pañca-cakkhu), the five superior; śrotra the organ of hearing, ear, auricle; ghrāṇa (viii, 2, 56) smelled
+     2. cakṣuḥśrotraghrāṇajihvākāyamanas (neuter, accusative, plural, compound of cakṣus + śrotra + ghrāṇa + jihvā + kāya + manas) — 〃
+     3. cakṣuḥśrotraghrāṇajihvākāyamanas (neuter, vocative, plural, compound of cakṣus + śrotra + ghrāṇa + jihvā + kāya + manas) — 〃
+  3. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  4. rūpaśabdagandharasaspraṣṭavyadharmāḥ
+     1. rūpaśabdagandharasaspraṣṭavyadharma (masculine, nominative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — rūpa used as quasi-suffix, in emphasizing sense prescribed; śabda, nt. (regularly; gandha as, smell, odour (nine kinds are enumerated, viz
+     2. rūpaśabdagandharasaspraṣṭavyadharma (masculine, vocative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — 〃
+     3. rūpaśabdagandharasaspraṣṭavyadharma (feminine, nominative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — 〃
+     4. rūpaśabdagandharasaspraṣṭavyadharma (feminine, accusative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — 〃
+     5. rūpaśabdagandharasaspraṣṭavyadharma (feminine, vocative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — 〃
+
+[6.4] na cakṣurdhātuḥ yāvat na manodhātuḥ
+  1. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  2. cakṣurdhātuḥ
+     1. cakṣurdhātu (masculine, nominative, singular, compound of cakṣus + dhātu) — cakṣus, in pañca-c˚ (= Pali pañca-cakkhu), the five superior; dhātu, or (nt. forms occur rarely
+  3. yāvat
+     1. yāvat (indeclinable) — yāvat, yāva, (1) (= Pali yāva, Vin. 〔ii.196.5〕 yāva pāpo ayaṃ Devadatto; see also Childers s.v.), how (exclamatory) … ! Skt. would use an interrog., not rel; …
+  4. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  5. manodhātuḥ
+     1. manodhātu (masculine, nominative, singular, compound of manas + dhātu) — the sphere of the mind or intellect (with
+
+[7.1] na vidyā na avidyā na vidyākṣayo na avidyākṣayo yāvat na jarāmaraṇaṃ na jarāmaraṇakṣayo na duḥkhasamudayanirodhamārgā na jñānaṃ na prāptitvam
+  1. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  2. vidyā
+     1. vidyā (feminine, nominative, singular) — Sādh 〔502.8〕; so also in Skt., see BR s.v. 3.)
+     2. vidyā (feminine, nominative, plural) — 〃
+     3. vidyā (feminine, accusative, plural) — 〃
+     4. vidyā (feminine, vocative, plural) — 〃
+     5. vetti (singular, optative, 2nd person) — vid P. (Dhātup. xxiv, 56) vetti (vidmahe; vedati, ˚te
+     6. vindati (singular, benedictive, 2nd person) — vid P. (Dhātup. xxiv, 56) vetti (vidmahe; vedati, ˚te
+     7. vetti (singular, benedictive, 2nd person) — vid P. (Dhātup. xxiv, 56) vetti (vidmahe; vedati, ˚te
+     8. vidyā (masculine, nominative, singular, affix ya) — vid P. (Dhātup. xxiv, 56) vetti (vidmahe; vedati, ˚te
+     9. vidyā (feminine, nominative, singular, affix ya) — 〃
+     10. vidyā (neuter, vocative, singular, affix ya) — 〃
+  3. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  4. avidyā
+     1. avidyā (feminine, nominative, singular) — avidyā, ignorance, occurs in Mv 〔ii.99.10〕 (text without v.l.) in the place of abhidhyā in a list of the 10 karmapatha; certainly in some sense secondary and…
+     2. avidyā (feminine, nominative, plural) — 〃
+     3. avidyā (feminine, accusative, plural) — 〃
+     4. avidyā (feminine, vocative, plural) — 〃
+     5. avidya (feminine, nominative, singular, compound of na + vidya) — unlearned, unwise, Mn. ix, 205, &c
+     6. avidya (masculine, nominative, plural, compound of na + vidya) — 〃
+     7. avidya (feminine, nominative, plural, compound of na + vidya) — 〃
+     8. avidya (feminine, accusative, plural, compound of na + vidya) — 〃
+     9. avidya (masculine, vocative, plural, compound of na + vidya) — 〃
+     10. avidya (feminine, vocative, plural, compound of na + vidya) — 〃
+  5. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  6. vidyākṣayo
+     1. vidyākṣaya (masculine, nominative, singular, compound of vidyā + kṣaya) — (Vidyā, of a goddess: Sādh 〔502.8〕; kṣaya, (as in Skt., and Pali khaya), exhaustion, perishin
+  7. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  8. avidyākṣayo
+     1. avidyākṣaya (masculine, nominative, singular, compound of avidyā + kṣaya) — avidyā, ignorance, occurs in Mv 〔ii.99.10〕 (text without v.l; kṣaya, (as in Skt., and Pali khaya), exhaustion, perishin
+  9. yāvat
+     1. yāvat (indeclinable) — yāvat, yāva, (1) (= Pali yāva, Vin. 〔ii.196.5〕 yāva pāpo ayaṃ Devadatto; see also Childers s.v.), how (exclamatory) … ! Skt. would use an interrog., not rel; …
+  10. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  11. jarāmaraṇaṃ
+     1. jarāmaraṇa (neuter, nominative, singular, compound of jarā + maraṇa) — jarā the act of becoming old, old age; maraṇa, as (?), and ˚ṇā, death (otherwise nt.): in LV
+     2. jarāmaraṇa (neuter, accusative, singular, compound of jarā + maraṇa) — 〃
+     3. jarāmaraṇa (masculine, accusative, singular, compound of jarā + maraṇa) — 〃
+  12. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  13. jarāmaraṇakṣayo
+     1. jarāmaraṇakṣaya (masculine, nominative, singular, compound of jarā + maraṇa + kṣaya) — jarā the act of becoming old, old age; maraṇa, as (?), and ˚ṇā, death (otherwise nt.): in LV; kṣaya, (as in Skt., and Pali khaya), exhaustion, perishin
+  14. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  15. duḥkhasamudayanirodhamārgā
+     1. duḥkhasamudayanirodhamārga (masculine, nominative, plural, compound of duḥkha + samudaya + nirodha + mārga) — duḥkha (according to grammarians properly written du; samudaya, (rarely nt. in Mv, 〔ii.138.4〕; nirodha, (= Skt. and Pali id.), suppression
+     2. duḥkhasamudayanirodhamārga (masculine, vocative, plural, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     3. duḥkhasamudayanirodhamārga (feminine, nominative, singular, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     4. duḥkhasamudayanirodhamārga (neuter, vocative, singular, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     5. duḥkhasamudayanirodhamārga (feminine, nominative, plural, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     6. duḥkhasamudayanirodhamārga (feminine, accusative, plural, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     7. duḥkhasamudayanirodhamārga (feminine, vocative, plural, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+     8. duḥkhasamudayanirodhamārga (masculine, nominative, singular, compound of duḥkha + samudaya + nirodha + mārga) — 〃
+  16. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  17. jñānaṃ
+     1. jñāna (neuter, nominative, singular) — jñāna, nt. (= Skt; Pali ñāṇa), knowledge; for distinction from vijñāna see the latter
+     2. jñāna (neuter, accusative, singular) — 〃
+  18. na
+     1. na (indeclinable) — 1 na, pronoun (Pali id.) = ena, see 〔§ 21.48〕
+  19. prāptitvam
+     1. prāptitva (neuter, nominative, singular, affix tva) — the state of being prāpti advent, occurrence
+     2. prāptitva (neuter, accusative, singular, affix tva) — 〃
+
+[8.1] bodhisattvasya prajñāpāramitām āśritya viharati cittāvaraṇaḥ
+  1. bodhisattvasya
+     1. bodhisattva (masculine, genitive, singular) — (= Pali ˚satta), person destined for enlightenment; Mvy 〔625〕, followed by list of standard epithets of such persons incl. …
+  2. prajñāpāramitām
+     1. prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — perfection in wisdom
+  3. āśritya
+     1. āśrayati (absolutive) — ā-√ śri P. -śrayati, to affix; to apply anything; to join
+  4. viharati
+     1. viharati (singular, present, 3rd person) — viharati, rarely ˚te (perh. c.), (= Pali id.) lives, dwells, spends oneʼs time, in very general sense: usually = Tib. gnas (pa), e.g. Mvy 〔1478 ff.〕; sarve s…
+     2. viharat (masculine, locative, singular, affix at) — viharati, rarely ˚te (perh. c.), (= Pali id.) lives, dwells, spends oneʼs time, in very general sense: usually = Tib. gnas (pa), e.g. Mvy 〔1478 ff.〕; sarve s…
+     3. viharat (neuter, locative, singular, affix at) — 〃
+  5. cittāvaraṇaḥ
+     1. cittāvaraṇa (masculine, nominative, singular, compound of citta + āvaraṇa) — 1 citta (= Pali id., also citra, = AMg. citta, = Skt. caitra; āvaraṇa, nt. (= Pali id
+
+[8.2] cittāvaraṇana astitvāt atrasto viparyāsātikrānto niṣṭhanirvāṇaḥ
+  1. cittāvaraṇana
+     1. cittāvaraṇanā (neuter, nominative, singular, compound of citta + avara + nanā) — 1 citta (= Pali id., also citra, = AMg. citta, = Skt. caitra; avara, , a high number: Mvy 〔7708〕, or nt. 〔7834〕, in the; nanā familiar expression for ‘mother’
+     2. cittāvaraṇanā (neuter, accusative, singular, compound of citta + avara + nanā) — 〃
+     3. cittāvaraṇanā (neuter, vocative, singular, compound of citta + avara + nanā) — 〃
+  2. astitvāt
+     1. astitva (neuter, ablative, singular, affix tva) — id., ib
+  3. atrasto
+     1. atrasto (masculine, nominative, singular, past participle, compound of na + trasta) — not 2. tras trasati, trasyati (MBh. &c; ep. also Ā; pf. 3. tatrasur  or tresur  Pāṇ. vi, 4, 124) to tremble, quiver, be afraid of (abl. gen., rarely instr.)
+     2. atrasta (masculine, nominative, singular, past participle, compound of na + trasta) — atrasta, atrāsa, --trasnu a.  Not afraid, fearless; jugopātmānamatrastaḥ R. 1. 21
+  4. viparyāsātikrānto
+     1. viparyāsātikrānta (masculine, nominative, singular, past participle, compound of viparyāsa + atikrānta) — vi-paryāsa overturning, overthrow, upsetting (of a car); atikrānta, adj. (ppp.), surpassing, wonderful, (specifically
+  5. niṣṭhanirvāṇaḥ
+     1. niṣṭhanirvāṇa (masculine, nominative, singular, compound of niṣṭha + nirvāṇa) — (in some senses = or w.r. for niḥ + stha) bein; blown or put out, extinguished (as a lamp or
+
+[8.3] tryadhvavyavasthitāḥ sarvabuddhāḥ prajñāpāramitām āśritya anuttarāṃ samyaksaṃbodhim abhisaṃbuddhāḥ
+  1. tryadhvavyavasthitāḥ
+     1. tryadhvavyavasthita (masculine, nominative, plural, past participle, compound of tryadhva + vyavasthita) — tryadhva(), also (in vss, c.), triyadhva(), in comp., of; vyavasthita (in this mg. Pali vavatthita, not recorded in Sk
+     2. tryadhvavyavasthita (feminine, nominative, plural, past participle, compound of tryadhva + vyavasthita) — 〃
+     3. tryadhvavyavasthita (feminine, accusative, plural, past participle, compound of tryadhva + vyavasthita) — 〃
+     4. tryadhvavyavasthita (masculine, vocative, plural, past participle, compound of tryadhva + vyavasthita) — 〃
+     5. tryadhvavyavasthita (feminine, vocative, plural, past participle, compound of tryadhva + vyavasthita) — 〃
+  2. sarvabuddhāḥ
+     1. sarvabuddha (masculine, nominative, plural, compound of sarva + buddha) — in comp
+     2. sarvabuddha (feminine, nominative, plural, compound of sarva + buddha) — 〃
+     3. sarvabuddha (feminine, accusative, plural, compound of sarva + buddha) — 〃
+     4. sarvabuddha (masculine, vocative, plural, compound of sarva + buddha) — 〃
+     5. sarvabuddha (feminine, vocative, plural, compound of sarva + buddha) — 〃
+  3. prajñāpāramitām
+     1. prajñāpāramitā (feminine, accusative, singular, compound of prajñā + pāramitā) — perfection in wisdom
+  4. āśritya
+     1. āśrayati (absolutive) — ā-√ śri P. -śrayati, to affix; to apply anything; to join
+  5. anuttarāṃ
+     1. anuttara (feminine, accusative, singular, compound of na + uttara) — anuttara, adj. (= Pali id; cf. sottara; Skt. in this sense only Lex., replaced by anuttama, which has had its ending assimilated to superlatives owing to the…
+  6. samyaksaṃbodhim
+     1. samyaksaṃbodhi (feminine, accusative, singular, compound of samyak + saṃbodhi) — samyak—sambodha, and samyak—sambo˚dhi, complete enlightenment, ib
+  7. abhisaṃbuddhāḥ
+     1. abhisambuddha (masculine, nominative, plural) — deeply versed in MBh. iii, 12515
+     2. abhisambuddha (feminine, nominative, plural) — 〃
+     3. abhisambuddha (feminine, accusative, plural) — 〃
+     4. abhisambuddha (masculine, vocative, plural) — 〃
+     5. abhisambuddha (feminine, vocative, plural) — 〃
+
+[9.1] tasmāt jñātavyaḥ prajñāpāramitāmahāmantro mahāvidyāmantro anuttaramantro asamasamamantraḥ sarvaduḥkhapraśamanaḥ satyamamithyatvāt prajñāpāramitāyām ukto mantraḥ
+  1. tasmāt
+     1. tasmāt (indeclinable) — (abl. of 2. ta) from that, on that account, therefore (correlative of yad, yasmāt)
+  2. jñātavyaḥ
+     1. jñātavya (masculine, nominative, singular, affix tavya) — jñā P. Ā. jānāti, ˚nīte (cf. Pāṇ. i, 3, 76; Subj. ˚nāt; Impv. ˚nītāt, 2. sg. ˚nīhi, once irr. jña, BhP. x, 89, 46
+  3. prajñāpāramitāmahāmantro
+     1. prajñāpāramitāmahāmantra (masculine, nominative, singular, compound of prajñā + pāramitā + mahā + mantra) — prajñā (Skt., and Pali paññā), knowledge: three kinds, śruta; pāramitā (= Pali id., to prec. plus -tā; mahā (ā), a cow
+  4. mahāvidyāmantro
+     1. mahāvidyāmantra (masculine, nominative, singular, compound of mahā + vidyā + mantra) — mahā (ā), a cow; (Vidyā, of a goddess: Sādh 〔502.8〕; mantra (rarely
+  5. anuttaramantro
+     1. anuttaramantra (masculine, nominative, singular, compound of na + uttara + mantra) — not; uttara (compar. fr. 1. ud; mantra (rarely
+  6. asamasamamantraḥ
+     1. asamasamamantra (masculine, nominative, singular, compound of na + sama + sama + mantra) — not; (sama, adj., only as in Skt; (sama, adj., only as in Skt
+  7. sarvaduḥkhapraśamanaḥ
+     1. sarvaduḥkhapraśamana (masculine, nominative, singular, compound of sarva + duḥkha + praśamana) — sarva (Skt.), all; duḥkha (according to grammarians properly written du; tranquillizing, pacifying, curing, healing
+  8. satyamamithyatvāt
+     1. satyamamithyatva (neuter, ablative, singular, compound of sat + yama + mithyatva) — sat (pr. p. of √ 1. as) being, existing, occurrin; yama a rein, curb, bridle; mithyatva = (Skt.) mithyātva, see ˚tva-niyata and s.v. rāśi
+     2. satyamamithyatva (masculine, ablative, singular, compound of sat + yama + mithyatva) — 〃
+  9. prajñāpāramitāyām
+     1. prajñāpāramitā (feminine, locative, singular, compound of prajñā + pāramitā) — perfection in wisdom
+  10. ukto
+     1. ukta (masculine, nominative, singular, past participle) — ukta, uttered, said, spoken
+  11. mantraḥ
+     1. mantra (masculine, nominative, singular) — (rarely; ifc. (ā). ), ‘instrument of thought’, speech, sacred text or speech, a prayer or song of praise
+     2. mantr (masculine, ablative, singular) — (properly a Nom. fr. mantra, p. 785, col. 3), Ā. (Dhātup. xxxiii, 6) mantrayate (rarely P. ˚ti; Subj. mantrayaithe, ˚te, Pāṇ. iii, 4, 95; Pot. mantrayīta
+     3. mantr (masculine, genitive, singular) — 〃
+     4. mantr (masculine, nominative, plural) — 〃
+     5. mantr (masculine, accusative, plural) — 〃
+     6. mantr (masculine, vocative, plural) — 〃
+
+[9.2] tadyathā gate gate pāragate pārasaṃgate bodhi svāhā
+  1. tadyathā
+     1. tadyathā (indeclinable, compound of tad + yathā) — tad-yathā, tad-yathāpi (nāma), tad-yathedaṃ; see s.vv. yathāpi (nāma), sayyathīdaṃ. The simple tadyathā occurs in Skt. as well as in BHS: Mv 〔i.55.13〕; 〔56.8…
+  2. gate
+     1. gata (feminine, vocative, singular, past participle) — gacchati, seems to be used in the sense of Skt. tiṣṭhati, vartate, exists, carries on, or substantially this, in Mv 〔i.22.11〕 (gharakehi) oruddhā chinna-īryā…
+     2. gata (masculine, locative, singular, past participle) — 〃
+     3. gata (neuter, locative, singular, past participle) — 〃
+     4. gata (neuter, nominative, dual, past participle) — 〃
+     5. gata (feminine, nominative, dual, past participle) — 〃
+     6. gata (neuter, accusative, dual, past participle) — 〃
+     7. gata (feminine, accusative, dual, past participle) — 〃
+     8. gata (neuter, vocative, dual, past participle) — 〃
+     9. gata (feminine, vocative, dual, past participle) — 〃
+     10. gati (feminine, vocative, singular) — gati, , (1) (= Pali id.) state of existence into which rebirth is possible; destiny, (future) state. As in Pali, there are normally five: hell (naraka, niray…
+  3. gate
+     1. gata (feminine, vocative, singular, past participle) — gacchati, seems to be used in the sense of Skt. tiṣṭhati, vartate, exists, carries on, or substantially this, in Mv 〔i.22.11〕 (gharakehi) oruddhā chinna-īryā…
+     2. gata (masculine, locative, singular, past participle) — 〃
+     3. gata (neuter, locative, singular, past participle) — 〃
+     4. gata (neuter, nominative, dual, past participle) — 〃
+     5. gata (feminine, nominative, dual, past participle) — 〃
+     6. gata (neuter, accusative, dual, past participle) — 〃
+     7. gata (feminine, accusative, dual, past participle) — 〃
+     8. gata (neuter, vocative, dual, past participle) — 〃
+     9. gata (feminine, vocative, dual, past participle) — 〃
+     10. gati (feminine, vocative, singular) — gati, , (1) (= Pali id.) state of existence into which rebirth is possible; destiny, (future) state. As in Pali, there are normally five: hell (naraka, niray…
+  4. pāragate
+     1. pāragata (feminine, vocative, singular, compound of pāra + gata) — pāragata, adj. (= Pali id; Skt. pāraga; Skt. ˚gata in lit. mg., of a river, Ind. Spr. 〔1047〕, and in Jain Lex. = an arhant or Tīrthaṃkara), gone to the farth…
+     2. pāragata (masculine, locative, singular, compound of pāra + gata) — 〃
+     3. pāragata (neuter, locative, singular, compound of pāra + gata) — 〃
+     4. pāragata (neuter, nominative, dual, compound of pāra + gata) — 〃
+     5. pāragata (feminine, nominative, dual, compound of pāra + gata) — 〃
+     6. pāragata (neuter, accusative, dual, compound of pāra + gata) — 〃
+     7. pāragata (feminine, accusative, dual, compound of pāra + gata) — 〃
+     8. pāragata (neuter, vocative, dual, compound of pāra + gata) — 〃
+     9. pāragata (feminine, vocative, dual, compound of pāra + gata) — 〃
+     10. pāragati (feminine, vocative, singular, compound of pāra + gati) — going through, reading, studying
+  5. pārasaṃgate
+     1. pārasaṃgata (feminine, vocative, singular, past participle, compound of pāra + saṃgata) — pāra (fr. √ pṛ; saṃgata, adj. (ppp. of Skt. sam-gam-), in saṃgatabhrū LV 〔10
+     2. pārasaṃgata (masculine, locative, singular, past participle, compound of pāra + saṃgata) — 〃
+     3. pārasaṃgata (neuter, locative, singular, past participle, compound of pāra + saṃgata) — 〃
+     4. pārasaṃgata (neuter, nominative, dual, past participle, compound of pāra + saṃgata) — 〃
+     5. pārasaṃgata (feminine, nominative, dual, past participle, compound of pāra + saṃgata) — 〃
+     6. pārasaṃgata (neuter, accusative, dual, past participle, compound of pāra + saṃgata) — 〃
+     7. pārasaṃgata (feminine, accusative, dual, past participle, compound of pāra + saṃgata) — 〃
+     8. pārasaṃgata (neuter, vocative, dual, past participle, compound of pāra + saṃgata) — 〃
+     9. pārasaṃgata (feminine, vocative, dual, past participle, compound of pāra + saṃgata) — 〃
+  6. bodhi
+     1. bodhi (feminine, vocative, singular) — (in mgs. 1—3 = Pali id.), (1) (in this sense regularly , as in Pali, when modifiers determine gender; hardly used at all in Skt. except Jain Skt., rarely Skt…
+     2. bodhin (neuter, nominative, singular) — (ifc.) intent upon, careful of MārkP
+     3. bodhin (neuter, accusative, singular) — 〃
+     4. bodhin (neuter, vocative, singular) — 〃
+     5. bodh (masculine, locative, singular) — —
+  7. svāhā
+     1. svāhā (indeclinable) — (prob. fr. 5. su and √ ah; cf. dur-āhā) hail! hail to! may a blessing rest on! (with dat; an exclamation used in making oblations to the gods
+
+[10.1] iti prajñāpāramitāhṛdayasūtraṃ samāptam
+  1. iti
+     1. iti (indeclinable) — ityai (dat.) See √ i above
+  2. prajñāpāramitāhṛdayasūtraṃ
+     1. prajñāpāramitāhṛdayasūtra (neuter, nominative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — prajñā (Skt., and Pali paññā), knowledge: three kinds, śruta; pāramitā (= Pali id., to prec. plus -tā; hṛdaya (ifc. (ā). ) the heart (or region of the heart as
+     2. prajñāpāramitāhṛdayasūtra (neuter, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+     3. prajñāpāramitāhṛdayasūtra (masculine, accusative, singular, compound of prajñā + pāramitā + hṛdaya + sūtra) — 〃
+  3. samāptam
+     1. samāpta (neuter, nominative, singular, past participle) — sam-√ āp P. -āpnoti, to acquire or obtain completely, gain; MBh. &c; to accomplish, fulfil
+     2. samāpta (masculine, accusative, singular, past participle) — 〃
+     3. samāpta (neuter, accusative, singular, past participle) — 〃
+
+Rules:
+1. For every word choose the candidate whose grammatical form the sentence requires: an adjective or participle agrees with its noun in gender, number and case; the verb's person and number are its subject's; a locative absolute takes the locative participle. A word in the accusative is the object of its verb or participle and never the subject of the sentence. First write that form in "form", in the words the candidate list uses (gender, case and number; or tense, person and number for a verb); then give in "parse" the number of the candidate that has exactly that form, read from that word's own list. Work through the words once, in order, and draft nothing twice.
+2. The gloss renders only that word in that form, in one to four English words (more for a compound of several members), with the preposition the case needs where English needs one ("by me", "in the night", "of the week"), and no explanation; Australian spelling. The preposition belongs to the word that carries the case, never to its neighbour ("gift", then "to the monk"; not "gift to", then "the monk"); a nominative or an accusative takes none. Add nothing from outside the word: no "is" or "are", no joining word that belongs to the sentence, nothing of a neighbouring word; an indeclinable is glossed by its own meaning, never by a verb. Inside a compound, the words that relate its members (of, by, in, and) are part of its gloss. A compound's gloss renders every member, in English order, never as a string of hyphenated words. Words that differ only in a prefix get different glosses.
+3. Honorifics, the names of persons and places, the titles of persons and customary forms of address must NOT be translated: in the word glosses leave each untranslated as it stands in the text (e.g. Bhagavān, bhikṣavaḥ, āyuṣmān, bhadanta, Śāriputra, Maitreya; never 'the Blessed One', 'venerable', 'venerable sir', 'O monks', 'monks', etc.). Names stay in their Sanskrit stem form. A vocative that describes the one addressed is written as the next rule says. Everything else is translated: the title of a text, the name of a teaching or of a formula, and every compound, member by member.
+4. Every word of address (a word in the vocative case) is written in one of two ways only: a name, a title, a kinship word or a customary form of address as the bare Sanskrit word; any other vocative, one that describes the one addressed, as `source-word` (English), like `anagha` (faultless one), where the backticks hold the Sanskrit word copied letter for letter as it stands and the parentheses hold the English, never the reverse. Never turn a word of address into plain English, a relative clause or square brackets, and never supply words such as '[you who are]'; its word gloss is the English alone.
+5. These technical terms take these glosses, also where the term is a member of a compound, and for no other word that merely contains or resembles it (a word that is not in this list is glossed from its candidates): avidyā = ignorance; saṃskāra = mental construction; vijñāna = consciousness; vedanā = feeling; jarāmaraṇa = ageing and death; duḥkha = dissatisfaction; nirodha = cessation; samudaya = origin; niṣṭhanirvāṇa = final extinguishment; skandha = collection; bodhi = awakening; samyaksaṃbodhi = perfect awakening; mārga = path; sarvajña = All Knowing; citta = mind; saṃjñā = apperception; rūpa = form; ārya = liberated; dhātu = component; śūnyatā = emptiness; śūnya = empty; bodhisattva = bodhisattva; lakṣaṇa = characteristic; mantra = incantation; vidyā = knowledge; prajñāpāramitā = perfection of wisdom; sma = (past); svabhāva = intrinsic nature; viparyāsa = distortion; jñāna = knowledge; buddha = Buddha.
+
+Answer with JSON only: one entry per numbered sentence above, and in it one entry per numbered word, in this form: {"units": [{"n": "0.1", "words": [{"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 2, "gloss": "thus"}, {"n": 2, "word": "mayā", "form": "pronoun, 1st person, instrumental, singular", "parse": 1, "gloss": "by me"}]}]}

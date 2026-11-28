@@ -1,0 +1,14 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/mahāyānasūtra/catuṣpariṣat sūtram.md
+stage 1: 4 block(s) [0.1…3.12]
+   call 001 stage1: answered after 118 s, 6930 characters
+stage 2: 39 unit(s) [0.1…3.12]
+   call 002 stage2: answered after 247 s, 59916 characters
+stage 3: the free translation's own words for 39 sentence(s) [0.1…3.12]
+   call 003 stage3.copy: answered after 80 s, 7102 characters
+stage 3: edit pass 1, 37 sentence(s) [0.1…3.12]
+   call 004 stage3: answered after 129 s, 911 characters
+   call 005 stage3.judge: answered after 50 s, 26 characters
+stage 3: edit pass 2, 11 sentence(s) [0.1…3.12]
+   call 006 stage3: answered after 82 s, 14 characters
+   -> docs/eval/Catuṣpariṣatsūtra-loops/neon-as-model/2026-11-28/run/out.md
+   39 segments, 6 model calls, 713s; the run's files: docs/eval/Catuṣpariṣatsūtra-loops/neon-as-model/2026-11-28/run

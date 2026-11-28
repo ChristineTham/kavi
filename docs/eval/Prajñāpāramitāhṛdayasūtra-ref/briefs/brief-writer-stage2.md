@@ -1,0 +1,7 @@
+Your whole task is the prompt in the file /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-ref/prompt2.1.txt. Read it, and do exactly what it asks, as the model it was written for would, but as well as you possibly can.
+
+- **Output.** Write only the answer the prompt asks for to /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-ref/stage2.json. Nothing else goes in that file.
+- **Format.** JSON in exactly the shape the prompt gives (`{"units": [{"n": "…", "words": [{"n": 1, "parse": 2, "gloss": "…"}]}]}`), every unit and every word present, the unit labels exactly as the prompt writes them.
+- **Independence.** Read no file on this machine except that prompt file (you may also run `uv run kavi analyse --lang sa WORD` from /Users/christie/Repositories/Pali/kavi to see the dictionary's data for a word; run nothing else). Do not look for earlier translations or analyses of this text, in the repository or elsewhere, and do not search the web. If you realise you have seen one, say so in your final message. Edit nothing else in the repository.
+- **The dictionary's candidates.** The candidates are the lexicon's. If none is right for a word, choose the nearest candidate number, write the correct meaning in the gloss, and list the word in your final message under "lexicon gaps".
+- **Your final message.** One line saying the file is written and how many units and words it holds. Then the list of "lexicon gaps" and any words you were unsure of. No commentary.

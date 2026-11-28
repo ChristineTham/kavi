@@ -1,0 +1,30 @@
+{
+  "stem": "Catuṣpariṣatsūtra",
+  "language": "sa",
+  "source": "/Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/mahāyānasūtra/catuṣpariṣat sūtram.md",
+  "reference": "docs/eval/Catuṣpariṣatsūtra-ref.md",
+  "loops_dir": "docs/eval/Catuṣpariṣatsūtra-loops",
+  "models": {
+    "gemma-26b": "gemma4:26b-mlx",
+    "gemma-31b": "gemma4:31b-mlx",
+    "qwen-27b": "qwen3.8:27b-mlx",
+    "nemotron-30b": "nemotron-3.5-lightning:30b-mlx",
+    "muse-30b": "muse-glimmer:30b-mlx",
+    "nemotron-120b": "nemotron-3.5-super:120b"
+  },
+  "default_model": "qwen-27b",
+  "form": {
+    "names": {},
+    "epithets": [],
+    "terms": [],
+    "allowed_raw": [],
+    "forbidden": ["enlightenment", "noble truth"]
+  },
+  "delivery": {
+    "interlinear": "/Users/christie/Repositories/Sanskrit/meobtis-en/interlinear/sūtrapiṭaka/mahāyānasūtra/catuṣpariṣat sūtram.md",
+    "en": "/Users/christie/Repositories/Sanskrit/meobtis-en/en/sūtrapiṭaka/mahāyānasūtra/catuṣpariṣat sūtram.md"
+  },
+  "regression_texts": [
+    {"name": "hymn", "calibration": "docs/eval/Prajñāpāramitāstotra-loops/calibration.json"}
+  ]
+}

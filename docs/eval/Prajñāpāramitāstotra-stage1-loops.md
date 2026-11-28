@@ -10,7 +10,7 @@ is in `Prajñāpāramitāstotra-stage1.md`; its prompt is the starting point of 
 - One model at a time, in this order: gemma4:31b-mlx, qwen3.8:27b-mlx, muse-glimmer:30b-mlx, nemotron-3.5-super:120b.
   nemotron-3.5-lightning:30b-mlx was skipped (below). Each loop was finished before the next began.
 - One iteration: run the model once on the current prompt (Stage 1 only, kavi's standard settings, thinking off); a
-  separate reviewer agent grades the 42 verse lines against the author's reference translation and the conventions
+  separate reviewer agent grades the 42 verse lines against the reference translation (`Prajñāpāramitāstotra-ref.md`, written by Claude at the author's instruction) and the author's conventions
   (OK, SENSE or CONV per line) and judges each earlier change (helped, did nothing, hurt) for that model; the prompt is
   changed on the reviewer's proposals; the same model is run again.
 - The prompt is cumulative and never went back to an earlier state except to remove a change shown to hurt. The next

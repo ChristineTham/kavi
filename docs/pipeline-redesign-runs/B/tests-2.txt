@@ -1,0 +1,26 @@
+..F.......                                                               [100%]
+=================================== FAILURES ===================================
+_____ test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others _____
+
+    def test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others():
+        from kavi.dpd import Headword
+        head = Headword(1, "khandha 1", "khandha", "masc", "masc", "mass", "", "", "", "", "", "", "")
+        tokens = [Token("khandho", "khandho", candidates=[Parse("noun", "khandha", gender="masc", case="nom", number="sg",
+                                                                  meaning="mass", headword=head)])]
+        tokens[0].analysis = type("A", (), {"headwords": [head]})()
+        prompt = analysis_prompt([("1.1", "khandho", tokens)], {"khandha": "collection", "sati": "awareness"})
+>       assert "khandha = collection" in prompt and "sati" not in prompt
+E       assert ('khandha = collection' in 'Below are numbered sentences. Every word of a sentence is listed with the candidate parses the dictionary allows (a w...m: {"units": [{"n": "1.1", "words": [{"n": 1, "parse": 2, "gloss": "thus"}, {"n": 2, "parse": 1, "gloss": "by me"}]}]}' and 'sati' not in 'Below are n..."by me"}]}]}'
+E         
+E         'sati' is contained here:
+E           n the accusative is the object of its verb or participle and never the subject of the sentence.
+E         ?           ++++
+E           2. The gloss renders only that word in that form, in one to four English words, with the preposition the case needs where English needs one ("by me", "in the night", "of the week"), and no explanation.
+E           3. Names stay in their Pāli stem form; honorifics and titles stay as they stand in the text (Bhagavā, bhikkhave, bhante). Every word of address (a word in the vocative case) is written in one of two ways only: a name, a title, a kinship word or a customar...
+E         
+E         ...Full output truncated (4 lines hidden), use '-vv' to show)
+
+tests/test_analysis.py:46: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_analysis.py::test_the_glossary_terms_present_in_the_pass_are_listed_and_no_others
+1 failed, 9 passed in 0.06s

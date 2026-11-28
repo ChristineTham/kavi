@@ -1,0 +1,113 @@
+[
+  {
+    "pass": 0,
+    "kind": "baseline",
+    "lines": {
+      "0.1": "Satyasūtra",
+      "1.1": "Satyasūtra",
+      "2.1": "The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations.",
+      "3.1": "Of which four? For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"? Of which four?",
+      "3.2": "Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction—thus.",
+      "3.3": "... The Satyasūtra is concluded.",
+      "3.4": "May there be protection. ... Hail."
+    },
+    "missing": [],
+    "divisions_settled": [],
+    "placed": {
+      "3.1": "For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"?\n\nOf which four?"
+    },
+    "joined": [],
+    "no_english": {}
+  },
+  {
+    "pass": 1,
+    "kind": "edit",
+    "asked": [
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+    ],
+    "problems": {
+      "2.1": [
+        "describing word of address not written as `duḥkha` (English)"
+      ]
+    },
+    "lines": {
+      "0.1": "Satyasūtra",
+      "1.1": "Satyasūtra",
+      "2.1": "The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations. Of which four? For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"?",
+      "3.1": "Of which four?",
+      "3.2": "Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction—thus.",
+      "3.3": "... The Satyasūtra is concluded.",
+      "3.4": "May there be protection. ... Hail."
+    },
+    "changed": [
+      "2.1",
+      "3.1"
+    ],
+    "verdicts": {
+      "3.1": "sound=yes, says=more"
+    },
+    "decisions": {
+      "2.1": "A: the check finds more problems in the edited sentence (1 against 9)",
+      "3.1": "B: the judge sound=yes, says=more, problems 0 against 0"
+    },
+    "edited_problems": {
+      "2.1": [
+        "the sentence writes the analysis's meaning 'of which' (for `katameṣāṃ`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'of the realisation' (for `āryasatyasya`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'of the origin of dissatisfaction' (for `duḥkhasamudayasya`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'of the cessation of dissatisfaction' (for `duḥkhanirodhasya`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'for comprehension' (for `abhisamayāya`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'with awareness' (for `smṛtyā`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence has 'realisations' 4 time(s), where the analysis has 3 word(s) with that meaning and the free translation's sentence has it 1 time(s): something is said twice. Say each word and each item once.",
+        "the sentence has 'comprehension' 5 time(s), where the analysis has 3 word(s) with that meaning and the free translation's sentence has it 0 time(s): something is said twice. Say each word and each item once.",
+        "describing word of address not written as `duḥkha` (English)"
+      ]
+    },
+    "joined": [],
+    "broken": [],
+    "improved": 1
+  },
+  {
+    "pass": 2,
+    "kind": "edit",
+    "asked": [
+      "2.1"
+    ],
+    "problems": {
+      "2.1": [
+        "describing word of address not written as `duḥkha` (English)",
+        "an edit of yours gave 'The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations. Of which four? For the knowledge of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application with awareness and clear comprehension must be made. MS \"for comprehension, excessive, intense and effort\" for \"for comprehension, exceedingly intense zeal and effort\"?' and was put back (a check found in it: the sentence writes the analysis's meaning 'of which' (for `katameṣāṃ`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not. / the sentence writes the analysis's meaning 'of the realisation' (for `āryasatyasya`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not. / and 6 more of the same kind). If the analysis does show the fault, mend it again; if it does not, give no edit. Start again from the sentence after `Translation:`: copy it and change only what the fault requires"
+      ]
+    },
+    "lines": {
+      "0.1": "Satyasūtra",
+      "1.1": "Satyasūtra",
+      "2.1": "The setting is in Śrāvastī. Bhikṣavaḥ, whoever indeed rightly goes forth with confidence from the household life into homelessness, all of them do so for the knowledge of the four realisations. Which four? For the knowledge of these: the realisation of dissatisfaction, the origin of dissatisfaction, the cessation of dissatisfaction, and the realisation of the path leading to the cessation of dissatisfaction. Therefore, then, for the comprehension of the four realisations not yet comprehended, exceedingly intense zeal, effort, perseverance, unflagging persistence, and application through awareness and clear comprehension must be made. MS \"for the comprehension, excessive, intense and effort\" for \"for the comprehension, exceedingly intense zeal and effort\"?",
+      "3.1": "Of which four?",
+      "3.2": "Of the realisation of dissatisfaction, of the origin of dissatisfaction, of the cessation of dissatisfaction, and of the realisation of the path leading to the cessation of dissatisfaction—thus.",
+      "3.3": "... The Satyasūtra is concluded.",
+      "3.4": "May there be protection. ... Hail."
+    },
+    "changed": [
+      "2.1"
+    ],
+    "verdicts": {},
+    "decisions": {
+      "2.1": "A: the check finds more problems in the edited sentence (1 against 3)"
+    },
+    "edited_problems": {
+      "2.1": [
+        "the sentence has 'realisations' 4 time(s), where the analysis has 3 word(s) with that meaning and the free translation's sentence has it 1 time(s): something is said twice. Say each word and each item once.",
+        "the sentence has 'comprehension' 5 time(s), where the analysis has 3 word(s) with that meaning and the free translation's sentence has it 0 time(s): something is said twice. Say each word and each item once.",
+        "describing word of address not written as `duḥkha` (English)"
+      ]
+    },
+    "joined": [],
+    "broken": [],
+    "improved": 0
+  }
+]

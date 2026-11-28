@@ -1,0 +1,8 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+using qwen3.8:27b-mlx through Ollama at http://127.0.0.1:11434, context 262144 tokens …
+stage 2: 21 unit(s) [0.1…10.1]
+stage 2: 2 compound gloss(es) asked again
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/qwen-j1/stage2-think-off/run/lines123.md
+   21 segments, 2 model calls, 343s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/qwen-j1/stage2-think-off/run
+[timed] J1 qwen3.8:27b-mlx stage 2 run (thinking off, strict parse policy, the compound call): 343.9 s, exit 0
+exit 0

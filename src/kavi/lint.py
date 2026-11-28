@@ -28,14 +28,14 @@ from .language import LANGUAGE
 
 PARTICLES = {"kho", "pana", "eva", "hi", "ca", "vā", "pi", "api", "iti", "nu", "tu", "kira", "atha", "khalu",
              "ce", "sace", "yadi", "tāva", "yāva", "puna", "idha", "tattha", "tatra", "evaṃ", "tathā", "yathā"}
-PARTICLE_ENGLISH = {"iti": ["thus", "so", "saying", '"', "“", "’", "'", ":"], "ca": ["and", "also", "too"], "pi": ["also", "too", "even", "and"],
+PARTICLE_ENGLISH = {"iti": ["thus", "so", "such", "this", "that", "saying", '"', "“", "’", "'", ":"], "ca": ["and", "also", "too"], "pi": ["also", "too", "even", "and"],
                     "ce": ["if"], "sace": ["if"], "yadi": ["if", "whether"], "tāva": ["so long", "first", "so far", "still"],
                     "yāva": ["as long as", "as far as", "until", "up to", "so"], "puna": ["again", "further", "moreover"],
                     "evaṃ": ["thus", "so", "in this way", "like this"], "tathā": ["so", "thus", "likewise", "in that way"],
                     "yathā": ["as", "just as", "how", "like"], "idha": ["here", "in this"], "tattha": ["there", "in that"],
                     "tatra": ["there", "in that"],
                     "api": ["also", "too", "even"], "vā": ["or", "either"], "eva": ["only", "just", "indeed", "very", "itself", "himself"],
-                    "hi": ["for", "indeed", "because", "truly"], "kho": ["indeed", "surely", "certainly", "truly", "then", "now"],
+                    "hi": ["for", "indeed", "because", "truly"], "aho": ["oh", "ah"], "kho": ["indeed", "surely", "certainly", "truly", "then", "now"],
                     "pana": ["but", "however", "moreover", "and", "now", "then", "further"], "nu": ["?"], "tu": ["but", "however"],
                     "kira": ["it is said", "they say", "apparently", "reportedly"], "atha": ["then", "and then", "now", "but"]}
 
@@ -148,6 +148,7 @@ HONORIFIC_VARIANTS: dict[str, list[str]] = {
     ],
     "nāyaka": ["the guide", "guide", "the leader", "leader"],
     "nātha": ["the protector", "protector", "the lord", "lord"],
+    "amba": ["mother", "the mother", "dear mother"], "ambā": ["mother", "the mother", "dear mother"],
     "mahānubhāva": ["of great might", "mighty one", "O mighty one", "the mighty one", "one of great might"],
     "śrāvaka": ["disciples", "disciple", "hearers", "hearer"],
     "mahāśrāvaka": ["great disciples", "great disciple"],
@@ -256,8 +257,9 @@ def _inside(pos: int, spans: list[tuple[int, int]]) -> bool:
 
 def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | None = None,
          apply: bool = True, alternatives: dict[str, list[str]] | None = None,
-         glossed: set[str] | None = None) -> tuple[str, list[Finding]]:
-    """Check ``translation`` against the word analyses; return (possibly amended translation, findings)."""
+         glossed: set[str] | None = None, exempt: frozenset[str] | set[str] = frozenset()) -> tuple[str, list[Finding]]:
+    """Check ``translation`` against the word analyses; return (possibly amended translation, findings). ``exempt`` holds the term keys
+    of the describing words of address, which keep their `word` (English) form wherever they stand."""
     text = translation
     findings: list[Finding] = []
     seen: set[str] = set()
@@ -286,7 +288,7 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
             continue
         if gloss and stem in present:
             others = [v for v in alternatives.get(stem, []) if v.lower() != gloss.lower()]
-            hit = _replace_english(text, _plural_variants(others), gloss, apply, every=True, keep_article=True, plural_aware=True)
+            hit = _replace_english(text, _plural_variants(others), gloss, apply, every=True, keep_article=True, plural_aware=True, skip_phrase=gloss)
             if hit:
                 text, phrase = hit
                 findings.append(Finding(stem, f"glossary term rendered as '{phrase}'",
@@ -309,7 +311,11 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
             is_voc = (h is None or (h.pos != "ind" and h.kind != "name")) and (
                 (bool(h_parses) and all("voc" in p for p in h_parses)) or (bool(a_parses) and all("voc" in p for p in a_parses))
             )
-            is_hon = (h and h.kind != "name" and (h.kind == "honorific" or h.stem.lower() in HONORIFICS or h.stem.lower() in HONORIFIC_MEANINGS)) or is_voc
+            name_like = bool(h and h.kind != "name" and (h.kind == "honorific" or h.stem.lower() in HONORIFICS or h.stem.lower() in HONORIFIC_MEANINGS))
+            if is_voc and not name_like and not is_real_name:
+                continue         # a vocative that describes the one addressed is written `word` (English): the checker cannot supply the
+                                 # English, and the lexicon's wrong reading of a word as a vocative must not demand it bare (sukhenāyānti)
+            is_hon = name_like or is_voc
             kind = "name" if is_real_name else ("honorific" if is_hon else ("technical" if gstem in glossary else base_kind))
         else:
             kind = "technical" if gstem in glossary else ("name" if is_real_name else base_kind)
@@ -364,6 +370,8 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
                 o_pat = re.compile(r"\b(?:O|Oh),?\s+(" + re.escape(form) + r")\b", re.I)
                 text = o_pat.sub(r"\1", text)
         elif kind == "technical":
+            if _adverbial(surface, h):
+                continue                                # sukhena "easily", bhāvena "by feeling": not the term the glossary rules
             gloss = glossary.get(gstem) or _clean_dict_gloss(h.meaning or h.meaning_2)
             if gstem in ("sūtra", "sutra") or gloss.lower() in ("sūtra", "sutra"):
                 gloss = "discourse"
@@ -422,7 +430,8 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
                 # Sanskrit technical terms: untranslated on subsequent encounters, `word` (gloss) on first encounter
                 raw_vars = _plural_variants(([gloss] if gloss else []) + (alternatives.get(gstem, []) if alternatives else []) + english_variants(h))
                 skip_forms = {form.lower(), gstem.lower(), surface.lower(), form.lower() + "s", gstem.lower() + "s"}
-                variants = [v for v in raw_vars if v.lower() not in skip_forms]
+                others = {glossary[x].lower() for x in present if x != gstem and glossary.get(x)}      # another term's rendering is not this term's variant
+                variants = [v for v in raw_vars if v.lower() not in skip_forms and v.lower() not in others]
                 if gstem not in glossed and gloss:
                     hit = _replace_english(text, variants, f"`{form}` ({gloss})", apply, keep_article=True, plural_aware=True)
                     if hit:
@@ -472,11 +481,11 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
                     text, was, now = hit
                     findings.append(Finding(surface, f"present tense ({h.analysis}) rendered as past '{was}'",
                                             f"changed to '{now}'" if apply else f"change to '{now}'", "fix" if apply else "ask"))
-                elif re.search(r"\b(was|were)\s+\w+ing\b|\b\w+ed\b", text, re.I):
+                elif "passive" not in (h.analysis or "") and _past_form_of(text, eng):
                     findings.append(Finding(surface, f"present tense ({h.analysis}) may have been rendered as past",
                                             f"use the present: '{eng[0]}'"))
     if is_sa and apply:
-        text = re.sub(r"\b(?:O|Oh),?\s+(?=[A-ZĀĪŪṚŚṢṆṬḌṄÑa-zāīūṛśṣṇṭḍṅñ`])", "", text)
+        text = re.sub(r"\bO,?\s+(?=[A-ZĀĪŪṚŚṢṆṬḌṄÑa-zāīūṛśṣṇṭḍṅñ`])", "", text)       # the "O" of address, not the interjection "Oh" (aho)
         text = re.sub(r"\bEnlightened\b", "Awakened", text)
         text = re.sub(r"\benlightened\b", "awakened", text)
 
@@ -516,7 +525,7 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
             hit_rest = _replace_english(text, phrases, h_form, apply=True, every=True, keep_article=True, plural_aware=True)
             if hit_rest:
                 text, _ = hit_rest
-    return normalise_terms(text), findings
+    return normalise_terms(text, exempt), findings
 
 
 OF_BASE_RE = re.compile(r"\b(?:of|from) ([a-zāīūṃṅñṭḍṇḷ]+)")
@@ -543,29 +552,45 @@ def _same_stem(a: str, b: str) -> bool:
     return a[:6] == b[:6] and a[:1] == b[:1]
 
 
-def normalise_terms(text: str) -> str:
+def normalise_terms(text: str, exempt: frozenset[str] | set[str] = frozenset()) -> str:
     """Tidy the `term` (gloss) forms: drop a duplicated "(X)" or "(*X*)" after "`X` (gloss)" (the translate
     model likes to add the Pāḷi in italics), unwrap a term nested inside another's parentheses, and gloss each
     term once — later `word` (gloss) occurrences become the plain gloss (Pāli) or the plain word (Sanskrit)."""
     text = re.sub(r"(`([^`]+)` \([^()]*\)) \(\*{0,2}_{0,2}([^()*_]+)_{0,2}\*{0,2}\)",
                   lambda m: m.group(1) if _same_stem(m.group(2), m.group(3)) else m.group(0), text)
-    # "dependent origination (*paṭiccasamuppāda*)": English gloss followed by the italic Pāḷi — make it the term form
+    # "contingent coarising (*paṭiccasamuppāda*)": English gloss followed by the italic Pāḷi — make it the term form
     text = re.sub(r"\b([A-Za-z][\w -]{2,40}?) \(\*{1,2}([a-zāīūṃṅñṭḍṇḷ]+)\*{1,2}\)", r"`\2` (\1)", text)
     text = re.sub(r"`[^`]+` \((`[^`]+` \([^()]*\))\)", r"\1", text)
-    return gloss_once(text, set())
+    return gloss_once(text, set(), exempt)
 
 
-def gloss_once(text: str, seen: set[str]) -> str:
+def gloss_once(text: str, seen: set[str], exempt: frozenset[str] | set[str] = frozenset()) -> str:
     """The first `word` (gloss) of each term stays; a later one becomes the plain word (Sanskrit) or the plain
-    gloss (Pāli). ``seen`` carries the terms already met, across calls."""
+    gloss (Pāli). ``seen`` carries the terms already met, across calls. A key in ``exempt`` (a describing word of address, which is
+    written `word` (English) wherever it stands: gate (gone), gate (gone)) is left as it is."""
     def once(m: re.Match) -> str:
         key = term_key(m.group(1))
+        if key in exempt:
+            return m.group(0)
         if key in seen:
             return m.group(1) if LANGUAGE.get("code") == "sa" else m.group(2)
         seen.add(key)
         return m.group(0)
 
     return TERM_SPAN_RE.sub(once, text)
+
+
+def _past_form_of(text: str, meanings: list[str]) -> bool:
+    """A past form ("wanted", "was waiting") of a word that begins like one of the verb's own English meanings: not the
+    "-ed" of an adjective or of a passive ("indeed", "is attained")."""
+    starts = {e.split(" ")[0][:3].lower() for e in meanings[:4] if e.strip()}
+    bases = [g for pair in re.findall(r"\b(?:was|were)\s+(\w+?)ing\b|\b(\w+?)ed\b", text, re.I) for g in pair if g]
+    return any(b[:3].lower() in starts for b in bases)
+
+
+def _adverbial(surface: str, h: Headword) -> bool:
+    """The instrumental singular of an a-stem: an adverb of manner as often as a noun, and the glossary's noun is not its rendering."""
+    return surface.lower().endswith(("ena", "eṇa")) and bool(h.parses) and all(re.search(r"\binstr sg\b", p) for p in h.parses)
 
 
 def _fix_tense(text: str, meanings: list[str], apply: bool) -> tuple[str, str, str] | None:
@@ -589,22 +614,39 @@ ARTICLE_ONLY_RE = re.compile(r"^((?:the|a|an|this|that|these|those)\s+)", re.I)
 
 def _replace_english(text: str, phrases: list[str], replacement: str | None, apply: bool, every: bool = False,
                      gloss_for: str | None = None, keep_article: bool = False,
-                     plural_aware: bool = False) -> tuple[str, str] | None:
+                     plural_aware: bool = False, skip_phrase: str | None = None) -> tuple[str, str] | None:
     """Find the first of ``phrases`` in ``text`` (with an optional article or vocative 'O ') and replace it — every
     occurrence for names and honorifics, the first only for a technical term, which becomes `word` (matched phrase)."""
-    spans = _protected(text)
+    def _all_protected(s: str) -> list[tuple[int, int]]:
+        out = _protected(s)
+        if skip_phrase:
+            sp_body = r"[\s-]+".join(re.escape(w) for w in skip_phrase.split())
+            sp_right = r"\b" if skip_phrase[-1].isalnum() else ""
+            out += [(mm.start(), mm.end()) for mm in re.finditer(r"\b" + sp_body + r"s?" + sp_right, s, re.I)]
+        return out
+
+    spans = _all_protected(text)
     lowered = {p.lower() for p in phrases}
     first: str | None = None
+
+    def noun_use(phrase: str, mm: re.Match) -> bool:
+        """The glossary's English "being" is the noun (a being, every being), not the participle ("being endowed", "not being")."""
+        if phrase.lower() != "being":
+            return True
+        if (PREFIX_ONLY_RE.match(mm.group(0)).group(1) or "").strip():
+            return True
+        return bool(re.search(r"\b(?:each|every|any|one|no|that|this|living|sentient|all)\s+$", text[:mm.start()], re.I))
+
     for phrase in phrases:
         # "name and form" also matches "name-and-form"
         body = r"[\s-]+".join(re.escape(w) for w in phrase.split())
         right = r"\b" if phrase and phrase[-1].isalnum() else ""
         pat = re.compile(ARTICLE_RE + r"\b" + body + right, re.I)
-        m = next((mm for mm in pat.finditer(text) if not _inside(mm.start(), spans)), None)
+        m = next((mm for mm in pat.finditer(text) if not _inside(mm.start(), spans) and noun_use(phrase, mm)), None)
         if m:
             if apply:
-                def sub(mm: re.Match) -> str:
-                    if _inside(mm.start(), spans):
+                def sub(mm: re.Match, phrase=phrase) -> str:
+                    if _inside(mm.start(), spans) or not noun_use(phrase, mm):
                         return mm.group(0)                    # never edit inside an existing `term` (gloss)
                     pref_m = PREFIX_ONLY_RE.match(mm.group(0))
                     pref = pref_m.group(1) if pref_m else ""
@@ -631,6 +673,15 @@ def _replace_english(text: str, phrases: list[str], replacement: str | None, app
                             rep = rep[:-1] + "ies" if rep.endswith("y") else rep + "s"
                     if rep.lower().startswith("the ") and art.lower().startswith("the "):
                         art = ""
+                    if keep_article and art:
+                        art_word = art.strip().lower()
+                        first_ch = rep.lstrip("`*_\"'“‘(")[:1].lower()
+                        if art_word in ("a", "an") and first_ch:
+                            want_an = first_ch in "aeiouāīūṛṝḷ"
+                            if want_an and art_word == "a":
+                                art = ("An" if art[0].isupper() else "an") + art[1:]
+                            elif not want_an and art_word == "an":
+                                art = ("A" if art[0].isupper() else "a") + art[2:]
                     return (art if keep_article else "") + rep
                 if gloss_for is not None:
                     pref_m = PREFIX_ONLY_RE.match(m.group(0))
@@ -639,7 +690,7 @@ def _replace_english(text: str, phrases: list[str], replacement: str | None, app
                     return text, core
                 if every:                                 # every alternative of the list, not the first that occurs
                     text = pat.sub(sub, text)
-                    spans = _protected(text)
+                    spans = _all_protected(text)
                     first = first or phrase
                     continue
                 text = text[: m.start()] + sub(m) + text[m.end():]

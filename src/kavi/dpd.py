@@ -382,7 +382,7 @@ class DPD:
 # Tokenising and rendering
 # ------------------------------------------------------------------------------------------
 
-WORD_RE = re.compile(r"[A-Za-zĀāĪīŪūṂṃṀṁṄṅÑñṬṭḌḍṆṇḶḷṚṛṜṝḸḹŚśṢṣḤḥ’']+")
+WORD_RE = re.compile(r"[A-Za-zĀāĪīŪūṂṃṀṁṄṅÑñṬṭḌḍṆṇḶḷṚṛṜṝḸḹŚśṢṣḤḥÂâÎîÛûÊêÔô’']+")      # with an edition's circumflexed sandhi vowels
 
 
 SENTENCE_START_RE = re.compile(r"(?:^|[.?!।॥—–\-:;\n]|[\[(“‘\"'*_#>|]|^\s*\d+\.)\s*$")
@@ -435,6 +435,9 @@ def unique_words(text: str) -> list[tuple[str, bool]]:
 
 
 def analyse_text(dpd: "DPD", text: str) -> list[Analysis]:
+    if hasattr(dpd, "junction_marks"):
+        from .language import junction_marked
+        dpd.junction_marks = junction_marked(text)                   # an edition that marks its vowel junctions (nâpi): its marked words are cut there
     return [dpd.analyse(w, mid_capital=mid) for w, mid in unique_words(text)]
 
 
@@ -488,7 +491,7 @@ def analysis_rows(a: Analysis, max_hw: int = 3) -> list[tuple[str, str, str]]:
 
 
 def analysis_table(analyses: list[Analysis], max_hw: int = 3) -> str:
-    out = ["| Word | Grammar (DPD) | Meaning |", "| --- | --- | --- |"]
+    out = ["| Word | Grammar | Meaning |", "| --- | --- | --- |"]
     for a in analyses:
         for w, g, m in analysis_rows(a, max_hw):
             out.append(f"| {_cell(w)} | {_cell(g)} | {_cell(m)} |")
@@ -546,10 +549,10 @@ def special_words(analyses: list[Analysis], glossary: dict[str, str] | None = No
 
     def add(kind: str, surface: str, h: Headword):
         surface = surface.strip("’'")
-        if h.stem in glossary:
+        if glossary.get(h.stem):
             kind, item = "technical", (surface, f"`{term_form(h.stem, surface, h.parses)}` ({glossary[h.stem]})")
-        elif kind == "technical":
-            item = (surface, f"`{term_form(h.stem, surface, h.parses)}` ({(h.meaning or h.meaning_2).split(';')[0].strip()})")
+        elif kind in ("", "technical"):
+            return                  # a technical term is a glossary entry with a rendering: the dictionary's flag is no ruling
         elif kind == "honorific":
             item = (surface, honorific_form(h.stem, surface, h.parses, h.family_set))
         else:

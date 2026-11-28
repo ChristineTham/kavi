@@ -1,0 +1,127 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 3,
+    "models": {
+      "1": "gemma4:26b-mlx",
+      "2": "gemma4:26b-mlx",
+      "3": "gemma4:26b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 3,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt",
+    "stage1_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage1.txt",
+    "stage2_from": "docs/eval/Prajñāpāramitāhṛdayasūtra-loops/frozen/stage2.json"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 0,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [],
+      "whole_source": "none",
+      "parse_policy": "lexicon",
+      "model_departures": 0,
+      "kept_first": 0,
+      "seconds": 0,
+      "calls": 0,
+      "prompt_tokens": 0,
+      "tokens": 0,
+      "thinking_chars": 0,
+      "finish": {}
+    },
+    "stage3": {
+      "units": 21,
+      "passes_planned": 1,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "2.1",
+          "3.1",
+          "4.1",
+          "5.1",
+          "6.1",
+          "7.1",
+          "8.1",
+          "9.1",
+          "10.1"
+        ]
+      ],
+      "draft_calls": 1,
+      "refine_passes": 0,
+      "judge_calls": 1,
+      "reasks": 0,
+      "halvings": 0,
+      "converged": true,
+      "oscillation": 0,
+      "backstop": false,
+      "improved": 0,
+      "fallback": 0,
+      "problems_after_draft": 0,
+      "problems_at_end": 0,
+      "baselines": 18,
+      "baseline_judged": 10,
+      "baseline_kept": 4,
+      "seconds": 566.22,
+      "warnings": 3,
+      "calls": 1,
+      "prompt_tokens": 8245,
+      "tokens": 15256,
+      "thinking_chars": 47981,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage3.judge": {
+      "calls": 1,
+      "prompt_tokens": 6328,
+      "tokens": 6615,
+      "seconds": 196.03,
+      "thinking_chars": 23440,
+      "finish": {
+        "stop": 1
+      }
+    },
+    "stage3.baseline": {
+      "calls": 1,
+      "prompt_tokens": 1294,
+      "tokens": 531,
+      "seconds": 16.31,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 1
+      }
+    }
+  },
+  "total": {
+    "calls": 3,
+    "prompt_tokens": 15867,
+    "tokens": 22402,
+    "seconds": 778.56,
+    "thinking_chars": 71421,
+    "finish": {
+      "stop": 3
+    }
+  },
+  "seconds": 783.31,
+  "units": 21,
+  "model_calls": 3,
+  "thinking_overruns": 0
+}

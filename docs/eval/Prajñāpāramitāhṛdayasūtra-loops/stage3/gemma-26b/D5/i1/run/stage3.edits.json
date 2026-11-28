@@ -1,0 +1,83 @@
+[
+  {
+    "n": "3.2",
+    "word": "skandhāḥ",
+    "issue": "grammar",
+    "fault": "nominative: it is a sentence by itself ('there are ...'), and tān after it is the object",
+    "find": "He saw the five collections",
+    "replace": "There are the five collections, and he saw",
+    "pass": 1,
+    "ground": "`skandhāḥ` (skandha (masculine, nominative, plural) — collections)",
+    "status": "applied",
+    "judged": "kept"
+  },
+  {
+    "n": "6.3",
+    "word": "rūpaśabdagandharasaspraṣṭavyadharmāḥ",
+    "issue": "meaning",
+    "fault": "list of 6 items: forms, sounds, smells, tastes, touches, and things",
+    "find": "things of form, sound, smell, taste, or touch",
+    "replace": "forms, sounds, smells, tastes, touches, or things",
+    "pass": 1,
+    "ground": "`rūpaśabdagandharasaspraṣṭavyadharmāḥ` (rūpaśabdagandharasaspraṣṭavyadharma (masculine, nominative, plural, compound of rūpa + śabda + gandha + rasa + spraṣṭavya + dharma) — forms, sounds, smells, tastes, and touches)",
+    "status": "applied",
+    "judged": "kept"
+  },
+  {
+    "n": "6.4",
+    "word": "yāvat",
+    "issue": "grammar",
+    "fault": "closes an abbreviated list: write 'and so forth up to', and repeat the negation after it ('no A, and so forth up to no Z')",
+    "find": "and no mind component",
+    "replace": "and so forth up to no mind component",
+    "pass": 1,
+    "ground": "`yāvat` (yāvat (indeclinable) — as far as)",
+    "status": "applied",
+    "judged": "kept"
+  },
+  {
+    "n": "7.1",
+    "word": "yāvat",
+    "issue": "grammar",
+    "fault": "closes an abbreviated list: write 'and so forth up to', and repeat the negation after it ('no A, and so forth up to no Z')",
+    "find": "There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance.",
+    "replace": "There is no knowledge, and so forth up to no end of ignorance;",
+    "pass": 1,
+    "ground": "`yāvat` (yāvat (indeclinable) — as far as)",
+    "status": "applied",
+    "judged": "kept"
+  },
+  {
+    "n": "9.2",
+    "word": "pāragate",
+    "issue": "meaning",
+    "fault": "gone to the far shore",
+    "find": "the other side",
+    "replace": "the far shore",
+    "pass": 1,
+    "ground": "`pāragate` (pāragata (feminine, vocative, singular, compound of pāra + gata) — gone to the far shore)",
+    "status": "refused: the words to find stand in the sentence more than once"
+  },
+  {
+    "n": "9.2",
+    "word": "pārasaṃgate",
+    "issue": "meaning",
+    "fault": "gone to the far shore",
+    "find": "the other side",
+    "replace": "the far shore",
+    "pass": 1,
+    "ground": "`pārasaṃgate` (pārasaṃgata (feminine, vocative, singular, past participle, compound of pāra + saṃgata) — gone to the far shore)",
+    "status": "refused: the words to find stand in the sentence more than once"
+  },
+  {
+    "n": "9.2",
+    "word": "pāragate",
+    "issue": "meaning",
+    "fault": "gone to the far shore; gone to the other side",
+    "find": "the other side",
+    "replace": "the far shore",
+    "pass": 2,
+    "ground": "`pāragate` (pāragata (feminine, vocative, singular, compound of pāra + gata) — gone to the far shore)",
+    "status": "refused: the words to find stand in the sentence more than once"
+  }
+]

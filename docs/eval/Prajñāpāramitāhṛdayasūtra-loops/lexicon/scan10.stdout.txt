@@ -1,0 +1,13 @@
+heart.mdx: 11 units, 9 aligned, 106 words compared, 98 first candidates match the author
+diamond.mdx: 487 units, 426 aligned, 3210 words compared, 2806 first candidates match the author
+mulamadhyamakakarika.mdx: 449 units, 345 aligned, 4598 words compared, 3979 first candidates match the author
+[timed] lexicon scan after S5 (after-10.json): 42.0 s, exit 0
+# Lexicon scan difference
+
+before: `docs/eval/Prajñāpāramitāhṛdayasūtra-loops/lexicon/after-9.json`; after: `docs/eval/Prajñāpāramitāhṛdayasūtra-loops/lexicon/after-10.json`
+
+0 improvement(s), 0 regression(s), 0 neutral change(s)
+
+| class | page | unit.word | before word | after word | before first candidate | after first candidate | author's token |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+[timed] lexicon diff after-9 to after-10: 0.1 s, exit 0

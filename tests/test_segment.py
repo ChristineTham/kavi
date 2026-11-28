@@ -28,3 +28,10 @@ def test_placeholders():
     masked, kept = protect("see `sandhi` and [§12](/kaccayana/1-sandhikappa#m12) here")
     assert masked == "see %%0%% and %%1%% here" and restore(masked, kept).startswith("see `sandhi`")
     assert placeholders_ok("voir %%1%% et %%0%%", masked) and not placeholders_ok("voir %%0%%", masked)
+
+
+def test_a_sentence_end_inside_a_bracket_that_closes_later_is_not_a_sentence_end():
+    one = "bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ| cittāvaraṇanāstitvādatrasto"
+    assert split_sentences(one) == ["bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ|", "cittāvaraṇanāstitvādatrasto"]
+    assert split_sentences("Is it so (he asked. It is). Yes.") == ["Is it so (he asked. It is).", "Yes."]
+    assert split_sentences("One (never closed. Two. Three") == ["One (never closed.", "Two.", "Three"]          # a bracket that never closes splits nothing

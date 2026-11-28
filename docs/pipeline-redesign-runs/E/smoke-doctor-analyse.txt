@@ -1,0 +1,34 @@
+kavi 0.1.0
+data dir        : /Users/christie/Repositories/Pali/kavi/data
+
+Pāli (DPD):
+  dpd.db          : /Users/christie/Repositories/Pali/kavi/data/dpd.db OK
+  deconstructor   : /Users/christie/Repositories/Pali/kavi/data/deconstructor.sqlite OK
+  lexicon         : v0.4.20261026
+  sample lookup   : bhikkhave -> bhikkhave: masculine noun (vocative plural of bhikkhu)
+
+Models (one per stage; a model named once is loaded once):
+  stage 1         : qwen3.8:27b-mlx (Ollama at http://127.0.0.1:11434, thinking True, context 262,144 tokens) OK
+  stage 2         : qwen3.8:27b-mlx (Ollama at http://127.0.0.1:11434, thinking True, context 262,144 tokens) OK
+  stage 3         : qwen3.8:27b-mlx (Ollama at http://127.0.0.1:11434, thinking True, context 262,144 tokens) OK
+
+Hardware & Memory:
+  system RAM      : 128 GB unified memory (Tier: 128GB)
+  sqlite cache    : 256 MB
+
+all good
+-----
+3 distinct words, 0 not in DPD
+| Word | Grammar | Meaning |
+| --- | --- | --- |
+| Evaṃ | evaṃ 1: indeclinable (adverb) | thus; this; like this; similarly; in the same manner; just as; such |
+| Evaṃ | evaṃ 2: indeclinable (excl) | yes!; that is right!; correct! |
+| me | me 1: pronoun (1st person accusative singular of ahaṃ) | myself; me (object) |
+| me | ma 3.1: verbal ending (masculine); masculine accusative plural \| masculine locative singular | (gram) ma; verbal ending of the present tense 1st person plural |
+| me | ma 1.1: letter (masculine); masculine accusative plural \| masculine locative singular | (gram) letter m; 31st letter of the alphabet; nasal consonant |
+| me | … 9 more homonyms |  |
+| sutaṃ | suta 1.1: past participle (of suṇāti); neuter nominative singular \| masculine accusative singular \| feminine accusative singular \| neuter accusative singular | heard |
+| sutaṃ | suta 2.1: masculine noun (past participle of √su); neuter nominative singular \| neuter accusative singular \| neuter vocative singular \| masculine accusative singular | son |
+| sutaṃ | suta 1.3: neuter noun (past participle of suṇāti); neuter nominative singular \| neuter accusative singular \| neuter vocative singular \| masculine accusative singular | what is heard; something heard [lit. heard] |
+| sutaṃ | … 3 more homonyms |  |
+[timed] E5 kavi doctor and kavi analyse smoke tests: 0.4 s, exit 0

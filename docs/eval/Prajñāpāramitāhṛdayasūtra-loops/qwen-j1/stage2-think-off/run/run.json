@@ -1,0 +1,90 @@
+{
+  "settings": {
+    "lang": "sa",
+    "until": 2,
+    "models": {
+      "1": "qwen3.8:27b-mlx",
+      "2": "qwen3.8:27b-mlx",
+      "3": "qwen3.8:27b-mlx"
+    },
+    "thinking": {
+      "1": true,
+      "2": false,
+      "3": true
+    },
+    "context_tokens": 0,
+    "max_output_tokens": 0,
+    "thinking_headroom": 16384,
+    "stage3_passes": 6,
+    "plain_terms": false,
+    "stage1_off": [],
+    "temperature": 0.0,
+    "thinking_sampling": true,
+    "seed": 20261114,
+    "glossary": "/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt"
+  },
+  "stages": {
+    "stage2": {
+      "units": 21,
+      "asked": 21,
+      "cached": 0,
+      "passes": 1,
+      "halvings": 0,
+      "reasks": 0,
+      "unanswered": 0,
+      "plan": [
+        [
+          "0.1",
+          "1.1",
+          "1.2",
+          "2.1",
+          "3.1",
+          "3.2",
+          "4.1",
+          "4.2",
+          "4.3",
+          "5.1",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.4",
+          "7.1",
+          "8.1",
+          "8.2",
+          "8.3",
+          "9.1",
+          "9.2",
+          "10.1"
+        ]
+      ],
+      "whole_source": "included",
+      "parse_policy": "lexicon",
+      "model_departures": 9,
+      "kept_first": 9,
+      "compound_asks": 2,
+      "compound_changed": 0,
+      "seconds": 339.02,
+      "calls": 2,
+      "prompt_tokens": 22769,
+      "tokens": 8930,
+      "thinking_chars": 0,
+      "finish": {
+        "stop": 2
+      }
+    }
+  },
+  "total": {
+    "calls": 2,
+    "prompt_tokens": 22769,
+    "tokens": 8930,
+    "seconds": 339.02,
+    "thinking_chars": 0,
+    "finish": {
+      "stop": 2
+    }
+  },
+  "seconds": 343.36,
+  "units": 21,
+  "model_calls": 2,
+  "thinking_overruns": 0
+}

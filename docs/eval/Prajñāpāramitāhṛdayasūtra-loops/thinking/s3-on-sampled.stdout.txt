@@ -1,0 +1,6 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/prajñāpāramitā/Prajñāpāramitāhṛdayasūtram [saṃkṣiptamātṛkā].md
+using gemma4:26b-mlx through Ollama at http://127.0.0.1:11434, context 262144 tokens …
+stage 3: draft 11 block(s) [0.1…10.1]
+   -> docs/eval/Prajñāpāramitāhṛdayasūtra-loops/thinking/s3-on-sampled/page.md
+   22 segments, 2 model calls, 695s; the run's files: docs/eval/Prajñāpāramitāhṛdayasūtra-loops/thinking/s3-on-sampled
+[timed] thinking T5: Stage 3 draft only, thinking ON with the makers' sampling, on the baseline's Stage 1 and 2 (numbers only): 695.6 s, exit 0

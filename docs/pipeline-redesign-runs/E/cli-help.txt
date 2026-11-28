@@ -1,0 +1,152 @@
+usage: kavi translate [-h] [--data-dir DATA_DIR] [--lang {pi,sa}]
+                      [--text TEXT] [-o OUT] [--interlinear] [--en EN_OUT]
+                      [--first-pass FIRST_PASS_OUT] [--table TABLE]
+                      [--report REPORT] [--segments [SEGMENTS ...]]
+                      [--glossary GLOSSARY] [--until {1,2,3}] [--keep DIR]
+                      [--stage1-from FILE] [--stage2-from FILE]
+                      [--stage3-from FILE] [--no-refine]
+                      [--stage3-passes STAGE3_PASSES] [--plain-terms]
+                      [--stage1-off NAMES] [--model MODEL] [--model1 MODEL1]
+                      [--model2 MODEL2] [--model3 MODEL3] [--think LEVEL]
+                      [--think1 LEVEL] [--think2 LEVEL] [--think3 LEVEL]
+                      [--context-tokens CONTEXT_TOKENS]
+                      [--max-output-tokens MAX_OUTPUT_TOKENS]
+                      [--thinking-headroom THINKING_HEADROOM] [--no-cache]
+                      [paths ...]
+
+positional arguments:
+  paths                 input file(s) or directory
+
+options:
+  -h, --help            show this help message and exit
+  --data-dir DATA_DIR   folder holding dpd.db and deconstructor files
+                        (default: ./data)
+  --lang {pi,sa}        the source language: pi Pāli (default), sa Sanskrit or
+                        Buddhist Hybrid Sanskrit
+  --text TEXT           translate this string instead of a file
+  -o OUT, --out OUT     output file (or directory for several inputs); default
+                        stdout. It gets the plain English, or the interlinear
+                        with --interlinear
+  --interlinear         -o writes the interlinear page (for each sentence the
+                        source, the analysis in the textbook's symbols, the
+                        glosses and the translation) instead of the plain
+                        English; the pipeline makes the translation through
+                        the interlinear either way
+  --en EN_OUT, --en-out EN_OUT
+                        also write the plain-English page to this file or
+                        directory
+  --first-pass FIRST_PASS_OUT
+                        also write the Stage 1 page (the free translation of
+                        the whole text) to this file or directory
+  --table TABLE         also write the DPD word-analysis table (Markdown) here
+  --report REPORT       also write the run report (each stage's facts, every
+                        unit's analysis, the checker's findings and Stage 3's
+                        warnings) here
+  --segments [SEGMENTS ...]
+                        SuttaCentral segment JSON file(s): the sentences and
+                        their numbers follow them
+  --glossary GLOSSARY   file of 'term: gloss' lines to keep in the source
+                        language with a gloss (default: the built-in doctrinal
+                        glossary; 'none' to disable)
+  --until {1,2,3}       stop after a stage: 1 the free translation, 2 the
+                        analysis (lines 2 and 3; it does not depend on Stage
+                        1), 3 everything (default)
+  --keep DIR            the folder for the run's files: every stage's output,
+                        every pass of Stage 3, every model call with its
+                        thinking, the pages, the report and run.json (default
+                        ~/.cache/kavi/runs/<time>-<name>/)
+  --stage1-from FILE    use this recorded Stage 1 (the free translation as
+                        plain text) instead of running Stage 1
+  --stage2-from FILE    use this recorded Stage 2 (stage2.json) instead of
+                        running Stage 2
+  --stage3-from FILE    use this recorded Stage 3 (numbered lines) instead of
+                        running Stage 3: the pages are built from it
+  --no-refine           Stage 3's first draft only, without the refine passes
+  --stage3-passes STAGE3_PASSES
+                        the backstop on Stage 3's refine passes (default 6;
+                        reported if reached)
+  --plain-terms         no first-use `term` (gloss) wrapping in the English
+  --stage1-off NAMES    comma-separated Stage 1 prompt sections to switch off
+                        (rules, glossary, names, address, particles, fused,
+                        meanings, constructions)
+  --model MODEL         the model of every stage: an Ollama name (default
+                        qwen3.8:27b-mlx), a local MLX folder or a Hugging Face
+                        MLX repo
+  --model1 MODEL1       the model of Stage 1 (default: --model)
+  --model2 MODEL2       the model of Stage 2 (default: --model)
+  --model3 MODEL3       the model of Stage 3 (default: --model)
+  --think LEVEL         thinking for every stage: on (default), off, or the
+                        model's level name (qwen3.8: low, medium, xhigh)
+  --think1 LEVEL        thinking for Stage 1 alone
+  --think2 LEVEL        thinking for Stage 2 alone
+  --think3 LEVEL        thinking for Stage 3 alone
+  --context-tokens CONTEXT_TOKENS
+                        the context window each request asks for (default: the
+                        model's own maximum)
+  --max-output-tokens MAX_OUTPUT_TOKENS
+                        a hard cap on one reply (default none: each call asks
+                        for its work, its thinking and a margin)
+  --thinking-headroom THINKING_HEADROOM
+                        tokens a thinking call may spend thinking, on top of
+                        its reply (default 16384)
+  --no-cache            ignore and do not write the translation cache
+
+=====
+usage: kavi prompt [-h] [--data-dir DATA_DIR] [--lang {pi,sa}] [--text TEXT]
+                   --stage {1,2,3} [--stage1-from FILE] [--stage2-from FILE]
+                   [-o OUT] [--json] [--glossary GLOSSARY]
+                   [--stage1-off NAMES] [--model MODEL] [--model1 MODEL1]
+                   [--model2 MODEL2] [--model3 MODEL3] [--think LEVEL]
+                   [--context-tokens CONTEXT_TOKENS]
+                   [--max-output-tokens MAX_OUTPUT_TOKENS]
+                   [--thinking-headroom THINKING_HEADROOM] [--plain-terms]
+                   [paths ...]
+
+positional arguments:
+  paths                 the input file
+
+options:
+  -h, --help            show this help message and exit
+  --data-dir DATA_DIR   folder holding dpd.db and deconstructor files
+                        (default: ./data)
+  --lang {pi,sa}        the source language: pi Pāli (default), sa Sanskrit or
+                        Buddhist Hybrid Sanskrit
+  --text TEXT           this string instead of a file
+  --stage {1,2,3}       the stage whose prompt to print
+  --stage1-from FILE    Stage 3's prompt carries Stage 1's recorded
+                        translation
+  --stage2-from FILE    Stage 3's prompt carries Stage 2's recorded analysis
+                        (stage2.json)
+  -o OUT, --out OUT     write the prompt to this file instead of stdout
+  --json                the messages as JSON (system and user) instead of one
+                        text
+  --glossary GLOSSARY
+  --stage1-off NAMES    Stage 1 sections switched off, as for translate
+  --model MODEL         the model of every stage: an Ollama name (default
+                        qwen3.8:27b-mlx), a local MLX folder or a Hugging Face
+                        MLX repo
+  --model1 MODEL1       the model of Stage 1 (default: --model)
+  --model2 MODEL2       the model of Stage 2 (default: --model)
+  --model3 MODEL3       the model of Stage 3 (default: --model)
+  --think LEVEL
+  --context-tokens CONTEXT_TOKENS
+  --max-output-tokens MAX_OUTPUT_TOKENS
+  --thinking-headroom THINKING_HEADROOM
+  --plain-terms
+=====
+usage: kavi doctor [-h] [--data-dir DATA_DIR] [--lang {pi,sa}] [--model MODEL]
+                   [--model1 MODEL1] [--model2 MODEL2] [--model3 MODEL3]
+
+options:
+  -h, --help           show this help message and exit
+  --data-dir DATA_DIR  folder holding dpd.db and deconstructor files (default:
+                       ./data)
+  --lang {pi,sa}       the source language: pi Pāli (default), sa Sanskrit or
+                       Buddhist Hybrid Sanskrit
+  --model MODEL        the model of every stage: an Ollama name (default
+                       qwen3.8:27b-mlx), a local MLX folder or a Hugging Face
+                       MLX repo
+  --model1 MODEL1      the model of Stage 1 (default: --model)
+  --model2 MODEL2      the model of Stage 2 (default: --model)
+  --model3 MODEL3      the model of Stage 3 (default: --model)
+[timed] E5 kavi translate --help and prompt --help: 0.5 s, exit 0

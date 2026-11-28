@@ -1,0 +1,149 @@
+{
+ "model": "qwen3.8:27b-mlx",
+ "host": "http://127.0.0.1:11434",
+ "started": "2026-11-22T17:05:49+1100",
+ "context_length": 262144,
+ "capabilities": [
+  "completion",
+  "vision",
+  "tools",
+  "thinking"
+ ],
+ "details": {
+  "parent_model": "",
+  "format": "safetensors",
+  "family": "qwen3_5",
+  "families": null,
+  "parameter_size": "27.8B",
+  "quantization_level": "nvfp4"
+ },
+ "cold_load": {
+  "seconds": 4.0,
+  "load_s": 3.51,
+  "prompt_eval_s": 0.33,
+  "eval_s": 0.14,
+  "prompt_tokens": 19,
+  "output_tokens": 1,
+  "finish": "stop",
+  "thinking_chars": 0,
+  "answer": "ready"
+ },
+ "loaded": {
+  "size_gb": 18.49,
+  "size_vram_gb": 18.49,
+  "context_length": 262144
+ },
+ "thinking": {
+  "think-false-plain": {
+   "seconds": 0.9,
+   "load_s": 0.0,
+   "prompt_eval_s": 0.38,
+   "eval_s": 0.48,
+   "prompt_tokens": 57,
+   "output_tokens": 11,
+   "finish": "stop",
+   "thinking_chars": 0,
+   "answer": "The five aggregates are seen as empty of inherent existence."
+  },
+  "think-false-schema": {
+   "seconds": 0.9,
+   "load_s": 0.0,
+   "prompt_eval_s": 0.1,
+   "eval_s": 0.78,
+   "prompt_tokens": 57,
+   "output_tokens": 23,
+   "finish": "stop",
+   "thinking_chars": 0,
+   "answer": "{\n  \"translation\": \"The five aggregates; he sees them as empty of self-nature.\"\n}"
+  },
+  "think-low-plain": {
+   "seconds": 16.5,
+   "load_s": 0.0,
+   "prompt_eval_s": 0.56,
+   "eval_s": 15.97,
+   "prompt_tokens": 85,
+   "output_tokens": 570,
+   "finish": "stop",
+   "thinking_chars": 1878,
+   "answer": "He saw that the five aggregates are empty of self-nature."
+  },
+  "think-low-schema": {
+   "seconds": 11.8,
+   "load_s": 0.01,
+   "prompt_eval_s": 0.07,
+   "eval_s": 11.68,
+   "prompt_tokens": 85,
+   "output_tokens": 448,
+   "finish": "stop",
+   "thinking_chars": 1509,
+   "answer": "{\n  \"translation\": \"The five aggregates — he sees them as empty of inherent existence.\"\n}"
+  },
+  "think-medium-plain": {
+   "seconds": 23.3,
+   "load_s": 0.01,
+   "prompt_eval_s": 0.05,
+   "eval_s": 23.23,
+   "prompt_tokens": 55,
+   "output_tokens": 857,
+   "finish": "stop",
+   "thinking_chars": 3016,
+   "answer": "One saw the five aggregates as empty of inherent existence."
+  },
+  "think-medium-schema": {
+   "seconds": 19.0,
+   "load_s": 0.0,
+   "prompt_eval_s": 0.05,
+   "eval_s": 18.95,
+   "prompt_tokens": 55,
+   "output_tokens": 714,
+   "finish": "stop",
+   "thinking_chars": 2464,
+   "answer": "{\n  \"translation\": \"One sees the five aggregates as empty of inherent existence.\"\n}"
+  },
+  "think-xhigh-plain": {
+   "seconds": 38.5,
+   "load_s": 0.02,
+   "prompt_eval_s": 0.64,
+   "eval_s": 37.83,
+   "prompt_tokens": 97,
+   "output_tokens": 1025,
+   "finish": "stop",
+   "thinking_chars": 3474,
+   "answer": "One sees the five aggregates as empty of self-nature."
+  },
+  "think-xhigh-schema": {
+   "seconds": 135.7,
+   "load_s": 0.01,
+   "prompt_eval_s": 0.12,
+   "eval_s": 135.6,
+   "prompt_tokens": 97,
+   "output_tokens": 2977,
+   "finish": "stop",
+   "thinking_chars": 10120,
+   "answer": "{\n  \"translation\": \"The five aggregates: he sees them as empty of self-nature.\"\n}"
+  },
+  "think-true-plain": {
+   "seconds": 101.6,
+   "load_s": 0.04,
+   "prompt_eval_s": 0.0,
+   "eval_s": 101.59,
+   "prompt_tokens": 55,
+   "output_tokens": 888,
+   "finish": "stop",
+   "thinking_chars": 3271,
+   "answer": "The five aggregates — one saw them to be empty of inherent existence."
+  },
+  "think-true-schema": {
+   "seconds": 102.6,
+   "load_s": 0.03,
+   "prompt_eval_s": 0.0,
+   "eval_s": 102.59,
+   "prompt_tokens": 55,
+   "output_tokens": 815,
+   "finish": "stop",
+   "thinking_chars": 2861,
+   "answer": "{\n  \"translation\": \"The five aggregates — one sees them as empty of self-nature.\"\n}"
+  }
+ },
+ "ended": "2026-11-22T17:13:24+1100"
+}
