@@ -215,3 +215,72 @@ def test_glossary_alternative_substring_and_article_agreement():
         assert "an `bodhi`" not in fixed2
     finally:
         set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
+
+
+def test_a_term_already_rendered_keeps_its_neighbours_english():
+    """Two ruled terms in one sentence (the Mūlamadhyamakakārikā's pratyaya and hetu, svabhāva and parabhāva, bhāva and abhāva): one term's forbidden
+    alternative is the other's ruled rendering, and one term's rendering stands inside the other's. The checker is told how often each term stands in
+    the sentence (``term_counts``); a term rendered that often is done, and what else the sentence says is another word's English."""
+    from kavi.lint import _headword_terms, _rendered, _replace_english
+
+    def hw(i, stem, gloss, construction="", parses=("masc nom sg",)):
+        return Headword(i, stem, stem, "masc", "", gloss, "", "", construction, "", "", "", "", parses=list(parses))
+
+    glossary = {"pratyaya": "cause", "hetu": "primary cause", "svabhāva": "intrinsic nature", "parabhāva": "extrinsic nature", "bhāva": "existent",
+                "abhāva": "non-existent", "dharma": ""}
+    alts = {"pratyaya": ["condition", "requisite", "basis", "support"], "hetu": ["cause", "reason", "root cause"],
+            "bhāva": ["thing", "entity", "existence", "being"], "abhāva": ["non-existence", "absence"], "svabhāva": ["own-being", "essence"]}
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        # 1.3: four pratyayas, of which the hetu is one
+        an = [Analysis(surface="pratyayā", key="pratyayā", headwords=[hw(1, "pratyaya", "cause", parses=["masc nom pl"])]),
+              Analysis(surface="hetur", key="hetur", headwords=[hw(2, "hetu", "primary cause")])]
+        line = "There are four causes: the primary cause, the object-support, the immediately preceding,"
+        fixed, _ = lint(an, line, glossary, alternatives=alts, glossed=set(), term_counts={"pratyaya": 1, "hetu": 1})
+        assert "primary causes" not in fixed and "object-support" in fixed, fixed          # 'causes' is the pratyayas; 'support' is half of a hyphened word
+        assert "`pratyayas` (causes)" in fixed and "`hetu` (primary cause)" in fixed, fixed
+        # without the count the checker still knows that 'cause' is the other term's rendering, and leaves the hyphened word
+        fixed, _ = lint(an, line, glossary, alternatives=alts, glossed=set())
+        assert "primary causes" not in fixed and "object-support" in fixed, fixed
+        # a hetu written 'cause' where no pratyaya stands is still mended
+        fixed, _ = lint(an[1:], "He taught the cause.", glossary, alternatives=alts, glossed={"hetu"}, term_counts={"hetu": 1})
+        assert fixed == "He taught the hetu.", fixed
+        # 15.3: svabhāva, abhāva, parabhāva, each a ruled term of its own; all met before, so each is the bare word (the house form after the first use)
+        an = [Analysis(surface="svabhāvasya", key="svabhāvasya", headwords=[hw(3, "svabhāva", "intrinsic nature", "sva + bhāva", ["masc gen sg"])]),
+              Analysis(surface="abhāve", key="abhāve", headwords=[hw(4, "abhāva", "non-existent", "na + bhāva", ["masc loc sg"])]),
+              Analysis(surface="parabhāvo", key="parabhāvo", headwords=[hw(5, "parabhāva", "extrinsic nature", "para + bhāva")])]
+        met = {"svabhāva", "abhāva", "parabhāva", "bhāva"}
+        fixed, _ = lint(an, "When intrinsic nature is non-existent, whence will there be extrinsic nature?", glossary, alternatives=alts, glossed=set(met),
+                        term_counts={"svabhāva": 1, "abhāva": 1, "parabhāva": 1})
+        assert fixed == "When svabhāva is abhāva, whence will there be parabhāva?", fixed       # not 'extrinsic svabhāva', not 'non-bhāva'
+        # 1.10: bhāva stands once and is rendered once; 'existence' beside it is sattā's English
+        an = [Analysis(surface="bhāvānāṃ", key="bhāvānāṃ", headwords=[hw(6, "bhāva", "existent", parses=["masc gen pl"])])]
+        fixed, _ = lint(an, "Since the existence of existents is not found,", glossary, alternatives=alts, glossed=set(met), term_counts={"bhāva": 1})
+        assert fixed == "Since the existence of bhāvas is not found,", fixed
+        fixed, _ = lint(an, "Since the existence of things is not found,", glossary, alternatives=alts, glossed=set(met), term_counts={"bhāva": 1})
+        assert "bhāvas" in fixed and "things" not in fixed, fixed                              # not rendered yet: a forbidden alternative gives way
+        # a word that is itself a ruled term stands for that term alone; members that spell a ruled term are that term
+        assert _headword_terms(hw(7, "svabhāva", "", "sva + bhāva"), glossary) == {"svabhāva"}
+        assert _headword_terms(hw(8, "abhāva", "", "na + bhāva"), glossary) == {"abhāva"}
+        assert _headword_terms(hw(9, "niḥsvabhāva", "", "nis + sva + bhāva"), glossary) == {"niḥsvabhāva", "nis", "svabhāva"}
+        assert _headword_terms(hw(10, "pratyayādi", "", "pratyaya + ādi"), glossary) == {"pratyayādi", "pratyaya", "ādi"}
+        assert _rendered("the existent and the non-existent, `bhāva` (existent)", "bhāva", "existent") == 2
+        assert _replace_english("the object-support and a support", ["support"], "cause", True, every=True, keep_article=True) == ("the object-support and a cause", "support")
+        assert _replace_english("a primary cause and a cause", ["cause"], "X", True, every=True, keep_article=True, skip_phrases=["primary cause"])[0] == "a primary cause and a X"
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
+
+
+
+def test_kulaputra_translated_when_not_vocative():
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        h_nom = Headword(1, "kulaputra", "kulaputra", "masc", "", "son of good family", "", "", "", "", "", "", "", parses=["masc nom sg"])
+        fixed_nom, _ = lint([Analysis(surface="kulaputraḥ", key="kulaputraḥ", headwords=[h_nom])], "Whatever son of good family recites this.")
+        assert "son of good family" in fixed_nom and "kulaputrāḥ" not in fixed_nom
+
+        h_voc = Headword(1, "kulaputra", "kulaputra", "masc", "", "son of good family", "", "", "", "", "", "", "", parses=["masc voc pl"])
+        fixed_voc, _ = lint([Analysis(surface="kulaputrāḥ", key="kulaputrāḥ", headwords=[h_voc])], "Do not fear, noble sons!")
+        assert "kulaputrāḥ" in fixed_voc and "noble sons" not in fixed_voc
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
