@@ -154,3 +154,15 @@ The author's words. A commit of source is preceded by the `simplify` skill (the 
 
 Not done, and the author's to say: a push; the form of a term after its first use and of its first use in the plural; Stage 3's misfiring checks; the
 lexicon's gaps; a third edit pass; any delivery.
+
+### 2026-11-29 15:50 to 2026-11-30 10:40: the comparison with the author's page and the final version in meobtis-en
+
+The author, verbatim: "compare translation to version in '/Users/christie/Repositories/Pali/buddhavacana/src/content/docs/Sanskrit
+Texts/mulamadhyamakakarika.mdx' and look for opportunities to improve. Write out final version of translation to meobtis-en". Everything is in
+`final/` (`NOTES.md` the working record, `COMPARISON.md` the findings). In short: the same edition verse for verse; the largest difference is the form
+(the author keeps 34 terms in Sanskrit and writes about 65 ruled words in English; kavi writes every glossary word in Sanskrit after its first use);
+seven reviewers compared every verse, 195 proposals, 205 lines corrected; the pages built with no model call and written to
+`meobtis-en/{en,interlinear}/mulamadhyamakakarika-ye-2011.md` (new files, not committed). On the way: the source file was re-laid out by the author on
+2026-11-29 at 15:47 (the words unchanged; the recorded stages re-keyed, `final/rekey/`), and a fault of kavi's was mended in its source (17.28 was
+laid out as prose: `interlinear.units_pieces` counted a line's bar and verse number as words; 250 tests; the Heart's recorded runs and its delivered
+page byte for byte on their pinned sources). That change is not committed.

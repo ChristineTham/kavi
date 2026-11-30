@@ -1,0 +1,193 @@
+[
+  {
+    "pass": 0,
+    "kind": "baseline",
+    "lines": {
+      "0.1": "The Heart of the Perfection of Wisdom Sutra [Shortened Version]",
+      "1.1": "The Heart of the Perfection of Wisdom Sutra",
+      "1.2": "[Shortened Version]",
+      "2.1": "Homage to the All Knowing.",
+      "3.1": "The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing.",
+      "3.2": "He saw the five collections and saw them as empty of intrinsic nature.",
+      "4.1": "Here, Śāriputra, form is emptiness, emptiness indeed is form.",
+      "4.2": "From form, emptiness is not separate, and from emptiness, form is not separate.",
+      "4.3": "Whatever form there is, that is emptiness; whatever emptiness there is, that is form.",
+      "5.1": "Thus indeed: feeling, apperception, mental construction, and consciousness.",
+      "6.1": "Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete.",
+      "6.2": "Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness.",
+      "6.3": "There is no eye, ear, nose, tongue, body, or mind; there are no things of form, sound, smell, taste, or touch.",
+      "6.4": "There is no eye component, and no mind component.",
+      "7.1": "There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance. There is no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.",
+      "8.1": "The bodhisattva, relying on the perfection of wisdom, dwells.",
+      "8.2": "A covering of the mind—from the non-existence of which distortion is transcended, there is final extinguishment.",
+      "8.3": "All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained perfect awakening.",
+      "9.1": "Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood.",
+      "9.2": "Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!",
+      "10.1": "Thus ends the heart of the perfection of wisdom sutra."
+    },
+    "missing": [],
+    "divisions_settled": [],
+    "placed": {},
+    "joined": [],
+    "no_english": {}
+  },
+  {
+    "pass": 1,
+    "kind": "edit",
+    "asked": [
+      "2.1",
+      "3.1",
+      "3.2",
+      "4.1",
+      "4.2",
+      "4.3",
+      "5.1",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "7.1",
+      "8.1",
+      "8.2",
+      "8.3",
+      "9.1",
+      "9.2",
+      "10.1"
+    ],
+    "problems": {
+      "3.2": [
+        "`skandhāḥ` is nominative with no verb of its own, and the sentence does not write it as a sentence by itself: write 'there are …' for it, and keep `tān` as the object of the verb."
+      ],
+      "6.3": [
+        "`rūpaśabdagandharasaspraṣṭavyadharmāḥ` is a list of 6 items and the sentence has no list of that many for it (its longest remaining list has 5): write all 6, none left out."
+      ],
+      "6.4": [
+        "the sentence does not say 'and so forth up to' for `yāvat`, which stands between `cakṣurdhātuḥ` and `na manodhātuḥ`: add it at that place, keep every item before it and after it, and repeat the negation after it."
+      ],
+      "7.1": [
+        "the sentence does not say 'and so forth up to' for `yāvat`, which stands between `avidyākṣayo` and `na jarāmaraṇaṃ`: add it at that place, keep every item before it and after it, and repeat the negation after it."
+      ],
+      "8.1": [
+        "`bodhisattvasya` is genitive and the sentence writes it as the subject: write it as '…'s' or 'of …' with the noun it belongs to, `prajñāpāramitām` ('the bodhisattva's perfection of wisdom'); the one who dwells is the nominative `cittāvaraṇaḥ`."
+      ]
+    },
+    "lines": {
+      "0.1": "The Heart of the Perfection of Wisdom Sutra [Shortened Version]",
+      "1.1": "The Heart of the Perfection of Wisdom Sutra",
+      "1.2": "[Shortened Version]",
+      "2.1": "Homage to the All Knowing.",
+      "3.1": "The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing.",
+      "3.2": "There are five collections, and he saw them as empty of intrinsic nature.",
+      "4.1": "Here, Śāriputra, form is emptiness, emptiness indeed is form.",
+      "4.2": "From form, emptiness is not separate, and from emptiness, form is not separate.",
+      "4.3": "Whatever form there is, that is emptiness; whatever emptiness there is, that is form.",
+      "5.1": "Thus indeed: feeling, apperception, mental construction, and consciousness.",
+      "6.1": "Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete.",
+      "6.2": "Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness.",
+      "6.3": "There is no eye, ear, nose, tongue, body, or mind; there are no forms, sounds, smells, tastes, touches, or things.",
+      "6.4": "There is no eye component, and so forth up to no mind component.",
+      "7.1": "There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance, and so forth up to no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.",
+      "8.1": "The mind-obscured one dwells, relying on the bodhisattva's perfection of wisdom.",
+      "8.2": "One who has achieved final extinguishment, surpassing distortion and not afraid of the non-existence of mind-obscuration.",
+      "8.3": "All Buddhas, established in the three spheres of time, relying on the perfection of wisdom, have attained perfect awakening.",
+      "9.1": "Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood.",
+      "9.2": "Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!",
+      "10.1": "Thus ends the heart of the perfection of wisdom sutra."
+    },
+    "changed": [
+      "3.2",
+      "6.3",
+      "6.4",
+      "7.1",
+      "8.1",
+      "8.2",
+      "8.3"
+    ],
+    "verdicts": {
+      "3.2": "sound=yes, says=more",
+      "6.3": "sound=yes, says=more",
+      "6.4": "sound=yes, says=more",
+      "7.1": "sound=yes, says=more",
+      "8.1": "sound=yes, says=more"
+    },
+    "decisions": {
+      "3.2": "B: the judge sound=yes, says=more, problems 1 against 0",
+      "6.3": "B: the judge sound=yes, says=more, problems 1 against 0",
+      "6.4": "B: the judge sound=yes, says=more, problems 1 against 0",
+      "7.1": "B: the judge sound=yes, says=more, problems 1 against 0",
+      "8.1": "B: the judge sound=yes, says=more, problems 1 against 0",
+      "8.2": "A: the check finds more problems in the edited sentence (0 against 2)",
+      "8.3": "A: the check finds more problems in the edited sentence (0 against 1)"
+    },
+    "edited_problems": {
+      "8.2": [
+        "the sentence writes the analysis's meaning 'not afraid of' (for `atrasto`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not.",
+        "the sentence writes the analysis's meaning 'surpassing distortion' (for `viparyāsātikrānto`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not."
+      ],
+      "8.3": [
+        "the sentence writes the analysis's meaning 'established in the three spheres of time' (for `tryadhvavyavasthitāḥ`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not."
+      ]
+    },
+    "joined": [],
+    "broken": [],
+    "improved": 5
+  },
+  {
+    "pass": 2,
+    "kind": "edit",
+    "asked": [
+      "8.2",
+      "8.3"
+    ],
+    "problems": {
+      "8.2": [
+        "an edit of yours gave 'One who has achieved final extinguishment, surpassing distortion and not afraid of the non-existence of mind-obscuration.' and was put back (for `atrasto` it writes the analysis's wording 'not afraid of' where the sentence has words of its own; for `viparyāsātikrānto` it writes the analysis's wording 'surpassing distortion' where the sentence has words of its own). If the fault you named is real, give the mend again and keep the sentence's own words for that word (for a word the sentence has no words for, its meaning in words of your own). Start again from the sentence after `Translation:`: copy it and change only what the fault requires"
+      ],
+      "8.3": [
+        "an edit of yours gave 'All Buddhas, established in the three spheres of time, relying on the perfection of wisdom, have attained perfect awakening.' and was put back (for `tryadhvavyavasthitāḥ` it writes the analysis's wording 'established in the three spheres of time' where the sentence has words of its own). If the fault you named is real, give the mend again and keep the sentence's own words for that word (for a word the sentence has no words for, its meaning in words of your own). Start again from the sentence after `Translation:`: copy it and change only what the fault requires"
+      ]
+    },
+    "lines": {
+      "0.1": "The Heart of the Perfection of Wisdom Sutra [Shortened Version]",
+      "1.1": "The Heart of the Perfection of Wisdom Sutra",
+      "1.2": "[Shortened Version]",
+      "2.1": "Homage to the All Knowing.",
+      "3.1": "The ārya Avalokiteśvara bodhisattva, while practising the profound perfection of wisdom, was observing.",
+      "3.2": "There are five collections, and he saw them as empty of intrinsic nature.",
+      "4.1": "Here, Śāriputra, form is emptiness, emptiness indeed is form.",
+      "4.2": "From form, emptiness is not separate, and from emptiness, form is not separate.",
+      "4.3": "Whatever form there is, that is emptiness; whatever emptiness there is, that is form.",
+      "5.1": "Thus indeed: feeling, apperception, mental construction, and consciousness.",
+      "6.1": "Here, Śāriputra, all things are characterised by emptiness; they are unproduced, unhindered, pure, not impure, not deficient, and not complete.",
+      "6.2": "Therefore, Śāriputra, in emptiness there is no form, no feeling, no apperception, no mental construction, and no consciousness.",
+      "6.3": "There is no eye, ear, nose, tongue, body, or mind; there are no forms, sounds, smells, tastes, touches, or things.",
+      "6.4": "There is no eye component, and so forth up to no mind component.",
+      "7.1": "There is no knowledge and no ignorance; there is no end of knowledge and no end of ignorance, and so forth up to no ageing and death and no end of ageing and death; there is no dissatisfaction, its origin, its cessation, or its path; there is neither knowledge nor attainment.",
+      "8.1": "The mind-obscured one dwells, relying on the bodhisattva's perfection of wisdom.",
+      "8.2": "He has a covering of the mind, is not afraid of its non-existence, surpasses distortion, and has final extinguishment.",
+      "8.3": "All Buddhas, established in the three realms, relying on the perfection of wisdom, have attained unrivalled perfect awakening.",
+      "9.1": "Therefore, it should be known: the great incantation of the perfection of wisdom, the great incantation of knowledge, the unsurpassed incantation, the incomparable incantation, the pacifier of all dissatisfaction; this incantation, spoken in the perfection of wisdom, is true and not from falsehood.",
+      "9.2": "Namely: `gate` (gone), `gate` (gone), `pāragate` (gone to the other side), `pārasaṃgate` (gone completely to the other side), `bodhi` (awakening). Hail!",
+      "10.1": "Thus ends the heart of the perfection of wisdom sutra."
+    },
+    "changed": [
+      "8.2",
+      "8.3"
+    ],
+    "verdicts": {
+      "8.3": "sound=yes, says=more"
+    },
+    "decisions": {
+      "8.2": "A: the check finds more problems in the edited sentence (0 against 1)",
+      "8.3": "B: the judge sound=yes, says=more, problems 0 against 0"
+    },
+    "edited_problems": {
+      "8.2": [
+        "the sentence writes the analysis's meaning 'not afraid of' (for `atrasto`) word for word where the free translation's sentence has other words: keep the free translation's words there unless they say something the original does not."
+      ]
+    },
+    "joined": [],
+    "broken": [],
+    "improved": 1
+  }
+]

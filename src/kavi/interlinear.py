@@ -1137,7 +1137,9 @@ def is_source(dpd, text: str) -> bool:
 def units_pieces(text: str, segments: list[tuple[str, str]] | None, para_no: int, seg_pos: int) -> tuple[list[tuple[str, str]], int, bool]:
     """The (number, source) pieces of one paragraph; (pieces, next segment position, verse?)."""
     lines = [ln for ln in text.split("\n") if ln.strip()]
-    verse = len(lines) > 1 and all(len(ln.split()) <= 12 for ln in lines)
+    # verse: several short lines. A line's words are counted, not the bar that closes it nor its verse number: a half-verse of twelve words with
+    # "|| 17.28" after it is still a verse line (as prose it was cut at its bars, and the number, a piece with no letter in it, was dropped)
+    verse = len(lines) > 1 and all(sum(1 for w in ln.split() if re.search(r"[^\W\d_]", w)) <= 12 for ln in lines)
     pieces: list[tuple[str, str]] = []
     if segments:
         m = match_segments(text, segments, seg_pos)

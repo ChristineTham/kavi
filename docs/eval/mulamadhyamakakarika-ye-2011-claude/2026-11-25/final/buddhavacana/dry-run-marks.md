@@ -1,0 +1,276 @@
+# The page with kavi's translation: where each footnote mark went
+
+447 verses replaced in the Translation tab and 447 in the Interlinear tab; kept as they were: ['12.5*', '12.5* (interlinear)', '[23.20]', '[23.20] (interlinear)'].
+
+- 0.1: [^1] at the end
+- 0.2: [^3] after 'auspicious calming'; [^yev-0-2] at the end
+- 1.1: [^yev-1-1] at the end
+- 1.2: [^ye1-1] at the end
+- 1.3: [^5] after 'objective support'
+- 1.4: [^6] at the end
+- 1.5: [^7] after 'not arise'
+- 1.8: [^8] at the end
+- 1.10: [^9] after 'the existence'; [^yev-1-10] at the end
+- 1.13: [^11] at the end
+- 2.1: [^12] after 'not traversed'
+- 2.3: [^13] after 'without motion'
+- 2.4: [^14] at the end
+- 2.8: [^15] at the end ('of all' is not in kavi's line)
+- 2.10: [^16] at the end
+- 2.11: [^17] after 'made manifest'
+- 2.13: [^18] at the end
+- 2.15: [^ye2-1] after 'stand still'
+- 2.17: [^ye2-2] at the end ('still' is not in kavi's line); [^19] at the end
+- 2.21: [^yev-2-21] at the end
+- 2.22: [^21] at the end
+- 2.23: [^ye2-3] at the end
+- 2.25: [^23] at the end ('unreal' is not in kavi's line)
+- 3.1: [^yev-3-1] at the end
+- 3.2: [^25] at the end
+- 3.5: [^ye3-1] after 'at all'; [^26] after 'be understood'
+- 3.6: [^27] at the end
+- 3.7: [^28] after 'not exist'; [^29] at the end ('upādāna fuel' is not in kavi's line)
+- 3.8: [^30] after 'seeing itself'
+- 4.2: [^31] after 'primary cause'; [^32] after 'anywhere'
+- 4.3: [^yev-4-3] at the end
+- 4.4: [^yev-4-4] at the end
+- 4.5: [^34] at the end
+- 4.6: [^35] after 'the cause'
+- 4.7: [^36] at the end ('whatever' is not in kavi's line)
+- 4.8: [^37] after 'emptiness'
+- 4.9: [^38] after 'of śūnyatā'
+- 5.1: [^yev-5-1] at the end
+- 5.3: [^40] after 'elsewhere than'
+- 5.6: [^41] at the end; [^42] after 'the non-existent'
+- 5.7: [^43] at the end; [^44] after 'is space'
+- 5.8: [^45] at the end ('intelligence' is not in kavi's line)
+- 6.2: [^ye6-2] after 'impassioned exists'; [^46] after 'impassioned too'
+- 6.4: [^47] at the end
+- 6.6: [^48] after 'established'
+- 6.7: [^ye6-1] at the end ('however' is not in kavi's line)
+- 6.8: [^49] at the end ('coexistence' is not in kavi's line)
+- 6.9: [^50] at the end
+- 6.10: [^51] at the end
+- 7.1: [^52] at the end
+- 7.3: [^53] at the end
+- 7.4: [^55] at the end; [^yev-7-4] at the end
+- 7.5: [^56] at the end
+- 7.7: [^57] after 'that one'
+- 7.9: [^59] after 'lamp illuminate'
+- 7.14: [^ye7-1] at the end
+- 7.15: [^60] at the end
+- 7.16: [^61] at the end ('svabhāva' is not in kavi's line)
+- 7.17: [^62] at the end
+- 7.18: [^63] at the end
+- 7.19: [^64] at the end ('this one' is not in kavi's line); [^65] at the end
+- 7.21: [^66] after 'not ceasing'
+- 7.22: [^67] after 'not endure'
+- 7.24: [^68] after 'all existents'
+- 7.26: [^70] at the end; [^yev-7-26] at the end
+- 7.28: [^71] at the end
+- 7.29: [^72] after 'just then'
+- 7.32: [^ye7-2] at the end
+- 8.1: [^73] at the end
+- 8.4: [^74] after 'and instrument'
+- 8.5: [^75] after 'merit'; [^yev-8-5] at the end
+- 8.8: [^ye8-1] at the end
+- 8.11: [^77] at the end; [^ye8-2] at the end
+- 8.13: [^78] at the end ('upādāna fuel' is not in kavi's line)
+- 9.1: [^79] at the end ('they are' is not in kavi's line); [^80] at the end
+- 9.5: [^81] at the end
+- 9.6: [^82] at the end
+- 9.10: [^83] at the end
+- 9.11: [^ye9-1] at the end
+- 9.12: [^84] at the end ('to him' is not in kavi's line)
+- 10.1: [^ye10-1] after 'firewood'; [^85] at the end
+- 10.2: [^86] after 'pointless'
+- 10.3: [^87] at the end ('ablaze fire' is not in kavi's line)
+- 10.4: [^88] at the end ('be so' is not in kavi's line)
+- 10.5: [^89] after 'not reach'
+- 10.7: [^ye10-2] at the end
+- 10.8: [^90] at the end
+- 10.9: [^ye10-3] at the end ('to be' is not in kavi's line)
+- 10.12: [^91] after 'firewood'
+- 10.13: [^92] at the end
+- 10.14: [^93] at the end
+- 10.15: [^94] at the end ('upādāna fuel' is not in kavi's line); [^95] at the end
+- 10.16: [^96] at the end
+- 11.1: [^97] at the end
+- 11.3: [^98] at the end
+- 11.5: [^99] at the end
+- 11.6: [^100] after 'they proliferate'
+- 11.7: [^101] at the end
+- 11.8: [^102] after 'existents too'
+- 12.1: [^103] at the end
+- 12.3: [^104] at the end
+- 12.4: [^105] after 'own person'
+- 12.5: [^106] at the end
+- 12.6: [^108] after 'would make'; [^109] at the end
+- 12.7: [^110] at the end
+- 12.8: [^111] at the end; [^ye12-1] after 'primary cause'
+- 12.9: [^112] after 'external existents'
+- 13.1: [^ye13-1] at the end; [^113] after 'mental constructions'; [^114] at the end
+- 13.2: [^ye13-2] at the end; [^115] at the end
+- 13.6: [^116] after 'than milk'
+- 13.7: [^117] at the end
+- 13.8: [^118] at the end
+- 14.2: [^119] after 'threefold way'
+- 14.3: [^120] at the end
+- 14.4: [^121] after 'anything'
+- 14.5: [^122] at the end ('another' is not in kavi's line); [^123] at the end
+- 14.6: [^124] at the end
+- 15.2: [^125] at the end; [^126] at the end
+- 15.3: [^127] after 'another existent'
+- 15.4: [^128] after 'and parabhāva'
+- 15.9: [^129] at the end ('exist' is not in kavi's line)
+- 15.10: [^130] after 'rely on'
+- 16.1: [^131] after 'mental constructions'
+- 16.3: [^132] at the end ('upādāna fuel' is not in kavi's line); [^133] at the end; [^134] at the end
+- 16.7: [^135] at the end ('granted' is not in kavi's line); [^136] after 'it existed'
+- 16.9: [^137] at the end
+- 16.10: [^138] at the end
+- 17.1: [^139] at the end ('goodwill' is not in kavi's line)
+- 17.4: [^140] after 'the non-abstentions'
+- 17.5: [^141] after 'seven dharmas'
+- 17.6: [^142] after 'of ripening'
+- 17.9: [^143] at the end
+- 17.11: [^144] after 'accomplishing dharma'
+- 17.13: [^145] at the end
+- 17.14: [^146] at the end ('document' is not in kavi's line); [^147] after 'component'; [^yev-17-14] at the end
+- 17.16: [^148] at the end
+- 17.17: [^149] after 'rebirth'; [^150] at the end
+- 17.18: [^151] at the end; [^152] at the end
+- 17.19: [^153] after 'It ceases'; [^154] at the end
+- 17.20: [^155] after 'annihilation'
+- 17.21: [^156] at the end
+- 17.23: [^157] after 'optimal life'
+- 17.24: [^158] at the end ('of evil' is not in kavi's line)
+- 17.25: [^159] at the end
+- 17.26: [^160] at the end ('defilement' is not in kavi's line)
+- 17.28: [^ye17-1] at the end
+- 17.29: [^ye17-2] at the end
+- 17.31: [^yev-17-31] at the end
+- 18.1: [^161] at the end
+- 18.2: [^ye18-1] at the end
+- 18.3: [^162] after 'sees one'
+- 18.4: [^ye18-2] at the end; [^163] at the end ('upādāna fuel' is not in kavi's line)
+- 18.5: [^164] at the end
+- 18.6: [^165] at the end
+- 18.7: [^ye18-3] at the end ('turned back' is not in kavi's line); [^167] at the end
+- 18.9: [^168] after 'on another'; [^169] after 'things'
+- 18.11: [^170] after 'things'
+- 18.12: [^171] at the end
+- 19.3: [^ye19-1] after 'future time'
+- 19.4: [^173] at the end
+- 19.5: [^174] after 'grasped'
+- 20.5: [^ye20-1] at the end ('given' is not in kavi's line); [^176] after 'the fruit'
+- 20.7: [^ye20-2] at the end
+- 20.10: [^177] after 'the fruit'
+- 20.11: [^178] at the end
+- 20.13: [^ye20-3] at the end
+- 20.14: [^ye20-4] at the end
+- 20.17: [^179] at the end
+- 20.20: [^ye20-5] at the end
+- 20.21: [^181] at the end
+- 20.23: [^182] at the end
+- 20.24: [^ye20-6] at the end
+- 21.1: [^yev-21-1] at the end
+- 21.2: [^183] at the end ('birth indeed' is not in kavi's line)
+- 21.3: [^184] at the end
+- 21.7: [^185] at the end ('decays' is not in kavi's line)
+- 21.8: [^ye21-1] at the end
+- 21.11: [^ye21-2] at the end
+- 21.14: [^186] at the end
+- 21.15: [^ye21-3] after 'an existent'; [^188] after 'existence'
+- 21.16: [^189] at the end ('disappeared' is not in kavi's line)
+- 21.17: [^190] after 'is annihilation'
+- 21.19: [^ye21-4] at the end
+- 21.20: [^191] at the end ('together' is not in kavi's line)
+- 21.21: [^ye21-5] at the end
+- 22.1: [^ye22-1] at the end
+- 22.2: [^192] after 'the skandhas'
+- 22.3: [^193] at the end
+- 22.5: [^194] after 'the skandhas'
+- 22.6: [^195] at the end
+- 22.7: [^196] at the end ('upādāna fuel' is not in kavi's line); [^197] at the end
+- 22.8: [^198] at the end; [^ye22-2] at the end
+- 22.10: [^ye22-3] at the end
+- 22.11: [^ye22-4] at the end
+- 22.13: [^199] after 'not exist'
+- 23.1: [^200] at the end
+- 23.2: [^201] after 'the distortions'; [^yev-23-2] at the end
+- 23.4: [^203] after 'there someone'
+- 23.6: [^204] at the end ('unpleasant' is not in kavi's line)
+- 23.7: [^205] after 'tastes tangibles'; [^206] after 'of hatred'
+- 23.8: [^207] at the end ('Mere' is not in kavi's line)
+- 23.9: [^208] at the end ('persons' is not in kavi's line)
+- 23.10: [^210] at the end; [^yev-23-10] at the end
+- 23.13: [^211] at the end
+- 23.14: [^212] after 'is empty'
+- 23.23: [^214] at the end
+- 24.2: [^215] at the end
+- 24.3: [^216] after 'fruits too'
+- 24.4: [^217] at the end
+- 24.5: [^yev-24-5] at the end
+- 24.6: [^219] after 'emptiness'; [^220] at the end
+- 24.7: [^221] after 'of śūnyatā'
+- 24.9: [^222] at the end
+- 24.11: [^224] at the end; [^yev-24-11] at the end
+- 24.13: [^225] after 'the objection'
+- 24.15: [^226] at the end
+- 24.16: [^227] at the end
+- 24.17: [^228] after 'agent instrument'
+- 24.18: [^229] after 'in dependence'
+- 24.19: [^ye24-1] at the end
+- 24.21: [^yev-24-21] at the end
+- 24.23: [^231] at the end ('svabhāva' is not in kavi's line)
+- 24.24: [^232] at the end
+- 24.25: [^233] at the end
+- 24.26: [^234] after 'of it'; [^235] at the end
+- 24.27: [^236] at the end ('realisation' is not in kavi's line)
+- 24.28: [^237] after 'unattained'
+- 24.33: [^238] after 'not empty'
+- 24.34: [^239] after 'occasioned by'; [^240] at the end
+- 24.36: [^242] at the end
+- 24.39: [^243] at the end
+- 25.1: [^244] at the end
+- 25.5: [^yev-25-5] at the end
+- 25.6: [^245] at the end
+- 25.7: [^246] at the end
+- 25.9: [^247] at the end
+- 25.12: [^248] at the end
+- 25.13: [^ye25-1] at the end
+- 25.14: [^ye25-2] at the end; [^249] at the end
+- 25.16: [^250] after 'is that'; [^yev-25-16] at the end
+- 25.17: [^252] after 'at all'
+- 25.20: [^253] at the end ('at all' is not in kavi's line)
+- 25.21: [^254] at the end
+- 25.22: [^255] at the end; [^ye25-3] at the end
+- 25.24: [^256] at the end; [^yev-25-24] at the end
+- 26.1: [^257] after 'mental constructions'
+- 26.3: [^258] after 'sense bases'
+- 26.6: [^259] at the end; [^260] at the end
+- 26.7: [^261] at the end
+- 26.8: [^262] after 'so on'
+- 26.10: [^263] after 'of rebirth'
+- 26.11: [^264] at the end
+- 27.1: [^265] after 'are those'; [^266] at the end
+- 27.2: [^ye27-1] at the end; [^267] at the end
+- 27.4: [^268] at the end ('upādāna fuel' is not in kavi's line); [^269] at the end
+- 27.6: [^270] at the end
+- 27.7: [^271] at the end
+- 27.8: [^272] after 'without upādāna'
+- 27.10: [^273] at the end ('just so' is not in kavi's line); [^275] at the end; [^yev-27-10] at the end
+- 27.11: [^ye27-2] at the end ('experiences' is not in kavi's line); [^276] at the end
+- 27.12: [^277] at the end
+- 27.13: [^ye27-3] at the end
+- 27.15: [^280] at the end; [^yev-27-15] at the end
+- 27.16: [^281] after 'the god'
+- 27.17: [^yev-27-17] at the end
+- 27.18: [^284] at the end; [^ye27-4] at the end
+- 27.19: [^285] at the end ('beginningless' is not in kavi's line)
+- 27.21: [^yev-27-21] at the end
+- 27.22: [^287] at the end
+- 27.24: [^yev-27-24] at the end
+- 27.28: [^289] at the end; [^ye27-5] at the end
+- 27.30: [^yev-27-30] at the end

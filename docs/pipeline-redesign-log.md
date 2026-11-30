@@ -203,3 +203,7 @@ Also made in this loop: 19 lexicon changes (`lexicon/change-1.md` to `change-6.m
   in force as `Token.parse`, the checker's ruled-term loops written once, `HOUSE_GLOSSES` and the dead `skip_phrase` gone. 249 tests; the Heart's recorded runs and its delivered page
   byte for byte the same; the Mūlamadhyamakakārikā's English page the same and nineteen gloss lines of its interlinear page as the model wrote them. A replay of a recorded Stage 2
   through changed code must give each compound-gloss answer to its own word (`…/checks/answer_stage2_by_word.py`): the question lists other words when the first glosses change.
+- **2026-11-29, a verse line is counted by its words** (found while building the Mūlamadhyamakakārikā's final version for meobtis-en; `…/mulamadhyamakakarika-ye-2011-claude/2026-11-25/final/NOTES.md`): `interlinear.units_pieces` takes a paragraph for verse when every line has at most twelve words, and counted
+  a line's closing bar and its verse number as words, so 17.28 (`sa bhoktā sa ca no kartur anyo na ca sa eva saḥ || 17.28`, twelve words) was prose: its two lines one line on the English page and its number lost. Now only
+  a piece with a letter in it is counted. New test `test_a_verse_line_of_twelve_words_with_its_bar_and_number_is_still_verse`; 250 tests; the Heart's three recorded Stage 3 runs and its delivered page byte for byte
+  (on the Heart's source as its runs had it: the dsbc file was re-laid out the same day). Not committed.

@@ -1179,6 +1179,18 @@ def test_a_compound_gloss_with_no_relating_word_is_asked_again_in_one_short_call
     assert v.tokens[0].gloss == "knowledge exhaustion" and stats2["compound_changed"] == 0
 
 
+def test_a_verse_line_of_twelve_words_with_its_bar_and_number_is_still_verse():
+    """A paragraph of several short lines is verse, each line a unit. The words of a line are counted, not its closing bar or its verse number
+    (Mūlamadhyamakakārikā 17.28: twelve words, then `|| 17.28`; counted as fourteen it made the verse prose, its two lines one paragraph line on the
+    page and its number lost)."""
+    from kavi.interlinear import units_pieces
+    verse = "avidyānivṛto jantus tṛṣṇāsaṃyojanaś ca yaḥ |  \nsa bhoktā sa ca no kartur anyo na ca sa eva saḥ || 17.28"
+    pieces, _, is_verse = units_pieces(verse, None, 7, 0)
+    assert is_verse and [n for n, _ in pieces] == ["7.1", "7.2"] and pieces[1][1].endswith("saḥ || 17.28")
+    prose = "evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe viharati sma gṛdhrakūṭe parvate mahatā bhikṣusaṃghena sārdham |\ntena khalu samayena bhagavān"
+    assert units_pieces(prose, None, 1, 0)[2] is False                      # a long line: prose, cut at its sentence ends
+
+
 def test_an_alternative_inside_the_rendering_is_no_alternative():
     """hetu: primary cause | cause. The gloss 'primary cause' holds the forbidden word 'cause' as part of the ruling itself; a gloss read back from a
     kept Stage 2 file would grow a 'primary' with every reading."""

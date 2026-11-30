@@ -1,0 +1,824 @@
+# The corrections made to kavi's lines
+
+205 of 922 lines changed: term 118, sense 64, english 13, added 8, left out 2
+
+- **1.2** (0.1; sense: `anekārtham`; task-1)
+  - was: not of one meaning and not of diverse meanings, without coming and without going out:
+  - now: not one thing and not diverse things, without coming and without going out:
+  - why: artha is here a thing, not a meaning: the two epithets deny that it is one thing or different things.
+- **4.1** (1.3; term: `ārambaṇam`; task-1)
+  - was: There are four causes: the primary cause, the object-support, the immediately preceding,
+  - now: There are four causes: the primary cause, the objective support, the immediate antecedent,
+  - why: ārambaṇa is ruled 'objective support' and anantara 'immediate antecedent'.
+- **4.2** (1.3; term: `tathaîvâdhipateyaṃ`; task-1)
+  - was: and likewise indeed the dominant; there is no fifth cause.
+  - now: and likewise indeed the dominant cause; there is no fifth cause.
+  - why: ādhipateya is ruled 'dominant cause'; 'the dominant' leaves the term out.
+- **6.1** (1.5; sense: `kila`; task-1)
+  - was: 'Contingent on these it arises', and so these are indeed the causes;
+  - now: 'Contingent on these it arises', and so these, it is said, are the causes;
+  - why: kila marks what others say, not emphasis.
+- **7.1** (1.6; term: `yujyate`; task-1)
+  - was: A cause is tenable neither for a thing that does not exist at all nor indeed for one that exists:
+  - now: A cause is not fitting at all for a thing that does not exist, nor indeed for one that exists:
+  - why: yujyate is 'is fitting', and the eva of naîva strengthens the denial, where 'does not exist at all' tied it to the thing's non-existence.
+- **8.2** (1.7; term: `yujyate`; task-1)
+  - was: how indeed, this being so, is a primary cause that brings it forth tenable?
+  - now: how indeed, this being so, is a primary cause that brings it forth fitting?
+  - why: yujyate is 'is fitting', not 'tenable'.
+- **9.1** (1.8; term: `anārambaṇa`; task-1)
+  - was: This existing dharma is taught as indeed without an object-support;
+  - now: This existing dharma is taught as indeed without an objective support;
+  - why: ārambaṇa is ruled 'objective support', not 'object-support'.
+- **9.2** (1.8; term: `ārambaṇaṃ`; task-1)
+  - was: now, when a dharma is without an object-support, whence again an object-support?
+  - now: now, when a dharma is without an objective support, whence again an objective support?
+  - why: ārambaṇa is ruled 'objective support', both times in the line.
+- **10.2** (1.9; term: `yuktaṃ`; task-1)
+  - was: hence the immediately preceding is not tenable; and when something has ceased, what is the cause?
+  - now: hence the immediate antecedent is not fitting; and when something has ceased, what is the cause?
+  - why: yukta is 'fitting' and anantara 'the immediate antecedent'.
+- **11.2** (1.10; english: `satîdam`; task-1)
+  - was: 'when this exists, this comes to be' is not possible at all.
+  - now: 'when this exists, that comes to be' is not possible at all.
+  - why: With 'this' twice the formula's two things read as one and the same; idam is the other thing, the author's 'that'.
+- **13.1** (1.12; added: `athâsad`; task-1)
+  - was: Now if that, even though not existing in them, proceeds from those causes,
+  - now: Now if that, even though not existing, proceeds from those causes,
+  - why: 'in them' answers to no word: asad api is only 'even though not existing'.
+- **0.3** (title 2; term: `Gatāgatagamyamānaparīkṣā`; task-1)
+  - was: The second chapter, named the Examination of the Gone Over, the Not Gone Over and the Being Gone Over
+  - now: The second chapter, named the Examination of the Gone, the Not Gone and the Being Gone
+  - why: gata, agata and gamyamāna are ruled 'the gone', 'the not gone' and 'the being gone', without 'over'.
+- **16.1** (2.1; term: `gamyate`; task-1)
+  - was: To begin with, what has been gone over is not gone over; what has not been gone over is not gone over at all;
+  - now: To begin with, the gone is not traversed; the not gone is not traversed at all;
+  - why: gamyate is ruled 'is traversed', and gata and agata 'the gone' and 'the not gone', where KAVI has 'gone over' for all three.
+- **16.2** (2.1; term: `gamyate`; task-1)
+  - was: what is being gone over, apart from what has and has not been gone over, is not gone over.
+  - now: the being gone, apart from the gone and the not gone, is not traversed.
+  - why: gamyate is ruled 'is traversed', and gamyamāna, gata and agata are 'the being gone', 'the gone' and 'the not gone'.
+- **17.1** (2.2; sense: `ceṣṭā`; task-1)
+  - was: Where there is exertion there is going; and since that exertion is in what is being gone over,
+  - now: Where there is movement there is going; and since that movement is in the being gone,
+  - why: ceṣṭā is here the movement of the one who walks, not exertion (kavi's own gloss has 'movement'); and gamyamāna is ruled 'the being gone'.
+- **17.2** (2.2; term: `gate`; task-1)
+  - was: not in what has been gone over nor in what has not been gone over, going is therefore in what is being gone over.
+  - now: not in the gone nor in the not gone, going is therefore in the being gone.
+  - why: gata, agata and gamyamāna are ruled 'the gone', 'the not gone' and 'the being gone'.
+- **18.1** (2.3; term: `gamyamānasya`; task-1)
+  - was: How indeed will motion of what is being gone over be possible,
+  - now: How indeed will motion of the being gone be possible,
+  - why: gamyamāna is ruled 'the being gone'.
+- **18.2** (2.3; term: `gamyamānaṃ`; task-1)
+  - was: when what is being gone over without motion is not possible at all?
+  - now: when a being gone without motion is not possible at all?
+  - why: gamyamāna is ruled 'being gone'.
+- **19.1** (2.4; term: `gamyamānasya`; task-1)
+  - was: For him for whom there is motion of what is being gone over, it follows
+  - now: For him for whom there is motion of the being gone, it follows
+  - why: gamyamāna is ruled 'the being gone'.
+- **19.2** (2.4; term: `gamyate`; task-1)
+  - was: that what is being gone over is without going, for what is being gone over is gone over.
+  - now: that the being gone is without going, for the being gone is traversed.
+  - why: gamyate is ruled 'is traversed' and gamyamāna 'the being gone'.
+- **20.1** (2.5; term: `gamyamānasya`; task-1)
+  - was: If there is motion of what is being gone over, a pair of motions follows:
+  - now: If there is motion of the being gone, a pair of motions follows:
+  - why: gamyamāna is ruled 'the being gone'.
+- **20.2** (2.5; term: `gamyamānaṃ`; task-1)
+  - was: that by which it is what is being gone over, and again the motion that is in it.
+  - now: that by which it is the being gone, and again the motion that is in it.
+  - why: gamyamāna is ruled 'the being gone'.
+- **27.1** (2.12; term: `gate`; task-1)
+  - was: One does not begin to go on what has been gone over; one does not begin to go on what has not been gone over;
+  - now: One does not begin to go in the gone; one does not begin to go in the not gone;
+  - why: gata and agata are ruled 'the gone' and 'the not gone'.
+- **27.2** (2.12; term: `gamyamāne`; task-1)
+  - was: one does not begin on what is being gone over. Where does one begin to go?
+  - now: one does not begin in the being gone. Where does one begin to go?
+  - why: gamyamāna is ruled 'the being gone'.
+- **28.1** (2.13; term: `gamyamānaṃ`; task-1)
+  - was: Before the beginning of motion there is neither what is being gone over nor what has been gone over,
+  - now: Before the beginning of motion there is neither a being gone nor a gone,
+  - why: gamyamāna and gata are ruled 'being gone' and 'gone'.
+- **28.2** (2.13; term: `agate`; task-1)
+  - was: where motion might be begun; and in what has not been gone over, whence motion?
+  - now: where motion might be begun; and in the not gone, whence motion?
+  - why: agata is ruled 'the not gone'.
+- **29.1** (2.14; term: `gataṃ`; task-1)
+  - was: What is imagined as gone over, what as being gone over, what as not gone over,
+  - now: What is imagined as gone, what as being gone, what as not gone,
+  - why: gata, gamyamāna and agata are ruled 'gone', 'being gone' and 'not gone', without 'over'.
+- **32.1** (2.17; term: `gamyamānān`; task-1)
+  - was: One does not come to a stand from what is being gone over, nor from what has been gone over, nor even from what has not been gone over;
+  - now: One does not come to a stand from the being gone, nor from the gone, nor even from the not gone;
+  - why: gamyamāna, gata and agata are ruled 'the being gone', 'the gone' and 'the not gone'.
+- **32.2** (2.17; sense: `gamanaṃ`; task-1)
+  - was: motion, its starting and its stopping are the same as going.
+  - now: the starting and the stopping of motion are the same as going.
+  - why: The author construes the pair, the starting and the stopping of motion, as the subject; KAVI made motion a third subject beside them.
+- **33.1** (2.18; term: `yujyate`; task-1)
+  - was: 'The goer is the very same as the motion': this is not tenable;
+  - now: 'The goer is the very same as the motion': this is not fitting;
+  - why: yujyate is 'is fitting', not 'tenable'.
+- **33.2** (2.18; term: `yujyate`; task-1)
+  - was: 'the goer is indeed other than the going': this again is not tenable.
+  - now: 'the goer is indeed other than the going': this again is not fitting.
+  - why: yujyate is 'is fitting', not 'tenable'.
+- **37.2** (2.22; added: `kaścit`; task-1)
+  - was: since he does not exist before the going; for it is someone who goes somewhere.
+  - now: since he does not exist before the going; for someone goes somewhere.
+  - why: The pāda is a plain statement with two indefinites; 'it is someone who' is an emphasis that answers to no word.
+- **40.2** (2.25; term: `gantavyaṃ`; task-1)
+  - was: therefore going, goer and what is to be gone over are not found.
+  - now: therefore going, goer and what is to be traversed are not found.
+  - why: gantavya is of the ruled verb gamyate 'is traversed': what is to be traversed, not 'gone over'.
+- **43.2** (3.3; term: `gamyamānagatāgataiḥ`; task-1)
+  - was: together with seeing, it has been answered by what is being gone over, what has been gone over and what has not been gone over.
+  - now: together with seeing, it has been answered by the being gone, the gone and the not gone.
+  - why: The compound's three terms are ruled 'the being gone', 'the gone' and 'the not gone'.
+- **44.2** (3.4; term: `yujyate`; task-1)
+  - was: how, though, is this tenable: 'seeing sees'?
+  - now: how, though, is this fitting: 'seeing sees'?
+  - why: yujyate is 'is fitting', not 'tenable'.
+- **68.1** (6.3; term: `yuktā`; task-1)
+  - was: Again, the emergence of passion and the impassioned indeed together is not tenable,
+  - now: Again, the emergence of passion and the impassioned indeed together is not fitting,
+  - why: yukta is 'fitting', not 'tenable'.
+- **76.1** (7.1; term: `yuktā`; task-2)
+  - was: If arising is constructed, the three characteristics apply to it;
+  - now: If arising is constructed, the three characteristics are fitting for it;
+  - why: `yuktā` is the ruled 'fitting' (the author: 'is fitting for it'), not 'apply'.
+- **89.2** (7.14; term: `gamyamānagatāgataiḥ`; task-2)
+  - was: that has been explained by what is being gone over, what has been gone over and what has not been gone over.
+  - now: that has been explained by the being gone, the gone and the not gone.
+  - why: The ruled renderings of `gamyamāna`, `gata` and `agata` are 'being gone', 'gone' and 'not gone', not the 'gone over' phrases.
+- **90.1** (7.15; sense: `kramate`; task-2)
+  - was: When this that is arising does not come about in an arising,
+  - now: When this that is arising does not proceed to an arising,
+  - why: In the author's construal the locative `utpattau` is the goal of `kramate`, 'proceed to'; 'come about in' makes it a place and is not understood.
+- **91.1** (7.16; sense: `svabhāvataḥ`; task-2)
+  - was: Whatever comes to be contingently is intrinsically calm;
+  - now: Whatever comes to be contingently is calm in respect of intrinsic nature;
+  - why: 'Intrinsically' hides the term and reads `-taḥ` as 'by nature', where the author reads 'in respect of intrinsic nature', that is, without one.
+- **92.2** (7.17; sense: `kiṃ`; task-2)
+  - was: it might arise; but when that existent is there, what arises?
+  - now: it might arise; but why, then, does the existent arise when it exists?
+  - why: The author reads `bhāva` as the nominative and `kiṃ` as 'why' (why does the existent arise when it exists), where KAVI reads a locative absolute and 'what arises?'.
+- **95.1** (7.20; term: `yujyate`; task-2)
+  - was: To begin with, the arising of what exists and of what does not exist is not tenable,
+  - now: To begin with, the arising of what exists and of what does not exist is not fitting,
+  - why: `yujyate` is the ruled 'is fitting', not 'tenable'.
+- **100.1** (7.25; term: `yujyate`; task-2)
+  - was: The enduring of enduring by another enduring, or by that very enduring, is not tenable,
+  - now: The enduring of enduring by another enduring, or by that very enduring, is not fitting,
+  - why: `yujyate` is the ruled 'is fitting', not 'tenable'.
+- **106.2** (7.31; term: `vidyate`; task-2)
+  - was: just as there is no cutting off of a second head.
+  - now: just as no cutting off of a second head is found.
+  - why: `vidyate` is the ruled 'is found'; 'there is' belongs to `asti`.
+- **120.2** (8.11; english: `vijānīyāt`; task-2)
+  - was: this one should understand there on the very grounds stated before.
+  - now: there one should understand this on the very grounds stated before.
+  - why: 'This one should understand' is read with 'this one' as the subject, after 'one that does not exist'; the subject of `vijānīyāt` is the impersonal 'one'.
+- **128.2** (9.6; left out: `punar`; task-2)
+  - was: he is made manifest by a different one of seeing and the rest at a different time.
+  - now: rather, he is made manifest by a different one of seeing and the rest at a different time.
+  - why: `punar`, which turns from the denial to the opponent's rejoinder, is not rendered.
+- **130.2** (9.8; term: `yujyate`; task-2)
+  - was: he would exist prior to each one; and in this way that is not tenable.
+  - now: he would exist prior to each one; and in this way that is not fitting.
+  - why: `yujyate` is the ruled 'is fitting', not 'tenable'.
+- **132.2** (9.10; english: `eṣa`; task-2)
+  - was: it is not found even in those elements from which they come to be.
+  - now: this one is not found even in those elements from which they come to be.
+  - why: 'It' has no antecedent in the verse; `eṣa` is 'this one', the one whose seeing and the rest are, who is 'he' in the verses on either side.
+- **135.1** (10.1; sense: `kartṛkarmaṇoḥ`; task-2)
+  - was: If firewood were fire, agent and action would be one;
+  - now: If firewood were fire, agent and object would be one;
+  - why: The author reads `karman` here as the grammatical object, the thing burnt, with `kartṛ` its burner, not as action.
+- **136.2** (10.2; sense: `câkarmakaḥ`; task-2)
+  - was: starting it again would be pointless, and, this being so, it would be without action.
+  - now: starting it again would be pointless, and, this being so, it would be without an object.
+  - why: `akarmakaḥ` is 'without an object' in the author's reading (the grammarians' word, after the object of 10.1), not 'without action'.
+- **140.1** (10.6; sense: `yadi`; task-2)
+  - was: Suppose fire, being indeed other than firewood, could reach the firewood,
+  - now: If fire were indeed other than firewood, it could reach the firewood,
+  - why: In the author's construal `yadi` makes the otherness the condition and the reaching its consequence; KAVI makes the whole half-verse a supposition that has no consequence.
+- **145.2** (10.11; term: `yujyate`; task-2)
+  - was: But even if it depends when established, its dependence is not tenable.
+  - now: But even if it depends when established, its dependence is not fitting.
+  - why: `yujyate` is the ruled 'is fitting', not 'tenable'.
+- **147.2** (10.13; term: `gamyamānagatāgataiḥ`; task-2)
+  - was: likewise, as to firewood, the rest has been stated by what is being gone over, what has been gone over and what has not been gone over.
+  - now: likewise, as to firewood, the rest has been stated by the being gone, the gone and the not gone.
+  - why: The ruled renderings of `gamyamāna`, `gata` and `agata` are 'being gone', 'gone' and 'not gone', not the 'gone over' phrases.
+- **148.1** (10.14; sense: `anyatra`; task-2)
+  - was: Again, firewood is not fire, nor is fire elsewhere than in firewood;
+  - now: Again, firewood is not fire, nor is fire elsewhere than firewood;
+  - why: 'Elsewhere than in firewood' adds 'in' and turns the denial of otherness (`anyatra` with the ablative `indhanāt`) into a statement of place that the next line contradicts.
+- **150.1** (10.16; sense: `satattvaṃ`; task-2)
+  - was: Those who teach the reality of the self and of existents, each separately:
+  - now: Those who teach the sameness of the self and of existents, and their separateness:
+  - why: The author, with Candrakīrti's gloss, reads `satattvam` as sameness and `pṛthak pṛthak` as separateness, the two positions the chapter has refuted, not 'the reality … each separately'.
+- **155.1** (11.5; term: `yujyate`; task-3)
+  - was: Nor indeed is birth together with ageing and death tenable:
+  - now: Nor indeed is birth together with ageing and death fitting:
+  - why: yujyate is ruled 'is fitting'; KAVI has 'tenable'.
+- **157.1** (11.7; sense: `santy`; task-3)
+  - was: There are effect and indeed cause, what is characterised and indeed characteristic,
+  - now: Effect and indeed cause, what is characterised and indeed characteristic,
+  - why: 'There are' is supplied and makes the verse assert that effect, cause and the rest exist; santi belongs to the last clause only ('whatever things there are'), and the list is taken up by 11.8's 'all existents'.
+- **157.2** (11.7; sense: `santy`; task-3)
+  - was: feeling and indeed feeler, and whatever things there are.
+  - now: feeling and indeed feeler, and whatever things there are:
+  - why: The list is no sentence of its own: it runs on into 11.8, so the line closes with a colon, not a full stop.
+- **0.13** (title 12; term: `Duḥkhaparīkṣā`; task-3)
+  - was: The twelfth chapter, named the Examination of Dissatisfaction
+  - now: The twelfth chapter, named the Examination of Suffering
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **159.1** (12.1; term: `duḥkham`; task-3)
+  - was: Some maintain that dissatisfaction is made by itself, made by another, made by both, or without a primary cause;
+  - now: Some maintain that suffering is made by itself, made by another, made by both, or without a primary cause;
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **159.2** (12.1; term: `yujyate`; task-3)
+  - was: and that it is something made is not tenable.
+  - now: and that it is something made is not fitting.
+  - why: yujyate is ruled 'is fitting'; KAVI has 'tenable'.
+- **161.2** (12.3; term: `duḥkhaṃ`; task-3)
+  - was: dissatisfaction would be made by another: those would be made by these others.
+  - now: suffering would be made by another: those would be made by these others.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **162.1** (12.4; term: `duḥkhaṃ`; task-3)
+  - was: If dissatisfaction is made by one's own person, then, without dissatisfaction,
+  - now: If suffering is made by one's own person, then, without suffering,
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction' twice.
+- **162.2** (12.4; term: `duḥkhaṃ`; task-3)
+  - was: which is that own person by whom dissatisfaction is made by himself?
+  - now: which is that own person by whom suffering is made by himself?
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **163.1** (12.5; term: `duḥkhaṃ`; task-3)
+  - was: If dissatisfaction is born of another person, then he to whom that dissatisfaction,
+  - now: If suffering is born of another person, then he to whom that suffering,
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction' twice.
+- **163.2** (12.5; term: `duḥkhena`; task-3)
+  - was: having been made by the other, is given: whence is he without dissatisfaction?
+  - now: having been made by the other, is given: whence is he without suffering?
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **164.1** (12.6; term: `duḥkhaṃ`; task-3)
+  - was: Since what is made by itself is not established, whence dissatisfaction made by another?
+  - now: Since what is made by itself is not established, whence suffering made by another?
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **164.2** (12.6; term: `duḥkhaṃ`; task-3)
+  - was: For the dissatisfaction that the other would make would be, for him, made by himself.
+  - now: For the suffering that the other would make would be, for him, made by himself.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **165.1** (12.7; term: `duḥkhaṃ`; task-3)
+  - was: To begin with, dissatisfaction is not self-made, for it is not made by that very thing;
+  - now: To begin with, suffering is not self-made, for it is not made by that very thing;
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **165.2** (12.7; term: `duḥkhaṃ`; task-3)
+  - was: if the other is not made by itself, how could dissatisfaction be made by another?
+  - now: if the other is not made by itself, how could suffering be made by another?
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **166.1** (12.8; term: `duḥkhaṃ`; task-3)
+  - was: Dissatisfaction would be made by both if it were made by each one;
+  - now: Suffering would be made by both if it were made by each one;
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **166.2** (12.8; term: `duḥkham`; task-3)
+  - was: whence dissatisfaction without a primary cause, not made by another and not made by itself?
+  - now: whence suffering without a primary cause, not made by another and not made by itself?
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **167.1** (12.9; term: `duḥkhasya`; task-3)
+  - was: For it is not only of dissatisfaction that the fourfold manner is not found;
+  - now: For it is not only of suffering that the fourfold manner is not found;
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **170.1** (13.3; english: `anyathābhāvadarśanāt`; task-3)
+  - was: Existents are without intrinsic nature, because their existing otherwise is seen;
+  - now: Existents are without intrinsic nature, because their alteration is seen;
+  - why: anyathābhāva is alteration, a thing's becoming otherwise; 'their existing otherwise' does not say change and is not understood without the Sanskrit.
+- **171.1** (13.4; english: `anyathābhāvaḥ`; task-3)
+  - was: Of what would there be existing otherwise if intrinsic nature is not found?
+  - now: Of what would there be alteration if intrinsic nature is not found?
+  - why: 'Of what would there be existing otherwise' is not sound English; anyathābhāva is alteration.
+- **171.2** (13.4; english: `anyathābhāvaḥ`; task-3)
+  - was: Of what would there be existing otherwise if intrinsic nature is found?
+  - now: Of what would there be alteration if intrinsic nature is found?
+  - why: 'Of what would there be existing otherwise' is not sound English; anyathābhāva is alteration.
+- **172.1** (13.5; term: `yujyate`; task-3)
+  - was: Existing otherwise is not tenable of that very thing, nor indeed of another,
+  - now: Alteration is not fitting of that very thing, nor indeed of another,
+  - why: yujyate is ruled 'is fitting' (KAVI: 'tenable'), and 'existing otherwise' for anyathābhāva does not say alteration.
+- **173.1** (13.6; english: `anyathābhāvaḥ`; task-3)
+  - was: If that very thing existed otherwise, milk itself would be curd;
+  - now: If there were alteration of that very thing, milk itself would be curd;
+  - why: 'Existed otherwise' does not say what anyathābhāva says, that the thing alters.
+- **173.2** (13.6; sense: `kasyâtha`; task-3)
+  - was: and of what other than milk will there be existing as curd?
+  - now: or else, of what other than milk will there be the state of curd?
+  - why: atha opens the other alternative of 13.5, 'or else', which 'and' loses, and 'will there be existing as curd' is not sound English for dadhibhāva, the state of curd.
+- **175.1** (13.8; term: `jinaiḥ`; task-3)
+  - was: Emptiness is proclaimed by the Jinas as the way out of all views;
+  - now: Emptiness is proclaimed by the Conquerors as the way out of all views;
+  - why: jina is ruled 'the Conqueror'; KAVI leaves 'Jinas'.
+- **183.1** (14.8; term: `yujyate`; task-3)
+  - was: Conjunction of a thing with that same thing is not tenable, nor of one thing with another;
+  - now: Conjunction of a thing with that same thing is not fitting, nor of one thing with another;
+  - why: yujyate is ruled 'is fitting'; KAVI has 'tenable'.
+- **184.1** (15.1; term: `yuktaḥ`; task-3)
+  - was: The coming to be of intrinsic nature through causes and primary causes is not tenable;
+  - now: The coming to be of intrinsic nature through causes and primary causes is not fitting;
+  - why: yukta is ruled 'fitting'; KAVI has 'tenable'.
+- **188.2** (15.5; english: `anyathābhāvam`; task-3)
+  - was: for people call the existing otherwise of an existent the non-existent.
+  - now: for people call the alteration of an existent the non-existent.
+  - why: 'The existing otherwise of an existent' is not understood without the Sanskrit; anyathābhāva is alteration.
+- **191.2** (15.8; english: `anyathābhāvo`; task-3)
+  - was: for the existing otherwise of a nature is never possible.
+  - now: for the alteration of a nature is never possible.
+  - why: 'The existing otherwise of a nature' is not understood without the Sanskrit; anyathābhāva is alteration, as KAVI itself has for anyathātva in 15.9.
+- **194.1** (15.11; term: `svabhāvena`; task-3)
+  - was: For 'what exists intrinsically does not fail to exist' is the eternal;
+  - now: For 'what exists by intrinsic nature does not fail to exist' is the eternal;
+  - why: 'intrinsically' hides the ruled term in svabhāvena, 'by intrinsic nature'.
+- **197.2** (16.3; sense: `kiṃ`; task-3)
+  - was: and, being without existence and without fuel, who is he, and to what will he wander on?
+  - now: and, being without existence and without fuel, who is he, and what will wander on?
+  - why: The author reads kim as the subject, 'what will transmigrate?', the answer to 16.2's kaḥ saṃsariṣyati; KAVI made it the goal of the wandering ('to what').
+- **201.2** (16.7; term: `gamyamānagatāgataiḥ`; task-3)
+  - was: and it does not; the rest has been stated by what is being gone over, what has been gone over and what has not been gone over.
+  - now: and it does not; the rest has been stated through the being gone, the gone and the not gone.
+  - why: gamyamāna, gata and agata are ruled 'being gone', 'gone' and 'not gone'; KAVI has 'gone over'.
+- **208.1** (17.4; added: `vāg`; task-4)
+  - was: There are speech, gesture, the non-abstentions that are called non-informing,
+  - now: Speech, gesture, the non-abstentions that are called non-informing,
+  - why: 'There are' answers to no word: the nominatives of 17.4 and 17.5a are one list, which 17.5b closes as 'these seven dharmas'.
+- **208.2** (17.4; added: `avijñaptaya`; task-4)
+  - was: and likewise indeed the other non-informings, held to be abstentions.
+  - now: and likewise indeed the other non-informings, held to be abstentions;
+  - why: With 'There are' gone from the first half the list runs on into 17.5, so the line ends with a semicolon, not a full stop.
+- **209.1** (17.5; added: `puṇyam`; task-4, reworded)
+  - was: There are merit that follows on use, and demerit of the same kind,
+  - now: merit that follows on use, and demerit of the same kind,
+  - why: 'There are' answers to no word, and these items carry on the list of 17.4 that 'these seven dharmas' closes. (reworded on reading: the list runs on from 17.4, which now ends with a semicolon: no capital (the author's line has none))
+- **217.1** (17.13; sense: `yojyate`; task-4)
+  - was: But I will set out this conception, which is applicable here,
+  - now: But I will set out this conception, which is applied here,
+  - why: yojyate is the causative passive, 'is applied'; 'applicable' says 'appropriate', the sense of yujyate that the author's note sets aside.
+- **217.2** (17.13; sense: `cânuvarṇitām`; task-4, reworded)
+  - was: and which has been extolled by the Buddhas, by the pratyekabuddhas and by the śrāvakas.
+  - now: and which has been described by the Buddhas, by the solitary Buddhas and by the disciples.
+  - why: anuvarṇita is 'described' as the author construes it, the conception as they set it out, not 'extolled'. (reworded on reading: pratyekabuddha and śrāvaka in English, as the author's line has them and as 18.12 is corrected (the author's rule: every word not kept in Sanskrit is English))
+- **221.2** (17.17; sense: `saḥ`; task-4)
+  - was: but one such arises at the moment of reconnection.
+  - now: it arises, however, as a single one at the moment of rebirth.
+  - why: saḥ is the non-perishing and ekaḥ its predicate, where 'one such' reads as one of the actions; and 'reconnection' is not understood for pratisaṃdhi, rebirth.
+- **222.2** (17.18; english: `sarvasya`; task-4)
+  - was: of all of the two kinds; and it endures even when the action has ripened.
+  - now: for every one of the two kinds; and it endures even when the action has ripened.
+  - why: 'of all of the two kinds' is not sound English for the singular sarvasya, every action of the two kinds.
+- **226.1** (17.22; term: `svabhāvataś`; task-4)
+  - was: If action existed intrinsically, it would without doubt be eternal;
+  - now: If action existed by intrinsic nature, it would without doubt be eternal;
+  - why: 'intrinsically' hides the ruled term of svabhāvataḥ.
+- **228.2** (17.24; term: `yujyate`; task-4)
+  - was: and the distinction between those who do merit and those who do evil is not tenable at all.
+  - now: and the distinction between those who do merit and those who do evil is not fitting at all.
+  - why: yujyate is ruled 'is fitting', and KAVI has 'is tenable'.
+- **229.2** (17.25; sense: `tasmāt`; task-4)
+  - was: if, since action is fixed, it is therefore intrinsic.
+  - now: since action is fixed, if it has intrinsic nature.
+  - why: yasmāt … tasmāt gives action's being fixed as the reason for the ripening again and yadi svābhāvikam closes the verse as the condition, where KAVI made being fixed the reason for being 'intrinsic', a word that also hides the term.
+- **230.1** (17.26; term: `tattvataḥ`; task-4)
+  - was: And this action has the nature of the defilements, and those defilements are not real;
+  - now: And this action has the nature of the defilements, and those defilements do not exist in reality;
+  - why: 'not real' hides the ruled term of tattvataḥ, 'in reality'.
+- **230.2** (17.26; term: `tattvataḥ`; task-4)
+  - was: if those defilements are not real, how could action be real?
+  - now: if those defilements do not exist in reality, how could action exist in reality?
+  - why: 'not real' and 'be real' hide the ruled term of tattvataḥ, 'in reality', both times.
+- **232.1** (17.28; added: `yaḥ`; task-4)
+  - was: There is the creature that is shrouded by ignorance and has craving as its fetter.
+  - now: The creature who is shrouded by ignorance and has craving as his fetter,
+  - why: 'There is' answers to no word: yaḥ makes the half-verse a relative clause on the creature, which sa takes up in 'he is the experiencer'.
+- **232.2** (17.28; added: `sa`; task-4)
+  - was: He is the experiencer, and he is not other than the agent, nor is he that very one.
+  - now: he is the experiencer, and he is not other than the agent, nor is he that very one.
+  - why: The line now completes the sentence that the relative clause of the first half opens (yaḥ … sa), so it does not begin a new one.
+- **235.1** (17.31; term: `śāstā`; task-4)
+  - was: Suppose the Śāstṛ were to create a created figure by the perfection of his power,
+  - now: Suppose the Teacher were to create a created figure by the perfection of supernormal power,
+  - why: śāstṛ is ruled 'the Teacher', and ṛddhi is supernormal power, which 'his power' does not say.
+- **246.2** (18.9; sense: `anānārtham`; task-3)
+  - was: without imagining, not of diverse meanings: this is the characteristic of reality.
+  - now: without imagining, not diverse things: this is the characteristic of reality.
+  - why: artha in anānārtha is 'thing' by the author's construal, the pair that 18.10 spells out, not 'meaning'.
+- **248.1** (18.11; sense: `anekārtham`; task-3)
+  - was: Not of one meaning, not of diverse meanings, without annihilation, not eternal:
+  - now: Not one thing, not diverse things, without annihilation, not eternal:
+  - why: artha in anekārtha and anānārtha is 'thing', as in 18.9 and 18.10, not 'meaning'.
+- **248.2** (18.11; english: `lokanāthānāṃ`; task-3)
+  - was: this is that deathless teaching of the lokanāthas, of the Buddhas.
+  - now: this is that deathless teaching of the lords of the world, of the Buddhas.
+  - why: lokanātha is left in Sanskrit and is not understood; the author has 'the lords of the world'.
+- **249.1** (18.12; english: `śrāvakāṇāṃ`; task-3)
+  - was: When the fully awakened ones do not arise and when, again, the śrāvakas are exhausted,
+  - now: When the fully awakened ones do not arise and when, again, the disciples have perished,
+  - why: śrāvaka is left in Sanskrit where the author has 'disciples', and 'are exhausted' said of persons reads as 'tired' where kṣaya is their perishing.
+- **249.2** (18.12; sense: `asaṃsargāt`; task-3)
+  - was: the knowledge of the pratyekabuddhas proceeds without conjunction.
+  - now: the knowledge of the solitary Buddhas proceeds without association.
+  - why: asaṃsargāt is the solitary Buddhas' not associating with others, not the 'conjunction' of chapter 14, and pratyekabuddha is left in Sanskrit.
+- **250.1** (19.1; sense: `hi`; task-4)
+  - was: For if the present and the future depend on the past,
+  - now: If the present and the future do indeed depend on the past,
+  - why: hi opens the chapter with nothing before it to give the reason for: it is 'indeed' within the condition, as the author construes it.
+- **279.1** (20.24; sense: `tasmān`; task-4)
+  - was: Therefore there is no fruit made by an assemblage, nor one made by a non-assemblage;
+  - now: There is no fruit made by an assemblage, and therefore none made by a non-assemblage;
+  - why: In this edition tasmāt stands between the two negations and the author's line keeps it there (not made by an assemblage, therefore not made by a non-assemblage), where KAVI set it over both.
+- **296.1** (21.17; term: `yujyate`; task-5)
+  - was: And for what is intrinsically a real existent, not being a real existent is not tenable;
+  - now: And for what is a real existent by intrinsic nature, not being a real existent is not fitting;
+  - why: svabhāvena was hidden as 'intrinsically' and yujyate given as 'tenable'; the ruled renderings are 'by intrinsic nature' and 'is fitting'.
+- **297.1** (21.18; term: `yujyate`; task-5)
+  - was: When the last one has ceased, a first existence is not tenable;
+  - now: When the last one has ceased, a first existence is not fitting;
+  - why: yujyate is ruled 'is fitting'; KAVI has 'tenable'.
+- **297.2** (21.18; term: `yujyate`; task-5)
+  - was: and when the last one has not ceased, a first existence is not tenable.
+  - now: and when the last one has not ceased, a first existence is not fitting.
+  - why: yujyate is ruled 'is fitting'; KAVI has 'tenable'.
+- **299.1** (21.20; sense: `nirudhyamānaś`; task-5)
+  - was: If it is not found that one is ceasing and being born together,
+  - now: If the one ceasing and the one being born are not found together,
+  - why: The two participles are two, the one ceasing and the one being born, as in 21.19; KAVI made them one subject who is both ceasing and being born.
+- **299.2** (21.20; sense: `jāyate`; task-5)
+  - was: is one born in those same collections in which one dies?
+  - now: then one is born in those same collections in which one dies.
+  - why: The half-verse states the consequence and has no interrogative; KAVI made it a question.
+- **300.1** (21.21; term: `yuktā`; task-5)
+  - was: Thus the continuity of existence is not tenable even in the three times;
+  - now: Thus the continuity of existence is not fitting in any of the three times;
+  - why: yuktā is ruled 'fitting', not 'tenable', and api after the numeral means all three times, not 'even'.
+- **0.23** (title 22; term: `Tathāgataparīkṣā`; added on reading)
+  - was: The twenty-second chapter, named the Examination of the Tathāgata
+  - now: The twenty-second chapter, named the Examination of the Thus-gone One
+  - why: tathāgata 'thus-gone one', as the author's title has it ('Examination of the thus-gone one'); in a heading the term is not written in Sanskrit
+- **302.1** (22.2; sense: `yadi`; task-5)
+  - was: If the Buddha exists by taking up the collections, he does not exist intrinsically;
+  - now: If the Buddha, taking up the collections, does not exist by intrinsic nature,
+  - why: yadi governs the whole half-verse, so the condition and its consequence were exchanged, and svabhāvataḥ was hidden as 'intrinsically'.
+- **302.2** (22.2; term: `svabhāvataś`; task-5)
+  - was: and how can one who does not exist intrinsically exist by extrinsic nature?
+  - now: and how can one who does not exist by intrinsic nature exist by extrinsic nature?
+  - why: svabhāvataḥ was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **303.1** (22.3; term: `upapadyate`; task-5)
+  - was: It follows that one who is contingent on extrinsic nature is not a self;
+  - now: It is possible that one who is contingent on extrinsic nature is not a self;
+  - why: upapadyate is ruled 'is possible'; 'It follows' is the word of prasajyate.
+- **309.1** (22.9; term: `svabhāvān`; task-5)
+  - was: This fuel too is not found intrinsically;
+  - now: This fuel too is not found by intrinsic nature;
+  - why: svabhāvāt was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **309.2** (22.9; term: `svabhāvataś`; task-5)
+  - was: and how can what does not exist intrinsically exist by extrinsic nature?
+  - now: and how can what does not exist by intrinsic nature exist by extrinsic nature?
+  - why: svabhāvataḥ was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **311.1** (22.11; sense: `bhavet`; task-5)
+  - was: Even 'empty' is not to be said, nor would it be 'not empty',
+  - now: Even 'empty' is not to be said, nor would 'not empty' be,
+  - why: avaktavyam is read with 'not empty' as well, so that 'not empty' too would be not to be said; 'nor would it be' made the clause a statement about the thing.
+- **312.1** (22.12; sense: `śānte`; task-5)
+  - was: Whence the four, the eternal, the non-eternal and so on, here in the calm?
+  - now: Whence the four, the eternal, the non-eternal and so on, here in the calm one?
+  - why: śānte is the one who is at peace, a person; 'the calm' reads as a state.
+- **312.2** (22.12; term: `antānantādi`; task-5)
+  - was: And whence the four, having an extreme, having no extreme and so on, here in the calm?
+  - now: And whence the four, the finite, the infinite and so on, here in the calm one?
+  - why: anta and ananta are here the ruled 'finite' and 'infinite' ('having an extreme' is not understood), and śānte is the one who is calm, a person.
+- **313.2** (22.13; sense: `vikalpayan`; task-5)
+  - was: or that he does not exist, imagining thus, would imagine it of one who is extinguished.
+  - now: or who imagines that he does not exist, would imagine it of one who is extinguished.
+  - why: nâstîti is the content of vikalpayan, not a second content of the grasp of the first half-verse.
+- **314.1** (22.14; term: `svabhāvataś`; task-5)
+  - was: And when he is intrinsically empty, the thought is not possible at all
+  - now: And when he is empty by intrinsic nature, the thought is not possible at all
+  - why: svabhāvataḥ was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **317.2** (23.1; sense: `śubhāśubhaviparyāsān`; task-5)
+  - was: for they come to be contingent on the attractive, the unattractive and distortions.
+  - now: for they come to be contingent on the distortions of the attractive and the unattractive.
+  - why: The author reads the compound as the distortions of the attractive and the unattractive, the object of pratītya, not as a list of three.
+- **318.1** (23.2; sense: `śubhāśubhaviparyāsān`; task-5)
+  - was: Those that come to be contingent on the attractive, the unattractive and distortions
+  - now: Those that come to be contingent on the distortions of the attractive and the unattractive
+  - why: The author reads the compound as the distortions of the attractive and the unattractive, the object of pratītya, not as a list of three.
+- **318.2** (23.2; term: `svabhāvān`; task-5)
+  - was: are not found intrinsically; therefore the defilements are not real.
+  - now: are not found by intrinsic nature; therefore the defilements do not exist in reality.
+  - why: svabhāvāt was hidden as 'intrinsically' and tattvataḥ as 'real'; the ruled renderings are 'by intrinsic nature' and 'reality'.
+- **320.2** (23.4; sense: `āho`; task-5)
+  - was: or else, without anyone, the defilements exist as no one's.
+  - now: is there someone, or, without anyone, do the defilements exist as no one's?
+  - why: āho opens an alternative question and kaścid was not rendered; KAVI made the half-verse a statement.
+- **322.1** (23.6; sense: `śubhāśubhaviparyayāḥ`; task-5)
+  - was: The attractive, the unattractive and distortions are not found intrinsically;
+  - now: The distortions of the attractive and the unattractive are not found by intrinsic nature;
+  - why: The compound is the distortions of the attractive and the unattractive, not a list of three, and svabhāvataḥ was hidden as 'intrinsically'.
+- **322.2** (23.6; sense: `śubhāśubhaviparyayān`; task-5)
+  - was: contingent on which attractive, unattractive and distortions are the defilements?
+  - now: contingent on which distortions of the attractive and the unattractive are the defilements?
+  - why: The compound is the distortions of the attractive and the unattractive, not a list of three.
+- **323.1** (23.7; sense: `rūpaśabdarasasparśā`; task-5)
+  - was: Form, sound, taste, contact, smells and dharmas are imagined as the sixfold
+  - now: Forms, sounds, tastes, tangibles, smells and dharmas are imagined as the sixfold
+  - why: In the list of the six objects sparśa is the tangible, the object of touch, not the link 'contact'.
+- **324.1** (23.8; sense: `rūpaśabdarasasparśā`; task-5)
+  - was: Form, sound, taste, contact, smells and dharmas are merely
+  - now: Forms, sounds, tastes, tangibles, smells and dharmas are merely
+  - why: In the list of the six objects sparśa is the tangible, the object of touch, not the link 'contact'.
+- **337.2** (23.21; term: `duḥkhaṃ`; task-5)
+  - was: then not-self, the impure, the impermanent and dissatisfaction are not found at all.
+  - now: then not-self, the impure, the impermanent and suffering are not found at all.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **339.1** (23.23; term: `svabhāvena`; task-5)
+  - was: For if any defilements of anyone were real intrinsically,
+  - now: For if any defilements of anyone were real by intrinsic nature,
+  - why: svabhāvena was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **340.1** (23.24; term: `svabhāvena`; task-5)
+  - was: For if any defilements of anyone were unreal intrinsically,
+  - now: For if any defilements of anyone were unreal by intrinsic nature,
+  - why: svabhāvena was hidden as 'intrinsically'; the ruled rendering is 'by intrinsic nature'.
+- **345.2** (24.5; sense: `api`; task-6)
+  - was: Speaking thus, you repudiate the three jewels as well.
+  - now: Speaking thus, you repudiate all three jewels.
+  - why: After a numeral api makes the whole number, 'all three' (the author's gloss 'all'), not 'as well'.
+- **351.2** (24.11; sense: `vidyā`; task-6)
+  - was: like a snake wrongly grasped or knowledge wrongly applied.
+  - now: like a snake wrongly grasped or a spell wrongly mastered.
+  - why: In the simile vidyā is a spell and duṣprasādhitā is said of mastering it, not knowledge that is applied.
+- **353.1** (24.13; sense: `punaḥ`; task-6)
+  - was: As for the objection that you again make against emptiness,
+  - now: Moreover, as for the objection that you make against emptiness,
+  - why: punaḥ after the relative joins the sentence to what went before ('moreover'); it does not say that the objection is made again.
+- **354.1** (24.14; term: `yujyate`; task-6)
+  - was: And everything is tenable for him for whom emptiness is tenable;
+  - now: And everything is fitting for him for whom emptiness is fitting;
+  - why: yujyate is ruled 'is fitting', not 'is tenable'.
+- **354.2** (24.14; term: `yujyate`; task-6)
+  - was: nothing is tenable for him for whom the empty is not tenable.
+  - now: nothing is fitting for him for whom the empty is not fitting.
+  - why: yujyate is ruled 'is fitting', not 'is tenable'.
+- **361.1** (24.21; term: `duḥkhaṃ`; task-6)
+  - was: Whence will there be dissatisfaction that is not contingently coarisen?
+  - now: Whence will there be suffering that is not contingently coarisen?
+  - why: duḥkha is ruled 'suffering', not 'dissatisfaction'.
+- **361.2** (24.21; sense: `duḥkhaṃ`; task-6)
+  - was: For the impermanent is said to be dissatisfaction, and that is not found where there is intrinsic nature.
+  - now: For suffering is said to be impermanent, and that is not found where there is intrinsic nature.
+  - why: The author takes duḥkham as the subject and anityam as what is said of it, where KAVI had them the other way round, and duḥkha is ruled 'suffering'.
+- **362.1** (24.22; term: `svabhāvato`; task-6)
+  - was: How will what is found intrinsically originate again?
+  - now: How will what is found by intrinsic nature originate again?
+  - why: 'intrinsically' hides the term svabhāva.
+- **363.1** (24.23; term: `svabhāvena`; task-6)
+  - was: There is no cessation of dissatisfaction that exists intrinsically;
+  - now: No cessation is found of suffering that exists by intrinsic nature;
+  - why: 'intrinsically' hides svabhāva, duḥkha is ruled 'suffering' and vidyate 'is found'.
+- **364.1** (24.24; sense: `mārgasya`; task-6)
+  - was: If the path has intrinsic nature, its cultivation is not possible;
+  - now: If there is intrinsic nature, the cultivation of the path is not possible;
+  - why: The author takes svābhāvye sati as a general condition and mārgasya with bhāvanā alone; KAVI made the intrinsic nature the path's.
+- **364.2** (24.24; added: `svābhāvyaṃ`; task-6)
+  - was: but if that path is cultivated, your intrinsic nature of it is not found.
+  - now: but if that path is cultivated, intrinsic nature is not found for you.
+  - why: 'of it' answers to no word (the statement is general, as the author's note says) and te is 'for you'.
+- **365.1** (24.25; term: `duḥkhaṃ`; task-6)
+  - was: When dissatisfaction, origin and cessation are not found,
+  - now: When suffering, origin and cessation are not found,
+  - why: duḥkha is ruled 'suffering', not 'dissatisfaction'.
+- **365.2** (24.25; term: `duḥkhanirodhaṃ`; task-6)
+  - was: to which cessation of dissatisfaction will the path bring you?
+  - now: to which cessation of suffering will the path bring you?
+  - why: duḥkha is ruled 'suffering'; KAVI's construal of katamaṃ with duḥkhanirodhaṃ is left (see author_doubt).
+- **366.1** (24.26; sense: `punaḥ`; task-6)
+  - was: If it is intrinsically not fully understood, how, again, is there the full understanding of it?
+  - now: If it is by intrinsic nature not fully understood, how, later, is there the full understanding of it?
+  - why: punaḥ is 'later' here (the author's note), not 'again', and 'intrinsically' hides svabhāva.
+- **367.2** (24.27; term: `yujyante`; task-6)
+  - was: like full understanding, are not tenable, nor are the four fruits.
+  - now: like full understanding, are not fitting, nor are the four fruits.
+  - why: yujyante is ruled 'are fitting', not 'are tenable'.
+- **368.1** (24.28; sense: `punaḥ`; task-6)
+  - was: How, again, could a fruit that is intrinsically unattained
+  - now: How, later, could a fruit that is by intrinsic nature unattained
+  - why: punaḥ is 'later' as in 24.26 (the author's note), not 'again', and 'intrinsically' hides svabhāva.
+- **372.1** (24.32; term: `svabhāvena`; task-6)
+  - was: And one who is intrinsically not a Buddha, even though striving for awakening
+  - now: And one who is by intrinsic nature not a Buddha, even though striving for awakening,
+  - why: 'intrinsically' hides svabhāva; the comma closes the clause, since the next line no longer continues it.
+- **372.2** (24.32; sense: `bodhisattvacaryāyāṃ`; task-6)
+  - was: in the conduct of a bodhisattva, will, according to you, not attain awakening.
+  - now: will, according to you, not attain awakening in the conduct of a bodhisattva.
+  - why: The locative stands after na and goes with adhigamiṣyati, as the author takes it; KAVI tied it to the striving of the first line.
+- **379.1** (24.39; term: `duḥkhaparyantakarma`; task-6)
+  - was: The attaining of what has not been attained, the action that brings dissatisfaction to a close,
+  - now: The attaining of what has not been attained, the action that brings suffering to a close,
+  - why: duḥkha is ruled 'suffering', not 'dissatisfaction'.
+- **380.2** (24.40; term: `duḥkhaṃ`; task-6)
+  - was: dissatisfaction and indeed origin, cessation and indeed the path.
+  - now: suffering and indeed origin, cessation and indeed the path.
+  - why: duḥkha is ruled 'suffering', not 'dissatisfaction'.
+- **386.1** (25.6; term: `anupādāya`; added on reading)
+  - was: And if extinguishment were an existent, how would that extinguishment be without dependence?
+  - now: And if extinguishment were an existent, how would that extinguishment be without taking up?
+  - why: anupādāya is the author's 'without taking up' (the verb of upādāna, kept on purpose); the line had 'without dependence'. The pilot reviewer left it as not ruled.
+- **386.2** (25.6; term: `nânupādāya`; added on reading)
+  - was: For no existent whatever is found without dependence.
+  - now: For no existent whatever is found without taking up.
+  - why: anupādāya: 'without taking up', as 25.6a.
+- **387.1** (25.7; sense: `kiṃ`; group-L)
+  - was: If extinguishment is not an existent, how will extinguishment be a non-existent?
+  - now: If extinguishment is not an existent, will extinguishment be a non-existent?
+  - why: `kiṃ` marks a yes-or-no question here (the author's 'will … be', gloss 'is it that'), not 'how', which is `katham` in 25.6 and 25.8.
+- **388.1** (25.8; term: `anupādāya`; added on reading)
+  - was: And if extinguishment is a non-existent, how would that extinguishment be without dependence?
+  - now: And if extinguishment is a non-existent, how would that extinguishment be without taking up?
+  - why: anupādāya: 'without taking up'.
+- **388.2** (25.8; term: `’nupādāya`; added on reading)
+  - was: For there is no non-existent that is found without dependence.
+  - now: For there is no non-existent that is found without taking up.
+  - why: anupādāya: 'without taking up'.
+- **389.1** (25.9; term: `upādāya`; added on reading)
+  - was: The state of coming and going, which is in dependence or contingent:
+  - now: The state of coming and going, which takes up or is contingent:
+  - why: upādāya is the author's 'taking up'; the line had 'in dependence'.
+- **389.2** (25.9; term: `’pratītyânupādāya`; added on reading)
+  - was: that, when not contingent and without dependence, is taught as extinguishment.
+  - now: that, when not contingent and not taking up, is taught as extinguishment.
+  - why: anupādāya: 'not taking up'; the line had 'without dependence'.
+- **390.1** (25.10; term: `chāstā`; group-L)
+  - was: And the Śāstṛ spoke of the giving up of existence and of passing away;
+  - now: And the Teacher spoke of the giving up of existence and of passing away;
+  - why: The title `śāstṛ` is ruled 'the Teacher' and was left in Sanskrit ('the Śāstṛ').
+- **390.2** (25.10; term: `yujyate`; group-L)
+  - was: therefore it is tenable that extinguishment is neither an existent nor a non-existent.
+  - now: therefore it is fitting that extinguishment is neither an existent nor a non-existent.
+  - why: `yujyate` is ruled 'is fitting' and the line had 'tenable'.
+- **391.2** (25.11; term: `yujyate`; group-L)
+  - was: release would be a non-existent and an existent, and that is not tenable.
+  - now: release would be a non-existent and an existent, and that is not fitting.
+  - why: `yujyate` is ruled 'is fitting' and the line had 'tenable'.
+- **392.2** (25.12; term: `nânupādāya`; added on reading)
+  - was: extinguishment would not be without dependence, for both of those are in dependence.
+  - now: extinguishment would not be without taking up, for both of those take up.
+  - why: anupādāya and upādāya: 'without taking up', 'take up'; the line had 'without dependence' and 'in dependence'.
+- **395.2** (25.15; sense: `caîva`; group-L)
+  - was: is established when the non-existent and indeed the existent are established.
+  - now: is established only when the non-existent and the existent are established.
+  - why: The author construes `eva` as restricting the condition ('only when'); KAVI wrote it as an emphasis on 'the existent' ('and indeed').
+- **396.2** (25.16; sense: `tad`; group-L)
+  - was: by what is it made manifest as 'neither a non-existent at all nor an existent at all'?
+  - now: by what is that 'neither a non-existent at all nor an existent at all' made manifest?
+  - why: `tad` points at the quoted words (the author's note), where KAVI took it as extinguishment made manifest 'as' those words.
+- **397.1** (25.17; sense: `eva`; group-L)
+  - was: It is not made manifest that after cessation the Bhagavān indeed exists;
+  - now: It is not made manifest at all that after cessation the Bhagavān exists;
+  - why: `eva` stands after `iti`, outside the quoted 'exists', and goes with the denial ('not … at all'); KAVI put it inside the quotation as 'indeed exists'.
+- **398.1** (25.18; sense: `eva`; group-L)
+  - was: Even while he endures, it is not made manifest that the Bhagavān indeed exists;
+  - now: Even while he endures, it is not made manifest at all that the Bhagavān exists;
+  - why: As in 25.17, `eva` stands after `iti` and goes with the denial, not inside the quoted 'exists'.
+- **400.1** (25.20; sense: `yā`; group-L)
+  - was: And the limit of extinguishment is the limit of wandering on;
+  - now: And the limit of extinguishment and the limit of wandering on:
+  - why: The half-verse is a relative clause naming two limits (`ca … ca`), which `tayoḥ` takes up in the next line; KAVI made it a statement that the one limit is the other.
+- **400.2** (25.20; sense: `antaraṃ`; group-L)
+  - was: not even the most subtle interval whatever is found between the two.
+  - now: no difference whatever, not even the most subtle, is found between the two.
+  - why: `antaraṃ` is 'difference' here, taking up the distinction of 25.19 (the author's note), not an 'interval', with `kiṃcit` belonging to it and `susūkṣmam api` standing apart.
+- **401.1** (25.21; sense: `antādyāḥ`; group-L)
+  - was: The views about what is after cessation, about an extreme and so on, and about the eternal and so on,
+  - now: The views about what is after cessation, about the finite and so on, and about the eternal and so on,
+  - why: In `antādyāḥ` the `anta` is the end that the views 'finite' and so on speak of (the author's line), which 'an extreme' does not say; the brief's list rules `anta` 'extreme', so this change follows the author's line against the letter of the list.
+- **401.2** (25.21; sense: `aparāntaṃ`; group-L)
+  - was: rely on extinguishment, on the later extreme and on the prior extreme.
+  - now: rely on extinguishment, on the future and on the past.
+  - why: `aparānta` and `pūrvānta` are the future and the past (the author's line), which 'the later extreme' and 'the prior extreme' cannot be understood to mean.
+- **402.1** (25.22; sense: `anantaṃ`; group-L)
+  - was: When all dharmas are empty, what is without an extreme? What has an extreme?
+  - now: When all dharmas are empty, what is infinite? What is finite?
+  - why: `anantam` and `antavat` are 'infinite' and 'finite' (the author's line); 'without an extreme' and 'has an extreme' cannot be understood so.
+- **402.2** (25.22; sense: `anantaṃ`; group-L)
+  - was: What is both without an extreme and with an extreme? And what is neither without an extreme nor with an extreme?
+  - now: What is both infinite and finite? And what is neither infinite nor finite?
+  - why: As in the first half, `anantam` and `antavat` are 'infinite' and 'finite', not 'without an extreme' and 'with an extreme'.
+- **407.2** (26.3; sense: `āgamya`; task-5)
+  - was: having arrived at the six sense bases, contact proceeds.
+  - now: owing to the six sense bases, contact proceeds.
+  - why: āgamya is here the Buddhist Sanskrit postposition 'owing to', not the gerund 'having arrived at'.
+- **412.2** (26.8; term: `jarāmaraṇaduḥkhādi`; task-5)
+  - was: there are ageing and death, dissatisfaction and so on, and sorrows together with lamentations.
+  - now: there are ageing and death, suffering and so on, and sorrows together with lamentations.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'.
+- **413.2** (26.9; term: `duḥkhaskandhasya`; task-5, reworded)
+  - was: thus there is the coming to be of this whole collection of dissatisfaction.
+  - now: thus there is the coming to be of this whole mass of suffering.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'. (reworded on reading: duḥkhaskandha is the author's 'mass of suffering', in plain English (their line), not the collections of the skandha ruling)
+- **414.1** (26.10; sense: `ataḥ`; task-5)
+  - was: Hence the unknowing one constructs mental constructions, the root of the cycle of rebirth;
+  - now: The unknowing one constructs mental constructions, the root of the cycle of rebirth; hence
+  - why: The author reads ataḥ with what follows it ('hence the unknowing one is the agent'), not with the statement that the unknowing one constructs.
+- **414.2** (26.10; sense: `tasmān`; task-5)
+  - was: therefore the unknowing one is the agent, not the knowing one, because he sees reality.
+  - now: the unknowing one is the agent; therefore the knowing one is not, because he sees reality.
+  - why: ataḥ of the first half-verse introduces 'the unknowing one is the agent', and tasmāt goes with na vidvān ('therefore the knowing one is not').
+- **416.2** (26.12; term: `duḥkhaskandhaḥ`; task-5, reworded)
+  - was: this whole collection of dissatisfaction thus rightly ceases.
+  - now: this whole mass of suffering thus rightly ceases.
+  - why: duḥkha is ruled 'suffering'; KAVI has 'dissatisfaction'. (reworded on reading: as 26.9: duḥkhaskandha 'mass of suffering')
+- **417.2** (27.1; sense: `yās`; task-6)
+  - was: and those beginning with 'the world is eternal', rely on the prior extreme.
+  - now: which are those beginning with 'the world is eternal', rely on the past.
+  - why: yās tāḥ says that the two views of the first line are themselves the 'eternal world' views, with no 'and' (the author's note), and pūrvānta is ruled 'the past'.
+- **418.1** (27.2; sense: `kim`; task-6)
+  - was: The views 'shall I not exist?' and 'shall I exist as another in the future period?',
+  - now: The views 'I shall not exist' and 'shall I exist as another in the future period?',
+  - why: kim opens the second view only, so na bhaviṣyāmi is the statement 'I shall not exist', as at 27.14, not a question.
+- **418.2** (27.2; sense: `cântādyā`; task-6)
+  - was: and those beginning with 'an extreme', rely on the later extreme.
+  - now: 'the finite' and so on, rely on the future.
+  - why: antādyāḥ, 'the finite and so on', is said of the same two views, with no 'and' making a further set, and aparānta is ruled 'the future'.
+- **420.2** (27.4; sense: `punaḥ`; task-6)
+  - was: what, again, is your self apart from fuel?
+  - now: what, then, is your self apart from fuel?
+  - why: punaḥ after the interrogative is 'then'; the question is not being asked again.
+- **422.1** (27.6; english: `vyeti`; task-6)
+  - was: And the fuel itself is not the self: it falls and it originates;
+  - now: And the fuel itself is not the self: it passes away and it originates;
+  - why: 'it falls' is not understood of the fuel; vyeti is 'passes away'.
+- **431.1** (27.15; term: `deva`; added on reading)
+  - was: If that deva is that human, there is thus the eternal;
+  - now: If that god is that human, there is thus the eternal;
+  - why: deva in English, 'god', as the author's line has it (the author's rule: every word not kept in Sanskrit is English); kavi left the Sanskrit
+- **431.2** (27.15; term: `deva`; added on reading)
+  - was: and the deva would be unarisen, for the eternal is not born.
+  - now: and the god would be unarisen, for the eternal is not born.
+  - why: deva in English, 'god', as the author's line has it (the author's rule: every word not kept in Sanskrit is English); kavi left the Sanskrit
+- **432.1** (27.16; term: `deva`; added on reading)
+  - was: If the human is different from the deva, there would hence be the non-eternal;
+  - now: If the human is different from the god, there would hence be the non-eternal;
+  - why: deva in English, 'god', as the author's line has it (the author's rule: every word not kept in Sanskrit is English); kavi left the Sanskrit
+- **432.2** (27.16; term: `deva`; added on reading)
+  - was: if the human is different from the deva, continuity is not possible.
+  - now: if the human is different from the god, continuity is not possible.
+  - why: deva in English, 'god', as the author's line has it (the author's rule: every word not kept in Sanskrit is English); kavi left the Sanskrit
+- **433.2** (27.17; term: `yujyate`; task-6)
+  - was: it would be both non-eternal and eternal, and that is not tenable.
+  - now: it would be both non-eternal and eternal, and that is not fitting.
+  - why: yujyate is ruled 'is fitting', not 'is tenable'.
+- **435.1** (27.19; left out: `kiṃcid`; task-6)
+  - was: If someone who had come from somewhere were to go on again to somewhere,
+  - now: If someone who had come from somewhere were in any way to go on again to somewhere,
+  - why: kiṃcid, 'in any way' in the author's line, was not rendered.
+- **437.1** (27.21; term: `antavān`; task-6)
+  - was: If the world had an extreme, how could there be another world?
+  - now: If the world were finite, how could there be another world?
+  - why: antavat is ruled 'finite'; 'had an extreme' is not understood.
+- **437.2** (27.21; term: `anantavāṃl`; task-6)
+  - was: And even if the world were without an extreme, how could there be another world?
+  - now: And even if the world were infinite, how could there be another world?
+  - why: anantavat is ruled 'infinite'; 'without an extreme' is not understood.
+- **438.2** (27.22; term: `yujyate`; task-6)
+  - was: therefore neither being without an extreme nor having an extreme is tenable.
+  - now: therefore neither being infinite nor being finite is fitting.
+  - why: anantavattva and antavattva are being infinite and being finite, and yujyate is ruled 'is fitting'.
+- **439.2** (27.23; term: `’ntavān`; task-6)
+  - was: contingent on these collections, then the world would have an extreme.
+  - now: contingent on these collections, then the world would be finite.
+  - why: antavat is ruled 'finite'; 'would have an extreme' is not understood.
+- **440.2** (27.24; term: `’nanto`; task-6)
+  - was: contingent on these collections, then the world would be without an extreme.
+  - now: contingent on these collections, then the world would be infinite.
+  - why: ananta is ruled 'infinite'; 'without an extreme' is not understood.
+- **441.1** (27.25; term: `antavān`; task-6)
+  - was: If one part had an extreme but one part were without an extreme,
+  - now: If one part were finite but one part were infinite,
+  - why: antavat and anantavat are ruled 'finite' and 'infinite'.
+- **441.2** (27.25; term: `antavān`; task-6)
+  - was: the world would be both with an extreme and without an extreme, and that is not tenable.
+  - now: the world would be both finite and infinite, and that is not fitting.
+  - why: antavat and ananta are ruled 'finite' and 'infinite', and yujyate 'is fitting'.
+- **442.2** (27.26; term: `yujyate`; task-6)
+  - was: and one part not perish? In this way that is not tenable.
+  - now: and one part not perish? In this way that is not fitting.
+  - why: yujyate is ruled 'is fitting', not 'is tenable'.
+- **444.1** (27.28; term: `antavac`; task-6)
+  - was: If both having an extreme and being without an extreme were established,
+  - now: If both the finite and the infinite were established,
+  - why: antavat and ananta are ruled 'the finite' and 'the infinite'.
+- **444.2** (27.28; term: `naîvântavat`; task-6)
+  - was: then 'neither with an extreme nor without an extreme' could admittedly be established too.
+  - now: then 'neither finite nor infinite' could admittedly be established too.
+  - why: antavat and anantavat are ruled 'finite' and 'infinite'.
