@@ -1,0 +1,204 @@
+{
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/s/Saṅghabhedavastu.md",
+  "date": "2026-12-02",
+  "model": "agent-neon",
+  "total_sections": 19,
+  "sections": [
+    {
+      "id": "s01",
+      "title": "Opening and Lineage of kings",
+      "start_line": 22,
+      "end_line": 189,
+      "words": 5166,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s01.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s01",
+      "status": "done",
+      "calls": 44,
+      "seconds": 6379.5
+    },
+    {
+      "id": "s02",
+      "title": "Successors to Virūḍhaka",
+      "start_line": 190,
+      "end_line": 446,
+      "words": 5215,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s02.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s02",
+      "status": "done",
+      "stage1_saved": true,
+      "note": "Hit 429 individual quota on call 002 (stage2) after stage1 completed; resets in ~2h32m from 09:43 AEDT (~12:16 AEDT). Can resume with --stage1-from.",
+      "calls": 47,
+      "seconds": 6988.9
+    },
+    {
+      "id": "s03",
+      "title": "The Sārakalyāṇi-tree, the goose and Devadatta's first quarrel",
+      "start_line": 447,
+      "end_line": 788,
+      "words": 5156,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s03.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s03",
+      "status": "pending"
+    },
+    {
+      "id": "s04",
+      "title": "The sage Bhārgava",
+      "start_line": 789,
+      "end_line": 1067,
+      "words": 5023,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s04.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s04",
+      "status": "pending"
+    },
+    {
+      "id": "s05",
+      "title": "Rāhula and Ānanda",
+      "start_line": 1068,
+      "end_line": 1341,
+      "words": 5102,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s05.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s05",
+      "status": "pending"
+    },
+    {
+      "id": "s06",
+      "title": "The conversion of fifty young men",
+      "start_line": 1342,
+      "end_line": 1566,
+      "words": 5239,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s06.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s06",
+      "status": "pending"
+    },
+    {
+      "id": "s07",
+      "title": "Obstruction by the Tīrthyas",
+      "start_line": 1567,
+      "end_line": 1929,
+      "words": 5049,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s07.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s07",
+      "status": "pending"
+    },
+    {
+      "id": "s08",
+      "title": "Dedication of Nyagrodhārāma",
+      "start_line": 1930,
+      "end_line": 2125,
+      "words": 5045,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s08.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s08",
+      "status": "pending"
+    },
+    {
+      "id": "s09",
+      "title": "Buddha's command on the element water",
+      "start_line": 2126,
+      "end_line": 2338,
+      "words": 5249,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s09.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s09",
+      "status": "pending"
+    },
+    {
+      "id": "s10",
+      "title": "The story of Maitrabala",
+      "start_line": 2339,
+      "end_line": 2505,
+      "words": 5038,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s10.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s10",
+      "status": "pending"
+    },
+    {
+      "id": "s11",
+      "title": "Story of Śaṅkha and Likhita",
+      "start_line": 2506,
+      "end_line": 2690,
+      "words": 5130,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s11.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s11",
+      "status": "pending"
+    },
+    {
+      "id": "s12",
+      "title": "Famine in Rājagṛha",
+      "start_line": 2691,
+      "end_line": 2873,
+      "words": 5480,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s12.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s12",
+      "status": "pending"
+    },
+    {
+      "id": "s13",
+      "title": "The sickness of the Buddha; the Buddha heals Devadatta",
+      "start_line": 2874,
+      "end_line": 3120,
+      "words": 5636,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s13.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s13",
+      "status": "pending"
+    },
+    {
+      "id": "s14",
+      "title": "The story of Viśvantara",
+      "start_line": 3121,
+      "end_line": 3574,
+      "words": 5420,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s14.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s14",
+      "status": "pending"
+    },
+    {
+      "id": "s15",
+      "title": "The story of Vipaśyin",
+      "start_line": 3575,
+      "end_line": 3770,
+      "words": 5143,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s15.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s15",
+      "status": "pending"
+    },
+    {
+      "id": "s16",
+      "title": "Jīvaka prescribes gośīrṣacandana",
+      "start_line": 3771,
+      "end_line": 4039,
+      "words": 5125,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s16.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s16",
+      "status": "pending"
+    },
+    {
+      "id": "s17",
+      "title": "Dhanapālaka in a previous birth",
+      "start_line": 4040,
+      "end_line": 4250,
+      "words": 5012,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s17.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s17",
+      "status": "pending"
+    },
+    {
+      "id": "s18",
+      "title": "The fruit of ascetic life; Ajātaśatru visits the Buddha",
+      "start_line": 4251,
+      "end_line": 4436,
+      "words": 6807,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s18.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s18",
+      "status": "pending"
+    },
+    {
+      "id": "s19",
+      "title": "King Ajātaśatru repents and is gained over",
+      "start_line": 4437,
+      "end_line": 4642,
+      "words": 4794,
+      "input": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/sections/s19.md",
+      "run_dir": "docs/eval/Saṅghabhedavastu-neon/2026-12-02/s19",
+      "status": "pending"
+    }
+  ]
+}

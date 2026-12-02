@@ -1,0 +1,43 @@
+== /Users/christie/Repositories/Sanskrit/dsbc/texts/romanized/sūtrapiṭaka/mahāyānasūtra/Śālistambasūtram.md
+stage 1: 40 block(s) [0.1…39.1]
+   call 001 stage1: answered after 141 s, 29241 characters
+stage 2: 99 unit(s) [0.1…12.7]
+   call 002 stage2: answered after 316 s, 76118 characters
+stage 2: 91 unit(s) [12.8…22.13]
+   call 003 stage2: answered after 351 s, 77462 characters
+stage 2: 87 unit(s) [22.14…31.10]
+   call 004 stage2: answered after 321 s, 72373 characters
+stage 2: 35 unit(s) [31.11…39.1]
+   call 005 stage2: answered after 310 s, 47356 characters
+stage 2: 7 compound gloss(es) asked again
+   call 006 stage2 (compound glosses): answered after 56 s, 334 characters
+stage 3: the free translation's own words for 166 sentence(s) [0.1…19.5]
+   call 007 stage3.copy: answered after 160 s, 14555 characters
+stage 3: the free translation's own words for 139 sentence(s) [20.1…35.2]
+   call 008 stage3.copy: answered after 136 s, 14738 characters
+stage 3: the free translation's own words for 7 sentence(s) [36.1…39.1]
+   call 009 stage3.copy: answered after 62 s, 1480 characters
+stage 3: the free translation's own words for 1 sentence(s) [20.1…35.2]
+   call 010 stage3.copy: answered after 54 s, 444 characters
+stage 3: edit pass 1, 164 sentence(s) [0.1…19.5]
+   call 011 stage3: answered after 189 s, 1513 characters
+stage 3: edit pass 1, 139 sentence(s) [20.1…35.2]
+   call 012 stage3: answered after 214 s, 3213 characters
+stage 3: edit pass 1, 7 sentence(s) [36.1…39.1]
+   call 013 stage3: answered after 117 s, 390 characters
+   call 014 stage3.judge: answered after 111 s, 214 characters
+stage 3: edit pass 2, 13 sentence(s) [0.1…19.5]
+   call 015 stage3: answered after 115 s, 597 characters
+stage 3: edit pass 2, 15 sentence(s) [20.1…35.2]
+   call 016 stage3: answered after 201 s, 14 characters
+stage 3: edit pass 2, 2 sentence(s) [36.1…39.1]
+   call 017 stage3: answered after 68 s, 14 characters
+   call 018 stage3.judge: answered after 55 s, 52 characters
+stage 3: edit pass 3, 11 sentence(s) [0.1…19.5]
+   call 019 stage3: answered after 117 s, 14 characters
+stage 3: edit pass 3, 15 sentence(s) [20.1…35.2]
+   call 020 stage3: answered after 113 s, 14 characters
+stage 3: edit pass 3, 2 sentence(s) [36.1…39.1]
+   call 021 stage3: answered after 87 s, 411 characters
+   -> docs/eval/Śālistambasūtram-neon/2026-12-02/run/out.md
+   312 segments, 21 model calls, 3323s; the run's files: docs/eval/Śālistambasūtram-neon/2026-12-02/run
