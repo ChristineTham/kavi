@@ -1,0 +1,81 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Catuṣpariṣatsūtra-loops/neon-as-model/2026-12-12/cps-sections-1-21.md
+stage 1: 270 block(s) [0.1…269.1]
+   call 001 stage1: answered after 149 s, 56865 characters
+stage 2: 66 unit(s) [0.1…33.1]
+   call 002 stage2: answered after 285 s, 62659 characters
+stage 2: 47 unit(s) [33.2…61.1]
+   call 003 stage2: answered after 305 s, 61211 characters
+stage 2: 73 unit(s) [62.1…93.2]
+   call 004 stage2: answered after 275 s, 64355 characters
+stage 2: 67 unit(s) [94.1…125.1]
+   call 005 stage2: answered after 305 s, 69284 characters
+stage 2: 33 unit(s) [125.2…154.1]
+   call 006 stage2: answered after 268 s, 64349 characters
+stage 2: 40 unit(s) [154.2…188.3]
+   call 007 stage2: answered after 298 s, 66994 characters
+stage 2: 41 unit(s) [188.4…212.1]
+   call 008 stage2: answered after 298 s, 65191 characters
+stage 2: 35 unit(s) [213.1…239.1]
+   call 009 stage2: answered after 268 s, 68936 characters
+stage 2: 27 unit(s) [240.1…260.2]
+   call 010 stage2: answered after 279 s, 57349 characters
+stage 2: 17 unit(s) [261.1…269.1]
+   call 011 stage2: answered after 122 s, 22129 characters
+stage 2: 12 compound gloss(es) asked again
+   call 012 stage2 (compound glosses): answered after 38 s, 528 characters
+stage 3: the free translation's own words for 95 sentence(s) [0.1…50.1]
+   call 013 stage3.copy: answered after 94 s, 10164 characters
+stage 3: the free translation's own words for 98 sentence(s) [51.1…96.1]
+   call 014 stage3.copy: answered after 76 s, 9836 characters
+stage 3: the free translation's own words for 83 sentence(s) [97.1…144.1]
+   call 015 stage3.copy: answered after 71 s, 10270 characters
+stage 3: the free translation's own words for 73 sentence(s) [145.1…198.2]
+   call 016 stage3.copy: answered after 89 s, 10427 characters
+stage 3: the free translation's own words for 52 sentence(s) [199.1…238.1]
+   call 017 stage3.copy: answered after 77 s, 10365 characters
+stage 3: the free translation's own words for 45 sentence(s) [239.1…269.1]
+   call 018 stage3.copy: answered after 63 s, 7980 characters
+stage 3: the free translation's own words for 1 sentence(s) [145.1…198.2]
+   call 019 stage3.copy: answered after 45 s, 392 characters
+stage 3: the free translation's own words for 1 sentence(s) [239.1…269.1]
+   call 020 stage3.copy: answered after 31 s, 280 characters
+stage 3: edit pass 1, 94 sentence(s) [0.1…50.1]
+   call 021 stage3: answered after 126 s, 2309 characters
+stage 3: edit pass 1, 98 sentence(s) [51.1…96.1]
+   call 022 stage3: answered after 138 s, 718 characters
+stage 3: edit pass 1, 83 sentence(s) [97.1…144.1]
+   call 023 stage3: answered after 139 s, 1604 characters
+stage 3: edit pass 1, 73 sentence(s) [145.1…198.2]
+   call 024 stage3: answered after 143 s, 2594 characters
+stage 3: edit pass 1, 52 sentence(s) [199.1…238.1]
+   call 025 stage3: answered after 149 s, 5617 characters
+stage 3: edit pass 1, 45 sentence(s) [239.1…269.1]
+   call 026 stage3: answered after 121 s, 2863 characters
+   call 027 stage3.judge: answered after 84 s, 446 characters
+stage 3: edit pass 2, 28 sentence(s) [0.1…50.1]
+   call 028 stage3: answered after 106 s, 2410 characters
+stage 3: edit pass 2, 19 sentence(s) [51.1…96.1]
+   call 029 stage3: answered after 73 s, 259 characters
+stage 3: edit pass 2, 14 sentence(s) [97.1…144.1]
+   call 030 stage3: answered after 76 s, 1183 characters
+stage 3: edit pass 2, 9 sentence(s) [145.1…198.2]
+   call 031 stage3: answered after 89 s, 3637 characters
+stage 3: edit pass 2, 10 sentence(s) [199.1…238.1]
+   call 032 stage3: answered after 98 s, 2718 characters
+stage 3: edit pass 2, 10 sentence(s) [239.1…269.1]
+   call 033 stage3: answered after 53 s, 14 characters
+   call 034 stage3.judge: answered after 67 s, 407 characters
+stage 3: edit pass 3, 23 sentence(s) [0.1…50.1]
+   call 035 stage3: answered after 121 s, 14 characters
+stage 3: edit pass 3, 18 sentence(s) [51.1…96.1]
+   call 036 stage3: answered after 66 s, 14 characters
+stage 3: edit pass 3, 14 sentence(s) [97.1…144.1]
+   call 037 stage3: answered after 80 s, 14 characters
+stage 3: edit pass 3, 9 sentence(s) [145.1…198.2]
+   call 038 stage3: answered after 80 s, 14 characters
+stage 3: edit pass 3, 4 sentence(s) [199.1…238.1]
+   call 039 stage3: answered after 63 s, 14 characters
+stage 3: edit pass 3, 10 sentence(s) [239.1…269.1]
+   call 040 stage3: answered after 63 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Catuṣpariṣatsūtra-loops/neon-as-model/2026-12-12/run/out.md
+   446 segments, 40 model calls, 5397s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Catuṣpariṣatsūtra-loops/neon-as-model/2026-12-12/run
