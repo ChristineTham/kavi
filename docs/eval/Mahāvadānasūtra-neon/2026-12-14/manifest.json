@@ -1,0 +1,32 @@
+{
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/m/Mahāvadānasūtra.md",
+  "date": "2026-12-14",
+  "model": "agent-neon",
+  "total_sections": 2,
+  "sections": [
+    {
+      "id": "p01",
+      "title": "I. Prologue; II.A Seven Buddhas; II.B Vipaśyin Parts One & Two",
+      "start_line": 23,
+      "end_line": 431,
+      "words": 5705,
+      "input": "docs/eval/Mahāvadānasūtra-neon/2026-12-14/sections/p01.md",
+      "run_dir": "docs/eval/Mahāvadānasūtra-neon/2026-12-14/p01",
+      "status": "done",
+      "calls": 36,
+      "seconds": 4563.8
+    },
+    {
+      "id": "p02",
+      "title": "II.B Vipaśyin Part Three; III. How Did the Devatā Preach?",
+      "start_line": 432,
+      "end_line": 656,
+      "words": 3772,
+      "input": "docs/eval/Mahāvadānasūtra-neon/2026-12-14/sections/p02.md",
+      "run_dir": "docs/eval/Mahāvadānasūtra-neon/2026-12-14/p02",
+      "status": "done",
+      "calls": 22,
+      "seconds": 2910.5
+    }
+  ]
+}
