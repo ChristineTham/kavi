@@ -1,0 +1,46 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Nagaropamasūtra-neon/2026-12-22/nagaropama-clean.md
+stage 1: 76 block(s) [0.1…74.1]
+   call 001 stage1: answered after 173 s, 26626 characters
+stage 2: 21 unit(s) [0.1…19.1]
+   call 002 stage2: answered after 208 s, 62506 characters
+stage 2: 24 unit(s) [20.1…42.2]
+   call 003 stage2: answered after 209 s, 70158 characters
+stage 2: 24 unit(s) [43.1…59.1]
+   call 004 stage2: answered after 307 s, 72040 characters
+stage 2: 15 unit(s) [60.1…74.1]
+   call 005 stage2: answered after 256 s, 56392 characters
+stage 2: 2 compound gloss(es) asked again
+   call 006 stage2 (compound glosses): answered after 22 s, 87 characters
+stage 3: the free translation's own words for 32 sentence(s) [0.1…30.1]
+   call 007 stage3.copy: answered after 32 s, 11053 characters
+stage 3: the free translation's own words for 37 sentence(s) [31.1…59.1]
+   call 008 stage3.copy: answered after 72 s, 10382 characters
+stage 3: the free translation's own words for 15 sentence(s) [60.1…74.1]
+   call 009 stage3.copy: answered after 43 s, 5542 characters
+stage 3: the free translation's own words for 3 sentence(s) [31.1…59.1]
+   call 010 stage3.copy: answered after 20 s, 30 characters
+stage 3: edit pass 1, 30 sentence(s) [0.1…30.1]
+   call 011 stage3: answered after 83 s, 14 characters
+stage 3: edit pass 1, 37 sentence(s) [31.1…59.1]
+   call 012 stage3: answered after 133 s, 3562 characters
+stage 3: edit pass 1, 15 sentence(s) [60.1…74.1]
+   call 013 stage3: answered after 93 s, 1812 characters
+stage 3: edit pass 2, 12 sentence(s) [0.1…30.1]
+   call 014 stage3: answered after 56 s, 14 characters
+stage 3: edit pass 2, 24 sentence(s) [31.1…59.1]
+   call 015 stage3: answered after 106 s, 3067 characters
+stage 3: edit pass 2, 13 sentence(s) [60.1…74.1]
+   call 016 stage3: answered after 88 s, 1784 characters
+   call 017 stage3.judge: answered after 30 s, 162 characters
+stage 3: edit pass 3, 12 sentence(s) [0.1…30.1]
+stage 3: edit pass 3, 22 sentence(s) [31.1…59.1]
+   call 018 stage3: answered after 95 s, 837 characters
+stage 3: edit pass 3, 12 sentence(s) [60.1…74.1]
+   call 019 stage3: answered after 94 s, 3054 characters
+stage 3: edit pass 4, 12 sentence(s) [0.1…30.1]
+stage 3: edit pass 4, 22 sentence(s) [31.1…59.1]
+   call 020 stage3: answered after 101 s, 245 characters
+stage 3: edit pass 4, 12 sentence(s) [60.1…74.1]
+   call 021 stage3: answered after 80 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Nagaropamasūtra-neon/2026-12-22/run/out.md
+   84 segments, 21 model calls, 2315s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Nagaropamasūtra-neon/2026-12-22/run
