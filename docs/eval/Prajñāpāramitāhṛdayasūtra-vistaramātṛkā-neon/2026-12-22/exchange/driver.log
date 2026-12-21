@@ -1,0 +1,13 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-vistaramātṛkā-neon/2026-12-22/heart-long-clean.md
+stage 1: 9 block(s) [0.1…8.1]
+   call 001 stage1: answered after 205 s, 3954 characters
+stage 2: 29 unit(s) [0.1…8.1]
+   call 002 stage2: answered after 310 s, 35104 characters
+stage 2: 2 compound gloss(es) asked again
+   call 003 stage2 (compound glosses): answered after 38 s, 137 characters
+stage 3: the free translation's own words for 29 sentence(s) [0.1…8.1]
+   call 004 stage3.copy: answered after 56 s, 4062 characters
+stage 3: edit pass 1, 28 sentence(s) [0.1…8.1]
+   call 005 stage3: answered after 173 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-vistaramātṛkā-neon/2026-12-22/run/out.md
+   29 segments, 5 model calls, 789s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Prajñāpāramitāhṛdayasūtra-vistaramātṛkā-neon/2026-12-22/run
