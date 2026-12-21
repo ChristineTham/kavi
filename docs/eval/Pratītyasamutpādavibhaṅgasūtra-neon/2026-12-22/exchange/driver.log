@@ -1,0 +1,11 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Pratītyasamutpādavibhaṅgasūtra-neon/2026-12-22/pvs-clean.md
+stage 1: 52 block(s) [0.1…51.1]
+   call 001 stage1: answered after 90 s, 6257 characters
+stage 2: 85 unit(s) [0.1…51.1]
+   call 002 stage2: answered after 197 s, 55168 characters
+stage 3: the free translation's own words for 85 sentence(s) [0.1…51.1]
+   call 003 stage3.copy: answered after 56 s, 6618 characters
+stage 3: edit pass 1, 84 sentence(s) [0.1…51.1]
+   call 004 stage3: answered after 70 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Pratītyasamutpādavibhaṅgasūtra-neon/2026-12-22/run/out.md
+   85 segments, 4 model calls, 419s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Pratītyasamutpādavibhaṅgasūtra-neon/2026-12-22/run
