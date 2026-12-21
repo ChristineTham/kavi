@@ -1,0 +1,68 @@
+{
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/m/Mahāparinirvāṇasūtra.md",
+  "date": "2026-12-21",
+  "model": "agent-neon",
+  "total_sections": 5,
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Vorgänge 1–13 (Rājagṛha to Vaiśālī and Āmrapālī)",
+      "start_line": 23,
+      "end_line": 379,
+      "words": 4406,
+      "input": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/sections/p01.md",
+      "run_dir": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p01",
+      "status": "done",
+      "calls": 29,
+      "seconds": 4106.4
+    },
+    {
+      "id": "p02",
+      "title": "Vorgänge 14–27 (Veṇugrāmaka, Cāpāla, Mahāpadeśa, Cunda)",
+      "start_line": 380,
+      "end_line": 745,
+      "words": 4422,
+      "input": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/sections/p02.md",
+      "run_dir": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p02",
+      "status": "done",
+      "calls": 34,
+      "seconds": 3856.3
+    },
+    {
+      "id": "p03",
+      "title": "Vorgänge 28–33 (Putkasa, Kuśinagarī, Sondertext II)",
+      "start_line": 746,
+      "end_line": 1050,
+      "words": 4878,
+      "input": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/sections/p03.md",
+      "run_dir": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p03",
+      "status": "done",
+      "calls": 15,
+      "seconds": 1402.5
+    },
+    {
+      "id": "p04",
+      "title": "Vorgänge 34–40 (Mahāsudarśana, Funeral honours, Subhadra)",
+      "start_line": 1051,
+      "end_line": 1334,
+      "words": 4418,
+      "input": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/sections/p04.md",
+      "run_dir": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p04",
+      "status": "done",
+      "run_final": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p04/run-final",
+      "note": "Built final pages from completed stage1.txt, stage2.json, and judged stage3.pass2b.txt (28 calls)."
+    },
+    {
+      "id": "p05",
+      "title": "Vorgänge 41–51 (Final instructions, Parinirvāṇa, Relics)",
+      "start_line": 1335,
+      "end_line": 1574,
+      "words": 3596,
+      "input": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/sections/p05.md",
+      "run_dir": "docs/eval/Mahāparinirvāṇasūtra-neon/2026-12-21/p05",
+      "status": "done",
+      "calls": 23,
+      "seconds": 3164.1
+    }
+  ]
+}

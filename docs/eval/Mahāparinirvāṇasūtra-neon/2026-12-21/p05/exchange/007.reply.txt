@@ -1,0 +1,517 @@
+{
+  "units": [
+    {
+      "n": "102.3",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "dhūmrasagotro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Dhūmrasagotra"},
+        {"n": 3, "word": "brāhmaṇa", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahmin"},
+        {"n": 4, "word": "ekaṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 2, "gloss": "one"},
+        {"n": 5, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 6, "word": "kauśināgarāṇāṃ", "form": "masculine, genitive, plural", "parse": 0, "gloss": "of Kuśinagarī"},
+        {"n": 7, "word": "mallānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the Mallas"},
+        {"n": 8, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 9, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 10, "word": "kauśināgarā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Kuśinagarī"},
+        {"n": 11, "word": "mallā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Mallas"},
+        {"n": 12, "word": "kuśinagaryāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Kuśinagarī"},
+        {"n": 13, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 14, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 15, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 16, "word": "cchatradhvajapatākāṃś", "form": "masculine, accusative, plural", "parse": 0, "gloss": "parasols, banners, and flags"},
+        {"n": 17, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 18, "word": "āropayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "hoist"},
+        {"n": 19, "word": "mahāṃś", "form": "masculine, accusative, plural", "parse": 2, "gloss": "festivals"},
+        {"n": 20, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 21, "word": "prasthāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "institute"},
+        {"n": 22, "word": "gandhair", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with scents"},
+        {"n": 23, "word": "mālyaiḥ", "form": "neuter, instrumental, plural", "parse": 3, "gloss": "with garlands"},
+        {"n": 24, "word": "puṣpair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with flowers"},
+        {"n": 25, "word": "dhūpair", "form": "masculine, instrumental, plural", "parse": 2, "gloss": "with incense"},
+        {"n": 26, "word": "vādyaiḥ", "form": "neuter, instrumental, plural", "parse": 4, "gloss": "with music"},
+        {"n": 27, "word": "satkuḥ", "form": "plural, present, 3rd person", "parse": 0, "gloss": "honour"},
+        {"n": 28, "word": "vanti", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they do"},
+        {"n": 29, "word": "gurukuru", "form": "plural, present, 3rd person", "parse": 0, "gloss": "revere"},
+        {"n": 30, "word": "anti", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they do"},
+        {"n": 31, "word": "mānayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "respect"},
+        {"n": 32, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "103.1",
+      "words": [
+        {"n": 1, "word": "dvitīyaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "second"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "pāpīyakānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of Pāpā"},
+        {"n": 4, "word": "mallānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the Mallas"},
+        {"n": 5, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 6, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 7, "word": "pāpīyakā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "of Pāpā"},
+        {"n": 8, "word": "mallāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Mallas"},
+        {"n": 9, "word": "pāpāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Pāpā"},
+        {"n": 10, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 11, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 12, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 13, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 14, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 15, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "104.1",
+      "words": [
+        {"n": 1, "word": "tṛitīyaṃ", "form": "masculine, accusative, singular", "parse": 0, "gloss": "third"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "calakalpakānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of Calakalpā"},
+        {"n": 4, "word": "bulakānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the Bulakas"},
+        {"n": 5, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 6, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 7, "word": "calakalpakā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "of Calakalpā"},
+        {"n": 8, "word": "bulakāś", "form": "masculine, nominative, plural", "parse": 2, "gloss": "Bulakas"},
+        {"n": 9, "word": "calakalpāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Calakalpā"},
+        {"n": 10, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 11, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 12, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 13, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 14, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 15, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "105.1",
+      "words": [
+        {"n": 1, "word": "caturthaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "fourth"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "viṣṇudvīpīyakānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of Viṣṇudvīpa"},
+        {"n": 4, "word": "brāhmaṇānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the brahmins"},
+        {"n": 5, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 6, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 7, "word": "viṣṇudvīpīyakā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Viṣṇudvīpa"},
+        {"n": 8, "word": "brāhmaṇā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "brahmins"},
+        {"n": 9, "word": "viṣṇudvīpe", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Viṣṇudvīpa"},
+        {"n": 10, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 11, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 12, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 13, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 14, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 15, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "106.1",
+      "words": [
+        {"n": 1, "word": "pañcamaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "fifth"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "rām", "form": "masculine, genitive, plural", "parse": 0, "gloss": "of Rāma-"},
+        {"n": 4, "word": "agrāmīyaka", "form": "masculine, genitive, plural", "parse": 0, "gloss": "-grāma"},
+        {"n": 5, "word": "āṇāṃ", "form": "masculine, genitive, plural", "parse": 0, "gloss": "of"},
+        {"n": 6, "word": "krauḍyānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the Krauḍyas"},
+        {"n": 7, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 8, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 9, "word": "rām", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Rāma-"},
+        {"n": 10, "word": "agrām", "form": "masculine, nominative, plural", "parse": 0, "gloss": "-grāma"},
+        {"n": 11, "word": "īyakāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "inhabitants"},
+        {"n": 12, "word": "krauḍyā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Krauḍyas"},
+        {"n": 13, "word": "rāmagrāmake", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Rāmagrāmaka"},
+        {"n": 14, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 15, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 16, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 17, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 18, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 19, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "107.1",
+      "words": [
+        {"n": 1, "word": "ṣaṣṭhaṃ", "form": "masculine, accusative, singular", "parse": 2, "gloss": "sixth"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "vā", "form": "masculine, genitive, plural", "parse": 0, "gloss": "of Vai-"},
+        {"n": 4, "word": "eśālakānāṃ", "form": "masculine, genitive, plural", "parse": 0, "gloss": "-śālī"},
+        {"n": 5, "word": "licchavīnām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "to the Licchavis"},
+        {"n": 6, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 7, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 8, "word": "vā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Vai-"},
+        {"n": 9, "word": "eśālakā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "-śālī"},
+        {"n": 10, "word": "licchavayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Licchavis"},
+        {"n": 11, "word": "vaiśālyāṃ", "form": "feminine, locative, singular", "parse": 3, "gloss": "in Vaiśālī"},
+        {"n": 12, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 13, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 14, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 15, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 16, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 17, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "108.1",
+      "words": [
+        {"n": 1, "word": "saptamaṃ", "form": "masculine, accusative, singular", "parse": 2, "gloss": "seventh"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "kā", "form": "masculine, genitive, plural", "parse": 0, "gloss": "of Kā-"},
+        {"n": 4, "word": "apilavāstavyānāṃ", "form": "masculine, genitive, plural", "parse": 0, "gloss": "-pilavastu"},
+        {"n": 5, "word": "śākyānām", "form": "masculine, genitive, plural", "parse": 4, "gloss": "to the Śākyas"},
+        {"n": 6, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 7, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 8, "word": "kā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Kā-"},
+        {"n": 9, "word": "apilavāstavyāḥ", "form": "masculine, nominative, plural", "parse": 0, "gloss": "-pilavastu"},
+        {"n": 10, "word": "śākyāḥ", "form": "masculine, nominative, plural", "parse": 7, "gloss": "Śākyas"},
+        {"n": 11, "word": "kapilavastuni", "form": "neuter, locative, singular", "parse": 1, "gloss": "in Kapilavastu"},
+        {"n": 12, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 13, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 14, "word": "pratiṣṭhāpayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "establish"},
+        {"n": 15, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 16, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 17, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "worship"}
+      ]
+    },
+    {
+      "n": "109.1",
+      "words": [
+        {"n": 1, "word": "aṣṭamaṃ", "form": "masculine, accusative, singular", "parse": 2, "gloss": "eighth"},
+        {"n": 2, "word": "bhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share"},
+        {"n": 3, "word": "varṣākārasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "to Varṣākāra"},
+        {"n": 4, "word": "brāhmaṇamagadhamahā", "form": "masculine, genitive, singular", "parse": 0, "gloss": "brahmin of Magadha, great"},
+        {"n": 5, "word": "amātrasya", "form": "masculine, genitive, singular", "parse": 0, "gloss": "to the minister"},
+        {"n": 6, "word": "anuprayacchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "gives"},
+        {"n": 7, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 8, "word": "rājā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "king"},
+        {"n": 9, "word": "māgadho", "form": "masculine, nominative, singular", "parse": 1, "gloss": "of Magadha"},
+        {"n": 10, "word": "ajātaśatrur", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Ajātaśatru"},
+        {"n": 11, "word": "vaidehīputro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "son of Vaidehī"},
+        {"n": 12, "word": "rājagṛhe", "form": "neuter, locative, singular", "parse": 2, "gloss": "in Rājagṛha"},
+        {"n": 13, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 14, "word": "śarīrastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of relics"},
+        {"n": 15, "word": "pratiṣṭhāpayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "establishes"},
+        {"n": 16, "word": "cchatradhvajapatākāṃś", "form": "masculine, accusative, plural", "parse": 0, "gloss": "parasols, banners, and flags"},
+        {"n": 17, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 18, "word": "āropayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "hoists"},
+        {"n": 19, "word": "mahāṃś", "form": "masculine, accusative, plural", "parse": 2, "gloss": "festivals"},
+        {"n": 20, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 21, "word": "prasthāpayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "institutes"},
+        {"n": 22, "word": "gandhair", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with scents"},
+        {"n": 23, "word": "mālyaiḥ", "form": "neuter, instrumental, plural", "parse": 3, "gloss": "with garlands"},
+        {"n": 24, "word": "puṣpair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with flowers"},
+        {"n": 25, "word": "dhūpair", "form": "masculine, instrumental, plural", "parse": 2, "gloss": "with incense"},
+        {"n": 26, "word": "vādyaiḥ", "form": "neuter, instrumental, plural", "parse": 4, "gloss": "with music"},
+        {"n": 27, "word": "satkaroti", "form": "singular, present, 3rd person", "parse": 0, "gloss": "honours"},
+        {"n": 28, "word": "gurukaroti", "form": "singular, present, 3rd person", "parse": 0, "gloss": "reveres"},
+        {"n": 29, "word": "mānayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "respects"},
+        {"n": 30, "word": "pūjayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "worships"}
+      ]
+    },
+    {
+      "n": "110.1",
+      "words": [
+        {"n": 1, "word": "yasmiṃs", "form": "pronoun, 3rd person, neuter, locative, singular", "parse": 2, "gloss": "in which"},
+        {"n": 2, "word": "tu", "form": "indeclinable", "parse": 1, "gloss": "but"},
+        {"n": 3, "word": "kuṃbhe", "form": "neuter, locative, singular", "parse": 1, "gloss": "in the urn"},
+        {"n": 4, "word": "tāny", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 5, "word": "asthīni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "bones"},
+        {"n": 6, "word": "prakṣiptāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "placed"},
+        {"n": 7, "word": "bhavanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "are"},
+        {"n": 8, "word": "taṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "that"},
+        {"n": 9, "word": "kuṃbhaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "urn"},
+        {"n": 10, "word": "dhūmrasagotrāya", "form": "masculine, dative, singular", "parse": 1, "gloss": "to Dhūmrasagotra"},
+        {"n": 11, "word": "brāhmaṇāya", "form": "masculine, dative, singular", "parse": 1, "gloss": "to the brahmin"},
+        {"n": 12, "word": "anuprayacchanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "give"},
+        {"n": 13, "word": "yena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "with which"},
+        {"n": 14, "word": "dhūmrasagotro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Dhūmrasagotra"},
+        {"n": 15, "word": "brāhmaṇo", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahmin"},
+        {"n": 16, "word": "droṇagrāmake", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Droṇagrāmaka"},
+        {"n": 17, "word": "kuṃbhastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of the urn"},
+        {"n": 18, "word": "pratiṣṭhāpayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "establishes"},
+        {"n": 19, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 20, "word": "yāvat", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 21, "word": "pūjayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "worships"}
+      ]
+    },
+    {
+      "n": "111.1",
+      "words": [
+        {"n": 1, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "at that"},
+        {"n": 2, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "samayena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "at the time"},
+        {"n": 4, "word": "pippalāyano", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Pippalāyana"},
+        {"n": 5, "word": "māṇavas", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahmin youth"},
+        {"n": 6, "word": "tasyāṃ", "form": "pronoun, 3rd person, feminine, locative, singular", "parse": 1, "gloss": "in that"},
+        {"n": 7, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 8, "word": "pariṣadi", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the assembly"},
+        {"n": 9, "word": "sanniṣaṇṇo", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "seated"},
+        {"n": 10, "word": "ahūt", "form": "singular, aorist (past), 3rd person", "parse": 0, "gloss": "was"},
+        {"n": 11, "word": "sannipatitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "assembled"}
+      ]
+    },
+    {
+      "n": "111.2",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "pippalāyano", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Pippalāyana"},
+        {"n": 3, "word": "māṇavaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahmin youth"},
+        {"n": 4, "word": "kauśināgarān", "form": "masculine, accusative, plural", "parse": 0, "gloss": "of Kuśinagarī"},
+        {"n": 5, "word": "mallān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "Mallas"},
+        {"n": 6, "word": "idam", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 7, "word": "avocat", "form": "singular, aorist (past), 3rd person", "parse": 2, "gloss": "said"}
+      ]
+    },
+    {
+      "n": "111.3",
+      "words": [
+        {"n": 1, "word": "śṛṇvantu", "form": "plural, imperative, 3rd person", "parse": 1, "gloss": "let them hear"},
+        {"n": 2, "word": "bhavantaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhavantaḥ"},
+        {"n": 3, "word": "kauśināgarā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Kuśinagarī"},
+        {"n": 4, "word": "mallāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Mallas"},
+        {"n": 5, "word": "saṃghā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "communities"},
+        {"n": 6, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 7, "word": "gaṇā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "groups"},
+        {"n": 8, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 9, "word": "pūgā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "guilds"},
+        {"n": 10, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 11, "word": "pariṣado", "form": "feminine, nominative, plural", "parse": 4, "gloss": "assemblies"},
+        {"n": 12, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"}
+      ]
+    },
+    {
+      "n": "111.4",
+      "words": [
+        {"n": 1, "word": "dīrgharātraṃ", "form": "indeclinable", "parse": 1, "gloss": "for a long time"},
+        {"n": 2, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 3, "word": "bhavāṅ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "bhavān"},
+        {"n": 4, "word": "gautamo", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Gautama"},
+        {"n": 5, "word": "asmākaṃ", "form": "pronoun, 1st person, masculine, genitive, plural", "parse": 1, "gloss": "to us"},
+        {"n": 6, "word": "priyaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "dear"},
+        {"n": 7, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 8, "word": "abhūn", "form": "singular, aorist (past), 3rd person", "parse": 1, "gloss": "was"},
+        {"n": 9, "word": "manāpaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "agreeable"},
+        {"n": 10, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"}
+      ]
+    },
+    {
+      "n": "111.5",
+      "words": [
+        {"n": 1, "word": "bhavatāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "your"},
+        {"n": 2, "word": "grāmakṣetre", "form": "neuter, locative, singular", "parse": 1, "gloss": "in the field of the village"},
+        {"n": 3, "word": "parinirvṛtaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "completely extinguished"}
+      ]
+    },
+    {
+      "n": "111.6",
+      "words": [
+        {"n": 1, "word": "arhāmo", "form": "plural, present, 1st person", "parse": 1, "gloss": "deserve"},
+        {"n": 2, "word": "vayaṃ", "form": "pronoun, 1st person, masculine, nominative, plural", "parse": 1, "gloss": "we"},
+        {"n": 3, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of that"},
+        {"n": 4, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 5, "word": "śarīreṣu", "form": "neuter, locative, plural", "parse": 1, "gloss": "among the relics"},
+        {"n": 6, "word": "śarīrabhāgam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "share of relics"}
+      ]
+    },
+    {
+      "n": "111.7",
+      "words": [
+        {"n": 1, "word": "idānīṃ", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 2, "word": "vibhakteṣu", "form": "neuter, locative, plural, past participle", "parse": 2, "gloss": "divided"},
+        {"n": 3, "word": "śarīreṣu", "form": "neuter, locative, plural", "parse": 1, "gloss": "with the relics"},
+        {"n": 4, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "which"},
+        {"n": 5, "word": "jvalanasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the fire"},
+        {"n": 6, "word": "aṅgārās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "embers"},
+        {"n": 7, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 8, "word": "asmākam", "form": "pronoun, 1st person, masculine, genitive, plural", "parse": 1, "gloss": "to us"},
+        {"n": 9, "word": "anupradātuṃ", "form": "infinitive", "parse": 1, "gloss": "to give"},
+        {"n": 10, "word": "yair", "form": "pronoun, 3rd person, masculine, instrumental, plural", "parse": 1, "gloss": "with which"},
+        {"n": 11, "word": "aṅgārastūpaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "stūpa of embers"},
+        {"n": 12, "word": "bhavato", "form": "masculine, genitive, singular", "parse": 3, "gloss": "of bhavat"},
+        {"n": 13, "word": "gautamasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of Gautama"},
+        {"n": 14, "word": "pippalavatyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Pippalavatī"},
+        {"n": 15, "word": "pratiṣṭhāpayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I shall establish"},
+        {"n": 16, "word": "cchatradhvajapatākāṃś", "form": "masculine, accusative, plural", "parse": 0, "gloss": "parasols, banners, and flags"},
+        {"n": 17, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 18, "word": "āropayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I shall hoist"},
+        {"n": 19, "word": "mahāṃś", "form": "masculine, accusative, plural", "parse": 2, "gloss": "festivals"},
+        {"n": 20, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 21, "word": "prasthāpayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I shall institute"},
+        {"n": 22, "word": "gandhair", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with scents"},
+        {"n": 23, "word": "mālyaiḥ", "form": "neuter, instrumental, plural", "parse": 3, "gloss": "with garlands"},
+        {"n": 24, "word": "puṣpair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with flowers"},
+        {"n": 25, "word": "dhūpair", "form": "masculine, instrumental, plural", "parse": 2, "gloss": "with incense"},
+        {"n": 26, "word": "vādyaiḥ", "form": "neuter, instrumental, plural", "parse": 4, "gloss": "with music"},
+        {"n": 27, "word": "satkariṣyāmi", "form": "singular, future, 1st person", "parse": 0, "gloss": "I shall honour"},
+        {"n": 28, "word": "gurukariṣyāmi", "form": "singular, future, 1st person", "parse": 0, "gloss": "I shall revere"},
+        {"n": 29, "word": "mānayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I shall respect"},
+        {"n": 30, "word": "pūjayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I shall worship"}
+      ]
+    },
+    {
+      "n": "111.8",
+      "words": [
+        {"n": 1, "word": "anuprayacchanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "give"},
+        {"n": 2, "word": "kauśināgarā", "form": "masculine, nominative, plural", "parse": 0, "gloss": "of Kuśinagarī"},
+        {"n": 3, "word": "mallāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Mallas"},
+        {"n": 4, "word": "pippalāyanāya", "form": "masculine, dative, singular", "parse": 1, "gloss": "to Pippalāyana"},
+        {"n": 5, "word": "māṇavāya", "form": "masculine, dative, singular", "parse": 1, "gloss": "to the brahmin youth"},
+        {"n": 6, "word": "śarīrāṇām", "form": "neuter, genitive, plural", "parse": 1, "gloss": "of the relics"},
+        {"n": 7, "word": "aṅgārān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "embers"},
+        {"n": 8, "word": "yaiḥ", "form": "pronoun, 3rd person, masculine, instrumental, plural", "parse": 1, "gloss": "with which"},
+        {"n": 9, "word": "pippalāyano", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Pippalāyana"},
+        {"n": 10, "word": "māṇavaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahmin youth"},
+        {"n": 11, "word": "pippalavatyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Pippalavatī"},
+        {"n": 12, "word": "aṅgarastūpaṃ", "form": "masculine, accusative, singular", "parse": 0, "gloss": "stūpa of embers"},
+        {"n": 13, "word": "pratiṣṭhāpayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "establishes"},
+        {"n": 14, "word": "cchatradhvajapatākāṃś", "form": "masculine, accusative, plural", "parse": 0, "gloss": "parasols, banners, and flags"},
+        {"n": 15, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 16, "word": "āropayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "hoists"},
+        {"n": 17, "word": "mahāṃś", "form": "masculine, accusative, plural", "parse": 2, "gloss": "festivals"},
+        {"n": 18, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 19, "word": "prasthāpayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "institutes"},
+        {"n": 20, "word": "gandhair", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with scents"},
+        {"n": 21, "word": "mālyaiḥ", "form": "neuter, instrumental, plural", "parse": 3, "gloss": "with garlands"},
+        {"n": 22, "word": "puṣpair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with flowers"},
+        {"n": 23, "word": "dhūpair", "form": "masculine, instrumental, plural", "parse": 2, "gloss": "with incense"},
+        {"n": 24, "word": "vādyaiḥ", "form": "neuter, instrumental, plural", "parse": 4, "gloss": "with music"},
+        {"n": 25, "word": "satkaroti", "form": "singular, present, 3rd person", "parse": 0, "gloss": "honours"},
+        {"n": 26, "word": "gurukaroti", "form": "singular, present, 3rd person", "parse": 0, "gloss": "reveres"},
+        {"n": 27, "word": "mānayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "respects"},
+        {"n": 28, "word": "pūjayiṣyati", "form": "singular, future, 3rd person", "parse": 1, "gloss": "will worship"}
+      ]
+    },
+    {
+      "n": "112.1",
+      "words": [
+        {"n": 1, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "at that"},
+        {"n": 2, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "samayena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "at the time"},
+        {"n": 4, "word": "jambudvīpe", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Jambudvīpa"},
+        {"n": 5, "word": "bhagavato", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the Bhagavān"},
+        {"n": 6, "word": "aṣṭau", "form": "masculine, nominative, plural", "parse": 1, "gloss": "eight"},
+        {"n": 7, "word": "śarīrastūpā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "stūpas of relics"},
+        {"n": 8, "word": "abhūvan", "form": "plural, aorist (past), 3rd person", "parse": 1, "gloss": "were"},
+        {"n": 9, "word": "navamaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "ninth"},
+        {"n": 10, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 11, "word": "kumbhastūpo", "form": "masculine, nominative, singular", "parse": 1, "gloss": "stūpa of the urn"},
+        {"n": 12, "word": "daśamaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "tenth"},
+        {"n": 13, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 14, "word": "aṅgārastūpaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "stūpa of embers"}
+      ]
+    },
+    {
+      "n": "113.1",
+      "words": [
+        {"n": 1, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 2, "word": "atra", "form": "indeclinable", "parse": 1, "gloss": "here"},
+        {"n": 3, "word": "dharmatā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "natural rule"}
+      ]
+    },
+    {
+      "n": "113.2",
+      "words": [
+        {"n": 1, "word": "tasmād", "form": "indeclinable", "parse": 1, "gloss": "therefore"},
+        {"n": 2, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "ucyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "is said"},
+        {"n": 4, "word": "cakṣuṣmato", "form": "masculine, genitive, singular", "parse": 3, "gloss": "of the one with vision"},
+        {"n": 5, "word": "aṣṭau", "form": "masculine, nominative, plural", "parse": 1, "gloss": "eight"},
+        {"n": 6, "word": "droṇāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "droṇa measures"},
+        {"n": 7, "word": "śarirāṇāṃ", "form": "neuter, genitive, plural", "parse": 0, "gloss": "of relics"},
+        {"n": 8, "word": "jambudvīpe", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Jambudvīpa"},
+        {"n": 9, "word": "sapta", "form": "masculine, nominative, plural", "parse": 1, "gloss": "seven"},
+        {"n": 10, "word": "pūjāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "worship"},
+        {"n": 11, "word": "labhante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "receive"}
+      ]
+    },
+    {
+      "n": "114.1",
+      "words": [
+        {"n": 1, "word": "droṇam", "form": "neuter, nominative, singular", "parse": 2, "gloss": "droṇa measure"},
+        {"n": 2, "word": "ekaṃ", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "one"},
+        {"n": 3, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 4, "word": "puruṣottamasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the best of men"}
+      ]
+    },
+    {
+      "n": "114.2",
+      "words": [
+        {"n": 1, "word": "rāmagrāme", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Rāmagrāma"},
+        {"n": 2, "word": "pūjyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "is worshipped"},
+        {"n": 3, "word": "nāgarā", "form": "masculine, instrumental, singular", "parse": 0, "gloss": "by the nāga-"},
+        {"n": 4, "word": "ajñā", "form": "masculine, instrumental, singular", "parse": 0, "gloss": "by the king"}
+      ]
+    },
+    {
+      "n": "114.3",
+      "words": [
+        {"n": 1, "word": "daṃṣṭrācatuṣkaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "set of four teeth"},
+        {"n": 2, "word": "puruṣottamasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the best of men"}
+      ]
+    },
+    {
+      "n": "114.4",
+      "words": [
+        {"n": 1, "word": "ekā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "one"},
+        {"n": 2, "word": "daṃṣṭrā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "tooth"},
+        {"n": 3, "word": "pūjyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "is worshipped"},
+        {"n": 4, "word": "tridaśaloke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world of the thirty-three"}
+      ]
+    },
+    {
+      "n": "115.1",
+      "words": [
+        {"n": 1, "word": "dvitīyā", "form": "feminine, nominative, singular", "parse": 8, "gloss": "second"},
+        {"n": 2, "word": "gandhārapure", "form": "neuter, locative, singular", "parse": 1, "gloss": "in the city of Gandhāra"},
+        {"n": 3, "word": "manorame", "form": "neuter, locative, singular", "parse": 2, "gloss": "in the charming"},
+        {"n": 4, "word": "kaliṅgarājño", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the king of Kaliṅga"},
+        {"n": 5, "word": "vijite", "form": "masculine, locative, singular", "parse": 10, "gloss": "in the realm"},
+        {"n": 6, "word": "tṛtīyā", "form": "feminine, nominative, singular", "parse": 2, "gloss": "third"}
+      ]
+    },
+    {
+      "n": "116.1",
+      "words": [
+        {"n": 1, "word": "daṃṣṭrā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "tooth"},
+        {"n": 2, "word": "caturthī", "form": "feminine, nominative, singular", "parse": 1, "gloss": "fourth"},
+        {"n": 3, "word": "puruṣottamasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the best of men"},
+        {"n": 4, "word": "rāmagrāme", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Rāmagrāma"},
+        {"n": 5, "word": "pūjyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "is worshipped"},
+        {"n": 6, "word": "nāgarā", "form": "masculine, instrumental, singular", "parse": 0, "gloss": "by the nāga-"},
+        {"n": 7, "word": "ajñā", "form": "masculine, instrumental, singular", "parse": 0, "gloss": "by the king"}
+      ]
+    },
+    {
+      "n": "116.2",
+      "words": [
+        {"n": 1, "word": "Nur", "form": "indeclinable", "parse": 0, "gloss": "only"},
+        {"n": 2, "word": "Tib", "form": "indeclinable", "parse": 0, "gloss": "Tibetan"}
+      ]
+    },
+    {
+      "n": "116.3",
+      "words": [
+        {"n": 1, "word": "und", "form": "indeclinable", "parse": 0, "gloss": "and"},
+        {"n": 2, "word": "Chin", "form": "indeclinable", "parse": 0, "gloss": "Chinese"},
+        {"n": 3, "word": "Pāli", "form": "indeclinable", "parse": 0, "gloss": "Pāli"},
+        {"n": 4, "word": "cf", "form": "indeclinable", "parse": 0, "gloss": "compare"}
+      ]
+    },
+    {
+      "n": "116.4",
+      "words": [
+        {"n": 1, "word": "Divy", "form": "indeclinable", "parse": 0, "gloss": "Divyāvadāna"},
+        {"n": 2, "word": "f", "form": "indeclinable", "parse": 0, "gloss": "following"}
+      ]
+    },
+    {
+      "n": "116.5",
+      "words": [
+        {"n": 1, "word": "Nur", "form": "indeclinable", "parse": 0, "gloss": "only"},
+        {"n": 2, "word": "Tib", "form": "indeclinable", "parse": 0, "gloss": "Tibetan"}
+      ]
+    },
+    {
+      "n": "116.6",
+      "words": [
+        {"n": 1, "word": "und", "form": "indeclinable", "parse": 0, "gloss": "and"},
+        {"n": 2, "word": "Chin", "form": "indeclinable", "parse": 0, "gloss": "Chinese"},
+        {"n": 3, "word": "Pāli", "form": "indeclinable", "parse": 0, "gloss": "Pāli"},
+        {"n": 4, "word": "Nur", "form": "indeclinable", "parse": 0, "gloss": "only"},
+        {"n": 5, "word": "Tib", "form": "indeclinable", "parse": 0, "gloss": "Tibetan"}
+      ]
+    }
+  ]
+}

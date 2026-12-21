@@ -1,0 +1,687 @@
+{
+  "units": [
+    {
+      "n": "8.16",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "yās", "form": "pronoun, 3rd person, feminine, nominative, plural", "parse": 1, "gloss": "who"},
+        {"n": 6, "word": "tā", "form": "pronoun, 3rd person, feminine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 7, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 8, "word": "vṛjiprajāpatyo", "form": "feminine, nominative, plural", "parse": 1, "gloss": "wives of the Vṛjis"},
+        {"n": 9, "word": "vṛjikumārikāś", "form": "feminine, nominative, plural", "parse": 4, "gloss": "daughters of the Vṛjis"},
+        {"n": 10, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 11, "word": "pūrvavad", "form": "indeclinable", "parse": 4, "gloss": "as before"},
+        {"n": 12, "word": "yāvad", "form": "indeclinable", "parse": 1, "gloss": "up to"},
+        {"n": 13, "word": "antaśo", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 14, "word": "mālāguṇaparikṣiptā", "form": "feminine, nominative, plural", "parse": 2, "gloss": "encircled with a garland-cord"},
+        {"n": 15, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 16, "word": "tadrūpāsu", "form": "feminine, locative, plural", "parse": 1, "gloss": "towards those of such form"},
+        {"n": 17, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 18, "word": "sahasā", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "by force"},
+        {"n": 19, "word": "balena", "form": "neuter, instrumental, singular", "parse": 2, "gloss": "by might"},
+        {"n": 20, "word": "anupraskandya", "form": "absolutive", "parse": 1, "gloss": "having abducted"},
+        {"n": 21, "word": "kāmeṣu", "form": "masculine, locative, plural", "parse": 2, "gloss": "in sensual desires"},
+        {"n": 22, "word": "cāritram", "form": "neuter, accusative, singular", "parse": 2, "gloss": "intercourse"},
+        {"n": 23, "word": "āpatsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "they will engage in"},
+        {"n": 24, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 25, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 26, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 27, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 28, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 29, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 30, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 31, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "8.17",
+      "words": [
+        {"n": 1, "word": "kiṃ", "form": "indeclinable", "parse": 4, "gloss": "what"},
+        {"n": 2, "word": "nu", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 3, "word": "tvayā", "form": "pronoun, 2nd person, masculine, instrumental, singular", "parse": 1, "gloss": "by you"},
+        {"n": 4, "word": "ānanda", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 5, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 6, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 7, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 8, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 9, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 10, "word": "vṛjimahallakās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "elders of the Vṛjis"},
+        {"n": 11, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 12, "word": "satkuḥ", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they honour"},
+        {"n": 13, "word": "vanti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 14, "word": "gurukuru", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they revere"},
+        {"n": 15, "word": "anti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 16, "word": "mānayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they respect"},
+        {"n": 17, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they venerate"},
+        {"n": 18, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 19, "word": "vacanaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "word"},
+        {"n": 20, "word": "śrotavyaṃ", "form": "neuter, accusative, singular, affix tavya", "parse": 3, "gloss": "worth listening to"},
+        {"n": 21, "word": "manyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "they consider"}
+      ]
+    },
+    {
+      "n": "8.18",
+      "words": [
+        {"n": 1, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 2, "word": "me", "form": "pronoun, 1st person, masculine, genitive, singular", "parse": 4, "gloss": "by me"},
+        {"n": 3, "word": "bhadanta", "form": "masculine, vocative, singular", "parse": 1, "gloss": "bhadanta"},
+        {"n": 4, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 6, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 7, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 8, "word": "vṛjimahallakās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "elders of the Vṛjis"},
+        {"n": 9, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 10, "word": "satkuḥ", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they honour"},
+        {"n": 11, "word": "vanti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 12, "word": "gurukuru", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they revere"},
+        {"n": 13, "word": "anti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 14, "word": "mānayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they respect"},
+        {"n": 15, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they venerate"},
+        {"n": 16, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 17, "word": "vacanaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "word"},
+        {"n": 18, "word": "śrotavyaṃ", "form": "neuter, accusative, singular, affix tavya", "parse": 3, "gloss": "worth listening to"},
+        {"n": 19, "word": "manyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "they consider"}
+      ]
+    },
+    {
+      "n": "8.19",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 6, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 7, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 8, "word": "vṛjimahallakās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "elders of the Vṛjis"},
+        {"n": 9, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 10, "word": "satkariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will honour"},
+        {"n": 11, "word": "gurukariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will revere"},
+        {"n": 12, "word": "mānayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will respect"},
+        {"n": 13, "word": "pūjayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will venerate"},
+        {"n": 14, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 15, "word": "vacanaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "word"},
+        {"n": 16, "word": "śrotavyaṃ", "form": "neuter, accusative, singular, affix tavya", "parse": 3, "gloss": "worth listening to"},
+        {"n": 17, "word": "maṃsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "they will consider"},
+        {"n": 18, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 19, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 20, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 21, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 22, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 23, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 24, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 25, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "8.20",
+      "words": [
+        {"n": 1, "word": "kiṃ", "form": "indeclinable", "parse": 4, "gloss": "what"},
+        {"n": 2, "word": "nu", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 3, "word": "tvayā", "form": "pronoun, 2nd person, masculine, instrumental, singular", "parse": 1, "gloss": "by you"},
+        {"n": 4, "word": "ānanda", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 5, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 6, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 7, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 8, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 9, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 10, "word": "caturdikṣu", "form": "feminine, locative, plural", "parse": 1, "gloss": "in the four directions"},
+        {"n": 11, "word": "vṛjicaityās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "shrines of the Vṛjis"},
+        {"n": 12, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 13, "word": "satkuḥ", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they honour"},
+        {"n": 14, "word": "vanti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 15, "word": "gurukuru", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they revere"},
+        {"n": 16, "word": "anti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 17, "word": "mānayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they respect"},
+        {"n": 18, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they venerate"},
+        {"n": 19, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 20, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 21, "word": "paurāṇaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "ancient"},
+        {"n": 22, "word": "cihnavṛttaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "customary observance"},
+        {"n": 23, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 24, "word": "samucchindanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they cut off"}
+      ]
+    },
+    {
+      "n": "8.21",
+      "words": [
+        {"n": 1, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 2, "word": "me", "form": "pronoun, 1st person, masculine, genitive, singular", "parse": 4, "gloss": "by me"},
+        {"n": 3, "word": "bhadanta", "form": "masculine, vocative, singular", "parse": 1, "gloss": "bhadanta"},
+        {"n": 4, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 6, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 7, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 8, "word": "caturdikṣu", "form": "feminine, locative, plural", "parse": 1, "gloss": "in the four directions"},
+        {"n": 9, "word": "vṛjicaityās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "shrines of the Vṛjis"},
+        {"n": 10, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 11, "word": "satkuḥ", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they honour"},
+        {"n": 12, "word": "vanti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 13, "word": "gurukuru", "form": "plural, present, 3rd person", "parse": 0, "gloss": "they revere"},
+        {"n": 14, "word": "anti", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 15, "word": "mānayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they respect"},
+        {"n": 16, "word": "pūjayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they venerate"},
+        {"n": 17, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 18, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 19, "word": "paurāṇaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "ancient"},
+        {"n": 20, "word": "cihnavṛttaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "customary observance"},
+        {"n": 21, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 22, "word": "samucchindanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they cut off"}
+      ]
+    },
+    {
+      "n": "8.22",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 6, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 7, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 8, "word": "caturdikṣu", "form": "feminine, locative, plural", "parse": 1, "gloss": "in the four directions"},
+        {"n": 9, "word": "vṛjicaityās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "shrines of the Vṛjis"},
+        {"n": 10, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 11, "word": "satkariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will honour"},
+        {"n": 12, "word": "gurukariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will revere"},
+        {"n": 13, "word": "mānayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will respect"},
+        {"n": 14, "word": "pūjayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will venerate"},
+        {"n": 15, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 16, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 17, "word": "paurāṇaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "ancient"},
+        {"n": 18, "word": "cihnavṛttaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "customary observance"},
+        {"n": 19, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 20, "word": "samucchetsyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will cut off"},
+        {"n": 21, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 22, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 23, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 24, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 25, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 26, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 27, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 28, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "9.1",
+      "words": [
+        {"n": 1, "word": "kiṃ", "form": "indeclinable", "parse": 4, "gloss": "what"},
+        {"n": 2, "word": "nu", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 3, "word": "tvayā", "form": "pronoun, 2nd person, masculine, instrumental, singular", "parse": 1, "gloss": "by you"},
+        {"n": 4, "word": "ānanda", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 5, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 6, "word": "vṛjīnām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 7, "word": "arhatām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of arhats"},
+        {"n": 8, "word": "antike", "form": "indeclinable", "parse": 10, "gloss": "with regard to"},
+        {"n": 9, "word": "tīvracetasa", "form": "neuter, genitive, singular", "parse": 2, "gloss": "of keen mind"},
+        {"n": 10, "word": "ārakṣāsmṛtiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "awareness of protection"},
+        {"n": 11, "word": "pratyupasthitā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "established"},
+        {"n": 12, "word": "kaccid", "form": "indeclinable", "parse": 1, "gloss": "may it be that"},
+        {"n": 13, "word": "anāgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "not yet come"},
+        {"n": 14, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 15, "word": "arhanta", "form": "masculine, nominative, plural", "parse": 4, "gloss": "arhats"},
+        {"n": 16, "word": "āgaccheyur", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may come"},
+        {"n": 17, "word": "āgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "having come"},
+        {"n": 18, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 19, "word": "abhirameraṃs", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may dwell comfortably"},
+        {"n": 20, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 21, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 22, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 23, "word": "vihanya", "form": "plural, optative, 3rd person, passive", "parse": 0, "gloss": "may be troubled"},
+        {"n": 24, "word": "īrañ", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 25, "word": "cīvarapiṇḍapātaśayanā", "form": "compound stem", "parse": 0, "gloss": "robes, alms-food, and bedding"},
+        {"n": 26, "word": "āsan", "form": "compound stem", "parse": 0, "gloss": "and seating"},
+        {"n": 27, "word": "aglānapratyayabhaiṣajyapariṣkāraiḥ", "form": "masculine, instrumental, plural", "parse": 0, "gloss": "with requisites of medicine for the cause of illness"}
+      ]
+    },
+    {
+      "n": "10.1",
+      "words": [
+        {"n": 1, "word": "śrutaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 2, "word": "me", "form": "pronoun, 1st person, masculine, genitive, singular", "parse": 4, "gloss": "by me"},
+        {"n": 3, "word": "bhadanta", "form": "masculine, vocative, singular", "parse": 1, "gloss": "bhadanta"},
+        {"n": 4, "word": "vṛjīnām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 5, "word": "arhatām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of arhats"},
+        {"n": 6, "word": "antike", "form": "indeclinable", "parse": 10, "gloss": "with regard to"},
+        {"n": 7, "word": "tīvracetasa", "form": "neuter, genitive, singular", "parse": 2, "gloss": "of keen mind"},
+        {"n": 8, "word": "ārakṣāsmṛtiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "awareness of protection"},
+        {"n": 9, "word": "pratyupasthitā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "established"},
+        {"n": 10, "word": "kaccid", "form": "indeclinable", "parse": 1, "gloss": "may it be that"},
+        {"n": 11, "word": "anāgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "not yet come"},
+        {"n": 12, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 13, "word": "arhanta", "form": "masculine, nominative, plural", "parse": 4, "gloss": "arhats"},
+        {"n": 14, "word": "āgaccheyur", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may come"},
+        {"n": 15, "word": "āgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "having come"},
+        {"n": 16, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 17, "word": "abhirameraṃs", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may dwell comfortably"},
+        {"n": 18, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 19, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 20, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 21, "word": "vihanya", "form": "plural, optative, 3rd person, passive", "parse": 0, "gloss": "may be troubled"},
+        {"n": 22, "word": "īrañ", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 23, "word": "cīvarapiṇḍapātaśayanā", "form": "compound stem", "parse": 0, "gloss": "robes, alms-food, and bedding"},
+        {"n": 24, "word": "āsan", "form": "compound stem", "parse": 0, "gloss": "and seating"},
+        {"n": 25, "word": "aglānapratyayabhaiṣajyapariṣkāraiḥ", "form": "masculine, instrumental, plural", "parse": 0, "gloss": "with requisites of medicine for the cause of illness"}
+      ]
+    },
+    {
+      "n": "11.1",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "vṛjīnām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 5, "word": "arhatām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of arhats"},
+        {"n": 6, "word": "antike", "form": "indeclinable", "parse": 10, "gloss": "with regard to"},
+        {"n": 7, "word": "tīvracetasa", "form": "neuter, genitive, singular", "parse": 2, "gloss": "of keen mind"},
+        {"n": 8, "word": "ārakṣāsmṛtiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "awareness of protection"},
+        {"n": 9, "word": "pratyupasthitā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "established"},
+        {"n": 10, "word": "bhaviṣyati", "form": "singular, future, 3rd person", "parse": 1, "gloss": "will be"},
+        {"n": 11, "word": "kaccid", "form": "indeclinable", "parse": 1, "gloss": "may it be that"},
+        {"n": 12, "word": "anāgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "not yet come"},
+        {"n": 13, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 14, "word": "arhanta", "form": "masculine, nominative, plural", "parse": 4, "gloss": "arhats"},
+        {"n": 15, "word": "āgaccheyur", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may come"},
+        {"n": 16, "word": "āgatāś", "form": "masculine, nominative, plural, past participle", "parse": 3, "gloss": "having come"},
+        {"n": 17, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 18, "word": "abhirameraṃs", "form": "plural, optative, 3rd person", "parse": 1, "gloss": "may dwell comfortably"},
+        {"n": 19, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 20, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 21, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 22, "word": "vihanya", "form": "plural, optative, 3rd person, passive", "parse": 0, "gloss": "may be troubled"},
+        {"n": 23, "word": "īrañ", "form": "verbal ending", "parse": 0, "gloss": "—"},
+        {"n": 24, "word": "cīvarapiṇḍapātaśayanā", "form": "compound stem", "parse": 0, "gloss": "robes, alms-food, and bedding"},
+        {"n": 25, "word": "āsan", "form": "compound stem", "parse": 0, "gloss": "and seating"},
+        {"n": 26, "word": "aglānapratyayabhaiṣajyapariṣkārair", "form": "masculine, instrumental, plural", "parse": 0, "gloss": "with requisites of medicine for the cause of illness"},
+        {"n": 27, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 28, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 29, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 30, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 31, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 32, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 33, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 34, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "12.1",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "vṛjaya", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 5, "word": "imān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "these"},
+        {"n": 6, "word": "saptāparihāṇīyān", "form": "masculine, accusative, plural", "parse": 3, "gloss": "seven non-declining"},
+        {"n": 7, "word": "dharmān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "principles"},
+        {"n": 8, "word": "samādāya", "form": "absolutive", "parse": 1, "gloss": "having undertaken"},
+        {"n": 9, "word": "vartiṣyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "they will conduct themselves"},
+        {"n": 10, "word": "vṛjiṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "among the Vṛjis"},
+        {"n": 11, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 12, "word": "saptāparihāṇīyā", "form": "masculine, nominative, plural", "parse": 2, "gloss": "seven non-declining"},
+        {"n": 13, "word": "dharmāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "principles"},
+        {"n": 14, "word": "sandrakṣyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "will be seen"},
+        {"n": 15, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 16, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 17, "word": "vṛjīnāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the Vṛjis"},
+        {"n": 18, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 19, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 20, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 21, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 22, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "13.1",
+      "words": [
+        {"n": 1, "word": "eka", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "each"},
+        {"n": 2, "word": "ekena", "form": "pronoun, 3rd person, neuter, instrumental, singular", "parse": 2, "gloss": "with one"},
+        {"n": 3, "word": "tāvad", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 4, "word": "bho", "form": "indeclinable", "parse": 1, "gloss": "bho"},
+        {"n": 5, "word": "gautamāṅgena", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "Gautama, with a factor"},
+        {"n": 6, "word": "samanvāgatā", "form": "masculine, nominative, plural, past participle", "parse": 2, "gloss": "endowed"},
+        {"n": 7, "word": "vṛjayo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Vṛjis"},
+        {"n": 8, "word": "agamanīyāḥ", "form": "masculine, nominative, plural", "parse": 5, "gloss": "unassailable"},
+        {"n": 9, "word": "syū", "form": "plural, optative, 3rd person", "parse": 0, "gloss": "would be"},
+        {"n": 10, "word": "rājño", "form": "masculine, genitive, singular", "parse": 2, "gloss": "to the king"},
+        {"n": 11, "word": "māgadhasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of Magadha"},
+        {"n": 12, "word": "ajātaśatror", "form": "masculine, genitive, singular", "parse": 3, "gloss": "of Ajātaśatru"},
+        {"n": 13, "word": "vaidehīputrasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of Vaidehīputra"},
+        {"n": 14, "word": "kaḥ", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "what"},
+        {"n": 15, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 16, "word": "vādaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "talk"},
+        {"n": 17, "word": "sarvaiḥ", "form": "pronoun, 3rd person, neuter, instrumental, plural", "parse": 2, "gloss": "with all"}
+      ]
+    },
+    {
+      "n": "14.1",
+      "words": [
+        {"n": 1, "word": "hanta", "form": "indeclinable", "parse": 1, "gloss": "well then"},
+        {"n": 2, "word": "bho", "form": "indeclinable", "parse": 1, "gloss": "bho"},
+        {"n": 3, "word": "gautama", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Gautama"},
+        {"n": 4, "word": "gamiṣyāmo", "form": "plural, future, 1st person", "parse": 1, "gloss": "we shall go"},
+        {"n": 5, "word": "bahukṛtyāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "having many duties"},
+        {"n": 6, "word": "smo", "form": "plural, present, 1st person", "parse": 1, "gloss": "we are"},
+        {"n": 7, "word": "bahukaraṇīyāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "having much to do"}
+      ]
+    },
+    {
+      "n": "15.1",
+      "words": [
+        {"n": 1, "word": "yasya", "form": "pronoun, 3rd person, neuter, genitive, singular", "parse": 2, "gloss": "of which"},
+        {"n": 2, "word": "idānīṃ", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 3, "word": "varṣākāra", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 4, "word": "kālaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "time"},
+        {"n": 5, "word": "manyase", "form": "singular, present, 2nd person, reflexive", "parse": 1, "gloss": "you think"}
+      ]
+    },
+    {
+      "n": "16.1",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "varṣākāro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Varṣākāra"},
+        {"n": 3, "word": "brāhmaṇamagadhamahāmātro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "brahman great minister of Magadha"},
+        {"n": 4, "word": "bhagavato", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of Bhagavān"},
+        {"n": 5, "word": "bhāṣitam", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "speech"},
+        {"n": 6, "word": "abhinandya", "form": "absolutive", "parse": 2, "gloss": "having delighted in"},
+        {"n": 7, "word": "anumodya", "form": "absolutive", "parse": 1, "gloss": "having rejoiced in"},
+        {"n": 8, "word": "bhagavato", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of Bhagavān"},
+        {"n": 9, "word": "antikāt", "form": "neuter, ablative, singular", "parse": 2, "gloss": "from the presence"},
+        {"n": 10, "word": "prakrāntaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "departed"}
+      ]
+    },
+    {
+      "n": "17.1",
+      "words": [
+        {"n": 1, "word": "tatra", "form": "indeclinable", "parse": 1, "gloss": "there"},
+        {"n": 2, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 3, "word": "āyuṣmantam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "āyuṣmān"},
+        {"n": 4, "word": "ānandam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 5, "word": "āmantrayate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "addresses"}
+      ]
+    },
+    {
+      "n": "17.2",
+      "words": [
+        {"n": 1, "word": "yāvanto", "form": "masculine, nominative, plural", "parse": 1, "gloss": "as many"},
+        {"n": 2, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 3, "word": "gṛdhrakūṭaparvatam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Gṛdhrakūṭa mountain"},
+        {"n": 4, "word": "upaniśritya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 5, "word": "viharanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they dwell"},
+        {"n": 6, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 7, "word": "sarvān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "all"},
+        {"n": 8, "word": "upasthānaśālāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the assembly hall"},
+        {"n": 9, "word": "sannipātaya", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "assemble"}
+      ]
+    },
+    {
+      "n": "17.3",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "bhadantā", "form": "masculine, vocative, plural", "parse": 2, "gloss": "bhadanta"},
+        {"n": 3, "word": "ity", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 4, "word": "āyuṣmān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "āyuṣmān"},
+        {"n": 5, "word": "ānando", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 6, "word": "bhagavataḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "to Bhagavān"},
+        {"n": 7, "word": "pratiśrutya", "form": "absolutive", "parse": 1, "gloss": "having assented"},
+        {"n": 8, "word": "yāvanto", "form": "masculine, nominative, plural", "parse": 1, "gloss": "as many"},
+        {"n": 9, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 10, "word": "gṛdhrakūṭaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "Gṛdhrakūṭa"},
+        {"n": 11, "word": "parvatam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "mountain"},
+        {"n": 12, "word": "upaniśritya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 13, "word": "viharanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they dwell"},
+        {"n": 14, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 15, "word": "sarvān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "all"},
+        {"n": 16, "word": "upasthānaśālāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the assembly hall"},
+        {"n": 17, "word": "sannipātayitvā", "form": "absolutive", "parse": 1, "gloss": "having assembled"},
+        {"n": 18, "word": "yena", "form": "indeclinable", "parse": 4, "gloss": "where"},
+        {"n": 19, "word": "bhagavāṃs", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 20, "word": "tena", "form": "indeclinable", "parse": 7, "gloss": "there"},
+        {"n": 21, "word": "upajagāma", "form": "singular, perfect, 3rd person", "parse": 1, "gloss": "approached"}
+      ]
+    },
+    {
+      "n": "17.4",
+      "words": [
+        {"n": 1, "word": "upetya", "form": "absolutive", "parse": 1, "gloss": "having approached"},
+        {"n": 2, "word": "bhagavatpādau", "form": "masculine, accusative, dual", "parse": 2, "gloss": "the two feet of Bhagavān"},
+        {"n": 3, "word": "śirasā", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "with the head"},
+        {"n": 4, "word": "vanditvā", "form": "absolutive", "parse": 1, "gloss": "having paid homage"},
+        {"n": 5, "word": "ekānte", "form": "masculine, locative, singular", "parse": 1, "gloss": "to one side"},
+        {"n": 6, "word": "asthāt", "form": "singular, aorist (past), 3rd person", "parse": 1, "gloss": "stood"}
+      ]
+    },
+    {
+      "n": "17.5",
+      "words": [
+        {"n": 1, "word": "ekāntasthita", "form": "masculine, nominative, singular", "parse": 1, "gloss": "standing to one side"},
+        {"n": 2, "word": "āyuṣmān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "āyuṣmān"},
+        {"n": 3, "word": "ānando", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Ānanda"},
+        {"n": 4, "word": "bhagavantam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 6, "word": "avocat", "form": "singular, aorist (past), 3rd person", "parse": 1, "gloss": "said"}
+      ]
+    },
+    {
+      "n": "18.1",
+      "words": [
+        {"n": 1, "word": "yāvanto", "form": "masculine, nominative, plural", "parse": 1, "gloss": "as many"},
+        {"n": 2, "word": "bhadanta", "form": "masculine, vocative, singular", "parse": 1, "gloss": "bhadanta"},
+        {"n": 3, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "gṛdhrakūṭaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "Gṛdhrakūṭa"},
+        {"n": 5, "word": "parvatam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "mountain"},
+        {"n": 6, "word": "upaniśritya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 7, "word": "viharanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they dwell"},
+        {"n": 8, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 9, "word": "sarva", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 0, "gloss": "all"},
+        {"n": 10, "word": "upasthānaśālāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the assembly hall"},
+        {"n": 11, "word": "sannipatitāḥ", "form": "masculine, nominative, plural, past participle", "parse": 1, "gloss": "assembled"}
+      ]
+    },
+    {
+      "n": "18.2",
+      "words": [
+        {"n": 1, "word": "yasya", "form": "pronoun, 3rd person, neuter, genitive, singular", "parse": 2, "gloss": "of which"},
+        {"n": 2, "word": "idānīṃ", "form": "indeclinable", "parse": 1, "gloss": "now"},
+        {"n": 3, "word": "bhak", "form": "masculine, nominative, singular", "parse": 0, "gloss": "Bhagavān"},
+        {"n": 4, "word": "avāṅ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "—"},
+        {"n": 5, "word": "kālaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "time"},
+        {"n": 6, "word": "manyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "thinks"}
+      ]
+    },
+    {
+      "n": "18.3",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 3, "word": "yena", "form": "indeclinable", "parse": 4, "gloss": "where"},
+        {"n": 4, "word": "upasthānaśālā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "assembly hall"},
+        {"n": 5, "word": "tena", "form": "indeclinable", "parse": 7, "gloss": "there"},
+        {"n": 6, "word": "upajagāma", "form": "singular, perfect, 3rd person", "parse": 1, "gloss": "approached"}
+      ]
+    },
+    {
+      "n": "18.4",
+      "words": [
+        {"n": 1, "word": "upetya", "form": "absolutive", "parse": 1, "gloss": "having approached"},
+        {"n": 2, "word": "purastād", "form": "indeclinable", "parse": 1, "gloss": "in front"},
+        {"n": 3, "word": "bhikṣusaṃghasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the community of bhikṣus"},
+        {"n": 4, "word": "prajñapta", "form": "neuter, locative, singular, past participle", "parse": 0, "gloss": "prepared"},
+        {"n": 5, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 6, "word": "āsane", "form": "neuter, locative, singular", "parse": 1, "gloss": "on the seat"},
+        {"n": 7, "word": "nyaṣīdat", "form": "singular, imperfect, 3rd person", "parse": 1, "gloss": "sat down"}
+      ]
+    },
+    {
+      "n": "18.5",
+      "words": [
+        {"n": 1, "word": "niṣadya", "form": "absolutive", "parse": 1, "gloss": "having sat down"},
+        {"n": 2, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 3, "word": "bhikṣūn", "form": "masculine, accusative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "āmantrayate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "addresses"},
+        {"n": 5, "word": "sma", "form": "indeclinable", "parse": 1, "gloss": "(past)"}
+      ]
+    },
+    {
+      "n": "19.1",
+      "words": [
+        {"n": 1, "word": "saptāhaṃ", "form": "numeral + pronoun, 1st person, nominative, singular", "parse": 0, "gloss": "seven, I"},
+        {"n": 2, "word": "vo", "form": "pronoun, 2nd person, masculine, dative, plural", "parse": 3, "gloss": "to you"},
+        {"n": 3, "word": "bhikṣavo", "form": "masculine, vocative, plural", "parse": 2, "gloss": "bhikṣavaḥ"},
+        {"n": 4, "word": "aparihāṇīyān", "form": "masculine, accusative, plural", "parse": 3, "gloss": "non-declining"},
+        {"n": 5, "word": "dharmān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "principles"},
+        {"n": 6, "word": "deśayiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I will teach"},
+        {"n": 7, "word": "tāñ", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 8, "word": "śṛṇuta", "form": "plural, imperative, 2nd person", "parse": 2, "gloss": "listen to"},
+        {"n": 9, "word": "sādhu", "form": "indeclinable", "parse": 1, "gloss": "well"},
+        {"n": 10, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 11, "word": "suṣṭhu", "form": "indeclinable", "parse": 1, "gloss": "thoroughly"},
+        {"n": 12, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 13, "word": "manasi", "form": "neuter, locative, singular", "parse": 1, "gloss": "in mind"},
+        {"n": 14, "word": "kuruta", "form": "plural, imperative, 2nd person", "parse": 2, "gloss": "hold"},
+        {"n": 15, "word": "bhāṣiṣye", "form": "singular, future, 1st person", "parse": 1, "gloss": "I will speak"}
+      ]
+    },
+    {
+      "n": "19.2",
+      "words": [
+        {"n": 1, "word": "saptāparihāṇīyā", "form": "masculine, nominative, plural", "parse": 2, "gloss": "seven non-declining"},
+        {"n": 2, "word": "dharmāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "principles"},
+        {"n": 3, "word": "katame", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "which"}
+      ]
+    },
+    {
+      "n": "19.3",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "abhīkṣṇasannipātā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "frequently assembling"},
+        {"n": 5, "word": "abhīkṣṇaṃ", "form": "indeclinable", "parse": 4, "gloss": "frequently"},
+        {"n": 6, "word": "sannipātabahulā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "abounding in assemblies"},
+        {"n": 7, "word": "vihariṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will dwell"},
+        {"n": 8, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 9, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 10, "word": "bhikṣūṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the bhikṣus"},
+        {"n": 11, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 12, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 13, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 14, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 15, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "19.4",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bhikṣavaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "samagrāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "harmonious"},
+        {"n": 5, "word": "sannipatiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will assemble"},
+        {"n": 6, "word": "samagrā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "harmonious"},
+        {"n": 7, "word": "vyutthāsyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will rise"},
+        {"n": 8, "word": "samagrāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "harmonious"},
+        {"n": 9, "word": "saṃghakaraṇīyāni", "form": "neuter, accusative, plural, potential participle", "parse": 2, "gloss": "duties of the community"},
+        {"n": 10, "word": "kariṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will perform"},
+        {"n": 11, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 12, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 13, "word": "bhikṣūṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the bhikṣus"},
+        {"n": 14, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 15, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 16, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 17, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 18, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "19.5",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "apraṇihitaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "what has not been laid down"},
+        {"n": 5, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 6, "word": "praṇidhāsyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will lay down"},
+        {"n": 7, "word": "praṇihitaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "what has been laid down"},
+        {"n": 8, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 9, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 10, "word": "samucchetsyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will abolish"},
+        {"n": 11, "word": "yathāprajñaptikāṃ", "form": "feminine, accusative, singular, affix ka", "parse": 1, "gloss": "according to the designation"},
+        {"n": 12, "word": "śikṣāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "training"},
+        {"n": 13, "word": "samādāya", "form": "absolutive", "parse": 1, "gloss": "having undertaken"},
+        {"n": 14, "word": "vartiṣyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "they will conduct themselves"},
+        {"n": 15, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 16, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 17, "word": "bhikṣūṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the bhikṣus"},
+        {"n": 18, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 19, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 20, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 21, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 22, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "20.1",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bhikṣavas", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "tṛṣṇāyāḥ", "form": "feminine, genitive, singular", "parse": 2, "gloss": "of craving"},
+        {"n": 5, "word": "paunarbhavikyā", "form": "feminine, genitive, singular", "parse": 3, "gloss": "of renewed existence"},
+        {"n": 6, "word": "nandirāgasahagatāyās", "form": "feminine, genitive, singular", "parse": 2, "gloss": "accompanied by delight and passion"},
+        {"n": 7, "word": "tatra", "form": "indeclinable", "parse": 1, "gloss": "here"},
+        {"n": 8, "word": "tatra", "form": "indeclinable", "parse": 1, "gloss": "and there"},
+        {"n": 9, "word": "abhinandinyā", "form": "feminine, genitive, singular", "parse": 3, "gloss": "delighting"},
+        {"n": 10, "word": "vaśaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "sway"},
+        {"n": 11, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 12, "word": "gacchanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they go"},
+        {"n": 13, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 14, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 15, "word": "bhikṣūṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the bhikṣus"},
+        {"n": 16, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 17, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 18, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 19, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 20, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    },
+    {
+      "n": "20.2",
+      "words": [
+        {"n": 1, "word": "yāvac", "form": "indeclinable", "parse": 1, "gloss": "as long as"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bhikṣavo", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 4, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 5, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 6, "word": "bhikṣavaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bhikṣus"},
+        {"n": 7, "word": "sthavirā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "elders"},
+        {"n": 8, "word": "rātrijñāś", "form": "masculine, nominative, plural", "parse": 2, "gloss": "knowers of nights"},
+        {"n": 9, "word": "cirapravrajitā", "form": "masculine, nominative, plural, past participle", "parse": 2, "gloss": "long gone forth"}
+      ]
+    },
+    {
+      "n": "20.3",
+      "words": [
+        {"n": 1, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "them"},
+        {"n": 2, "word": "satkariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will honour"},
+        {"n": 3, "word": "gurukariṣyanti", "form": "plural, future, 3rd person", "parse": 0, "gloss": "they will revere"},
+        {"n": 4, "word": "mānayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will respect"},
+        {"n": 5, "word": "pūjayiṣyanti", "form": "plural, future, 3rd person", "parse": 1, "gloss": "they will venerate"},
+        {"n": 6, "word": "teṣāṃ", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of them"},
+        {"n": 7, "word": "vacanaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "word"},
+        {"n": 8, "word": "śrotavyaṃ", "form": "neuter, accusative, singular, affix tavya", "parse": 3, "gloss": "worth listening to"},
+        {"n": 9, "word": "maṃsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "they will consider"},
+        {"n": 10, "word": "vṛddhir", "form": "feminine, nominative, singular", "parse": 1, "gloss": "growth"},
+        {"n": 11, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 12, "word": "bhikṣūṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the bhikṣus"},
+        {"n": 13, "word": "pratikāṃkṣitavyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "to be expected"},
+        {"n": 14, "word": "kuśalānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of wholesome"},
+        {"n": 15, "word": "dharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of qualities"},
+        {"n": 16, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 17, "word": "parihāṇiḥ", "form": "feminine, nominative, singular", "parse": 1, "gloss": "decline"}
+      ]
+    }
+  ]
+}
