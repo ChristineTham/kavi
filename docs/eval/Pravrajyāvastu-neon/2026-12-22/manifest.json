@@ -1,0 +1,75 @@
+{
+  "text": "Pravrajyāvastu",
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/p/Pravrajyāvastu.md",
+  "gretil_id": "sa_pravrajyAvastu",
+  "edition": "Vogel & Wille (1984–2002), Pravr-v I–IV (Gilgit Vinayavastu foll. 2–12, 43–53)",
+  "date": "2026-12-22",
+  "cleanup": {
+    "stripped_inline_restoration_asterisks": true,
+    "stripped_virama_escaped_asterisks": true,
+    "normalised_double_danda_bracket": "[|]| -> ||",
+    "fixed_typos": [
+      "kalpEta -> kalpeta"
+    ],
+    "stripped_editorial_notes": [
+      "{emend to taṭṭvākārāṃ}",
+      "{or supitu?}",
+      "{read *tūṣṇīṃ bhavitum* aśakyā?}",
+      "{emend to taṭṭvākārāṇ}",
+      "{read *yaṃ tvaṃ satvam adrākṣīs taṭṭukākāraṃ sa śrāmaṇeraka āsīt*; cf. *Śikṣ.* p. 58.1 }",
+      "{read *taṭṭukaṃ* with *Śikṣ.* p. 58.1}",
+      "{read *taṭṭukaṃ*}",
+      "{read *taṭṭukākāras*}",
+      "{Read *yaṃ tvaṃ satvam adrākṣīr*; cf. *Śikṣ.* p. 58.5 and *Divy.* p. 343.6}"
+    ]
+  },
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Part 1: Bimbisāra, Śāriputra, and Mahāmaudgalyāyana (Folios 2–12)",
+      "para_range": [
+        1,
+        52
+      ],
+      "paragraphs": 52,
+      "words": 4193,
+      "input": "docs/eval/Pravrajyāvastu-neon/2026-12-22/sections/p01.md",
+      "run_dir": "docs/eval/Pravrajyāvastu-neon/2026-12-22/runs/p01",
+      "status": "done",
+      "calls": 32,
+      "seconds": 7449.4
+    },
+    {
+      "id": "p02",
+      "title": "Part 2: Saṃgharakṣitāvadāna (Folios 43–49)",
+      "para_range": [
+        53,
+        157
+      ],
+      "paragraphs": 105,
+      "words": 3645,
+      "input": "docs/eval/Pravrajyāvastu-neon/2026-12-22/sections/p02.md",
+      "run_dir": "docs/eval/Pravrajyāvastu-neon/2026-12-22/runs/p02",
+      "status": "done",
+      "calls": 31,
+      "seconds": 6215.6
+    },
+    {
+      "id": "p03",
+      "title": "Part 3: Nāgakumārāvadāna, Ordination Rules, Mātṛghātaka, and Bodily Imperfections (Folios 49–53)",
+      "para_range": [
+        158,
+        242
+      ],
+      "paragraphs": 85,
+      "words": 3202,
+      "input": "docs/eval/Pravrajyāvastu-neon/2026-12-22/sections/p03.md",
+      "run_dir": "docs/eval/Pravrajyāvastu-neon/2026-12-22/runs/p03",
+      "status": "done",
+      "calls": 26,
+      "seconds": 6051.7
+    }
+  ],
+  "total_paragraphs": 242,
+  "total_words": 11040
+}

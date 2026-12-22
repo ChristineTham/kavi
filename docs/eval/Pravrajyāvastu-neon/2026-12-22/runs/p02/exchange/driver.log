@@ -1,0 +1,64 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Pravrajyāvastu-neon/2026-12-22/sections/p02.md
+stage 1: 106 block(s) [0.1…105.1]
+   call 001 stage1: answered after 393 s, 40236 characters
+stage 2: 53 unit(s) [0.1…14.3]
+   call 002 stage2: answered after 470 s, 65280 characters
+stage 2: 44 unit(s) [15.1…28.3]
+   call 003 stage2: answered after 381 s, 64637 characters
+stage 2: 53 unit(s) [28.4…45.4]
+   call 004 stage2: answered after 335 s, 65425 characters
+stage 2: 45 unit(s) [46.1…62.2]
+   call 005 stage2: answered after 348 s, 69914 characters
+stage 2: 42 unit(s) [62.3…80.1]
+   call 006 stage2: answered after 424 s, 61355 characters
+stage 2: 44 unit(s) [81.1…96.1]
+   call 007 stage2: answered after 474 s, 67212 characters
+stage 2: 22 unit(s) [96.2…105.1]
+   call 008 stage2: answered after 366 s, 46448 characters
+stage 2: 2 compound gloss(es) asked again
+   call 009 stage2 (compound glosses): answered after 47 s, 131 characters
+stage 3: the free translation's own words for 68 sentence(s) [0.1…20.2]
+   call 010 stage3.copy: answered after 93 s, 7979 characters
+stage 3: the free translation's own words for 72 sentence(s) [21.1…41.3]
+   call 011 stage3.copy: answered after 91 s, 7758 characters
+stage 3: the free translation's own words for 53 sentence(s) [42.1…61.2]
+   call 012 stage3.copy: answered after 98 s, 8730 characters
+stage 3: the free translation's own words for 54 sentence(s) [62.1…85.2]
+   call 013 stage3.copy: answered after 95 s, 9028 characters
+stage 3: the free translation's own words for 56 sentence(s) [86.1…105.1]
+   call 014 stage3.copy: answered after 116 s, 8137 characters
+stage 3: the free translation's own words for 1 sentence(s) [86.1…105.1]
+   call 015 stage3.copy: answered after 31 s, 82 characters
+stage 3: edit pass 1, 67 sentence(s) [0.1…20.2]
+   call 016 stage3: answered after 200 s, 1329 characters
+stage 3: edit pass 1, 72 sentence(s) [21.1…41.3]
+   call 017 stage3: answered after 230 s, 2932 characters
+stage 3: edit pass 1, 53 sentence(s) [42.1…61.2]
+   call 018 stage3: answered after 194 s, 1497 characters
+stage 3: edit pass 1, 54 sentence(s) [62.1…85.2]
+   call 019 stage3: answered after 247 s, 2035 characters
+stage 3: edit pass 1, 56 sentence(s) [86.1…105.1]
+   call 020 stage3: answered after 217 s, 857 characters
+   call 021 stage3.judge: answered after 147 s, 270 characters
+stage 3: edit pass 2, 9 sentence(s) [0.1…20.2]
+   call 022 stage3: answered after 122 s, 845 characters
+stage 3: edit pass 2, 12 sentence(s) [21.1…41.3]
+   call 023 stage3: answered after 155 s, 2186 characters
+stage 3: edit pass 2, 2 sentence(s) [42.1…61.2]
+   call 024 stage3: answered after 136 s, 666 characters
+stage 3: edit pass 2, 16 sentence(s) [62.1…85.2]
+   call 025 stage3: answered after 130 s, 1441 characters
+stage 3: edit pass 2, 6 sentence(s) [86.1…105.1]
+   call 026 stage3: answered after 158 s, 14 characters
+   call 027 stage3.judge: answered after 89 s, 242 characters
+stage 3: edit pass 3, 8 sentence(s) [0.1…20.2]
+   call 028 stage3: answered after 108 s, 14 characters
+stage 3: edit pass 3, 11 sentence(s) [21.1…41.3]
+   call 029 stage3: answered after 103 s, 309 characters
+stage 3: edit pass 3, 1 sentence(s) [42.1…61.2]
+   call 030 stage3: answered after 136 s, 544 characters
+stage 3: edit pass 3, 13 sentence(s) [62.1…85.2]
+   call 031 stage3: answered after 60 s, 14 characters
+stage 3: edit pass 3, 6 sentence(s) [86.1…105.1]
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Pravrajyāvastu-neon/2026-12-22/runs/p02/run/out.md
+   303 segments, 31 model calls, 6215s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Pravrajyāvastu-neon/2026-12-22/runs/p02/run
