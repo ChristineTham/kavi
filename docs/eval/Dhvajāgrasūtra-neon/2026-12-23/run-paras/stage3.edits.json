@@ -1,0 +1,58 @@
+[
+  {
+    "n": "7.1",
+    "word": "śakro",
+    "issue": "meaning",
+    "fault": "the analysis gives the name 'Śakra' (stem śakra), whereas the sentence misspells it as 'Śakru'",
+    "sentence": "In the past, bhikṣus, when a battle between the devas and the asuras was at hand, Śakra, lord of the devas, addressed the Trāyastriṃśa devas.",
+    "pass": 1,
+    "ground": "`śakro` (śakra (masculine, nominative, singular) — Śakra)",
+    "status": "applied",
+    "find": "Śakru,",
+    "replace": "Śakra,",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "7.1",
+    "word": "trāyastriṃśān",
+    "issue": "meaning",
+    "fault": "the analysis gives 'Thirty-three', whereas the sentence leaves the source word 'Trāyastriṃśa' untranslated",
+    "sentence": "In the past, bhikṣus, when a battle between the devas and the asuras was at hand, Śakra, lord of the devas, addressed the Thirty-three devas.",
+    "pass": 1,
+    "ground": "`trāyastriṃśān` (trāyastriṃśa (masculine, accusative, plural) — Thirty-three)",
+    "status": "applied",
+    "find": "Trāyastriṃśa",
+    "replace": "Thirty-three",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "8.1",
+    "word": "māriṣā",
+    "issue": "meaning",
+    "fault": "describing word of address must be written as `māriṣā` with its English meaning in parentheses, set off by commas, rather than left bare as 'Māriṣā'",
+    "sentence": "It may happen, `māriṣā` (good friends), that fear, or trepidation, or hair standing on end arises in you when you have entered into the battle between the devas and the asuras.",
+    "pass": 1,
+    "ground": "`māriṣā` (māriṣa (masculine, vocative, plural) — māriṣāḥ)",
+    "status": "applied",
+    "find": "Māriṣā, it may happen",
+    "replace": "It may happen, `māriṣā` (good friends),",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "13.2",
+    "word": "śakro",
+    "issue": "meaning",
+    "fault": "the analysis gives the name 'Śakra' (stem śakra), whereas the sentence misspells it as 'Śakru'",
+    "sentence": "For that Śakra, lord of the devas, is with passion, with hatred, and with delusion, not freed from birth, ageing, illness, death, sorrow, lamentation, dissatisfaction, displeasure, and despair, not freed from dissatisfaction, so I say.",
+    "pass": 1,
+    "ground": "`śakro` (śakra (masculine, nominative, singular) — Śakra)",
+    "status": "applied",
+    "find": "Śakru,",
+    "replace": "Śakra,",
+    "words_replaced": 1,
+    "judged": "kept"
+  }
+]

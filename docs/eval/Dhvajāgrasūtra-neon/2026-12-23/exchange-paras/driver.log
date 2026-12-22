@@ -1,0 +1,10 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/Dhvajāgrasūtra.paras.md
+stage 2: 27 unit(s) [1.1…20.2]
+   call 001 stage2: answered after 305 s, 32344 characters
+stage 3: the free translation's own words for 27 sentence(s) [1.1…20.2]
+   call 002 stage3.copy: answered after 48 s, 3101 characters
+stage 3: edit pass 1, 27 sentence(s) [1.1…20.2]
+   call 003 stage3: answered after 157 s, 1645 characters
+   call 004 stage3.judge: answered after 31 s, 79 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/run-paras/out.md
+   28 segments, 4 model calls, 544s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/run-paras

@@ -1,0 +1,21 @@
+{
+  "text": "Dhvajāgrasūtra",
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/d/Dhvajāgrasūtra.md",
+  "gretil_id": "sa_dhvajAgrasUtra",
+  "edition": "E. Waldschmidt (1959/1967), Kleine Brāhmī-Schriftrolle (sections 1–20)",
+  "date": "2026-12-23",
+  "paragraphs": 20,
+  "words": 294,
+  "cleanup": {
+    "removed_duplicate_title": true,
+    "stripped_inline_restoration_asterisks": true,
+    "removed_inline_editorial_notes": [
+      "SHT III 504 only *śrāvastyām*",
+      "SHT III 504: *āmantrayati /*",
+      "the complete text without abbreviation as in paragraph 5 \"bhagavāṃs tathāgato ... budddho bhagavāṃ\" is attested in SHT 581a r3-6, 596r3-4, Or.15004/79+80rw-z (ed. in BLSF II), 15007/288v1-2 (ed. in BLSF III), 15009/352r4 ed. (in BLSF III)"
+    ],
+    "split_numbered_sections": "Waldschmidt sections 1–20 formatted as separate paragraphs"
+  },
+  "input": "docs/eval/Dhvajāgrasūtra-neon/2026-12-23/Dhvajāgrasūtra.clean.md",
+  "run_dir": "docs/eval/Dhvajāgrasūtra-neon/2026-12-23"
+}

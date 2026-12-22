@@ -1,0 +1,72 @@
+[
+  {
+    "n": "L.8",
+    "word": "śakro",
+    "issue": "meaning",
+    "fault": "'Śakra': the sentence misspells the name as 'Śakru'",
+    "sentence": "In the past, bhikṣus, when a battle between the devas and the asuras was at hand, Śakra, lord of the devas, addressed the Trāyastriṃśa devas.",
+    "pass": 1,
+    "ground": "`śakro` (śakra (masculine, nominative, singular) — Śakra)",
+    "status": "applied",
+    "find": "Śakru,",
+    "replace": "Śakra,",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "L.8",
+    "word": "trāyastriṃśān",
+    "issue": "meaning",
+    "fault": "Problem: source word 'Trāyastriṃśa' is left untranslated in the English; trāyastriṃśa means 'of the Thirty-Three'",
+    "sentence": "In the past, bhikṣus, when a battle between the devas and the asuras was at hand, Śakra, lord of the devas, addressed the devas of the Thirty-Three.",
+    "pass": 1,
+    "ground": "`trāyastriṃśān` (trāyastriṃśa (masculine, accusative, plural) — Trāyastriṃśa)",
+    "status": "applied",
+    "find": "Trāyastriṃśa devas.",
+    "replace": "devas of the Thirty-Three.",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "L.9",
+    "word": "māriṣā",
+    "issue": "meaning",
+    "fault": "Problem / Rule 3: describing word of address 'māriṣā' (vocative plural, 'colleagues') is left bare instead of written as `māriṣā` (colleagues)",
+    "sentence": "`māriṣā` (colleagues), it may happen that fear, or trepidation, or hair standing on end arises in you when you have entered into the battle between the devas and the asuras.",
+    "pass": 1,
+    "ground": "`māriṣā` (māriṣa (masculine, vocative, plural) — māriṣa (perhaps fr. Pāli mārisa = mādṛśa, ‘colleague’)",
+    "status": "applied",
+    "find": "Māriṣā,",
+    "replace": "`māriṣā` (colleagues),",
+    "words_replaced": 0,
+    "judged": "kept"
+  },
+  {
+    "n": "L.14",
+    "word": "śakro",
+    "issue": "meaning",
+    "fault": "'Śakra': the sentence misspells the name as 'Śakru'",
+    "sentence": "From what primary cause is that? For that Śakra, lord of the devas, is with passion, with hatred, and with delusion, not freed from birth, ageing, illness, death, sorrow, lamentation, dissatisfaction, displeasure, and despair, not freed from dissatisfaction, so I say.",
+    "pass": 1,
+    "ground": "`śakro` (śakra (masculine, nominative, singular) — Śakra)",
+    "status": "applied",
+    "find": "Śakru,",
+    "replace": "Śakra,",
+    "words_replaced": 1,
+    "judged": "kept"
+  },
+  {
+    "n": "L.8",
+    "word": "trāyastriṃśān",
+    "issue": "meaning",
+    "fault": "the analysis gives the untranslated name 'Trāyastriṃśa' (per Rule 1 and the free translation), whereas the sentence translates it as 'of the Thirty-Three'",
+    "sentence": "In the past, bhikṣus, when a battle between the devas and the asuras was at hand, Śakra, lord of the devas, addressed the Trāyastriṃśa devas.",
+    "pass": 2,
+    "ground": "`trāyastriṃśān` (trāyastriṃśa (masculine, accusative, plural) — Trāyastriṃśa)",
+    "status": "applied",
+    "find": "devas of the Thirty-Three.",
+    "replace": "Trāyastriṃśa devas.",
+    "words_replaced": 3,
+    "judged": "reverted"
+  }
+]

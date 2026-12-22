@@ -1,0 +1,17 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/Dhvajāgrasūtra.clean.md
+stage 1: 21 block(s) [0.1…L.21]
+   call 001 stage1: answered after 227 s, 3014 characters
+stage 2: 20 unit(s) [L.2…L.21]
+   call 002 stage2: answered after 312 s, 32155 characters
+stage 3: the free translation's own words for 20 sentence(s) [L.2…L.21]
+   call 003 stage3.copy: answered after 44 s, 3071 characters
+stage 3: edit pass 1, 20 sentence(s) [L.2…L.21]
+   call 004 stage3: answered after 138 s, 1597 characters
+   call 005 stage3.judge: answered after 37 s, 79 characters
+stage 3: edit pass 2, 1 sentence(s) [L.2…L.21]
+   call 006 stage3: answered after 31 s, 395 characters
+   call 007 stage3.judge: answered after 33 s, 26 characters
+stage 3: edit pass 3, 1 sentence(s) [L.2…L.21]
+   call 008 stage3: answered after 52 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/run/out.md
+   21 segments, 8 model calls, 877s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Dhvajāgrasūtra-neon/2026-12-23/run
