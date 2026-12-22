@@ -639,16 +639,40 @@ class Translator:
             # 1. the spans already written: the first of each term stays
             text = gloss_once(text, seen, {term_key(k) for k in u.address})
 
-            # 2. For any glossary term present in this unit's source that hasn't been glossed yet: its own words (not an adverbial use,
-            # not an honorific) and the term a privative compound stands on (niṣprapañca: prapañca)
+            # 2. For any glossary term present in this unit's source (its own words and compound members):
+            #    - First occurrence across the document: `term` (gloss).
+            #    - Subsequent occurrences (Sanskrit): harmonise any bare English gloss for that stem in a unit
+            #      whose source carries it (including compound members like kāmopādānaṃ -> upādāna of sensuality)
+            #      so standalone and compound uses stay consistently in Sanskrit.
             stems = [h.stem for h in (a.governing(glossary) for a in u.analyses) if h and h.stem in u.core]
             stems += [s for s in u.terms if (s in u.rests or s in u.members) and s not in stems]
+            # Longest English gloss first so e.g. "primary cause" (hetu) is harmonised before "cause" (pratyaya)
+            stems.sort(key=lambda s: len(glossary.get(s, "")), reverse=True)
             for stem in stems:
                 gloss = glossary[stem]
                 if not gloss:
                     continue                         # a context-dependent term (dhamma): left alone, as in lint
                 key = term_key(stem)
                 if key in seen:
+                    if is_sa:
+                        shared = sum(1 for other in stems if glossary.get(other) == gloss) > 1
+                        if not shared:
+                            plurals = "|".join(map(re.escape, [gloss + "s", gloss + "es"] + ([gloss[:-1] + "ves"] if gloss.endswith("f") else [])))
+                            rx_pl = re.compile(r"(?<![`\w-])(?:" + plurals + r")(?![`\w-])(?!\s*\()", re.I)
+                            rx_sg = re.compile(r"(?<![`\w-])" + re.escape(gloss) + r"(?![`\w-])(?!\s*\()", re.I)
+                            def _sub_bare(rx: re.Pattern, repl_word: str, s: str) -> str:
+                                sp = _protected(s)
+                                out, pos = [], 0
+                                for mm in rx.finditer(s):
+                                    if _inside(mm.start(), sp):
+                                        continue
+                                    w = repl_word[:1].upper() + repl_word[1:] if mm.group(0)[:1].isupper() else repl_word
+                                    out.append(s[pos:mm.start()] + w)
+                                    pos = mm.end()
+                                out.append(s[pos:])
+                                return "".join(out)
+                            text = _sub_bare(rx_pl, stem + "s", text)
+                            text = _sub_bare(rx_sg, stem, text)
                     continue
                 bare = next((m for m in TICK_RE.finditer(text) if m.group(2) is None and _keys(m.group(1)) & _keys(stem)), None)
                 if bare is not None:                 # `term` with no rendering: it gets its rendering at this first use

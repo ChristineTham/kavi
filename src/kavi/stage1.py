@@ -179,7 +179,7 @@ def sections_text(hints: Hints, off: set) -> dict[str, str]:
         f"3. Vocatives: leave names, titles and customary forms of address in the vocative untranslated, without Victorian titles or parentheticals (e.g. {voc_examples}). "
         f"{vocative_rule()}. {backtick_curb()}.\n"
         "4. 'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'." + idioms + "\n"
-        "5. Never use 'enlightenment' or 'noble truth'. Use Australian spelling and standard English punctuation; a paragraph or verse begins with a capital and ends with a full stop. "
+        "5. Never use Victorian or archaic Buddhist renderings such as 'enlightenment', 'noble truth', 'clinging' (for upādāna), 'element' (for dhātu or mahābhūta), 'fetters', 'effluents', 'cankers', 'taints', 'influxes', 'aggregates', 'volitional formations', 'dependent origination', or 'worldling'. Use Australian spelling and standard English punctuation; a paragraph or verse begins with a capital and ends with a full stop. "
         "The marks /, //, | and || are layout, not text: never write them." + (" A full stop inside a paragraph of the text ends one of the text's own sentences." if hints.any_stops else "") + "\n"
         "6. Construing: the lines of a verse, and the sentences of a paragraph, construe together. Before writing a sentence find its finite verb and its subject: "
         "a word in the accusative is never the subject (a passive verb with no nominative of its own has an unstated subject, 'one'; an accusative pronoun beside a participle "

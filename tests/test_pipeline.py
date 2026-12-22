@@ -637,6 +637,35 @@ def test_a_describing_word_of_address_keeps_its_english_each_time_and_other_term
         LANGUAGE["code"] = orig
 
 
+def test_sanskrit_glossary_terms_stay_consistent_inside_compounds(tmp_path):
+    from types import SimpleNamespace as NS
+    from kavi.config import Settings
+    from kavi.language import LANGUAGE
+    from kavi.pipeline import Translator
+    orig = LANGUAGE.get("code")
+    LANGUAGE["code"] = "sa"
+    try:
+        st = Settings()
+        st.use_language("sa")
+        tr = Translator.__new__(Translator)
+        tr.s = st
+        blk = NS(kind="para")
+        u1 = NS(kept_source=False, block=blk, title=False, address=set(), analyses=[], core=set(), rests=set(),
+                members={"upādāna"}, terms={"upādāna": "fuel"},
+                translation="With craving as cause, `upādāna` (fuel).")
+        u2 = NS(kept_source=False, block=blk, title=False, address=set(), analyses=[], core=set(), rests=set(),
+                members={"upādāna", "dṛṣṭi", "śīla", "ātman"},
+                terms={"upādāna": "fuel", "dṛṣṭi": "view", "śīla": "virtue", "ātman": "self"},
+                translation="There are four kinds of upādāna: fuel of sensuality, fuel of view, upādāna of virtue and observances, and upādāna of the doctrine of self.")
+        tr._enforce_first_use_conventions([u1, u2])
+        assert u2.translation == (
+            "There are four kinds of upādāna: upādāna of sensuality, upādāna of `dṛṣṭi` (view), "
+            "upādāna of `śīla` (virtue) and observances, and upādāna of the doctrine of `ātman` (self)."
+        )
+    finally:
+        LANGUAGE["code"] = orig
+
+
 def test_a_mantra_the_english_already_writes_word_by_word_is_not_shown_twice():
     from kavi.interlinear import format_mantra
     tr = "Gone, gone, `gate` (gone), `pāragate` (gone beyond), `bodhi` (awakening), hail!"

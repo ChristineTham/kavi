@@ -60,7 +60,8 @@ flowchart TD
    - **Exhaustive Lexical Lookups**: The Digital Pāḷi Dictionary (`dpd.db`) and Cologne Digital Sanskrit Dictionaries
      (Edgerton BHS, Monier-Williams, Apte) supply exact lemmata, inflection tags, and attested meanings for every token.
    - **Deterministic Checker**: A rule-based linter (`lint.py`) mechanically enforces mandatory technical terms,
-     restores untranslated personal/place names in stem form, protects honorifics, and flags dropped particles.
+     restores untranslated personal/place names in stem form, protects honorifics, avoids Victorian/archaic renderings
+     (see [`docs/words-to-avoid.md`](docs/words-to-avoid.md)), and flags dropped particles.
 2. **Neural Translation (an LLM fed and checked by the symbolic layer)**:
    - **Stage 1, free translation**: The model is given the whole text with the hints, the glossary and the rules that the
      symbolic layer builds from its analysis, and writes the best natural translation it can. Nothing constrains its

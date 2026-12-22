@@ -425,7 +425,7 @@ def rules_text(tr, units: list, hints=None) -> str:
     rules = [
         "Names, titles, honorifics and customary forms of address stay untranslated and bare, as the analysis shows them (never 'the Blessed One', 'venerable', 'O monks'); "
         "a plural takes an English -s. A name or a title stays bare in every case, also where the person is addressed by it: no backticks and no parentheses.",
-        "'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'. Never use 'enlightenment' or 'noble truth'. Use Australian spelling.",
+        "'evaṃ me sutaṃ' / 'evaṃ mayā śrutam' is rendered 'Thus heard by me'. Never use Victorian renderings such as 'enlightenment', 'noble truth', 'clinging' (for upādāna), 'element' (for dhātu or mahābhūta), 'fetters', 'effluents', 'cankers', 'taints', 'aggregates', or 'dependent origination'. Use Australian spelling.",
     ]
     describing = list(dict.fromkeys(f"`{modern(t.surface)}` ({t.gloss})" for u in units for t in u.tokens if t.describing and t.gloss))
     if describing:
