@@ -1,0 +1,36 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Saṃyuktāgama-neon/2026-12-22/sa966-972-clean.md
+stage 1: 81 block(s) [0.1…73.4]
+   call 001 stage1: answered after 296 s, 31177 characters
+stage 2: 85 unit(s) [1.1…18.1]
+   call 002 stage2: answered after 421 s, 74553 characters
+stage 2: 67 unit(s) [18.2…34.3]
+   call 003 stage2: answered after 462 s, 72528 characters
+stage 2: 52 unit(s) [34.4…46.1]
+   call 004 stage2: answered after 463 s, 71591 characters
+stage 2: 81 unit(s) [46.2…62.1]
+   call 005 stage2: answered after 498 s, 73663 characters
+stage 2: 48 unit(s) [62.2…73.4]
+   call 006 stage2: answered after 383 s, 47330 characters
+stage 2: 7 compound gloss(es) asked again
+   call 007 stage2 (compound glosses): answered after 55 s, 384 characters
+stage 3: the free translation's own words for 149 sentence(s) [1.1…33.2]
+   call 008 stage3.copy: answered after 142 s, 13400 characters
+stage 3: the free translation's own words for 132 sentence(s) [34.1…60.6]
+   call 009 stage3.copy: answered after 143 s, 14169 characters
+stage 3: the free translation's own words for 52 sentence(s) [61.1…73.4]
+   call 010 stage3.copy: answered after 63 s, 5103 characters
+stage 3: edit pass 1, 147 sentence(s) [1.1…33.2]
+   call 011 stage3: answered after 291 s, 1874 characters
+stage 3: edit pass 1, 130 sentence(s) [34.1…60.6]
+   call 012 stage3: answered after 291 s, 1687 characters
+stage 3: edit pass 1, 51 sentence(s) [61.1…73.4]
+   call 013 stage3: answered after 297 s, 815 characters
+   call 014 stage3.judge: answered after 145 s, 242 characters
+stage 3: edit pass 2, 37 sentence(s) [1.1…33.2]
+   call 015 stage3: answered after 153 s, 14 characters
+stage 3: edit pass 2, 57 sentence(s) [34.1…60.6]
+   call 016 stage3: answered after 147 s, 14 characters
+stage 3: edit pass 2, 14 sentence(s) [61.1…73.4]
+   call 017 stage3: answered after 102 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Saṃyuktāgama-neon/2026-12-22/run/out.md
+   336 segments, 17 model calls, 4364s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Saṃyuktāgama-neon/2026-12-22/run

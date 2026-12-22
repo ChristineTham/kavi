@@ -662,6 +662,15 @@ def test_sanskrit_glossary_terms_stay_consistent_inside_compounds(tmp_path):
             "There are four kinds of upādāna: upādāna of sensuality, upādāna of `dṛṣṭi` (view), "
             "upādāna of `śīla` (virtue) and observances, and upādāna of the doctrine of `ātman` (self)."
         )
+        # Participle guard: 'feeling' as a verb/participle must not become 'vedanā'
+        u3 = NS(kept_source=False, block=blk, title=False, address=set(), analyses=[], core=set(), rests=set(),
+                members={"vedanā"}, terms={"vedanā": "feeling"},
+                translation="There are three `vedanā` (feelings).")
+        u4 = NS(kept_source=False, block=blk, title=False, address=set(), analyses=[], core=set(), rests=set(),
+                members={"vedanā"}, terms={"vedanā": "feeling"},
+                translation="When feeling a feeling bounded by the body, I am feeling a feeling.")
+        tr._enforce_first_use_conventions([u3, u4])
+        assert u4.translation == "When feeling a vedanā bounded by the body, I am feeling a vedanā."
     finally:
         LANGUAGE["code"] = orig
 

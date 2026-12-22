@@ -666,6 +666,24 @@ class Translator:
                                 for mm in rx.finditer(s):
                                     if _inside(mm.start(), sp):
                                         continue
+                                    # Guard English participles/verbs that collide with glossary nouns (e.g. "when feeling a vedanā", "being endowed", "is going")
+                                    pre = s[max(0, mm.start() - 24):mm.start()].lower()
+                                    post = s[mm.end():min(len(s), mm.end() + 24)].lower()
+                                    matched_low = mm.group(0).lower()
+                                    if matched_low == "feeling" and (
+                                        re.search(r"\b(?:when|while|am|is|are|was|were|be|been|not)\s+$", pre)
+                                        or re.match(r"\s+(?:a|an|the|this|that|these|those|it|them)\b", post)
+                                    ):
+                                        continue
+                                    if matched_low == "being" and not re.search(r"\b(?:a|this|that|each|every|any|one|living|sentient)\s+$", pre):
+                                        continue
+                                    if matched_low == "going" and (
+                                        re.search(r"\b(?:am|is|are|was|were|be|been|not)\s+$", pre)
+                                        or re.match(r"\s+(?:to|forth|out|away|down|up|back|in|into|on)\b", post)
+                                    ):
+                                        continue
+                                    if matched_low in ("cause", "form", "view", "focus", "contact", "fuel") and re.search(r"\b(?:to|would|will|shall|may|might|can|could|does not|do not|did not)\s+$", pre):
+                                        continue
                                     w = repl_word[:1].upper() + repl_word[1:] if mm.group(0)[:1].isupper() else repl_word
                                     out.append(s[pos:mm.start()] + w)
                                     pos = mm.end()
