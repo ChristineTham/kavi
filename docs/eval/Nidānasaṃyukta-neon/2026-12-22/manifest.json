@@ -1,0 +1,45 @@
+{
+  "text": "Nidānasaṃyukta",
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/n/Nidānasaṃyukta.md",
+  "gretil_id": "sa_nidAnasaMyukta",
+  "date": "2026-12-22",
+  "model": "agent-neon",
+  "prep_notes": [
+    "Stripped 2,930 inline * manuscript-restoration italics markers so kavi does not split words mid-word.",
+    "Stripped 3 inline German/critical-apparatus notes in {...} (lines 343, 347, 424).",
+    "Converted plain-text Sūtra 1–25 lines into ## Markdown headings, removed German parenthetical titles, separated Sūtra 3 and Sūtra 4 headings, and split mid-line Sūtra 25 heading on line 951.",
+    "Normalized // // on line 893 to //."
+  ],
+  "sections": [
+    {
+      "id": "p01",
+      "title": "Sūtras 1–7 (vṛkṣa I – markata)",
+      "input": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/sections/p01.md",
+      "run_dir": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/p01",
+      "words": 3539,
+      "status": "done",
+      "calls": 25,
+      "seconds": 4996.5
+    },
+    {
+      "id": "p02",
+      "title": "Sūtras 8–16 (dvayaṃ kāṣṭhe – ādisūtra)",
+      "input": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/sections/p02.md",
+      "run_dir": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/p02",
+      "words": 3058,
+      "status": "done",
+      "calls": 22,
+      "seconds": 4602.9
+    },
+    {
+      "id": "p03",
+      "title": "Sūtras 17–25 (bhikṣu – abhavya)",
+      "input": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/sections/p03.md",
+      "run_dir": "docs/eval/Nidānasaṃyukta-neon/2026-12-22/p03",
+      "words": 3601,
+      "status": "done",
+      "calls": 25,
+      "seconds": 5077.6
+    }
+  ]
+}

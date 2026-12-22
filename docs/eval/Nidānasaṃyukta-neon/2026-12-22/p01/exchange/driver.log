@@ -1,0 +1,53 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Nidānasaṃyukta-neon/2026-12-22/sections/p01.md
+stage 1: 148 block(s) [0.1…140.5]
+   call 001 stage1: answered after 288 s, 38771 characters
+stage 2: 101 unit(s) [0.1…28.6]
+   call 002 stage2: answered after 441 s, 70093 characters
+stage 2: 102 unit(s) [28.7…51.6]
+   call 003 stage2: answered after 347 s, 67048 characters
+stage 2: 104 unit(s) [52.1…72.1]
+   call 004 stage2: answered after 352 s, 66002 characters
+stage 2: 102 unit(s) [72.2…93.2]
+   call 005 stage2: answered after 462 s, 73879 characters
+stage 2: 88 unit(s) [94.1…129.1]
+   call 006 stage2: answered after 511 s, 73787 characters
+stage 2: 25 unit(s) [130.1…140.5]
+   call 007 stage2: answered after 315 s, 31114 characters
+stage 2: 3 compound gloss(es) asked again
+   call 008 stage2 (compound glosses): answered after 42 s, 156 characters
+stage 3: the free translation's own words for 129 sentence(s) [0.1…34.6]
+   call 009 stage3.copy: answered after 113 s, 10294 characters
+stage 3: the free translation's own words for 147 sentence(s) [35.1…67.6]
+   call 010 stage3.copy: answered after 108 s, 10117 characters
+stage 3: the free translation's own words for 146 sentence(s) [68.1…99.3]
+   call 011 stage3.copy: answered after 96 s, 11025 characters
+stage 3: the free translation's own words for 100 sentence(s) [100.1…140.5]
+   call 012 stage3.copy: answered after 115 s, 9877 characters
+stage 3: the free translation's own words for 8 sentence(s) [0.1…34.6]
+   call 013 stage3.copy: answered after 123 s, 438 characters
+stage 3: edit pass 1, 125 sentence(s) [0.1…34.6]
+   call 014 stage3: answered after 184 s, 1748 characters
+stage 3: edit pass 1, 145 sentence(s) [35.1…67.6]
+   call 015 stage3: answered after 168 s, 14 characters
+stage 3: edit pass 1, 145 sentence(s) [68.1…99.3]
+   call 016 stage3: answered after 186 s, 722 characters
+stage 3: edit pass 1, 99 sentence(s) [100.1…140.5]
+   call 017 stage3: answered after 169 s, 712 characters
+   call 018 stage3.judge: answered after 99 s, 218 characters
+stage 3: edit pass 2, 9 sentence(s) [0.1…34.6]
+   call 019 stage3: answered after 126 s, 14 characters
+stage 3: edit pass 2, 13 sentence(s) [35.1…67.6]
+   call 020 stage3: answered after 130 s, 368 characters
+stage 3: edit pass 2, 6 sentence(s) [68.1…99.3]
+   call 021 stage3: answered after 237 s, 377 characters
+stage 3: edit pass 2, 16 sentence(s) [100.1…140.5]
+   call 022 stage3: answered after 103 s, 14 characters
+   call 023 stage3.judge: answered after 84 s, 54 characters
+stage 3: edit pass 3, 9 sentence(s) [0.1…34.6]
+stage 3: edit pass 3, 13 sentence(s) [35.1…67.6]
+   call 024 stage3: answered after 89 s, 14 characters
+stage 3: edit pass 3, 5 sentence(s) [68.1…99.3]
+   call 025 stage3: answered after 93 s, 14 characters
+stage 3: edit pass 3, 16 sentence(s) [100.1…140.5]
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Nidānasaṃyukta-neon/2026-12-22/p01/run/out.md
+   522 segments, 25 model calls, 4996s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Nidānasaṃyukta-neon/2026-12-22/p01/run
