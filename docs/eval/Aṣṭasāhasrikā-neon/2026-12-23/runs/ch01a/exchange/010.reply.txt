@@ -1,0 +1,74 @@
+{
+  "edits": [
+    {
+      "n": "1.1",
+      "word": "bhagavatyai",
+      "issue": "meaning",
+      "fault": "'to Bhagavatī' (honorific title, Rule 1): the sentence translates it as 'the exalted' instead of leaving the title untranslated as Bhagavatī",
+      "sentence": "Om, homage to Bhagavatī, the ārya perfection of wisdom."
+    },
+    {
+      "n": "5.3",
+      "word": "yo",
+      "issue": "grammar",
+      "fault": "nominative singular (agreeing with 'dharmo deśitaḥ'): the sentence adds 'in' before 'whatever Dharma', making a nominative relative clause locative and duplicating 'in that teaching of the Dharma'",
+      "sentence": "For, whatever Dharma has been taught by the Tathāgata, training in that teaching of the Dharma, they directly realise and uphold that nature of phenomena; having directly realised and upheld that nature of phenomena, whatever indeed they speak, whatever indeed they teach, whatever indeed they instruct, whatever indeed they utter, whatever indeed they reveal, and whatever indeed they thoroughly reveal, all of it is unopposed to that nature of phenomena."
+    },
+    {
+      "n": "5.4",
+      "word": "kulaputrā",
+      "issue": "meaning",
+      "fault": "'kulaputras' (customary form of address/honorific, Rule 1): the sentence translates it as 'sons of good family' instead of leaving it untranslated with an English -s",
+      "sentence": "This indeed, āyuṣmān Śāriputra, is the natural outcome of the Tathāgata's teaching of the Dharma, that those kulaputras, while instructing in that nature of phenomena, do not bring it into contradiction with the nature of phenomena.\""
+    },
+    {
+      "n": "8.2",
+      "word": "yā",
+      "issue": "grammar",
+      "fault": "nominative singular (with 'acittatā'): the sentence renders the relative clause as locative ('In that which is no-mindness'), duplicating 'in that no-mindness' ('tatrācittatāyām')",
+      "sentence": "When this had been said, āyuṣmān Subhūti said this to āyuṣmān Śāriputra: \"As for that which is no-mindness, āyuṣmān Śāriputra, is existence or non-existence either found or apprehended in that no-mindness?\""
+    },
+    {
+      "n": "13.1",
+      "word": "vedmi",
+      "issue": "meaning",
+      "fault": "'know' (from vetti, distinct from avindan 'not finding' in 13.2): the sentence translates both occurrences as 'find' instead of 'know'",
+      "sentence": "Then indeed āyuṣmān Subhūti said this to the Bhagavān: \"I, Bhagavān, who do not know, do not apprehend, and do not observe this very name 'bodhisattva' indeed, and do not know, do not apprehend, and do not observe the perfection of wisdom either"
+    },
+    {
+      "n": "14.4",
+      "word": "bodhisattvasya",
+      "issue": "grammar",
+      "fault": "genitive singular ('of a bodhisattva', with 'mahāsattvasya', modifying 'cittaṃ'): 'a bodhisattva, mahāsattva's mind' leaves 'a bodhisattva' without 'of' or ''s' (flagged as Problem)",
+      "sentence": "If, while the profound perfection of wisdom is thus being spoken, taught, and instructed, the mind of a bodhisattva, mahāsattva does not cower, does not shrink back, does not despond, and does not fall into despondency; if his mentality does not turn away, and he does not become broken-backed; and if he is not frightened, is not terrified, and does not fall into terror,"
+    },
+    {
+      "n": "17.5",
+      "word": "bahirdhā",
+      "issue": "meaning",
+      "fault": "'outside' (governing genitive 'rūpasya', 'of form'): the sentence says 'externally in form', which puts the knowledge inside form instead of outside it",
+      "sentence": "He does not observe that knowledge outside form."
+    },
+    {
+      "n": "17.6",
+      "word": "nādhyātmabahirdhā",
+      "issue": "meaning",
+      "fault": "'not both within and outside' (governing genitive 'rūpasya', 'of form'): the sentence says 'both internally and externally in form', putting both inside form instead of both within and outside form",
+      "sentence": "He does not observe that knowledge both within and outside form."
+    },
+    {
+      "n": "17.10",
+      "word": "vijñānasya",
+      "issue": "grammar",
+      "fault": "genitive singular ('of consciousness'), governed by 'vahirdhā' (= 'bahirdhā', 'outside'): the sentence says 'externally in consciousness', putting it inside consciousness instead of outside it",
+      "sentence": "He does not observe that knowledge outside consciousness."
+    },
+    {
+      "n": "17.11",
+      "word": "nādhyātmavahirdhā",
+      "issue": "meaning",
+      "fault": "'not both within and outside' (governing genitive 'vijñānasya', 'of consciousness'): the sentence says 'both internally and externally in consciousness', putting both inside consciousness instead of both within and outside consciousness",
+      "sentence": "He does not observe that knowledge both within and outside consciousness."
+    }
+  ]
+}

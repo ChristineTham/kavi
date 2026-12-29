@@ -1,0 +1,39 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/sections/ch05a.md
+stage 1: 41 block(s) [0.1…40.3]
+   call 001 stage1: answered after 230 s, 34578 characters
+stage 2: 26 unit(s) [0.1…8.5]
+   call 002 stage2: answered after 418 s, 77874 characters
+stage 2: 25 unit(s) [9.1…17.2]
+   call 003 stage2: answered after 356 s, 73791 characters
+stage 2: 35 unit(s) [17.3…27.1]
+   call 004 stage2: answered after 441 s, 73340 characters
+stage 2: 33 unit(s) [27.2…37.3]
+   call 005 stage2: answered after 340 s, 65225 characters
+stage 2: 14 unit(s) [37.4…40.3]
+   call 006 stage2: answered after 237 s, 36603 characters
+stage 3: the free translation's own words for 85 sentence(s) [0.1…26.7]
+   call 007 stage3.copy: answered after 239 s, 24126 characters
+stage 3: the free translation's own words for 48 sentence(s) [27.1…40.3]
+   call 008 stage3.copy: answered after 196 s, 10953 characters
+stage 3: the free translation's own words for 1 sentence(s) [0.1…26.7]
+   call 009 stage3.copy: answered after 116 s, 10 characters
+stage 3: edit pass 1, 83 sentence(s) [0.1…26.7]
+   call 010 stage3: answered after 267 s, 873 characters
+stage 3: edit pass 1, 48 sentence(s) [27.1…40.3]
+   call 011 stage3: answered after 198 s, 608 characters
+   call 012 stage3.judge: answered after 87 s, 26 characters
+stage 3: edit pass 2, 45 sentence(s) [0.1…26.7]
+   call 013 stage3: answered after 235 s, 4781 characters
+stage 3: edit pass 2, 32 sentence(s) [27.1…40.3]
+   call 014 stage3: answered after 139 s, 14 characters
+   call 015 stage3.judge: answered after 111 s, 160 characters
+stage 3: edit pass 3, 44 sentence(s) [0.1…26.7]
+   call 016 stage3: answered after 184 s, 3616 characters
+stage 3: edit pass 3, 32 sentence(s) [27.1…40.3]
+   call 017 stage3: answered after 136 s, 600 characters
+stage 3: edit pass 4, 44 sentence(s) [0.1…26.7]
+   call 018 stage3: answered after 223 s, 4113 characters
+stage 3: edit pass 4, 32 sentence(s) [27.1…40.3]
+   call 019 stage3.judge: answered after 91 s, 130 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch05a/run/out.md
+   133 segments, 19 model calls, 4264s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch05a/run

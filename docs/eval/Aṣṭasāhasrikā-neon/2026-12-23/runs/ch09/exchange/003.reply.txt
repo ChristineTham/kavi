@@ -1,0 +1,703 @@
+{
+  "units": [
+    {
+      "n": "12.2",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "śūnyatā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "emptiness"},
+        {"n": 5, "word": "pravartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "proceeds"},
+        {"n": 6, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 7, "word": "nivartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "turns back"},
+        {"n": 8, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"}
+      ]
+    },
+    {
+      "n": "12.3",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "ānimittaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "signlessness"},
+        {"n": 5, "word": "pravartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "proceeds"},
+        {"n": 6, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 7, "word": "nivartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "turns back"},
+        {"n": 8, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"}
+      ]
+    },
+    {
+      "n": "12.4",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "apraṇihitaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "aimlessness"},
+        {"n": 5, "word": "pravartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "proceeds"},
+        {"n": 6, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"},
+        {"n": 7, "word": "nivartate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "turns back"},
+        {"n": 8, "word": "vā", "form": "indeclinable", "parse": 1, "gloss": "or"}
+      ]
+    },
+    {
+      "n": "12.5",
+      "words": [
+        {"n": 1, "word": "yā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 2, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 3, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 4, "word": "deśanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "teaching"},
+        {"n": 5, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "sā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 7, "word": "sarvadharmāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of all dharmas"},
+        {"n": 8, "word": "deśanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "teaching"}
+      ]
+    },
+    {
+      "n": "12.6",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 4, "word": "kenacid", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by anyone"},
+        {"n": 5, "word": "deśitā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "taught"},
+        {"n": 6, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 7, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 8, "word": "kā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "by someone"},
+        {"n": 9, "word": "inacic", "form": "masculine, nominative, singular", "parse": 1, "gloss": "at all"},
+        {"n": 10, "word": "chrutā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "heard"},
+        {"n": 11, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 12, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 13, "word": "kenacit", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by anyone"},
+        {"n": 14, "word": "pratīt", "form": "masculine, nominative, singular", "parse": 1, "gloss": "towards"},
+        {"n": 15, "word": "śitā", "form": "feminine, nominative, singular, past participle", "parse": 1, "gloss": "received"},
+        {"n": 16, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 17, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 18, "word": "kenacit", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by anyone"},
+        {"n": 19, "word": "sākṣātkṛtā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "directly realised"},
+        {"n": 20, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 21, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 22, "word": "kenacit", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by anyone"},
+        {"n": 23, "word": "sākṣātkriyate", "form": "masculine, dative, singular", "parse": 1, "gloss": "is directly realised"},
+        {"n": 24, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 25, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 26, "word": "kenacit", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by anyone"},
+        {"n": 27, "word": "sākṣātkariṣyate", "form": "masculine, dative, singular", "parse": 1, "gloss": "will be directly realised"}
+      ]
+    },
+    {
+      "n": "12.7",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "anayā", "form": "pronoun, 3rd person, feminine, instrumental, singular", "parse": 1, "gloss": "by this"},
+        {"n": 4, "word": "dharmadeśanayā", "form": "feminine, instrumental, singular", "parse": 1, "gloss": "by teaching of the dharma"},
+        {"n": 5, "word": "kaścit", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "anyone"},
+        {"n": 6, "word": "parinirvṛto", "form": "masculine, nominative, singular", "parse": 1, "gloss": "completely extinguished"},
+        {"n": 7, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 8, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 9, "word": "parinirvāsyati", "form": "singular, future, 3rd person", "parse": 1, "gloss": "will enter complete extinguishment"},
+        {"n": 10, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 11, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 12, "word": "parinirvāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "enters complete extinguishment"}
+      ]
+    },
+    {
+      "n": "12.8",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "anayā", "form": "pronoun, 3rd person, feminine, instrumental, singular", "parse": 1, "gloss": "by this"},
+        {"n": 4, "word": "dharmadeśanayā", "form": "feminine, instrumental, singular", "parse": 1, "gloss": "by teaching of the dharma"},
+        {"n": 5, "word": "kaścid", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "anyone"},
+        {"n": 6, "word": "dakṣiṇīyaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "worthy of offerings"},
+        {"n": 7, "word": "kṛtaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "made"}
+      ]
+    },
+    {
+      "n": "13.1",
+      "words": [
+        {"n": 1, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "ukte", "form": "neuter, locative, singular, past participle", "parse": 2, "gloss": "when spoken"},
+        {"n": 3, "word": "āyuṣmān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "āyuṣmān"},
+        {"n": 4, "word": "subhūtir", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 5, "word": "bhagavantam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 6, "word": "etad", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 7, "word": "avocat", "form": "singular, aorist (past), 3rd person", "parse": 2, "gloss": "spoke"},
+        {"n": 8, "word": "asatpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the non-existent"},
+        {"n": 9, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 10, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 11, "word": "ākāśasattām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "existence of space"},
+        {"n": 12, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.2",
+      "words": [
+        {"n": 1, "word": "asamasamatāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of equality with the unequalled"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.3",
+      "words": [
+        {"n": 1, "word": "viviktapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the isolated"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "atyantaśūnyatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "absolute emptiness"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.4",
+      "words": [
+        {"n": 1, "word": "anavamṛdyapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the uncrushable"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.5",
+      "words": [
+        {"n": 1, "word": "apadapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without words"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "anāma", "form": "neuter, accusative, singular", "parse": 2, "gloss": "nameless"},
+        {"n": 5, "word": "aśarīratām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of being bodiless"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.6",
+      "words": [
+        {"n": 1, "word": "asvabhāvapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without intrinsic nature"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "anāgatim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "non-arrival"},
+        {"n": 5, "word": "agatim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "non-going"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.7",
+      "words": [
+        {"n": 1, "word": "avacan", "form": "plural, imperfect, 3rd person", "parse": 1, "gloss": "non-speech"},
+        {"n": 2, "word": "apāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection"},
+        {"n": 3, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 4, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 5, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 6, "word": "avikalpatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-conceptualisation"},
+        {"n": 7, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.8",
+      "words": [
+        {"n": 1, "word": "anāmapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without name"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "skandhānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of collections"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.9",
+      "words": [
+        {"n": 1, "word": "agamanapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of non-motion"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "sarvadharmāgamanatām", "form": "feminine, accusative, singular, past participle", "parse": 1, "gloss": "state of non-motion of all dharmas"},
+        {"n": 4, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "13.10",
+      "words": [
+        {"n": 1, "word": "asaṃhāryapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of the unshakeable"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 4, "word": "agrāhyatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of being ungraspable"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.1",
+      "words": [
+        {"n": 1, "word": "akṣayapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the inexhaustible"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "akṣayadharmayogatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of union with inexhaustible dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.2",
+      "words": [
+        {"n": 1, "word": "anutpattipāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-origination"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 5, "word": "anabhinirvṛttitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-production"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.3",
+      "words": [
+        {"n": 1, "word": "akārakapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without an agent"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "kārakānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of an agent"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.4",
+      "words": [
+        {"n": 1, "word": "ajānakapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without a knower"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmāṇām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of all dharmas"},
+        {"n": 5, "word": "anātmatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of not-self"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.5",
+      "words": [
+        {"n": 1, "word": "asaṃkrāntipāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-transmigration"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "cyutyupapattyanupattitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-occurrence of passing away and rebirth"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.6",
+      "words": [
+        {"n": 1, "word": "avinayapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without removal"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "pūrvāntāparāntapratyutpannārthānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of past, future, and present things"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.7",
+      "words": [
+        {"n": 1, "word": "svapnapratiśrutkāpratibhāsamarīcimāyāpāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of dream, echo, reflection, mirage, and illusion"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "anutpādavijñāpanatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of making known non-arising"},
+        {"n": 4, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.8",
+      "words": [
+        {"n": 1, "word": "asaṃkleśapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-defilement"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "rāgadveṣamohāsvabhāvatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of lack of intrinsic nature of passion, hatred, and delusion"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "14.9",
+      "words": [
+        {"n": 1, "word": "avyavadānapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-purification"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "āśrayānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of a basis"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.1",
+      "words": [
+        {"n": 1, "word": "anupalepapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-staining"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "ākāśānupalepatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-staining of space"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.2",
+      "words": [
+        {"n": 1, "word": "aprapañcapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-proliferation"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmamananasam", "form": "feminine, accusative, singular", "parse": 1, "gloss": "conceiving of all dharmas"},
+        {"n": 5, "word": "atikramatām", "form": "feminine, accusative, singular", "parse": 3, "gloss": "state of transcending"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.3",
+      "words": [
+        {"n": 1, "word": "amananapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-conceiving"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "aniñjanatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of immovability"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.4",
+      "words": [
+        {"n": 1, "word": "acalitapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the unshaken"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "dharmadhātusthititām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of enduring of the dharma component"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.5",
+      "words": [
+        {"n": 1, "word": "virāgapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of dispassion"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 5, "word": "avitathatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-falsity"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.6",
+      "words": [
+        {"n": 1, "word": "asamutthānapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-uprising"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmanirvikalpatām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "freedom from conceptualisation of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.7",
+      "words": [
+        {"n": 1, "word": "śāntapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of peace"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmanimittānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of signs of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.8",
+      "words": [
+        {"n": 1, "word": "niḥ", "form": "indeclinable", "parse": 3, "gloss": "without"},
+        {"n": 2, "word": "doṣapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of fault"},
+        {"n": 3, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 4, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 5, "word": "guṇapāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of good qualities"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.9",
+      "words": [
+        {"n": 1, "word": "niḥkleśapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection free from afflictions"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "parikalpāsattām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "non-existence of imagination"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.10",
+      "words": [
+        {"n": 1, "word": "niḥsattvapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without beings"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "bhūtakoṭitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of the limit of reality"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "15.11",
+      "words": [
+        {"n": 1, "word": "apramāṇapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the immeasurable"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmasamutthānāsamutthānatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of uprising and non-uprising of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.1",
+      "words": [
+        {"n": 1, "word": "antadvayānanugam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "not following the two extremes"},
+        {"n": 2, "word": "apāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection"},
+        {"n": 3, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 4, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 5, "word": "sarvadharmānabhiniveśanatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-adherence to all dharmas"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.2",
+      "words": [
+        {"n": 1, "word": "asaṃbhinnapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the undivided"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmāsaṃbhedanatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-division of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.3",
+      "words": [
+        {"n": 1, "word": "aparā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "wholly"},
+        {"n": 2, "word": "amṛṣṭapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the untouched"},
+        {"n": 3, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 4, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 5, "word": "sarvaśrāvakapratyekabuddhabhūmyaspṛhaṇatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of not longing for the stages of all disciples and solitary Buddhas"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.4",
+      "words": [
+        {"n": 1, "word": "avikalpapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-conceptualisation"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vikalpasamatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "sameness of conceptualisation"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.5",
+      "words": [
+        {"n": 1, "word": "aprameyapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the unmeasurable"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "apramāṇadharmatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of immeasurable dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.6",
+      "words": [
+        {"n": 1, "word": "asaṅgapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of non-attachment"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmāsaṅgatām", "form": "feminine, accusative, singular, past participle", "parse": 1, "gloss": "state of non-attachment of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.7",
+      "words": [
+        {"n": 1, "word": "anityapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the impermanent"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmāsaṃskṛtatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "unconstructed state of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.8",
+      "words": [
+        {"n": 1, "word": "duḥkhapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of dissatisfaction"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "ākāśasamadharmatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "nature of dharmas equal to space"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.9",
+      "words": [
+        {"n": 1, "word": "śūnyapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the empty"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "16.10",
+      "words": [
+        {"n": 1, "word": "anātmapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of not-self"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmānabhiniveśanatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-adherence to all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.1",
+      "words": [
+        {"n": 1, "word": "alakṣaṇapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection without characteristics"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 5, "word": "anabhinirvṛttitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-production"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.2",
+      "words": [
+        {"n": 1, "word": "sarvaśūnyatāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of all emptiness"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "anantā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "endless"},
+        {"n": 5, "word": "aparyantatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of being boundless"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.3",
+      "words": [
+        {"n": 1, "word": "smṛtyupasthānādibodhipakṣadharmapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of the dharmas belonging to awakening beginning with the foundations of awareness"},
+        {"n": 2, "word": "bhagavaṃs", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "teṣām", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of those"},
+        {"n": 4, "word": "anupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.4",
+      "words": [
+        {"n": 1, "word": "śūnyatānimittāpraṇihitapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of emptiness, signlessness, and aimlessness"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "trivimokṣamukhānupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension of the three doors of liberation"},
+        {"n": 4, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.5",
+      "words": [
+        {"n": 1, "word": "aṣṭavimokṣapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the eight liberations"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavaṃs", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "teṣām", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of those"},
+        {"n": 5, "word": "anupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.6",
+      "words": [
+        {"n": 1, "word": "navānupūrvavihārapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the nine successive abidings"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "prathamadhyānādīnām", "form": "neuter, genitive, plural", "parse": 2, "gloss": "of the first mental disposition and the rest"},
+        {"n": 5, "word": "anupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.7",
+      "words": [
+        {"n": 1, "word": "catuḥsatyapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of the four truths"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "duḥkhādīnām", "form": "neuter, genitive, plural", "parse": 2, "gloss": "of dissatisfaction and the rest"},
+        {"n": 4, "word": "anupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.8",
+      "words": [
+        {"n": 1, "word": "daśapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the ten"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "dānādīnām", "form": "neuter, genitive, plural", "parse": 2, "gloss": "of generosity and the rest"},
+        {"n": 5, "word": "anupalabdhitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-apprehension"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "17.9",
+      "words": [
+        {"n": 1, "word": "balapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of power"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "anavamṛdyatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of being uncrushable"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.1",
+      "words": [
+        {"n": 1, "word": "vaiśāradyapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of fearlessness"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "atyantānavalīnatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of being utterly undaunted"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.2",
+      "words": [
+        {"n": 1, "word": "pratisaṃvitpāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 0, "gloss": "this perfection of analytical knowledge"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "sarvajñatā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "state of being All Knowing"},
+        {"n": 4, "word": "asaṅgā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "unobstructed"},
+        {"n": 5, "word": "apratighātitām", "form": "feminine, accusative, singular, past participle", "parse": 1, "gloss": "state of being unimpeded"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.3",
+      "words": [
+        {"n": 1, "word": "sarvabuddhadharmāveṇikapāramiteyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this perfection of the exclusive dharmas of all Buddhas"},
+        {"n": 2, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 3, "word": "gaṇanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "calculation"},
+        {"n": 4, "word": "asamatikramatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of transcending"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.4",
+      "words": [
+        {"n": 1, "word": "tathāgatatathatāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the suchness of the thus-gone one"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "all dharmas"},
+        {"n": 5, "word": "avitathatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of non-falsity"},
+        {"n": 6, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.5",
+      "words": [
+        {"n": 1, "word": "svayaṃbhūpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the self-existent"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "sarvadharmāsvabhāvatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of lack of intrinsic nature of all dharmas"},
+        {"n": 5, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "based on"}
+      ]
+    },
+    {
+      "n": "18.6",
+      "words": [
+        {"n": 1, "word": "sarvajñajñānapāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of the knowledge of the All Knowing"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 5, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 6, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "sarvadharmasvabhāvasarvākāraparijñānatām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "state of complete knowledge of all aspects of the intrinsic nature of all dharmas"},
+        {"n": 8, "word": "upādāyā", "form": "indeclinable", "parse": 1, "gloss": "based on"},
+        {"n": 9, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"}
+      ]
+    },
+    {
+      "n": "19.1",
+      "words": [
+        {"n": 1, "word": "āryāṣṭasāhasrikāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the liberated Eight Thousand"},
+        {"n": 2, "word": "prajñāpāramitāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the perfection of wisdom"},
+        {"n": 3, "word": "stutiparivarto", "form": "masculine, nominative, singular", "parse": 1, "gloss": "chapter of praise"},
+        {"n": 4, "word": "nāma", "form": "indeclinable", "parse": 1, "gloss": "by name"},
+        {"n": 5, "word": "navamaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "ninth"}
+      ]
+    }
+  ]
+}

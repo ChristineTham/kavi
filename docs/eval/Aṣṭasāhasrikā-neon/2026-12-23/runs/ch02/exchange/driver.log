@@ -1,0 +1,35 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/sections/ch02.md
+stage 1: 40 block(s) [0.1…39.1]
+   call 001 stage1: answered after 381 s, 31694 characters
+stage 2: 87 unit(s) [0.1…11.2]
+   call 002 stage2: answered after 447 s, 81965 characters
+stage 2: 46 unit(s) [11.3…18.11]
+   call 003 stage2: answered after 488 s, 72885 characters
+stage 2: 45 unit(s) [19.1…28.4]
+   call 004 stage2: answered after 451 s, 74303 characters
+stage 2: 67 unit(s) [28.5…36.4]
+   call 005 stage2: answered after 379 s, 71669 characters
+stage 2: 11 unit(s) [36.5…39.1]
+   call 006 stage2: answered after 268 s, 20202 characters
+stage 2: 17 compound gloss(es) asked again
+   call 007 stage2 (compound glosses): answered after 37 s, 773 characters
+stage 3: the free translation's own words for 135 sentence(s) [0.1…19.2]
+   call 008 stage3.copy: answered after 136 s, 17280 characters
+stage 3: the free translation's own words for 121 sentence(s) [20.1…39.1]
+   call 009 stage3.copy: answered after 116 s, 15548 characters
+stage 3: edit pass 1, 133 sentence(s) [0.1…19.2]
+   call 010 stage3: answered after 259 s, 2584 characters
+stage 3: edit pass 1, 121 sentence(s) [20.1…39.1]
+   call 011 stage3: answered after 239 s, 702 characters
+   call 012 stage3.judge: answered after 78 s, 107 characters
+stage 3: edit pass 2, 28 sentence(s) [0.1…19.2]
+   call 013 stage3: answered after 175 s, 1408 characters
+stage 3: edit pass 2, 47 sentence(s) [20.1…39.1]
+   call 014 stage3: answered after 187 s, 1776 characters
+   call 015 stage3.judge: answered after 155 s, 132 characters
+stage 3: edit pass 3, 23 sentence(s) [0.1…19.2]
+   call 016 stage3: answered after 170 s, 14 characters
+stage 3: edit pass 3, 45 sentence(s) [20.1…39.1]
+   call 017 stage3: answered after 170 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch02/run/out.md
+   256 segments, 17 model calls, 4155s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch02/run

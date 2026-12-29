@@ -1,0 +1,34 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/sections/ch08.md
+stage 1: 33 block(s) [0.1…32.1]
+   call 001 stage1: answered after 294 s, 26379 characters
+stage 2: 104 unit(s) [0.1…13.3]
+   call 002 stage2: answered after 424 s, 76999 characters
+stage 2: 73 unit(s) [13.4…20.16]
+   call 003 stage2: answered after 432 s, 71281 characters
+stage 2: 60 unit(s) [21.1…29.3]
+   call 004 stage2: answered after 428 s, 75529 characters
+stage 2: 12 unit(s) [29.4…32.1]
+   call 005 stage2: answered after 173 s, 17911 characters
+stage 2: 2 compound gloss(es) asked again
+   call 006 stage2 (compound glosses): answered after 29 s, 96 characters
+stage 3: the free translation's own words for 124 sentence(s) [0.1…15.4]
+   call 007 stage3.copy: answered after 104 s, 12153 characters
+stage 3: the free translation's own words for 101 sentence(s) [16.1…26.2]
+   call 008 stage3.copy: answered after 120 s, 11885 characters
+stage 3: the free translation's own words for 24 sentence(s) [27.1…32.1]
+   call 009 stage3.copy: answered after 50 s, 3514 characters
+stage 3: edit pass 1, 122 sentence(s) [0.1…15.4]
+   call 010 stage3: answered after 178 s, 962 characters
+stage 3: edit pass 1, 101 sentence(s) [16.1…26.2]
+   call 011 stage3: answered after 176 s, 718 characters
+stage 3: edit pass 1, 24 sentence(s) [27.1…32.1]
+   call 012 stage3: answered after 156 s, 3072 characters
+   call 013 stage3.judge: answered after 53 s, 81 characters
+stage 3: edit pass 2, 4 sentence(s) [0.1…15.4]
+   call 014 stage3: answered after 71 s, 14 characters
+stage 3: edit pass 2, 13 sentence(s) [16.1…26.2]
+   call 015 stage3: answered after 97 s, 14 characters
+stage 3: edit pass 2, 9 sentence(s) [27.1…32.1]
+   call 016 stage3: answered after 86 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch08/run/out.md
+   249 segments, 16 model calls, 2885s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch08/run

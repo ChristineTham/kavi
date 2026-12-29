@@ -1,0 +1,1307 @@
+{
+  "totals": {
+    "chapters": 32,
+    "sections": 37,
+    "expected_paragraphs": 1202,
+    "merged_english_paragraphs": 1202,
+    "merged_interlinear_paragraphs": 1202,
+    "merged_interlinear_sentences": 6458,
+    "merged_interlinear_tokens": 80976,
+    "l2_unknown_tokens": 386,
+    "calls_final": 626,
+    "calls_prev_resumed": 22,
+    "calls_all": 648,
+    "seconds_final": 121695.1,
+    "seconds_prev_resumed": 5868.8,
+    "seconds_all": 127563.9,
+    "prompt_tokens_all": 25654509,
+    "output_tokens_all": 0,
+    "stage_call_counts": {
+      "stage1": 37,
+      "stage2": 187,
+      "stage3.copy": 104,
+      "stage3": 261,
+      "stage3.judge": 59
+    },
+    "stage2_summary": {
+      "units": 5252,
+      "words_unanswered": 0,
+      "compound_reasked": 168,
+      "compound_changed": 24,
+      "parse_overrides": 8779
+    },
+    "stage3_summary": {
+      "units": 6495,
+      "unchanged": 6293,
+      "edited": 199,
+      "written_new": 3,
+      "glosses_stood_in": 0,
+      "edit_passes": 99,
+      "edits_proposed": 499,
+      "edits_applied": 499,
+      "grounded_grammar": 190,
+      "grounded_meaning": 306,
+      "edits_refused": 0,
+      "judge_calls": 59,
+      "kept": 202,
+      "put_back": 225,
+      "problems_start": 2078,
+      "problems_end": 2006,
+      "converged_sections": 36,
+      "warnings": 2540,
+      "backstop_sections": 1
+    }
+  },
+  "parity_mismatches": [],
+  "grouped_interlinear_paragraphs": [
+    {
+      "sec": "ch07",
+      "global_para": 373,
+      "lines": 2
+    },
+    {
+      "sec": "ch07",
+      "global_para": 381,
+      "lines": 2
+    },
+    {
+      "sec": "ch09",
+      "global_para": 437,
+      "lines": 6
+    },
+    {
+      "sec": "ch11",
+      "global_para": 525,
+      "lines": 3
+    },
+    {
+      "sec": "ch12",
+      "global_para": 595,
+      "lines": 3
+    },
+    {
+      "sec": "ch19",
+      "global_para": 803,
+      "lines": 3
+    }
+  ],
+  "avoid_hit_counts": {
+    "outflows": 6,
+    "Dhamma": 4,
+    "Sangha": 3,
+    "mindfulness": 1,
+    "son_of_good_family": 243,
+    "daughter_of_good_family": 238,
+    "solitary_Buddha": 44,
+    "solitary_Jina": 1,
+    "affliction": 7,
+    "suffering": 1,
+    "perception": 26,
+    "becoming": 2,
+    "rebirth": 20
+  },
+  "avoid_hits_sample": {
+    "outflows": [
+      [
+        19,
+        "outflows",
+        "bhikṣus, all of them arhats, whose outflows were exhausted, free from `kleśa` "
+      ],
+      [
+        347,
+        "outflow",
+        "tvas, mahāsattvas, who through the outflow of the perfection of wisdom previo"
+      ],
+      [
+        788,
+        "outflow",
+        "plete extinguishment' — is not the outflow of the prajñāpāramitā. This indeed"
+      ],
+      [
+        1516,
+        "outflows",
+        "ti, an arhan bhikṣu with exhausted outflows, having direct personal experience"
+      ],
+      [
+        1522,
+        "outflows",
+        " have become arhats with exhausted outflows; then and there they attained the "
+      ],
+      [
+        2166,
+        "outflows",
+        "ities, and by all the arhats—whose outflows are exhausted, free from `kleśa` ("
+      ]
+    ],
+    "Dhamma": [
+      [
+        1292,
+        "Dhamma",
+        "ustless, stainless `dharmacakṣus` (Dhamma Eye) with regard to phenomena was "
+      ],
+      [
+        1292,
+        "Dhamma",
+        "y upāsikās the dustless, stainless Dhamma Eye with regard to phenomena was p"
+      ],
+      [
+        1438,
+        "Dhamma",
+        "ustless, stainless `dharmacakṣus` (Dhamma Eye) with regard to phenomena was "
+      ],
+      [
+        2420,
+        "Dhamma",
+        "ustless, stainless `dharmacakṣus` (Dhamma Eyes) with respect to dharmas were"
+      ]
+    ],
+    "Sangha": [
+      [
+        809,
+        "Saṅgha",
+        "rma; they will be outsiders to the Saṅgha. Thus utterly and completely, in e"
+      ],
+      [
+        825,
+        "Saṅgha",
+        "When the saddharma is opposed, the Saṅgha of śrāvakas of the Tathāgata is op"
+      ],
+      [
+        825,
+        "Saṅgha",
+        "the Tathāgata is opposed. When the Saṅgha of śrāvakas of the Tathāgata too i"
+      ]
+    ],
+    "mindfulness": [
+      [
+        2302,
+        "mindfulness",
+        "tra. Therefore, with gratitude and mindfulness of what has been done, you should "
+      ]
+    ],
+    "son_of_good_family": [
+      [
+        25,
+        "sons of good family",
+        "teaching of the Dharma, that those sons of good family, while instructing in that nature "
+      ],
+      [
+        71,
+        "son of good family",
+        "What is the hetu of that? For that son of good family does not even know that samādhi, n"
+      ],
+      [
+        349,
+        "sons of good family",
+        "\"Furthermore, Kauśika, for sons of good family or daughters of good family who ta"
+      ],
+      [
+        349,
+        "sons of good family",
+        "t life, then, Bhagavān, will those sons of good family and daughters of good family be en"
+      ],
+      [
+        349,
+        "sons of good family",
+        "be endowed?\" Bhagavān said: \"Those sons of good family or daughters of good family, Kauśi"
+      ],
+      [
+        353,
+        "sons of good family",
+        "ching for an opening against those sons of good family or daughters of good family — even"
+      ],
+      [
+        377,
+        "son of good family",
+        "uddha — those qualities which that son of good family or daughter of good family acquire"
+      ],
+      [
+        379,
+        "son of good family",
+        "\"Whatever son of good family or daughter of good family too, Ka"
+      ],
+      [
+        379,
+        "son of good family",
+        " manifold acts of homage, for that son of good family or daughter of good family too, Ka"
+      ],
+      [
+        381,
+        "son of good family",
+        "on, defence, and guarding for that son of good family or daughter of good family as well"
+      ]
+    ],
+    "daughter_of_good_family": [
+      [
+        349,
+        "daughters of good family",
+        "auśika, for sons of good family or daughters of good family who take up, hold in mind, recite,"
+      ],
+      [
+        349,
+        "daughters of good family",
+        "will those sons of good family and daughters of good family be endowed?\" Bhagavān said: \"Those"
+      ],
+      [
+        349,
+        "daughters of good family",
+        "aid: \"Those sons of good family or daughters of good family, Kauśika, will not meet their `kāl"
+      ],
+      [
+        353,
+        "daughters of good family",
+        "ainst those sons of good family or daughters of good family — even they, Kauśika, will not fin"
+      ],
+      [
+        377,
+        "daughter of good family",
+        "s which that son of good family or daughter of good family acquires upon taking up, holding i"
+      ],
+      [
+        379,
+        "daughter of good family",
+        "\"Whatever son of good family or daughter of good family too, Kauśika, having written down "
+      ],
+      [
+        379,
+        "daughter of good family",
+        "ge, for that son of good family or daughter of good family too, Kauśika, I declare these qual"
+      ],
+      [
+        381,
+        "daughter of good family",
+        "ing for that son of good family or daughter of good family as well, who, having written down "
+      ],
+      [
+        385,
+        "daughter of good family",
+        "ika, to that son of good family or daughter of good family studying this prajñāpāramitā, many"
+      ],
+      [
+        385,
+        "daughter of good family",
+        "so that that son of good family or daughter of good family will indeed have the desire to spe"
+      ]
+    ],
+    "solitary_Buddha": [
+      [
+        95,
+        "solitary Buddhas",
+        ", not shared with all śrāvakas and solitary Buddhas — even to that citta he is unattac"
+      ],
+      [
+        581,
+        "solitary Buddha",
+        "ou will bring forth the state of a solitary Buddha, and you will bring forth the stat"
+      ],
+      [
+        591,
+        "solitary Buddha",
+        "ou will bring forth the state of a solitary Buddha, and you will bring forth the stat"
+      ],
+      [
+        593,
+        "solitary Buddha",
+        "re in Jambūdvīpa—in the state of a solitary Buddha. What do you think of that, Kauśik"
+      ],
+      [
+        595,
+        "solitary Buddha",
+        "from this, Kauśika, the state of a solitary Buddha is brought forth. And thus he will"
+      ],
+      [
+        597,
+        "solitary Buddha",
+        "ou will bring forth the state of a solitary Buddha, and you will bring forth the stat"
+      ],
+      [
+        597,
+        "solitary Buddha",
+        "as in Jambūdvīpa in the state of a solitary Buddha; suppose some son of good family o"
+      ],
+      [
+        597,
+        "solitary Buddha",
+        "tinent lokadhātu—in the state of a solitary Buddha. Leave aside indeed, moreover, Kau"
+      ],
+      [
+        597,
+        "solitary Buddha",
+        "tinent lokadhātu in the state of a solitary Buddha; suppose some son of good family o"
+      ],
+      [
+        597,
+        "solitary Buddha",
+        "ndfold lokadhātu—in the state of a solitary Buddha."
+      ]
+    ],
+    "solitary_Jina": [
+      [
+        2486,
+        "solitary Jinas",
+        "gatas, the mother of bodhisattvas, solitary Jinas, and śrāvakas, the seal of the Dha"
+      ]
+    ],
+    "affliction": [
+      [
+        847,
+        "affliction",
+        "vān, the prajñāpāramitā is without affliction.\" Bhagavān said: \"Because it is pu"
+      ],
+      [
+        1150,
+        "affliction",
+        "ise for her, nor may any unwelcome affliction befall her body from the eye, or f"
+      ],
+      [
+        1172,
+        "affliction",
+        "hose cittas are afflicted with non-affliction and are without convention. Thus i"
+      ],
+      [
+        1248,
+        "affliction",
+        "-arising, as non-cessation, as non-affliction, as non-purification, as abhāva, a"
+      ],
+      [
+        1506,
+        "afflictions",
+        "t, has little illness, and has few afflictions. And indeed, those eighty thousand"
+      ],
+      [
+        2336,
+        "affliction",
+        " was before, healthy and free from affliction. Then indeed Śakra, Indra of the d"
+      ],
+      [
+        2350,
+        "affliction",
+        "a, that he endures such a state of affliction for his own body! For indeed this "
+      ]
+    ],
+    "suffering": [
+      [
+        451,
+        "suffering",
+        "ere also placed on the body of one suffering from a combined-humour disease, it"
+      ]
+    ],
+    "perception": [
+      [
+        689,
+        "perception",
+        " no dedication for one who has the perception of apprehension. What is the `hetu"
+      ],
+      [
+        707,
+        "perception",
+        "to give that gift while having the perception of apprehension. In this manner, h"
+      ],
+      [
+        711,
+        "perception",
+        "to those bodhisattvas who have the perception of apprehension does not approach "
+      ],
+      [
+        711,
+        "perception",
+        "e former bodhisattvas who have the perception of apprehension is very great, it "
+      ],
+      [
+        717,
+        "perception",
+        "of those bodhisattvas who have the perception of apprehension, even though it wa"
+      ],
+      [
+        721,
+        "perception",
+        "forth up to all of them having the perception of apprehension, would give gifts."
+      ],
+      [
+        721,
+        "perception",
+        "ld give that gift while having the perception of apprehension. And a bodhisattva"
+      ],
+      [
+        723,
+        "perception",
+        "attvas give gifts while having the perception of apprehension.\""
+      ],
+      [
+        727,
+        "perception",
+        "e former bodhisattvas who have the perception of apprehension and hold the view "
+      ],
+      [
+        731,
+        "perception",
+        "ingle bodhisattva while having the perception of apprehension, with robes, piṇḍa"
+      ]
+    ],
+    "becoming": [
+      [
+        419,
+        "becoming",
+        "thāgatas, arhats, Samyaksaṃbuddhas becoming fully awakened. And that person wi"
+      ],
+      [
+        2080,
+        "becoming",
+        "-thousand great-thousand lokadhātu becoming wicked Māras: even if all the satt"
+      ]
+    ],
+    "rebirth": [
+      [
+        165,
+        "rebirth",
+        " stream of the `saṃsāra` (cycle of rebirth). For they are incapable of genera"
+      ],
+      [
+        165,
+        "rebirth",
+        "er again and again in the cycle of rebirth. Yet indeed I rejoice in them as w"
+      ],
+      [
+        765,
+        "rebirth",
+        "ntidote to the `saṃsāra` (cycle of rebirth). On account of not being immutabl"
+      ],
+      [
+        1054,
+        "rebirth",
+        "y aeons of the `saṃsāra` (cycle of rebirth) again and again, in which they wi"
+      ],
+      [
+        1112,
+        "rebirth",
+        "t with wisdom, all of it indeed is rebirth into duḥkha. For this has been sai"
+      ],
+      [
+        1362,
+        "rebirth",
+        "th fear at the `saṃsāra` (cycle of rebirth).\" When this had been said, the Bh"
+      ],
+      [
+        1520,
+        "rebirth",
+        " course in the `saṃsāra` (cycle of rebirth); this is not a bodhisattva course"
+      ],
+      [
+        1546,
+        "rebirth",
+        "tems), they generate the citta for rebirth in their presence. So longing, the"
+      ],
+      [
+        1582,
+        "rebirth",
+        "inate from the `saṃsāra` (cycle of rebirth)."
+      ],
+      [
+        1678,
+        "rebirth",
+        "thinking: 'If I die from tṛṣṇā, my rebirth will be in the preta-world.' Rathe"
+      ]
+    ]
+  },
+  "us_hit_counts": {},
+  "glitch_counts": {
+    "lower_after_punct": 170,
+    "bodhisattvā_typo": 16,
+    "doubled_word": 7,
+    "prep_of": 1
+  },
+  "glitch_samples": {
+    "lower_after_punct": [
+      [
+        61,
+        "courses in a nimitta. for, thinking 'I am a bodhisat"
+      ],
+      [
+        63,
+        "courses in a nimitta. for, thinking 'I am a bodhisat"
+      ],
+      [
+        67,
+        "n the prajñāpāramitā. for, while coursing, he does n"
+      ],
+      [
+        81,
+        "eed not so, Bhagavān. for, Bhagavān, that illusion i"
+      ],
+      [
+        81,
+        "usion indeed is rūpa. for, Bhagavān, that illusion i"
+      ],
+      [
+        83,
+        " is the hetu of that? for, Bhagavān, that very illus"
+      ],
+      [
+        89,
+        " is the hetu of that? for, Subhūti, a bodhisattva, m"
+      ],
+      [
+        89,
+        "t with all phenomena. for, Subhūti, a bodhisattva, m"
+      ],
+      [
+        109,
+        " is the hetu of that? for, Bhagavān, `rūpa` (form) i"
+      ],
+      [
+        109,
+        "ental constructions). for, Bhagavān, `vijñāna` (cons"
+      ]
+    ],
+    "bodhisattvā_typo": [
+      [
+        123,
+        " limitlessness of a bodhisattvā is to be known; so too v"
+      ],
+      [
+        123,
+        " limitlessness of a bodhisattvā is to be known. That rūp"
+      ],
+      [
+        297,
+        "on the irreversible bodhisattvā stage and having fully a"
+      ],
+      [
+        627,
+        "attvas train in the bodhisattvā training, in these six p"
+      ],
+      [
+        673,
+        "re, ārya Subhūti, a bodhisattvā, a mahāsattvā — of the i"
+      ],
+      [
+        721,
+        "by one, each single bodhisattvā, and so forth up to all "
+      ],
+      [
+        733,
+        "attvas, each single bodhisattvā, remaining for aeons as "
+      ],
+      [
+        1512,
+        " to an irreversible bodhisattvā, a mahāsattvā: 'Those bo"
+      ],
+      [
+        1848,
+        " who are skilled in bodhisattvā conduct, who exhort and "
+      ],
+      [
+        1938,
+        ", Ānanda, whichever bodhisattvā mahāsattvā becomes attac"
+      ]
+    ],
+    "doubled_word": [
+      [
+        788,
+        "ramitā as it really is is to be known. \"Through th"
+      ],
+      [
+        1182,
+        "tta's reality-as-it-is is not the citta's state of"
+      ],
+      [
+        1186,
+        "tta's reality-as-it-is is not the citta's state of"
+      ],
+      [
+        1190,
+        "tta's reality-as-it-is is not the citta's state of"
+      ],
+      [
+        1428,
+        "of all phenomena is not not the tathatā of anything."
+      ],
+      [
+        2312,
+        "thought occurred to Māra Māra: 'If this bodhisattva ma"
+      ],
+      [
+        2396,
+        "mana of being-as-it-is is discerned, kulaputra; an"
+      ]
+    ],
+    "prep_of": [
+      [
+        2004,
+        "s the hetu of that? For of such great benefit indee"
+      ]
+    ]
+  },
+  "duplicate_first_use_terms": 111,
+  "total_first_use_glosses": 1190,
+  "top_first_use_duplicates": [
+    [
+      "prajñāpāramitā",
+      37
+    ],
+    [
+      "citta",
+      35
+    ],
+    [
+      "sattva",
+      34
+    ],
+    [
+      "samyaksaṃbodhi",
+      33
+    ],
+    [
+      "hetu",
+      32
+    ],
+    [
+      "rūpa",
+      29
+    ],
+    [
+      "bodhi",
+      27
+    ],
+    [
+      "saṃjñā",
+      25
+    ],
+    [
+      "saṃskāra",
+      24
+    ],
+    [
+      "jñāna",
+      24
+    ],
+    [
+      "loka",
+      24
+    ],
+    [
+      "lokadhātu",
+      24
+    ],
+    [
+      "vedanā",
+      22
+    ],
+    [
+      "vijñāna",
+      22
+    ],
+    [
+      "sarvajña",
+      22
+    ],
+    [
+      "pudgala",
+      21
+    ],
+    [
+      "duḥkha",
+      20
+    ],
+    [
+      "sukha",
+      20
+    ],
+    [
+      "utpāda",
+      19
+    ],
+    [
+      "pāramitā",
+      19
+    ],
+    [
+      "ākāśa",
+      19
+    ],
+    [
+      "puṇya",
+      19
+    ],
+    [
+      "dhyāna",
+      19
+    ],
+    [
+      "śūnya",
+      18
+    ],
+    [
+      "phala",
+      18
+    ]
+  ],
+  "interlinear": {
+    "l2_l3_mismatches": 16,
+    "l2_l3_mismatch_samples": [
+      [
+        "421.6",
+        "L2=12 vs L3=11"
+      ],
+      [
+        "422.1",
+        "L2=8 vs L3=7"
+      ],
+      [
+        "422.3",
+        "L2=8 vs L3=7"
+      ],
+      [
+        "422.4",
+        "L2=16 vs L3=15"
+      ],
+      [
+        "423.2",
+        "L2=10 vs L3=9"
+      ],
+      [
+        "448.6",
+        "L2=6 vs L3=5"
+      ],
+      [
+        "498.1",
+        "L2=27 vs L3=26"
+      ],
+      [
+        "499.3",
+        "L2=14 vs L3=13"
+      ],
+      [
+        "603.3",
+        "L2=5 vs L3=4"
+      ],
+      [
+        "671.8",
+        "L2=7 vs L3=6"
+      ],
+      [
+        "858.5",
+        "L2=28 vs L3=27"
+      ],
+      [
+        "893.2",
+        "L2=11 vs L3=10"
+      ],
+      [
+        "893.3",
+        "L2=17 vs L3=15"
+      ],
+      [
+        "893.5",
+        "L2=15 vs L3=13"
+      ],
+      [
+        "893.9",
+        "L2=15 vs L3=13"
+      ],
+      [
+        "1068.8",
+        "L2=7 vs L3=6"
+      ]
+    ],
+    "bhaga_yusmad_count": 0,
+    "bhaga_yusmad_refs": [],
+    "l3_dict_leak_count": 1,
+    "l3_dict_leak_samples": [
+      [
+        "1183.3",
+        "sg.",
+        "ed | might shower | (1st sg. opt.)"
+      ]
+    ],
+    "l3_avoid_counts": {
+      "clinging": 22,
+      "outflows": 9,
+      "outflow": 3,
+      "monks": 3
+    }
+  },
+  "per_section": [
+    {
+      "id": "ch01a",
+      "words": 2567,
+      "paras": 37,
+      "calls_final": 23,
+      "calls_prev": 0,
+      "secs_final": 4291.4,
+      "secs_prev": 0,
+      "s3_edited": 11,
+      "s3_kept": 11,
+      "s3_putback": 16,
+      "warnings": 76
+    },
+    {
+      "id": "ch01b",
+      "words": 2469,
+      "paras": 33,
+      "calls_final": 12,
+      "calls_prev": 0,
+      "secs_final": 2835.2,
+      "secs_prev": 0,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 8,
+      "warnings": 113
+    },
+    {
+      "id": "ch02",
+      "words": 2750,
+      "paras": 39,
+      "calls_final": 17,
+      "calls_prev": 0,
+      "secs_final": 4155.0,
+      "secs_prev": 0,
+      "s3_edited": 5,
+      "s3_kept": 5,
+      "s3_putback": 9,
+      "warnings": 111
+    },
+    {
+      "id": "ch03a",
+      "words": 3624,
+      "paras": 48,
+      "calls_final": 36,
+      "calls_prev": 0,
+      "secs_final": 6163.3,
+      "secs_prev": 0,
+      "s3_edited": 13,
+      "s3_kept": 13,
+      "s3_putback": 11,
+      "warnings": 133
+    },
+    {
+      "id": "ch03b",
+      "words": 3624,
+      "paras": 50,
+      "calls_final": 23,
+      "calls_prev": 0,
+      "secs_final": 5631.0,
+      "secs_prev": 0,
+      "s3_edited": 15,
+      "s3_kept": 15,
+      "s3_putback": 5,
+      "warnings": 139
+    },
+    {
+      "id": "ch04",
+      "words": 1380,
+      "paras": 20,
+      "calls_final": 12,
+      "calls_prev": 0,
+      "secs_final": 2428.4,
+      "secs_prev": 0,
+      "s3_edited": 1,
+      "s3_kept": 1,
+      "s3_putback": 3,
+      "warnings": 45
+    },
+    {
+      "id": "ch05a",
+      "words": 2725,
+      "paras": 40,
+      "calls_final": 20,
+      "calls_prev": 0,
+      "secs_final": 4264.8,
+      "secs_prev": 0,
+      "s3_edited": 5,
+      "s3_kept": 6,
+      "s3_putback": 13,
+      "warnings": 158
+    },
+    {
+      "id": "ch05b",
+      "words": 2672,
+      "paras": 37,
+      "calls_final": 26,
+      "calls_prev": 0,
+      "secs_final": 3973.9,
+      "secs_prev": 0,
+      "s3_edited": 6,
+      "s3_kept": 7,
+      "s3_putback": 3,
+      "warnings": 142
+    },
+    {
+      "id": "ch06a",
+      "words": 2697,
+      "paras": 27,
+      "calls_final": 9,
+      "calls_prev": 13,
+      "secs_final": 1656.1,
+      "secs_prev": 3001.4,
+      "s3_edited": 6,
+      "s3_kept": 6,
+      "s3_putback": 6,
+      "warnings": 51
+    },
+    {
+      "id": "ch06b",
+      "words": 2424,
+      "paras": 34,
+      "calls_final": 16,
+      "calls_prev": 0,
+      "secs_final": 3398.3,
+      "secs_prev": 0,
+      "s3_edited": 3,
+      "s3_kept": 3,
+      "s3_putback": 1,
+      "warnings": 38
+    },
+    {
+      "id": "ch07",
+      "words": 2187,
+      "paras": 35,
+      "calls_final": 19,
+      "calls_prev": 0,
+      "secs_final": 3362.8,
+      "secs_prev": 0,
+      "s3_edited": 9,
+      "s3_kept": 9,
+      "s3_putback": 2,
+      "warnings": 31
+    },
+    {
+      "id": "ch08",
+      "words": 2200,
+      "paras": 32,
+      "calls_final": 16,
+      "calls_prev": 0,
+      "secs_final": 2885.3,
+      "secs_prev": 0,
+      "s3_edited": 3,
+      "s3_kept": 3,
+      "s3_putback": 2,
+      "warnings": 72
+    },
+    {
+      "id": "ch09",
+      "words": 1003,
+      "paras": 19,
+      "calls_final": 9,
+      "calls_prev": 0,
+      "secs_final": 1640.9,
+      "secs_prev": 0,
+      "s3_edited": 1,
+      "s3_kept": 1,
+      "s3_putback": 1,
+      "warnings": 29
+    },
+    {
+      "id": "ch10",
+      "words": 3602,
+      "paras": 51,
+      "calls_final": 44,
+      "calls_prev": 0,
+      "secs_final": 6263.5,
+      "secs_prev": 0,
+      "s3_edited": 10,
+      "s3_kept": 10,
+      "s3_putback": 6,
+      "warnings": 82
+    },
+    {
+      "id": "ch11",
+      "words": 3114,
+      "paras": 47,
+      "calls_final": 24,
+      "calls_prev": 0,
+      "secs_final": 5110.3,
+      "secs_prev": 0,
+      "s3_edited": 8,
+      "s3_kept": 8,
+      "s3_putback": 9,
+      "warnings": 79
+    },
+    {
+      "id": "ch12",
+      "words": 3892,
+      "paras": 61,
+      "calls_final": 26,
+      "calls_prev": 0,
+      "secs_final": 5249.3,
+      "secs_prev": 0,
+      "s3_edited": 9,
+      "s3_kept": 9,
+      "s3_putback": 6,
+      "warnings": 77
+    },
+    {
+      "id": "ch13",
+      "words": 1134,
+      "paras": 19,
+      "calls_final": 15,
+      "calls_prev": 0,
+      "secs_final": 2108.2,
+      "secs_prev": 0,
+      "s3_edited": 4,
+      "s3_kept": 4,
+      "s3_putback": 5,
+      "warnings": 25
+    },
+    {
+      "id": "ch14",
+      "words": 1409,
+      "paras": 20,
+      "calls_final": 11,
+      "calls_prev": 0,
+      "secs_final": 2139.1,
+      "secs_prev": 0,
+      "s3_edited": 1,
+      "s3_kept": 1,
+      "s3_putback": 0,
+      "warnings": 28
+    },
+    {
+      "id": "ch15",
+      "words": 2232,
+      "paras": 30,
+      "calls_final": 20,
+      "calls_prev": 0,
+      "secs_final": 3528.4,
+      "secs_prev": 0,
+      "s3_edited": 18,
+      "s3_kept": 18,
+      "s3_putback": 9,
+      "warnings": 59
+    },
+    {
+      "id": "ch16",
+      "words": 2606,
+      "paras": 36,
+      "calls_final": 13,
+      "calls_prev": 0,
+      "secs_final": 3131.4,
+      "secs_prev": 0,
+      "s3_edited": 4,
+      "s3_kept": 4,
+      "s3_putback": 3,
+      "warnings": 106
+    },
+    {
+      "id": "ch17",
+      "words": 2778,
+      "paras": 39,
+      "calls_final": 22,
+      "calls_prev": 0,
+      "secs_final": 4707.8,
+      "secs_prev": 0,
+      "s3_edited": 8,
+      "s3_kept": 8,
+      "s3_putback": 13,
+      "warnings": 60
+    },
+    {
+      "id": "ch18",
+      "words": 1723,
+      "paras": 29,
+      "calls_final": 9,
+      "calls_prev": 0,
+      "secs_final": 1904.9,
+      "secs_prev": 0,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 0,
+      "warnings": 22
+    },
+    {
+      "id": "ch19",
+      "words": 2679,
+      "paras": 38,
+      "calls_final": 21,
+      "calls_prev": 0,
+      "secs_final": 4101.7,
+      "secs_prev": 0,
+      "s3_edited": 10,
+      "s3_kept": 10,
+      "s3_putback": 11,
+      "warnings": 90
+    },
+    {
+      "id": "ch20",
+      "words": 2460,
+      "paras": 39,
+      "calls_final": 16,
+      "calls_prev": 0,
+      "secs_final": 3732.6,
+      "secs_prev": 0,
+      "s3_edited": 6,
+      "s3_kept": 6,
+      "s3_putback": 2,
+      "warnings": 39
+    },
+    {
+      "id": "ch21",
+      "words": 1670,
+      "paras": 26,
+      "calls_final": 15,
+      "calls_prev": 0,
+      "secs_final": 3159.9,
+      "secs_prev": 0,
+      "s3_edited": 10,
+      "s3_kept": 10,
+      "s3_putback": 9,
+      "warnings": 17
+    },
+    {
+      "id": "ch22",
+      "words": 2037,
+      "paras": 27,
+      "calls_final": 13,
+      "calls_prev": 0,
+      "secs_final": 3020.8,
+      "secs_prev": 0,
+      "s3_edited": 7,
+      "s3_kept": 7,
+      "s3_putback": 7,
+      "warnings": 31
+    },
+    {
+      "id": "ch23",
+      "words": 816,
+      "paras": 12,
+      "calls_final": 8,
+      "calls_prev": 0,
+      "secs_final": 1476.7,
+      "secs_prev": 0,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 1,
+      "warnings": 26
+    },
+    {
+      "id": "ch24",
+      "words": 1111,
+      "paras": 20,
+      "calls_final": 7,
+      "calls_prev": 0,
+      "secs_final": 1656.3,
+      "secs_prev": 0,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 1,
+      "warnings": 17
+    },
+    {
+      "id": "ch25",
+      "words": 1531,
+      "paras": 22,
+      "calls_final": 10,
+      "calls_prev": 0,
+      "secs_final": 2146.6,
+      "secs_prev": 0,
+      "s3_edited": 3,
+      "s3_kept": 3,
+      "s3_putback": 2,
+      "warnings": 16
+    },
+    {
+      "id": "ch26",
+      "words": 1551,
+      "paras": 23,
+      "calls_final": 15,
+      "calls_prev": 0,
+      "secs_final": 2554.7,
+      "secs_prev": 0,
+      "s3_edited": 4,
+      "s3_kept": 4,
+      "s3_putback": 13,
+      "warnings": 49
+    },
+    {
+      "id": "ch27",
+      "words": 2050,
+      "paras": 28,
+      "calls_final": 13,
+      "calls_prev": 0,
+      "secs_final": 2914.4,
+      "secs_prev": 0,
+      "s3_edited": 1,
+      "s3_kept": 1,
+      "s3_putback": 2,
+      "warnings": 64
+    },
+    {
+      "id": "ch28",
+      "words": 2936,
+      "paras": 45,
+      "calls_final": 11,
+      "calls_prev": 8,
+      "secs_final": 1695.4,
+      "secs_prev": 2638.5,
+      "s3_edited": 3,
+      "s3_kept": 3,
+      "s3_putback": 18,
+      "warnings": 72
+    },
+    {
+      "id": "ch29",
+      "words": 714,
+      "paras": 15,
+      "calls_final": 6,
+      "calls_prev": 0,
+      "secs_final": 1097.0,
+      "secs_prev": 0,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 0,
+      "warnings": 33
+    },
+    {
+      "id": "ch30a",
+      "words": 2518,
+      "paras": 37,
+      "calls_final": 18,
+      "calls_prev": 0,
+      "secs_final": 3835.2,
+      "secs_prev": 0,
+      "s3_edited": 5,
+      "s3_kept": 6,
+      "s3_putback": 4,
+      "warnings": 158
+    },
+    {
+      "id": "ch30b",
+      "words": 2503,
+      "paras": 37,
+      "calls_final": 21,
+      "calls_prev": 0,
+      "secs_final": 4227.2,
+      "secs_prev": 0,
+      "s3_edited": 4,
+      "s3_kept": 4,
+      "s3_putback": 12,
+      "warnings": 119
+    },
+    {
+      "id": "ch31",
+      "words": 2398,
+      "paras": 38,
+      "calls_final": 24,
+      "calls_prev": 0,
+      "secs_final": 4279.7,
+      "secs_prev": 0,
+      "s3_edited": 6,
+      "s3_kept": 6,
+      "s3_putback": 10,
+      "warnings": 127
+    },
+    {
+      "id": "ch32",
+      "words": 453,
+      "paras": 12,
+      "calls_final": 6,
+      "calls_prev": 1,
+      "secs_final": 967.6,
+      "secs_prev": 228.9,
+      "s3_edited": 0,
+      "s3_kept": 0,
+      "s3_putback": 2,
+      "warnings": 6
+    }
+  ]
+}

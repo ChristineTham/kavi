@@ -1,0 +1,781 @@
+{
+  "units": [
+    {
+      "n": "0.1",
+      "words": [
+        {"n": 1, "word": "Aṣṭasāhasrikā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "of eight thousand"},
+        {"n": 2, "word": "Prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 3, "word": "Chapter", "form": "noun", "parse": 0, "gloss": "chapter"},
+        {"n": 4, "word": "aprameyaguṇadhāraṇapāram", "form": "compound stem", "parse": 0, "gloss": "upholding of immeasurable qualities"},
+        {"n": 5, "word": "ita", "form": "compound fragment", "parse": 0, "gloss": "perfection"},
+        {"n": 6, "word": "astu", "form": "compound fragment", "parse": 0, "gloss": "stūpa"},
+        {"n": 7, "word": "upasatkāraparivartaḥ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "chapter on honouring"},
+        {"n": 8, "word": "tṛtīyaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "third"}
+      ]
+    },
+    {
+      "n": "1.1",
+      "words": [
+        {"n": 1, "word": "bodhisattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of bodhisattvas"},
+        {"n": 2, "word": "mahāsattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of mahāsattvas"},
+        {"n": 3, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 4, "word": "anugrahopasaṃhāraḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "bestowal of favour"},
+        {"n": 5, "word": "kṛto", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "made"},
+        {"n": 6, "word": "bhaviṣyati", "form": "singular, future, 3rd person", "parse": 1, "gloss": "will be"},
+        {"n": 7, "word": "netrī", "form": "feminine, nominative, singular", "parse": 1, "gloss": "guiding way"},
+        {"n": 8, "word": "avaikalyena", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "through unimpairedness"},
+        {"n": 9, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"}
+      ]
+    },
+    {
+      "n": "1.2",
+      "words": [
+        {"n": 1, "word": "tāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "that"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "enāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 4, "word": "prajñāpāramitāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 5, "word": "satkuḥ", "form": "singular, optative, 3rd person", "parse": 0, "gloss": "honour"},
+        {"n": 6, "word": "yād", "form": "singular, optative, 3rd person", "parse": 0, "gloss": "would"},
+        {"n": 7, "word": "gurukuryān", "form": "singular, optative, 3rd person", "parse": 0, "gloss": "would revere"},
+        {"n": 8, "word": "mānayet", "form": "singular, optative, 3rd person", "parse": 1, "gloss": "would respect"},
+        {"n": 9, "word": "pūjayed", "form": "singular, optative, 3rd person", "parse": 1, "gloss": "would worship"},
+        {"n": 10, "word": "arcayed", "form": "singular, optative, 3rd person", "parse": 1, "gloss": "would venerate"},
+        {"n": 11, "word": "apacāyet", "form": "singular, optative, 3rd person", "parse": 1, "gloss": "would esteem"},
+        {"n": 12, "word": "puṣpair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with flowers"},
+        {"n": 13, "word": "dhūpair", "form": "masculine, instrumental, plural", "parse": 2, "gloss": "with incense"},
+        {"n": 14, "word": "gandhair", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with fragrances"},
+        {"n": 15, "word": "mālyaiḥ", "form": "neuter, instrumental, plural", "parse": 3, "gloss": "with garlands"},
+        {"n": 16, "word": "vilepanaiś", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with ointments"},
+        {"n": 17, "word": "cūṇair", "form": "neuter, instrumental, plural", "parse": 0, "gloss": "with powders"},
+        {"n": 18, "word": "vastraiś", "form": "neuter, instrumental, plural", "parse": 1, "gloss": "with garments"},
+        {"n": 19, "word": "chatrair", "form": "neuter, instrumental, plural", "parse": 2, "gloss": "with parasols"},
+        {"n": 20, "word": "dhvajair", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with banners"},
+        {"n": 21, "word": "ghaṇṭābhiḥ", "form": "feminine, instrumental, plural", "parse": 1, "gloss": "with bells"},
+        {"n": 22, "word": "patākābhiḥ", "form": "feminine, instrumental, plural", "parse": 1, "gloss": "with flags"},
+        {"n": 23, "word": "samantāc", "form": "neuter, ablative, singular", "parse": 2, "gloss": "all around"},
+        {"n": 24, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 25, "word": "dīpamālābhiḥ", "form": "feminine, instrumental, plural", "parse": 1, "gloss": "with rows of lamps"},
+        {"n": 26, "word": "bahuvidhābhiś", "form": "feminine, instrumental, plural", "parse": 1, "gloss": "with manifold"},
+        {"n": 27, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 28, "word": "pūjābhiḥ", "form": "feminine, instrumental, plural", "parse": 1, "gloss": "with offerings"},
+        {"n": 29, "word": "pūjayet", "form": "singular, optative, 3rd person", "parse": 1, "gloss": "would worship"},
+        {"n": 30, "word": "asya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of this"},
+        {"n": 31, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 32, "word": "puṇyābhisaṃskārasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of meritorious mental construction"},
+        {"n": 33, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 34, "word": "pūrvakas", "form": "masculine, nominative, singular", "parse": 1, "gloss": "former"},
+        {"n": 35, "word": "tathā", "form": "compound stem", "parse": 0, "gloss": "thus"},
+        {"n": 36, "word": "agatadhātugarbhaḥ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "containing components of the gone one"},
+        {"n": 37, "word": "saptaratnamayaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "made of seven jewels"},
+        {"n": 38, "word": "stūpasaṃskārajapuṇyābhisaṃskāraḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "meritorious mental construction born of the construction of a stūpa"},
+        {"n": 39, "word": "śatatamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "hundredth"},
+        {"n": 40, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 41, "word": "kalāṃ", "form": "feminine, accusative, singular", "parse": 2, "gloss": "fraction"},
+        {"n": 42, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 43, "word": "upaiti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "approaches"},
+        {"n": 44, "word": "sahasratamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "thousandth"},
+        {"n": 45, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 46, "word": "śatasahasratamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "hundred thousandth"},
+        {"n": 47, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 48, "word": "koṭītamīm", "form": "feminine, accusative, singular", "parse": 0, "gloss": "ten millionth"},
+        {"n": 49, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 50, "word": "koṭīśatatamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "hundred ten millionth"},
+        {"n": 51, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 52, "word": "koṭīsahasratamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "thousand ten millionth"},
+        {"n": 53, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 54, "word": "koṭīśatasahasratamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "hundred thousand ten millionth"},
+        {"n": 55, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 56, "word": "koṭīniyutaśatasahasratamīm", "form": "feminine, accusative, singular", "parse": 1, "gloss": "hundred thousand niyuta ten millionth"},
+        {"n": 57, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 58, "word": "kalāṃ", "form": "feminine, accusative, singular", "parse": 2, "gloss": "fraction"},
+        {"n": 59, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 60, "word": "upaiti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "approaches"}
+      ]
+    },
+    {
+      "n": "1.3",
+      "words": [
+        {"n": 1, "word": "saṃkhyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "reckoning"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "kalām", "form": "feminine, accusative, singular", "parse": 2, "gloss": "fraction"},
+        {"n": 4, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 5, "word": "gaṇanām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "calculation"},
+        {"n": 6, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 7, "word": "upamām", "form": "feminine, accusative, singular", "parse": 2, "gloss": "comparison"},
+        {"n": 8, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 9, "word": "aupamyam", "form": "neuter, accusative, singular", "parse": 2, "gloss": "likeness"},
+        {"n": 10, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 11, "word": "upanisām", "form": "feminine, accusative, singular", "parse": 0, "gloss": "approximation"},
+        {"n": 12, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 13, "word": "upaniṣadam", "form": "feminine, accusative, singular", "parse": 3, "gloss": "resemblance"},
+        {"n": 14, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 15, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 16, "word": "kṣamate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "bears"}
+      ]
+    },
+    {
+      "n": "2.1",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "yāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "which"},
+        {"n": 4, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 5, "word": "catvāriṃśaddevaputrasahasrāṇi", "form": "neuter, nominative, plural", "parse": 1, "gloss": "forty thousand sons of gods"},
+        {"n": 6, "word": "śakreṇa", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "with Śakra"},
+        {"n": 7, "word": "devānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the gods"},
+        {"n": 8, "word": "indreṇa", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "with the lord"},
+        {"n": 9, "word": "sārdhaṃ", "form": "indeclinable", "parse": 1, "gloss": "together"},
+        {"n": 10, "word": "saṃnipatitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "assembled"},
+        {"n": 11, "word": "tasyām", "form": "pronoun, 3rd person, feminine, locative, singular", "parse": 1, "gloss": "in that"},
+        {"n": 12, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 13, "word": "parṣadi", "form": "feminine, locative, singular", "parse": 1, "gloss": "in the assembly"},
+        {"n": 14, "word": "saṃnipatitāny", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "assembled"},
+        {"n": 15, "word": "abhūvan", "form": "plural, aorist (past), 3rd person", "parse": 1, "gloss": "were"},
+        {"n": 16, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 17, "word": "śakraṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Śakra"},
+        {"n": 18, "word": "devānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the gods"},
+        {"n": 19, "word": "indram", "form": "masculine, accusative, singular", "parse": 1, "gloss": "lord"},
+        {"n": 20, "word": "etad", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 21, "word": "avocan", "form": "plural, aorist (past), 3rd person", "parse": 4, "gloss": "said"},
+        {"n": 22, "word": "udgṛhṇīṣva", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "learn"},
+        {"n": 23, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 24, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.2",
+      "words": [
+        {"n": 1, "word": "udgrahītavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be learned"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.3",
+      "words": [
+        {"n": 1, "word": "dhārayitavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be retained"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.4",
+      "words": [
+        {"n": 1, "word": "vācayitavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be recited"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.5",
+      "words": [
+        {"n": 1, "word": "paryavāptavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be mastered"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.6",
+      "words": [
+        {"n": 1, "word": "pravartayitavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be propagated"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.7",
+      "words": [
+        {"n": 1, "word": "deśayitavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be taught"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.8",
+      "words": [
+        {"n": 1, "word": "upadeṣṭavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be explained"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.9",
+      "words": [
+        {"n": 1, "word": "uddeṣṭavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 1, "gloss": "to be expounded"},
+        {"n": 2, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 3, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.10",
+      "words": [
+        {"n": 1, "word": "sva", "form": "prefix", "parse": 0, "gloss": "self"},
+        {"n": 2, "word": "adhyātavyā", "form": "feminine, nominative, singular, affix tavya", "parse": 0, "gloss": "to be studied"},
+        {"n": 3, "word": "mārṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "mārṣa"},
+        {"n": 4, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "2.11",
+      "words": [
+        {"n": 1, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 2, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 4, "word": "śakraṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Śakra"},
+        {"n": 5, "word": "devānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the gods"},
+        {"n": 6, "word": "indram", "form": "masculine, accusative, singular", "parse": 1, "gloss": "lord"},
+        {"n": 7, "word": "āmantrayate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "addresses"},
+        {"n": 8, "word": "sma", "form": "indeclinable", "parse": 1, "gloss": "(past)"},
+        {"n": 9, "word": "udgṛhāṇa", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "learn"},
+        {"n": 10, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 11, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 12, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.1",
+      "words": [
+        {"n": 1, "word": "dhāraya", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "retain"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.2",
+      "words": [
+        {"n": 1, "word": "vā", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "recite"},
+        {"n": 2, "word": "acaya", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "aloud"},
+        {"n": 3, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 4, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 5, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.3",
+      "words": [
+        {"n": 1, "word": "paryavāpnuhi", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "master"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.4",
+      "words": [
+        {"n": 1, "word": "pravartaya", "form": "singular, imperative, 2nd person", "parse": 2, "gloss": "propagate"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.5",
+      "words": [
+        {"n": 1, "word": "deśaya", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "teach"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.6",
+      "words": [
+        {"n": 1, "word": "upadiśa", "form": "singular, imperative, 2nd person", "parse": 3, "gloss": "explain"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.7",
+      "words": [
+        {"n": 1, "word": "uddiśaya", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "expound"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.8",
+      "words": [
+        {"n": 1, "word": "svādhyāya", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "study"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "3.9",
+      "words": [
+        {"n": 1, "word": "tat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 2, "word": "kasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of what"},
+        {"n": 3, "word": "heto", "form": "masculine, genitive, singular", "parse": 0, "gloss": "of primary cause"}
+      ]
+    },
+    {
+      "n": "3.10",
+      "words": [
+        {"n": 1, "word": "yadā", "form": "indeclinable", "parse": 1, "gloss": "when"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "kauśikāsurāṇām", "form": "masculine, vocative, singular + masculine, genitive, plural", "parse": 0, "gloss": "Kauśika, of the asuras"},
+        {"n": 4, "word": "evaṃrūpāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "of such a kind"},
+        {"n": 5, "word": "samudācārā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "impulses"},
+        {"n": 6, "word": "utpatsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "will arise"},
+        {"n": 7, "word": "devāṃs", "form": "masculine, accusative, plural", "parse": 1, "gloss": "gods"},
+        {"n": 8, "word": "trāyastriṃśān", "form": "masculine, accusative, plural", "parse": 3, "gloss": "Thirty-three"},
+        {"n": 9, "word": "yodhayiṣyāma", "form": "plural, future, 1st person", "parse": 1, "gloss": "we will fight"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "devais", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with the gods"},
+        {"n": 12, "word": "trāyastriṃśaiḥ", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "with the Thirty-three"},
+        {"n": 13, "word": "sārdhaṃ", "form": "indeclinable", "parse": 1, "gloss": "together"},
+        {"n": 14, "word": "saṃgrāmayiṣyāma", "form": "plural, future, 1st person", "parse": 1, "gloss": "we will battle"},
+        {"n": 15, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 16, "word": "tadā", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 17, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 18, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 19, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 20, "word": "prajñāpāramitāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 21, "word": "samanvāhareḥ", "form": "singular, optative, 2nd person", "parse": 1, "gloss": "should bring to mind"},
+        {"n": 22, "word": "sva", "form": "prefix", "parse": 0, "gloss": "self"},
+        {"n": 23, "word": "adhyāyeḥ", "form": "singular, optative, 2nd person", "parse": 0, "gloss": "should study"},
+        {"n": 24, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 25, "word": "teṣām", "form": "pronoun, 3rd person, masculine, genitive, plural", "parse": 1, "gloss": "of those"},
+        {"n": 26, "word": "asurāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the asuras"},
+        {"n": 27, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 28, "word": "samudācārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "impulses"},
+        {"n": 29, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 30, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 31, "word": "antar", "form": "indeclinable", "parse": 1, "gloss": "out of sight"},
+        {"n": 32, "word": "dhāsyanti", "form": "plural, future, 3rd person", "parse": 2, "gloss": "will disappear"}
+      ]
+    },
+    {
+      "n": "4.1",
+      "words": [
+        {"n": 1, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "ukte", "form": "neuter, locative, singular, past participle", "parse": 2, "gloss": "when spoken"},
+        {"n": 3, "word": "śakro", "form": "masculine, nominative, singular", "parse": 2, "gloss": "Śakra"},
+        {"n": 4, "word": "devānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the gods"},
+        {"n": 5, "word": "indro", "form": "masculine, nominative, singular", "parse": 1, "gloss": "lord"},
+        {"n": 6, "word": "bhagavantam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 7, "word": "etad", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 8, "word": "avocat", "form": "singular, aorist (past), 3rd person", "parse": 2, "gloss": "said"},
+        {"n": 9, "word": "mahāvidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "great knowledge"},
+        {"n": 10, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 11, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 12, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 13, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 14, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.2",
+      "words": [
+        {"n": 1, "word": "apramāṇā", "form": "feminine, nominative, singular, present participle", "parse": 1, "gloss": "immeasurable"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.3",
+      "words": [
+        {"n": 1, "word": "aparimāṇā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "boundless"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.4",
+      "words": [
+        {"n": 1, "word": "niruttarā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "peerless"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.5",
+      "words": [
+        {"n": 1, "word": "anuttarā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "unsurpassed"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.6",
+      "words": [
+        {"n": 1, "word": "asamā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "unequalled"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.7",
+      "words": [
+        {"n": 1, "word": "asamasamā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "equal to the unequalled"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "bhagavan", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Bhagavan"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.8",
+      "words": [
+        {"n": 1, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "ukte", "form": "neuter, locative, singular, past participle", "parse": 2, "gloss": "when spoken"},
+        {"n": 3, "word": "bhagavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Bhagavān"},
+        {"n": 4, "word": "śakraṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "Śakra"},
+        {"n": 5, "word": "devānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of the gods"},
+        {"n": 6, "word": "indram", "form": "masculine, accusative, singular", "parse": 1, "gloss": "lord"},
+        {"n": 7, "word": "etad", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "this"},
+        {"n": 8, "word": "avocat", "form": "singular, aorist (past), 3rd person", "parse": 2, "gloss": "said"},
+        {"n": 9, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 10, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 11, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 12, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 13, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "4.9",
+      "words": [
+        {"n": 1, "word": "mahāvidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "great knowledge"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 5, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 6, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "4.10",
+      "words": [
+        {"n": 1, "word": "apramāṇā", "form": "feminine, nominative, singular, present participle", "parse": 1, "gloss": "immeasurable"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.1",
+      "words": [
+        {"n": 1, "word": "aparimāṇā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "boundless"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.2",
+      "words": [
+        {"n": 1, "word": "niruttarā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "peerless"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.3",
+      "words": [
+        {"n": 1, "word": "anuttarā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "unsurpassed"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.4",
+      "words": [
+        {"n": 1, "word": "asamā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "unequalled"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.5",
+      "words": [
+        {"n": 1, "word": "asamasamā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "equal to the unequalled"},
+        {"n": 2, "word": "iyaṃ", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 7, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.6",
+      "words": [
+        {"n": 1, "word": "tat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 2, "word": "kasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of what"},
+        {"n": 3, "word": "hetoḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of primary cause"}
+      ]
+    },
+    {
+      "n": "5.7",
+      "words": [
+        {"n": 1, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 6, "word": "paurvakās", "form": "masculine, nominative, plural", "parse": 1, "gloss": "former"},
+        {"n": 7, "word": "tathāgatā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "thus-gone ones"},
+        {"n": 8, "word": "arhantaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "liberated ones"},
+        {"n": 9, "word": "samyaksaṃbuddhā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "perfectly awakened ones"},
+        {"n": 10, "word": "anuttarāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "unsurpassed"},
+        {"n": 11, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 12, "word": "abhisaṃbuddhāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "fully awakened"},
+        {"n": 13, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 14, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 15, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "5.8",
+      "words": [
+        {"n": 1, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 3, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 4, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 5, "word": "bhaviṣyanty", "form": "plural, future, 3rd person", "parse": 1, "gloss": "will be"},
+        {"n": 6, "word": "anāgate", "form": "masculine, locative, singular, past participle", "parse": 1, "gloss": "in future"},
+        {"n": 7, "word": "adhvani", "form": "masculine, locative, singular", "parse": 2, "gloss": "in time"},
+        {"n": 8, "word": "tathāgatā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "thus-gone ones"},
+        {"n": 9, "word": "arhantaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "liberated ones"},
+        {"n": 10, "word": "samyaksaṃbuddhāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "perfectly awakened ones"},
+        {"n": 11, "word": "anuttarāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "unsurpassed"},
+        {"n": 12, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 13, "word": "abhisaṃbhotsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "will fully awaken to"},
+        {"n": 14, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 15, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 16, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 17, "word": "imām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 18, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 19, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 20, "word": "āgamyān", "form": "absolutive", "parse": 0, "gloss": "relying on"},
+        {"n": 21, "word": "uttarāṃ", "form": "feminine, accusative, singular", "parse": 0, "gloss": "unsurpassed"},
+        {"n": 22, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 23, "word": "abhisaṃbhotsyante", "form": "plural, future, 3rd person, reflexive", "parse": 1, "gloss": "will fully awaken to"},
+        {"n": 24, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 25, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 26, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "6.1",
+      "words": [
+        {"n": 1, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 3, "word": "kecit", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "any"},
+        {"n": 4, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 5, "word": "etarhi", "form": "indeclinable", "parse": 1, "gloss": "at present"},
+        {"n": 6, "word": "aprameyeṣv", "form": "masculine, locative, plural, affix ya", "parse": 1, "gloss": "in immeasurable"},
+        {"n": 7, "word": "asaṃkhyeyeṣu", "form": "masculine, locative, plural, affix ya", "parse": 1, "gloss": "in innumerable"},
+        {"n": 8, "word": "trisāhasramahāsāhasreṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "in three thousand great thousand"},
+        {"n": 9, "word": "lokadhātuṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "in world systems"},
+        {"n": 10, "word": "buddhā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Buddhas"},
+        {"n": 11, "word": "bhagavanto", "form": "masculine, nominative, plural", "parse": 1, "gloss": "Bhagavāns"},
+        {"n": 12, "word": "anuttarāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "unsurpassed"},
+        {"n": 13, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 14, "word": "abhisaṃbudhyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "fully awaken to"},
+        {"n": 15, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 16, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 17, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 18, "word": "imām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 19, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 20, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 21, "word": "āgamyān", "form": "absolutive", "parse": 0, "gloss": "relying on"},
+        {"n": 22, "word": "uttarāṃ", "form": "feminine, accusative, singular", "parse": 0, "gloss": "unsurpassed"},
+        {"n": 23, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 24, "word": "abhisaṃbudhyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "fully awaken to"},
+        {"n": 25, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 26, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 27, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "6.2",
+      "words": [
+        {"n": 1, "word": "aham", "form": "pronoun, 1st person, masculine, nominative, singular", "parse": 1, "gloss": "I"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "imām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 5, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 6, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 7, "word": "āgamyān", "form": "absolutive", "parse": 0, "gloss": "relying on"},
+        {"n": 8, "word": "uttarāṃ", "form": "feminine, accusative, singular", "parse": 0, "gloss": "unsurpassed"},
+        {"n": 9, "word": "samyaksaṃbodhim", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfect awakening"},
+        {"n": 10, "word": "abhisaṃbuddho", "form": "masculine, nominative, singular", "parse": 1, "gloss": "fully awakened"},
+        {"n": 11, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 12, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 13, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "6.3",
+      "words": [
+        {"n": 1, "word": "imām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 5, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 6, "word": "daśa", "form": "masculine, nominative, plural", "parse": 1, "gloss": "ten"},
+        {"n": 7, "word": "kuśalāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "wholesome"},
+        {"n": 8, "word": "karmapathā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "courses of action"},
+        {"n": 9, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 10, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 11, "word": "catvāri", "form": "neuter, nominative, plural", "parse": 1, "gloss": "four"},
+        {"n": 12, "word": "dhyānāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "mental dispositions"},
+        {"n": 13, "word": "bodhyaṅgasaṃprayuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "conjoined with the factors of awakening"},
+        {"n": 14, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 15, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 16, "word": "catvā", "form": "neuter, nominative, plural", "parse": 0, "gloss": "four"},
+        {"n": 17, "word": "ary", "form": "neuter, nominative, plural", "parse": 0, "gloss": "—"},
+        {"n": 18, "word": "apramāṇāni", "form": "neuter, nominative, plural, present participle", "parse": 1, "gloss": "immeasurables"},
+        {"n": 19, "word": "bodhyaṅgasaṃprayuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "conjoined with the factors of awakening"},
+        {"n": 20, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 21, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 22, "word": "catasra", "form": "feminine, nominative, plural", "parse": 3, "gloss": "four"},
+        {"n": 23, "word": "ārūpyasamāpattayo", "form": "feminine, nominative, plural", "parse": 1, "gloss": "formless attainments"},
+        {"n": 24, "word": "bodhyaṅgaparigṛhītā", "form": "feminine, nominative, plural, past participle", "parse": 3, "gloss": "embraced by the factors of awakening"},
+        {"n": 25, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 26, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 27, "word": "ṣaḍabhijñā", "form": "feminine, nominative, plural", "parse": 3, "gloss": "six experiential understandings"},
+        {"n": 28, "word": "bodhyaṅgasaṃprayuktā", "form": "feminine, nominative, plural, past participle", "parse": 3, "gloss": "conjoined with the factors of awakening"},
+        {"n": 29, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 30, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 31, "word": "saptatriṃśat", "form": "feminine, nominative, singular", "parse": 1, "gloss": "thirty-seven"},
+        {"n": 32, "word": "bodhipakṣā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "aids to awakening"},
+        {"n": 33, "word": "dharmā", "form": "masculine, nominative, plural", "parse": 2, "gloss": "dharmas"},
+        {"n": 34, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 35, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 36, "word": "saṃkṣepeṇa", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "in brief"},
+        {"n": 37, "word": "caturaśītidharmaskandhasahasrāṇi", "form": "neuter, nominative, plural", "parse": 1, "gloss": "eighty-four thousand collections of dharmas"},
+        {"n": 38, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 39, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 40, "word": "buddhajñānaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "knowledge of a Buddha"},
+        {"n": 41, "word": "svayaṃbhūjñānam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "knowledge of the self-existent one"},
+        {"n": 42, "word": "acintyajñānaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "inconceivable knowledge"},
+        {"n": 43, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 44, "word": "prabhāvyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "are manifested"},
+        {"n": 45, "word": "imām", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 46, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "very"},
+        {"n": 47, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 48, "word": "vidyām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "knowledge"},
+        {"n": 49, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 50, "word": "yad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 51, "word": "uta", "form": "indeclinable", "parse": 1, "gloss": "namely"},
+        {"n": 52, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"}
+      ]
+    },
+    {
+      "n": "7.1",
+      "words": [
+        {"n": 1, "word": "yadā", "form": "indeclinable", "parse": 1, "gloss": "when"},
+        {"n": 2, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 3, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 4, "word": "tathāgatā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "thus-gone ones"},
+        {"n": 5, "word": "arhantaḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "liberated ones"},
+        {"n": 6, "word": "samyaksaṃbuddhā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "perfectly awakened ones"},
+        {"n": 7, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 8, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 9, "word": "utpadyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "arise"},
+        {"n": 10, "word": "tadā", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 11, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 12, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 13, "word": "bodhisattvā", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bodhisattvas"},
+        {"n": 14, "word": "mahāsattvāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mahāsattvas"},
+        {"n": 15, "word": "pūrvaśrutena", "form": "masculine, instrumental, singular, past participle", "parse": 1, "gloss": "by the formerly heard"},
+        {"n": 16, "word": "prajñāpāramitāniṣyandena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the outflow of the perfection of wisdom"},
+        {"n": 17, "word": "ye", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 2, "gloss": "who"},
+        {"n": 18, "word": "upāyakauśalyasamanvāgatā", "form": "masculine, nominative, plural, past participle", "parse": 2, "gloss": "endowed with skill in means"},
+        {"n": 19, "word": "bhavanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "become"},
+        {"n": 20, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 21, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 22, "word": "kauśika", "form": "masculine, vocative, singular", "parse": 2, "gloss": "Kauśika"},
+        {"n": 23, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 24, "word": "anukampakāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "compassionate"},
+        {"n": 25, "word": "anukampām", "form": "feminine, accusative, singular", "parse": 2, "gloss": "compassion"},
+        {"n": 26, "word": "upādāya", "form": "absolutive", "parse": 1, "gloss": "out of"},
+        {"n": 27, "word": "imaṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 28, "word": "lokam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "world"},
+        {"n": 29, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "having come to"},
+        {"n": 30, "word": "daśa", "form": "masculine, accusative, plural", "parse": 2, "gloss": "ten"},
+        {"n": 31, "word": "kuśalān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "wholesome"},
+        {"n": 32, "word": "karmapathān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "courses of action"},
+        {"n": 33, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 34, "word": "prabhāvayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "manifest"},
+        {"n": 35, "word": "catvāri", "form": "neuter, accusative, plural", "parse": 2, "gloss": "four"},
+        {"n": 36, "word": "dhyānāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "mental dispositions"},
+        {"n": 37, "word": "bodhyaṅgaviprayuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "separated from the factors of awakening"},
+        {"n": 38, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 39, "word": "prabhāvayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "manifest"},
+        {"n": 40, "word": "catvā", "form": "neuter, accusative, plural", "parse": 0, "gloss": "four"},
+        {"n": 41, "word": "ary", "form": "neuter, accusative, plural", "parse": 0, "gloss": "—"},
+        {"n": 42, "word": "apramāṇāni", "form": "neuter, accusative, plural, present participle", "parse": 2, "gloss": "immeasurables"},
+        {"n": 43, "word": "bodhyaṅgaviprayuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "separated from the factors of awakening"},
+        {"n": 44, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 45, "word": "prabhāvayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "manifest"}
+      ]
+    },
+    {
+      "n": "7.2",
+      "words": [
+        {"n": 1, "word": "catasra", "form": "feminine, accusative, plural", "parse": 4, "gloss": "four"},
+        {"n": 2, "word": "ārūpyasamāpattīr", "form": "feminine, accusative, plural", "parse": 1, "gloss": "formless attainments"},
+        {"n": 3, "word": "bodhyaṅgaviyuktā", "form": "feminine, accusative, plural, past participle", "parse": 4, "gloss": "detached from the factors of awakening"},
+        {"n": 4, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 5, "word": "prabhāvayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "manifest"}
+      ]
+    },
+    {
+      "n": "7.3",
+      "words": [
+        {"n": 1, "word": "pañcābhijñā", "form": "feminine, accusative, plural", "parse": 7, "gloss": "five experiential understandings"},
+        {"n": 2, "word": "bodhyaṅgaviprayuktā", "form": "feminine, accusative, plural, past participle", "parse": 4, "gloss": "separated from the factors of awakening"},
+        {"n": 3, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 4, "word": "prabhāvayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "manifest"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "units": [
+    {
+      "n": "36.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "asamāhitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "unconcentrated"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "asamāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unconcentrated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "36.3",
+      "words": [
+        {"n": 1, "word": "asamasamāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "equal to the unequalled"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 5, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 6, "word": "asamavahitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unsettled"},
+        {"n": 7, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 8, "word": "asamāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unconcentrated"},
+        {"n": 9, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 10, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"}
+      ]
+    },
+    {
+      "n": "36.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "asamāhitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "unconcentrated"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "asamāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unconcentrated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "37.1",
+      "words": [
+        {"n": 1, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 2, "word": "aparaṃ", "form": "indeclinable", "parse": 5, "gloss": "furthermore"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "samāhitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "concentrated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "samāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "concentrated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "37.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "samāhitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "concentrated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "samāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "concentrated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "37.3",
+      "words": [
+        {"n": 1, "word": "samasamāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "equal to the equal"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 5, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 6, "word": "samavahitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "settled"}
+      ]
+    },
+    {
+      "n": "37.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "samāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "concentrated"},
+        {"n": 3, "word": "cittāny", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 4, "word": "ākāśasamāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "equal to space"}
+      ]
+    },
+    {
+      "n": "37.5",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "samāhitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "concentrated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "samāhitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "concentrated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "38.1",
+      "words": [
+        {"n": 1, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 2, "word": "aparaṃ", "form": "indeclinable", "parse": 5, "gloss": "furthermore"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "avimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "unliberated"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "avimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unliberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "38.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "avimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "unliberated"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "avimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unliberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "38.3",
+      "words": [
+        {"n": 1, "word": "svabhāvavimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "liberated by intrinsic nature"},
+        {"n": 2, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 3, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 4, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 5, "word": "abhāvasvabhāvāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "having non-existent intrinsic nature"}
+      ]
+    },
+    {
+      "n": "38.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "avimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "unliberated"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "avimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "unliberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "39.1",
+      "words": [
+        {"n": 1, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 2, "word": "aparaṃ", "form": "indeclinable", "parse": 5, "gloss": "furthermore"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "vimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "liberated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "vimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "liberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "39.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "vimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "liberated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "vimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "liberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "39.3",
+      "words": [
+        {"n": 1, "word": "cittaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "mind"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgatena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the Tathāgata"},
+        {"n": 5, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 6, "word": "atītam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "past"},
+        {"n": 7, "word": "upalabdhaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "apprehended"},
+        {"n": 8, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 9, "word": "anāgatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "future"},
+        {"n": 10, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 11, "word": "pratyutpannam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "present"},
+        {"n": 12, "word": "upalabdham", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "apprehended"},
+        {"n": 13, "word": "asattvāc", "form": "neuter, ablative, singular", "parse": 1, "gloss": "because of non-being"},
+        {"n": 14, "word": "cittasya", "form": "neuter, genitive, singular", "parse": 1, "gloss": "of the mind"}
+      ]
+    },
+    {
+      "n": "39.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "vimuktāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "liberated"},
+        {"n": 11, "word": "cittāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "vimuktāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "liberated"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "40.1",
+      "words": [
+        {"n": 1, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 2, "word": "aparaṃ", "form": "indeclinable", "parse": 5, "gloss": "furthermore"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "adṛśyāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "invisible"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "adṛśyāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "invisible"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "40.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "adṛśyāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "invisible"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "adṛśyāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "invisible"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "40.3",
+      "words": [
+        {"n": 1, "word": "asattvāt", "form": "neuter, ablative, singular", "parse": 1, "gloss": "because of non-being"},
+        {"n": 2, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 3, "word": "adṛśyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "invisible"},
+        {"n": 4, "word": "tac", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 5, "word": "cittam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "mind"}
+      ]
+    },
+    {
+      "n": "40.4",
+      "words": [
+        {"n": 1, "word": "abhūtatvād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "because of non-occurrence"},
+        {"n": 2, "word": "avijñeyam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "uncognisable"},
+        {"n": 3, "word": "apariniṣpattito", "form": "masculine, nominative, singular", "parse": 1, "gloss": "because of non-accomplishment"},
+        {"n": 4, "word": "agrāhyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "ungraspable"},
+        {"n": 5, "word": "prajñācakṣuṣā", "form": "neuter, instrumental, singular", "parse": 2, "gloss": "by the eye of wisdom"},
+        {"n": 6, "word": "divyena", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "by the divine"},
+        {"n": 7, "word": "cakṣuṣā", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "by the eye"}
+      ]
+    },
+    {
+      "n": "40.5",
+      "words": [
+        {"n": 1, "word": "kutaḥ", "form": "indeclinable", "parse": 1, "gloss": "whence"},
+        {"n": 2, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 3, "word": "māṃsacakṣuṣā", "form": "neuter, instrumental, singular", "parse": 1, "gloss": "by the eye of flesh"}
+      ]
+    },
+    {
+      "n": "40.6",
+      "words": [
+        {"n": 1, "word": "sarveṣām", "form": "pronoun, 3rd person, neuter, genitive, plural", "parse": 2, "gloss": "of all"},
+        {"n": 2, "word": "anavabhāsagatatvāt", "form": "neuter, ablative, singular", "parse": 1, "gloss": "because of not coming to appearance"}
+      ]
+    },
+    {
+      "n": "40.7",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "sattvānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of beings"},
+        {"n": 10, "word": "adṛśyāni", "form": "neuter, accusative, plural", "parse": 2, "gloss": "invisible"},
+        {"n": 11, "word": "cittāny", "form": "neuter, accusative, plural", "parse": 2, "gloss": "minds"},
+        {"n": 12, "word": "adṛśyāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "invisible"},
+        {"n": 13, "word": "cittāni", "form": "neuter, nominative, plural", "parse": 1, "gloss": "minds"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 16, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "40.8",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "prajñāpāramitā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 5, "word": "tathāgatānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of Tathāgatas"},
+        {"n": 6, "word": "arhatāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of Arhats"},
+        {"n": 7, "word": "samyaksaṃbuddhānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of fully awakened ones"},
+        {"n": 8, "word": "asya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of this"},
+        {"n": 9, "word": "lokasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the world"},
+        {"n": 10, "word": "saṃdarśayitrī", "form": "feminine, nominative, singular", "parse": 1, "gloss": "revealer"}
+      ]
+    },
+    {
+      "n": "41.1",
+      "words": [
+        {"n": 1, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 2, "word": "aparaṃ", "form": "indeclinable", "parse": 5, "gloss": "furthermore"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "asaṃkhyeyānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of innumerable"},
+        {"n": 10, "word": "parasattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of other beings"},
+        {"n": 11, "word": "parapudgalānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of other persons"},
+        {"n": 12, "word": "unmiñjitanimiñjitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "stirrings and subsidings"},
+        {"n": 13, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 14, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "41.2",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "tathāgata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 5, "word": "imāṃ", "form": "pronoun, 3rd person, feminine, accusative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "prajñāpāramitām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "perfection of wisdom"},
+        {"n": 7, "word": "āgamya", "form": "absolutive", "parse": 1, "gloss": "relying on"},
+        {"n": 8, "word": "aprameyāṇām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of immeasurable"},
+        {"n": 9, "word": "asaṃkhyeyāṇāṃ", "form": "masculine, accusative, singular", "parse": 2, "gloss": "of innumerable"},
+        {"n": 10, "word": "parasattvānāṃ", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of other beings"},
+        {"n": 11, "word": "parapudgalānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of other persons"},
+        {"n": 12, "word": "unmiñjitanimiñjitāni", "form": "neuter, accusative, plural, past participle", "parse": 2, "gloss": "stirrings and subsidings"},
+        {"n": 13, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 14, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "41.3",
+      "words": [
+        {"n": 1, "word": "sarvāṇi", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "all"},
+        {"n": 2, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 3, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 4, "word": "rūpaniśritāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "dependent on form"},
+        {"n": 5, "word": "utpadyamānāny", "form": "neuter, nominative, plural, present participle", "parse": 1, "gloss": "arising"},
+        {"n": 6, "word": "utpadyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "arise"},
+        {"n": 7, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 8, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 9, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "41.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "vedanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "feeling"},
+        {"n": 3, "word": "saṃjñā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "apperception"},
+        {"n": 4, "word": "saṃskārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mental constructions"}
+      ]
+    },
+    {
+      "n": "41.5",
+      "words": [
+        {"n": 1, "word": "sarvāṇi", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "all"},
+        {"n": 2, "word": "tāni", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 3, "word": "vijñānaniśritāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "dependent on consciousness"},
+        {"n": 4, "word": "utpadyamānāny", "form": "neuter, nominative, plural, present participle", "parse": 1, "gloss": "arising"},
+        {"n": 5, "word": "utpadyante", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "arise"},
+        {"n": 6, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 7, "word": "yathābhūtaṃ", "form": "indeclinable", "parse": 1, "gloss": "as it really is"},
+        {"n": 8, "word": "prajānāti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "understands"}
+      ]
+    },
+    {
+      "n": "41.6",
+      "words": [
+        {"n": 1, "word": "tatra", "form": "indeclinable", "parse": 1, "gloss": "there"},
+        {"n": 2, "word": "subhūte", "form": "masculine, vocative, singular", "parse": 1, "gloss": "Subhūti"},
+        {"n": 3, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 4, "word": "tathāgatena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the Tathāgata"},
+        {"n": 5, "word": "tāny", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 6, "word": "unmiñjitanimiñjitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "stirrings and subsidings"},
+        {"n": 7, "word": "rūpaniśritāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "dependent on form"},
+        {"n": 8, "word": "vijñātāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "cognised"},
+        {"n": 9, "word": "bhavanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "become"}
+      ]
+    },
+    {
+      "n": "41.7",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "vedanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "feeling"},
+        {"n": 3, "word": "saṃjñā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "apperception"},
+        {"n": 4, "word": "saṃskārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mental constructions"}
+      ]
+    },
+    {
+      "n": "41.8",
+      "words": [
+        {"n": 1, "word": "kathaṃ", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 2, "word": "tathāgatena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the Tathāgata"},
+        {"n": 3, "word": "tāny", "form": "pronoun, 3rd person, neuter, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 4, "word": "unmiñjitanimiñjitāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "stirrings and subsidings"},
+        {"n": 5, "word": "vijñānaniśritāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "dependent on consciousness"},
+        {"n": 6, "word": "vijñātāni", "form": "neuter, nominative, plural, past participle", "parse": 1, "gloss": "cognised"},
+        {"n": 7, "word": "bhavanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "become"}
+      ]
+    },
+    {
+      "n": "41.9",
+      "words": [
+        {"n": 1, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 2, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 3, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 4, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 5, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 6, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 7, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.1",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 3, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 4, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 5, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 6, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 7, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 8, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.2",
+      "words": [
+        {"n": 1, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 4, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 5, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 6, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 7, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 8, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 9, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 10, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 11, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.3",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 6, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 7, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 8, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 9, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.4",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "vedanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "feeling"},
+        {"n": 3, "word": "saṃjñā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "apperception"},
+        {"n": 4, "word": "saṃskārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mental constructions"}
+      ]
+    },
+    {
+      "n": "42.5",
+      "words": [
+        {"n": 1, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 2, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 3, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 4, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 5, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 6, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 7, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.6",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 3, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 4, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 5, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 6, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 7, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 8, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.7",
+      "words": [
+        {"n": 1, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 4, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 5, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 6, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 7, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 8, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 9, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 10, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 11, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.8",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 6, "word": "bhavati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "exists"},
+        {"n": 7, "word": "tathāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "Tathāgata"},
+        {"n": 8, "word": "paraṃ", "form": "indeclinable", "parse": 4, "gloss": "after"},
+        {"n": 9, "word": "maraṇād", "form": "neuter, ablative, singular", "parse": 1, "gloss": "from death"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.9",
+      "words": [
+        {"n": 1, "word": "śāśvata", "form": "masculine, nominative, singular", "parse": 2, "gloss": "eternal"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "42.10",
+      "words": [
+        {"n": 1, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.1",
+      "words": [
+        {"n": 1, "word": "śāśvataś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "eternal"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 4, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 5, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 6, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 7, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 8, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 9, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 10, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 11, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 12, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 13, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 14, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.2",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "śāśvato", "form": "masculine, nominative, singular", "parse": 1, "gloss": "eternal"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 6, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 7, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 8, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 9, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 10, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 11, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 12, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 13, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 16, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.3",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "vedanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "feeling"},
+        {"n": 3, "word": "saṃjñā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "apperception"},
+        {"n": 4, "word": "saṃskārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mental constructions"}
+      ]
+    },
+    {
+      "n": "43.4",
+      "words": [
+        {"n": 1, "word": "śāśvata", "form": "masculine, nominative, singular", "parse": 2, "gloss": "eternal"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.5",
+      "words": [
+        {"n": 1, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.6",
+      "words": [
+        {"n": 1, "word": "śāśvataś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "eternal"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 4, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 5, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 6, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 7, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 8, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 9, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 10, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 11, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 12, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 13, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 14, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.7",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "śāśvato", "form": "masculine, nominative, singular", "parse": 1, "gloss": "eternal"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "aśāśvata", "form": "masculine, nominative, singular", "parse": 1, "gloss": "non-eternal"},
+        {"n": 6, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 7, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 8, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 9, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 10, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 11, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 12, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 13, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "vijñānagatam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "gone into consciousness"},
+        {"n": 16, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.8",
+      "words": [
+        {"n": 1, "word": "antavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "finite"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "43.9",
+      "words": [
+        {"n": 1, "word": "anantavān", "form": "masculine, nominative, singular", "parse": 4, "gloss": "infinite"},
+        {"n": 2, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 3, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 6, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 7, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 8, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 9, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 10, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 11, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 12, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "44.1",
+      "words": [
+        {"n": 1, "word": "antavāṃś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "finite"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "anantavāṃś", "form": "masculine, nominative, singular", "parse": 2, "gloss": "infinite"},
+        {"n": 4, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 5, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 6, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 7, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 8, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 9, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 10, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 11, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 12, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 13, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 14, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 15, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "44.2",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "antavān", "form": "masculine, nominative, singular", "parse": 1, "gloss": "finite"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "anantavān", "form": "masculine, nominative, singular", "parse": 4, "gloss": "infinite"},
+        {"n": 6, "word": "ātmā", "form": "masculine, nominative, singular", "parse": 1, "gloss": "self"},
+        {"n": 7, "word": "avalokaś", "form": "masculine, nominative, singular", "parse": 1, "gloss": "looking upon"},
+        {"n": 8, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 9, "word": "idam", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 10, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "only"},
+        {"n": 11, "word": "satyaṃ", "form": "neuter, nominative, singular", "parse": 1, "gloss": "truth"},
+        {"n": 12, "word": "moham", "form": "masculine, accusative, singular", "parse": 1, "gloss": "delusion"},
+        {"n": 13, "word": "anyad", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "other"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "rūpagatam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "gone into form"},
+        {"n": 16, "word": "etat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "this"}
+      ]
+    },
+    {
+      "n": "44.3",
+      "words": [
+        {"n": 1, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "vedanā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "feeling"},
+        {"n": 3, "word": "saṃjñā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "apperception"},
+        {"n": 4, "word": "saṃskārāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "mental constructions"}
+      ]
+    }
+  ]
+}

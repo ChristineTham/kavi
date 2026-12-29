@@ -1,0 +1,34 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/sections/ch20.md
+stage 1: 40 block(s) [0.1…39.1]
+   call 001 stage1: answered after 342 s, 29459 characters
+stage 2: 39 unit(s) [0.1…11.2]
+   call 002 stage2: answered after 455 s, 76847 characters
+stage 2: 54 unit(s) [11.3…20.1]
+   call 003 stage2: answered after 480 s, 71226 characters
+stage 2: 47 unit(s) [20.2…30.1]
+   call 004 stage2: answered after 435 s, 69314 characters
+stage 2: 37 unit(s) [30.2…39.1]
+   call 005 stage2: answered after 402 s, 69903 characters
+stage 2: 7 compound gloss(es) asked again
+   call 006 stage2 (compound glosses): answered after 70 s, 365 characters
+stage 3: the free translation's own words for 74 sentence(s) [0.1…17.7]
+   call 007 stage3.copy: answered after 126 s, 13863 characters
+stage 3: the free translation's own words for 81 sentence(s) [18.1…34.3]
+   call 008 stage3.copy: answered after 151 s, 12942 characters
+stage 3: the free translation's own words for 22 sentence(s) [35.1…39.1]
+   call 009 stage3.copy: answered after 95 s, 3452 characters
+stage 3: edit pass 1, 72 sentence(s) [0.1…17.7]
+   call 010 stage3: answered after 219 s, 393 characters
+stage 3: edit pass 1, 81 sentence(s) [18.1…34.3]
+   call 011 stage3: answered after 248 s, 3000 characters
+stage 3: edit pass 1, 22 sentence(s) [35.1…39.1]
+   call 012 stage3: answered after 237 s, 1124 characters
+   call 013 stage3.judge: answered after 120 s, 214 characters
+stage 3: edit pass 2, 7 sentence(s) [0.1…17.7]
+   call 014 stage3: answered after 113 s, 14 characters
+stage 3: edit pass 2, 17 sentence(s) [18.1…34.3]
+   call 015 stage3: answered after 110 s, 14 characters
+stage 3: edit pass 2, 4 sentence(s) [35.1…39.1]
+   call 016 stage3: answered after 112 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch20/run/out.md
+   177 segments, 16 model calls, 3732s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch20/run

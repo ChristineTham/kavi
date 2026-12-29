@@ -1,0 +1,43 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/sections/ch30b.md
+stage 1: 38 block(s) [0.1…37.1]
+   call 001 stage1: answered after 346 s, 26345 characters
+stage 2: 45 unit(s) [0.1…9.4]
+   call 002 stage2: answered after 508 s, 72358 characters
+stage 2: 52 unit(s) [10.1…17.3]
+   call 003 stage2: answered after 488 s, 70329 characters
+stage 2: 42 unit(s) [17.4…27.1]
+   call 004 stage2: answered after 445 s, 75807 characters
+stage 2: 44 unit(s) [27.2…35.7]
+   call 005 stage2: answered after 474 s, 70523 characters
+stage 2: 4 unit(s) [36.1…37.1]
+   call 006 stage2: answered after 143 s, 5215 characters
+stage 2: 5 compound gloss(es) asked again
+   call 007 stage2 (compound glosses): answered after 66 s, 253 characters
+stage 3: the free translation's own words for 86 sentence(s) [0.1…15.9]
+   call 008 stage3.copy: answered after 121 s, 11560 characters
+stage 3: the free translation's own words for 74 sentence(s) [16.1…32.4]
+   call 009 stage3.copy: answered after 131 s, 12640 characters
+stage 3: the free translation's own words for 27 sentence(s) [33.1…37.1]
+   call 010 stage3.copy: answered after 75 s, 2988 characters
+stage 3: edit pass 1, 85 sentence(s) [0.1…15.9]
+   call 011 stage3: answered after 200 s, 3336 characters
+stage 3: edit pass 1, 74 sentence(s) [16.1…32.4]
+   call 012 stage3: answered after 279 s, 2040 characters
+stage 3: edit pass 1, 27 sentence(s) [33.1…37.1]
+   call 013 stage3: answered after 159 s, 283 characters
+   call 014 stage3.judge: answered after 52 s, 106 characters
+stage 3: edit pass 2, 45 sentence(s) [0.1…15.9]
+   call 015 stage3: answered after 149 s, 14 characters
+stage 3: edit pass 2, 39 sentence(s) [16.1…32.4]
+   call 016 stage3: answered after 133 s, 863 characters
+stage 3: edit pass 2, 8 sentence(s) [33.1…37.1]
+   call 017 stage3: answered after 96 s, 367 characters
+   call 018 stage3.judge: answered after 29 s, 27 characters
+stage 3: edit pass 3, 40 sentence(s) [0.1…15.9]
+   call 019 stage3: answered after 145 s, 14 characters
+stage 3: edit pass 3, 39 sentence(s) [16.1…32.4]
+   call 020 stage3: answered after 110 s, 358 characters
+stage 3: edit pass 3, 7 sentence(s) [33.1…37.1]
+   call 021 stage3: answered after 61 s, 14 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch30b/run/out.md
+   187 segments, 21 model calls, 4227s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Aṣṭasāhasrikā-neon/2026-12-23/runs/ch30b/run

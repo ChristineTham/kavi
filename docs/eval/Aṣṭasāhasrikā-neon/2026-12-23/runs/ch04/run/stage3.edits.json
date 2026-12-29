@@ -1,0 +1,71 @@
+[
+  {
+    "n": "4.6",
+    "word": "kila",
+    "issue": "meaning",
+    "fault": "'indeed': the sentence leaves out 'indeed' for kila (and opens the quoted sentence with lowercase 'for')",
+    "sentence": "'For indeed, having sat on this seat, Śakra, Indra of the devas, teaches the Dharma to the Trāyastriṃśa devas.'",
+    "pass": 1,
+    "ground": "`kila` (kila (indeclinable) — indeed)",
+    "status": "applied",
+    "find": "'for,",
+    "replace": "'For indeed,",
+    "words_replaced": 0,
+    "judged": "kept"
+  },
+  {
+    "n": "9.5",
+    "word": "tasya",
+    "issue": "grammar",
+    "fault": "neuter genitive singular ('of that'), agreeing with maṇiratnasya, while tad agrees with viṣaṃ ('that venom'): the sentence instead renders tasya as 'that person's' with 'poison' and drops 'that' before 'jewel'",
+    "sentence": "If, Bhagavān, a woman or a man were bitten by a venomous snake, and that jewel were bitten by that person, with the very biting of that jewel indeed that poison would be counteracted and disappear.",
+    "pass": 1,
+    "ground": "`tasya` (tad (pronoun, 3rd person, masculine, genitive, singular) — of him); `tasya` (tad (pronoun, 3rd person, neuter, genitive, singular) — of that)",
+    "status": "applied",
+    "find": "the jewel indeed that person's",
+    "replace": "that jewel indeed that",
+    "words_replaced": 2,
+    "judged": "reverted"
+  },
+  {
+    "n": "14.2",
+    "word": "anayor",
+    "issue": "grammar",
+    "fault": "locative dual ('these two'): the sentence says 'these portions', omitting the dual number 'two'",
+    "sentence": "If in that case, Bhagavān, someone indeed invited me to choose either portion, then, being invited with these two portions set out—'Take whichever one portion you prefer'—with those two portions set out, Bhagavān, I would indeed take this very portion, namely, the perfection of wisdom.",
+    "pass": 1,
+    "ground": "`anayor` (idam (pronoun, 3rd person, masculine, locative, dual) — these two)",
+    "status": "applied",
+    "find": "these",
+    "replace": "these two",
+    "words_replaced": 0,
+    "judged": "reverted"
+  },
+  {
+    "n": "17.4",
+    "word": "tathā",
+    "issue": "meaning",
+    "fault": "'thus': the sentence omits 'thus' for 'tathā' and opens with uncapitalised 'for'",
+    "sentence": "For thus, Kauśika, a bodhisattva, a mahāsattva, practises in the perfection of wisdom for a long time; therefore he rightly discerns and perceives the courses of mind of all beings in the perfection of wisdom.",
+    "pass": 1,
+    "ground": "`tathā` (tathā (indeclinable) — thus)",
+    "status": "applied",
+    "find": "for,",
+    "replace": "For thus,",
+    "words_replaced": 0,
+    "judged": "reverted"
+  },
+  {
+    "n": "9.5",
+    "word": "tasya",
+    "issue": "grammar",
+    "fault": "the second tasya is neuter genitive singular ('of that') agreeing with maṇiratnasya ('of the precious jewel'), not masculine 'that person's' modifying viṣaṃ ('that poison')",
+    "sentence": "If, Bhagavān, a woman or a man were bitten by a venomous snake, and that jewel were bitten by that person, with the very biting of that jewel indeed that poison would be counteracted and disappear.",
+    "pass": 2,
+    "ground": "`tasya` (tad (pronoun, 3rd person, masculine, genitive, singular) — of him); `tasya` (tad (pronoun, 3rd person, neuter, genitive, singular) — of that)",
+    "status": "applied",
+    "find": "the jewel indeed that person's",
+    "replace": "that jewel indeed that",
+    "words_replaced": 2
+  }
+]
