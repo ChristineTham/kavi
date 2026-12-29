@@ -14,7 +14,7 @@ source_url: "https://github.com/Openpecha-Data/P7EA81115"
 
 # Aṣṭasāhasrikā Prajñāpāramitā
 
-## Chapter 1: sarvākārajñatācaryā prathamaḥ parivartaḥ
+## Chapter 1: The Practice of the Knowledge of All Aspects
 
 1.1 om namo bhagavatyai āryaprajñāpāramitāyai |  
 ⏏️(om) 🚻⨀①(namas) 🚺⨀④(bhagavatī) 🚺⨀④🆎(ārya+prajñā+pāramitā)  
@@ -2446,7 +2446,7 @@ With this attention of such a kind, āyuṣmān Śāriputra, I want a bodhisattv
 in the liberated eight-thousand-line | in the perfection of wisdom | chapter on the practice of knowledge of all aspects | by name | first  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the first chapter, by name the Practice of Knowledge of All Modes.
 
-## Chapter 2: śakraparivarto dvitīyaḥ
+## Chapter 2: Śakra
 
 71.1 śakraparivarto dvitīyaḥ |  
 🚹⨀①🆎(śakra+parivarta) 🚹⨀①(dvitīya)  
@@ -3723,7 +3723,7 @@ To such an extent is this prajñāpāramitā the bringer and upholder of all-kno
 in the liberated eight thousand | in perfection of wisdom | chapter on Śakra | by name | second  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the second chapter, by name the chapter on Śakra.
 
-## Chapter 3: aprameyaguṇadhāraṇapāramitāstūpasatkāraparivartastṛtīyaḥ
+## Chapter 3: Upholding the Immeasurable Qualities of the Perfection and Honouring Stūpas
 
 110.1 aprameyaguṇadhāraṇapāramitāstūpasatkāraparivartas tṛtīyaḥ |  
 🚹⨀①🆎(na+prameya+guṇa+dhāraṇa+pāramitā+stūpa+sat+kāra+parivarta) 🚹⨀①(tṛtīya)  
@@ -5705,7 +5705,7 @@ always | and | to be honoured | to be revered | to be respected | to be worshipp
 in the liberated Eight Thousand | in the perfection of wisdom | chapter on retaining immeasurable qualities and honouring a stūpa of the perfection | by name | third  
 In the ārya Prajñāpāramitā in Eight Thousand Lines, the third chapter, named Honouring Stūpas and the Pāramitā of Holding Immeasurable Qualities.
 
-## Chapter 4: guṇaparikīrtanaparivartaścaturthaḥ
+## Chapter 4: Proclaiming the Qualities
 
 208.1 guṇaparikīrtanaparivartaś caturthaḥ |  
 🚹⨀①🆎(guṇa+parikīrtana+parivarta) 🚹⨀①(caturtha)  
@@ -6237,7 +6237,7 @@ This is endowed with boundless qualities, Bhagavān, namely, the prajñāpārami
 in the liberated eight thousand | in the perfection of wisdom | chapter on the proclamation of qualities | by name | fourth  
 In the ārya prajñāpāramitā in Eight Thousand, this is the fourth chapter, by name the Proclamation of Qualities.
 
-## Chapter 5: puṇyaparyāyaparivartaḥ pañcamaḥ
+## Chapter 5: The Exposition of Merit
 
 228.1 puṇyaparyāyaparivartaḥ pañcamaḥ |  
 🚹⨀①🆎(puṇya+paryāya+parivarta) 🚹⨀①(pañcama)  
@@ -7614,7 +7614,7 @@ unsurpassed | perfect awakening | fully awaken to | thus
 in the liberated of eight thousand | in the perfection of wisdom | chapter on the exposition of merit | by name | fifth  
 The fifth chapter, by name the Exposition of Puṇya, in the ārya prajñāpāramitā in Eight Thousand.
 
-## Chapter 6: anumodanāpariṇāmanāparivartaḥ ṣaṣṭhaḥ
+## Chapter 6: Rejoicing and Dedication
 
 305.1 anumodanāpariṇāmanāparivartaḥ ṣaṣṭhaḥ |  
 🚹⨀①🆎(anumodana+pariṇāmana+na+parivarta) 🚹⨀①(ṣaṣṭha)  
@@ -8826,7 +8826,7 @@ For those bodhisattvas attain the dhyānas while having the apperception of appr
 in the liberated of eight thousand | in the perfection of wisdom | chapter on rejoicing and dedication | by name | sixth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the sixth chapter, by name the Chapter on Rejoicing and Dedication.
 
-## Chapter 7: nirayaparivartaḥ saptamaḥ
+## Chapter 7: Hell
 
 366.1 nirayaparivartaḥ saptamaḥ |  
 🚹⨀①🆎(niraya+parivarta) 🚹⨀①(saptama)  
@@ -9893,7 +9893,7 @@ With these four aspects too, Subhūti, that son of good family or daughter of go
 in the liberated of eight thousand | in the perfection of wisdom | chapter of hell | by name | seventh  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the seventh chapter, by name the Chapter on Hell.
 
-## Chapter 8: viśuddhiparivarto 'ṣṭamaḥ
+## Chapter 8: Purity
 
 401.1 viśuddhiparivarto 'ṣṭamaḥ |  
 🚹⨀①🆎(viśuddhi+parivarta) 🚹⨀①(aṣṭama)  
@@ -11135,7 +11135,7 @@ Maitreya too, the bodhisattva mahāsattva, having fully awakened to unsurpassed 
 in the liberated eight-thousand-line | in the perfection of wisdom | chapter on purity | named the eighth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the eighth chapter, named the Chapter on Purity.
 
-## Chapter 9: stutiparivarto navamaḥ
+## Chapter 9: Praise
 
 433.1 stutiparivarto navamaḥ |  
 🚹⨀①🆎(stuti+parivarta) 🚹⨀①(navama)  
@@ -11797,7 +11797,7 @@ This, Bhagavān, namely the prajñāpāramitā, is a pāramitā of the jñāna b
 in the liberated Eight Thousand | in the perfection of wisdom | chapter of praise | by name | ninth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the ninth chapter, by name the Chapter on Praise.
 
-## Chapter 10: dhāraṇaguṇaparikīrtanaparivarto daśamaḥ
+## Chapter 10: Proclaiming the Qualities of Upholding
 
 452.1 dhāraṇaguṇaparikīrtanaparivarto daśamaḥ |  
 🚹⨀①🆎(dhāraṇa+guṇa+parikīrtana+parivarta) 🚹⨀①(daśama)  
@@ -13099,7 +13099,7 @@ For, Śāriputra, it happens just so: for those bodhisattvas, mahāsattvas, who 
 in the liberated of eight thousand | in perfection of wisdom | chapter of proclamation of qualities of retaining | by name | tenth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the tenth chapter, named Proclaiming the Qualities of Upholding.
 
-## Chapter 11: mārakarmaparivarta ekādaśaḥ
+## Chapter 11: The Actions of Māra
 
 503.1 mārakarmaparivarta ekādaśaḥ |  
 🚹⨀①🆎(māra+karman+parivarta) 🚹⨀①(ekādaśa)  
@@ -14436,7 +14436,7 @@ and the Tathāgata, the arhan, the Samyaksaṃbuddha, will also make an effort f
 in the liberated eight thousand | in perfection of wisdom | chapter on actions of Māra | named eleventh  
 In the ārya Aṣṭasāhasrikā prajñāpāramitā, the eleventh chapter, entitled the Chapter on the Karmans of Māra.
 
-## Chapter 12: lokasaṃdarśanaparivarto dvādaśaḥ
+## Chapter 12: Showing the World
 
 550.1 lokasaṃdarśanaparivarto dvādaśaḥ |  
 🚹⨀①🆎(loka+saṃdarśana+parivarta) 🚹⨀①(dvādaśa)  
@@ -16113,7 +16113,7 @@ thus makes the loka known, and thus shows it."
 in the liberated eight thousand | in perfection of wisdom | chapter on showing of the world | by name | twelfth  
 The twelfth chapter, by name "Showing the Loka", in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 13: acintyaparivartastrayodaśaḥ
+## Chapter 13: The Inconceivable
 
 611.1 acintyaparivartas trayodaśaḥ |  
 🚹⨀①🆎(na+cintya+parivarta) 🚹⨀①🆎(trayas+daśa)  
@@ -16750,7 +16750,7 @@ And the sons of devas of the sphere of sensual desire became established in the 
 in the liberated Eight-Thousand-Line | in perfection of wisdom | chapter on the inconceivable | by name | thirteenth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the thirteenth chapter, by name the Inconceivable.
 
-## Chapter 14: aupamyaparivartaścaturdaśaḥ
+## Chapter 14: Similes
 
 630.1 aupamyaparivartaś caturdaśaḥ |  
 🚹⨀①🆎(aupamya+parivarta) 🚹⨀①🆎(catur+daśa)  
@@ -17102,7 +17102,7 @@ to be known | this | Subhūti | not this | bodhisattva | mahāsattva | midway | 
 in the liberated eight thousand | in the perfection of wisdom | chapter of similes | by name | fourteenth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the fourteenth chapter, by name On Similes.
 
-## Chapter 15: devaparivartaḥ pañcadaśaḥ
+## Chapter 15: Devas
 
 650.1 devaparivartaḥ pañcadaśaḥ |  
 🚹⨀①🆎(deva+parivarta) 🚹⨀①🆎(pañca+daśa)  
@@ -18239,7 +18239,7 @@ And the loka moves in seizing."
 in the liberated eight thousand | in the perfection of wisdom | chapter of the gods | by name | fifteenth  
 In the ārya prajñāpāramitā in Eight Thousand, the fifteenth chapter, the Chapter of the Devas by name.
 
-## Chapter 16: tathatāparivartaḥ ṣoḍaśaḥ
+## Chapter 16: Suchness
 
 680.1 tathatāparivartaḥ ṣoḍaśaḥ |  
 🚹⨀①🆎(tathatā+parivarta) 🚹⨀①(ṣoḍaśa)  
@@ -19406,7 +19406,7 @@ For him, thus aspiring and thus training, rūpa will be unobstructed, and so for
 in the liberated eight thousand | in the perfection of wisdom | chapter on suchness | by name | the sixteenth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the sixteenth chapter, by name the Chapter on Suchness.
 
-## Chapter 17: avinivartanīyākāraliṅganimittaparivartaḥ saptadaśaḥ
+## Chapter 17: Attributes, Tokens, and Signs of the Irreversible
 
 716.1 avinivartanīyākāraliṅganimittaparivartaḥ saptadaśaḥ |  
 🚹⨀①🆎(na+vinivartanīya+ākāra+liṅga+nimitta+parivarta) 🚹⨀①🆎(sapta+daśa)  
@@ -20533,7 +20533,7 @@ These too, Subhūti, should be known as the attributes, tokens, and nimittas of 
 in the liberated eight thousand | in the perfection of wisdom | chapter on the attributes, marks, and signs of the irreversible | by name | seventeenth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the seventeenth chapter, by name the Chapter on the Attributes, Tokens, and Nimittas of the Irreversible.
 
-## Chapter 18: śūnyatāparivarto 'ṣṭādaśaḥ
+## Chapter 18: Emptiness
 
 755.1 śūnyatāparivarto 'ṣṭādaśaḥ |  
 🚹⨀①🆎(śūnyatā+parivarta) 🚹⨀①(aṣṭādaśa)  
@@ -21220,7 +21220,7 @@ For thus, Subhūti, a bodhisattva, a mahāsattva, dwelling with attentions of th
 in the liberated eight-thousand | in perfection of wisdom | chapter on emptiness | named the eighteenth  
 In the ārya prajñāpāramitā in Eight Thousand, the eighteenth chapter, titled Śūnyatā.
 
-## Chapter 19: gaṅgadevībhaginīparivarta ekonaviṃśaḥ
+## Chapter 19: Sister Gaṅgadevī
 
 784.1 gaṅgadevībhaginīparivarta ekonaviṃśaḥ |  
 🚹⨀①🆎(gaṅgadevībhaginī+parivarta) *️⃣🤟🚹⨀①(eka) 🚹⨀①🆎(na+na+viṃśa)  
@@ -22277,7 +22277,7 @@ When this had been said, Bhagavān said this to āyuṣmān Ānanda: "So it is, 
 in the liberated of eight thousand | in the perfection of wisdom | chapter of sister Gaṅgadevī | by name | nineteenth  
 The nineteenth chapter, named the Chapter on Sister Gaṅgadevī, in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 20: upāyakauśalyamīmāṃsāparivarto viṃśatitamaḥ
+## Chapter 20: Investigation of Skill in Means
 
 822.1 upāyakauśalyamīmāṃsāparivarto viṃśatitamaḥ |  
 🚹⨀①🆎(upāya+kauśalya+mīmāṃsā+parivarta) 🚹⨀①(viṃśatitama)  
@@ -23159,7 +23159,7 @@ If, however, Subhūti, while the bodhisattva, the mahāsattva, speaks thus, that
 in the liberated one of eight thousand | in the perfection of wisdom | chapter of investigation of skill in means | by name | twentieth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twentieth chapter, by name Investigation of Skill in Means.
 
-## Chapter 21: mārakarmaparivarta ekaviṃśatitamaḥ
+## Chapter 21: The Actions of Māra
 
 861.1 mārakarmaparivarta ekaviṃśatitamaḥ |  
 🚹⨀①🆎(māra+karman+parivarta) 🚹⨀①(ekaviṃśatitama)  
@@ -23811,7 +23811,7 @@ This too, Subhūti, is to be known by a bodhisattva mahāsattva as a karman of M
 in the liberated of eight thousand | in perfection of wisdom | chapter on actions of Māra | by name | twenty-first  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-first chapter, named the Chapter on the Karmans of Māra.
 
-## Chapter 22: kalyāṇamitraparivarto dvāviṃśatitamaḥ
+## Chapter 22: Spiritual Friends
 
 887.1 kalyāṇamitraparivarto dvāviṃśatitamaḥ |  
 🚹⨀①🆎(kalyāṇa+mitra+parivarta) 🚹⨀①(dvāviṃśatitama)  
@@ -24663,7 +24663,7 @@ Because all dharmas, Bhagavān, are not apprehended, it does not occur to me: 'T
 in the liberated of eight thousand | in the perfection of wisdom | chapter on the spiritual friend | by name | the twenty-second  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the twenty-second chapter, Kalyāṇamitras by name.
 
-## Chapter 23: śakraparivartastrayoviṃśatitamaḥ
+## Chapter 23: Śakra
 
 914.1 śakraparivartas trayoviṃśatitamaḥ |  
 🚹⨀①🆎(śakra+parivarta) 🚹⨀①(trayoviṃśatitama)  
@@ -24940,7 +24940,7 @@ This is the power of the Tathāgata, this is the support of the Tathāgata, what
 in the liberated eight thousand | in the perfection of wisdom | chapter of Śakra | by name | twenty-third  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-third chapter, by name Śakra.
 
-## Chapter 24: abhimānaparivartaścaturviṃśatitamaḥ
+## Chapter 24: Conceit
 
 926.1 abhimānaparivartaścaturviṃśatitamaḥ |  
 🚹⨀①🆎(abhimāna+parivarta) 🚹⨀①(caturviṃśatitama)  
@@ -25302,7 +25302,7 @@ For a bodhisattva mahāsattva who trains in all-knowingness in this way, Ānanda
 in the liberated eight-thousand | in the perfection of wisdom | chapter on conceit | by name | twenty-fourth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fourth chapter is by name the Chapter on Conceit.
 
-## Chapter 25: śikṣāparivartaḥ pañcaviṃśatitamaḥ
+## Chapter 25: Training
 
 946.1 śikṣāparivartaḥ pañcaviṃśatitamaḥ |  
 🚹⨀①🆎(śikṣā+parivarta) 🚹⨀①(pañcaviṃśatitama)  
@@ -25869,7 +25869,7 @@ If a bodhisattva mahāsattva practises thus, he practises in the prajñāpārami
 in the liberated of eight thousand | in the perfection of wisdom | chapter on training | by name | twenty-fifth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fifth chapter, by name the Chapter on Training.
 
-## Chapter 26: māyopamaparivartaḥ ṣaḍviṃśatitamaḥ
+## Chapter 26: Like an Illusion
 
 968.1 māyopamaparivartaḥ ṣaḍviṃśatitamaḥ |  
 🚹⨀①🆎(māyā+upama+parivarta) 🚹⨀①(ṣaḍviṃśatitama)  
@@ -26496,7 +26496,7 @@ Indeed because this prajñāpāramitā is free from discrimination, Bhagavan."
 in the liberated eight thousand | in perfection of wisdom | chapter of likeness to illusion | by name | twenty-sixth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the twenty-sixth chapter, by name "Like an Illusion".
 
-## Chapter 27: sāraparivartaḥ saptaviṃśatitamaḥ
+## Chapter 27: The Essence
 
 991.1 sāraparivartaḥ saptaviṃśatitamaḥ |  
 🚹⨀①🆎(sāra+parivarta) 🚹⨀①(saptaviṃśatitama)  
@@ -27153,7 +27153,7 @@ Therefore then, Kauśika, a son of good family or a daughter of good family who 
 in the liberated eight-thousand | in the perfection of wisdom | chapter on essence | by name | twenty-seventh  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-seventh chapter, by name the Chapter on the Essence.
 
-## Chapter 28: avakīrṇakusumaparivarto 'ṣṭāviṃśatitamaḥ
+## Chapter 28: Scattered Flowers
 
 1019.1 avakīrṇakusumaparivarto 'ṣṭāviṃśatitamaḥ |  
 🚹⨀①🆎(avakīrṇa+kusuma+parivarta) 🚹⨀①🔽(tama)🆎(aṣṭāviṃśati+tama)  
@@ -28275,7 +28275,7 @@ what | further | talk | of whom | these | arisings of mind | day | would continu
 in the liberated of eight thousand | in the perfection of wisdom | chapter of scattered flowers | named, the twenty-eighth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-eighth chapter, named Scattered Flowers.
 
-## Chapter 29: anugamaparivarta ekonatriṃśattamaḥ
+## Chapter 29: Following
 
 1064.1 anugamaparivarta ekonatriṃśattamaḥ |  
 🚹⨀①🆎(anugama+parivarta) 🚹⨀①🆎(ekona+triṃśattama)  
@@ -29017,7 +29017,7 @@ When, Subhūti, this bodhisattva, this mahāsattva, follows, investigates, enter
 in the liberated Eight Thousand | in the perfection of wisdom | following | chapter | by name, the twenty-ninth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-ninth chapter is entitled Following.
 
-## Chapter 30: sadāpraruditaparivartastriṃśattamaḥ
+## Chapter 30: Sadāprarudita
 
 1079.1 sadāpraruditaparivartastriṃśattamaḥ |  
 ⏏️(sadā) 🚹⨀①🆎(āpra+rudita+parivarta) 🚹⨀①(triṃśattama)  
@@ -31209,7 +31209,7 @@ so that we may know the coming and gamana of those Tathāgatas, and may never be
 in the liberated of eight thousand | in the perfection of wisdom | always | chapter of Prarudita | by name | thirtieth  
 In the ārya prajñāpāramitā in Eight Thousand Lines, the thirtieth chapter, named the Chapter on Sadāprarudita.
 
-## Chapter 31: dharmodgataparivarta ekatriṃśattamaḥ
+## Chapter 31: Dharmodgata
 
 1153.1 dharmodgataparivarta ekatriṃśattamaḥ |  
 🚹⨀①🆎(dharmodgata+parivarta) 🚹⨀①🆎(eka+triṃśattama)  
@@ -32201,7 +32201,7 @@ Sixty hundred thousand gateways of samādhi headed by these were attained by the
 in the liberated eight-thousand-line | in perfection of wisdom | chapter of Dharmodgata | by name | thirty-first  
 The thirty-first chapter, named Dharmodgata, in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 32: parīndanāparivarto dvātriṃśattamaḥ
+## Chapter 32: Entrustment
 
 1191.1 parīndanāparivarto dvātriṃśattamaḥ |  
 🚹⨀①🆎(pariindanā+parivarta) 🚹⨀①🔽(tama)🆎(dvātriṃśat+tama)  

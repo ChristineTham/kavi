@@ -14,7 +14,7 @@ source_url: "https://github.com/Openpecha-Data/P7EA81115"
 
 # Aṣṭasāhasrikā Prajñāpāramitā
 
-## Chapter 1: sarvākārajñatācaryā prathamaḥ parivartaḥ
+## Chapter 1: The Practice of the Knowledge of All Aspects
 
 Om, homage to Bhagavatī, the ārya `prajñāpāramitā` (perfection of wisdom).
 
@@ -156,7 +156,7 @@ When this had been said, āyuṣmān Subhūti said this to āyuṣmān Śāriput
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the first chapter, by name the Practice of Knowledge of All Modes.
 
-## Chapter 2: śakraparivarto dvitīyaḥ
+## Chapter 2: Śakra
 
 The Second Chapter, on Śakra
 
@@ -236,7 +236,7 @@ Then indeed Bhagavān addressed them — together with Indra, together with Brah
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the second chapter, by name the chapter on Śakra.
 
-## Chapter 3: aprameyaguṇadhāraṇapāramitāstūpasatkāraparivartastṛtīyaḥ
+## Chapter 3: Upholding the Immeasurable Qualities of the Perfection and Honouring Stūpas
 
 The Third Chapter on Bearing the Immeasurable Qualities of the Perfection and Honouring Stūpas
 
@@ -434,7 +434,7 @@ Kauśika, whatever son of good family or daughter of good family will see such d
 
 In the ārya Prajñāpāramitā in Eight Thousand Lines, the third chapter, named Honouring Stūpas and the Pāramitā of Holding Immeasurable Qualities.
 
-## Chapter 4: guṇaparikīrtanaparivartaścaturthaḥ
+## Chapter 4: Proclaiming the Qualities
 
 The Fourth Chapter: The Proclamation of Qualities
 
@@ -476,7 +476,7 @@ For example, Kauśika, just as in Jambudvīpa there are various trees, of variou
 
 In the ārya prajñāpāramitā in Eight Thousand, this is the fourth chapter, by name the Proclamation of Qualities.
 
-## Chapter 5: puṇyaparyāyaparivartaḥ pañcamaḥ
+## Chapter 5: The Exposition of Merit
 
 Fifth Chapter: The Exposition of Merit
 
@@ -632,7 +632,7 @@ Then indeed āyuṣmān Subhūti said this to Śakra, Indra of the devas: "Well 
 
 The fifth chapter, by name the Exposition of Puṇya, in the ārya prajñāpāramitā in Eight Thousand.
 
-## Chapter 6: anumodanāpariṇāmanāparivartaḥ ṣaṣṭhaḥ
+## Chapter 6: Rejoicing and Dedication
 
 Sixth Chapter, on Rejoicing and Dedication
 
@@ -756,7 +756,7 @@ Then indeed āyuṣmān Subhūti spoke thus to the Bhagavān: "When the Bhagavā
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the sixth chapter, by name the Chapter on Rejoicing and Dedication.
 
-## Chapter 7: nirayaparivartaḥ saptamaḥ
+## Chapter 7: Hell
 
 The Seventh Chapter on Hell
 
@@ -830,7 +830,7 @@ When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "What 
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the seventh chapter, by name the Chapter on Hell.
 
-## Chapter 8: viśuddhiparivarto 'ṣṭamaḥ
+## Chapter 8: Purity
 
 The Eighth Chapter, on Purity
 
@@ -896,7 +896,7 @@ Then indeed, through the power of the Buddha, all the four mahārājas in the th
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the eighth chapter, named the Chapter on Purity.
 
-## Chapter 9: stutiparivarto navamaḥ
+## Chapter 9: Praise
 
 The Ninth Chapter: Praise
 
@@ -941,7 +941,7 @@ When this had been said, āyuṣmān Subhūti said this to the Bhagavān: "This,
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the ninth chapter, by name the Chapter on Praise.
 
-## Chapter 10: dhāraṇaguṇaparikīrtanaparivarto daśamaḥ
+## Chapter 10: Proclaiming the Qualities of Upholding
 
 The tenth chapter: proclaiming the qualities of upholding
 
@@ -1045,7 +1045,7 @@ When this had been said, āyuṣmān Śāriputra said this to the Bhagavān: "Wi
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the tenth chapter, named Proclaiming the Qualities of Upholding.
 
-## Chapter 11: mārakarmaparivarta ekādaśaḥ
+## Chapter 11: The Actions of Māra
 
 The Eleventh Chapter, on the Actions of Māra
 
@@ -1143,7 +1143,7 @@ When this had been said, the Bhagavān said this to āyuṣmān Subhūti: "So it
 
 In the ārya Aṣṭasāhasrikā prajñāpāramitā, the eleventh chapter, entitled the Chapter on the Karmans of Māra.
 
-## Chapter 12: lokasaṃdarśanaparivarto dvādaśaḥ
+## Chapter 12: Showing the World
 
 The Twelfth Chapter: Showing the World
 
@@ -1269,7 +1269,7 @@ Subhūti said: "How, Bhagavān, does the non-seeing of rūpa come to be? How tha
 
 The twelfth chapter, by name "Showing the Loka", in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 13: acintyaparivartastrayodaśaḥ
+## Chapter 13: The Inconceivable
 
 The Thirteenth Chapter: The Inconceivable
 
@@ -1309,7 +1309,7 @@ Then indeed those sons of devas of the sphere of sensual desire and of the spher
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the thirteenth chapter, by name the Inconceivable.
 
-## Chapter 14: aupamyaparivartaścaturdaśaḥ
+## Chapter 14: Similes
 
 The Fourteenth Chapter: On Similes
 
@@ -1351,7 +1351,7 @@ Subhūti said: "Could there be, Bhagavān, a bodhisattva mahāsattva endowed wit
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the fourteenth chapter, by name On Similes.
 
-## Chapter 15: devaparivartaḥ pañcadaśaḥ
+## Chapter 15: Devas
 
 The fifteenth chapter, the chapter of the devas
 
@@ -1413,7 +1413,7 @@ When this had been said, Śakra, Indra of the devas, and the sons of devas of th
 
 In the ārya prajñāpāramitā in Eight Thousand, the fifteenth chapter, the Chapter of the Devas by name.
 
-## Chapter 16: tathatāparivartaḥ ṣoḍaśaḥ
+## Chapter 16: Suchness
 
 The Sixteenth Chapter on Suchness
 
@@ -1487,7 +1487,7 @@ Then indeed āyuṣmān Subhūti said this to the Bhagavān: "How, Bhagavān, sh
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the sixteenth chapter, by name the Chapter on Suchness.
 
-## Chapter 17: avinivartanīyākāraliṅganimittaparivartaḥ saptadaśaḥ
+## Chapter 17: Attributes, Tokens, and Signs of the Irreversible
 
 The Seventeenth Chapter: Attributes, Tokens, and Signs of the Irreversible
 
@@ -1567,7 +1567,7 @@ Furthermore, Subhūti, when a Tathāgata, an arhataḥ, a Samyaksaṃbuddha is t
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the seventeenth chapter, by name the Chapter on the Attributes, Tokens, and Nimittas of the Irreversible.
 
-## Chapter 18: śūnyatāparivarto 'ṣṭādaśaḥ
+## Chapter 18: Emptiness
 
 The Eighteenth Chapter on Emptiness
 
@@ -1627,7 +1627,7 @@ Then indeed āyuṣmān Subhūti said this to Bhagavān: "What, moreover, Bhagav
 
 In the ārya prajñāpāramitā in Eight Thousand, the eighteenth chapter, titled Śūnyatā.
 
-## Chapter 19: gaṅgadevībhaginīparivarta ekonaviṃśaḥ
+## Chapter 19: Sister Gaṅgadevī
 
 The Nineteenth Chapter, on Sister Gaṅgadevī
 
@@ -1707,7 +1707,7 @@ When this had been said, āyuṣmān Ānanda said this to Bhagavān: "Bhagavān,
 
 The nineteenth chapter, named the Chapter on Sister Gaṅgadevī, in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 20: upāyakauśalyamīmāṃsāparivarto viṃśatitamaḥ
+## Chapter 20: Investigation of Skill in Means
 
 The Twentieth Chapter: Investigation of Skill in Means
 
@@ -1787,7 +1787,7 @@ By this truth and utterance of truth, whatever non-human seizer has seized or po
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twentieth chapter, by name Investigation of Skill in Means.
 
-## Chapter 21: mārakarmaparivarta ekaviṃśatitamaḥ
+## Chapter 21: The Actions of Māra
 
 The Twenty-First Chapter, on the Actions of Māra
 
@@ -1841,7 +1841,7 @@ Even there, moreover, exercising friendliness, exercising karuṇā, giving rise
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-first chapter, named the Chapter on the Karmans of Māra.
 
-## Chapter 22: kalyāṇamitraparivarto dvāviṃśatitamaḥ
+## Chapter 22: Spiritual Friends
 
 The Twenty-Second Chapter, on Spiritual Friends
 
@@ -1897,7 +1897,7 @@ Subhūti said, "Bhagavān, is that nature of non-arising of all dharmas predicte
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the twenty-second chapter, Kalyāṇamitras by name.
 
-## Chapter 23: śakraparivartastrayoviṃśatitamaḥ
+## Chapter 23: Śakra
 
 The Twenty-Third Chapter, Śakra
 
@@ -1923,7 +1923,7 @@ Then indeed this occurred to āyuṣmān Ānanda: "Does this Śakra, Indra of th
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-third chapter, by name Śakra.
 
-## Chapter 24: abhimānaparivartaścaturviṃśatitamaḥ
+## Chapter 24: Conceit
 
 The Twenty-Fourth Chapter, on Conceit
 
@@ -1965,7 +1965,7 @@ When this had been said, āyuṣmān Ānanda said this to the Bhagavān: "Is the
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fourth chapter is by name the Chapter on Conceit.
 
-## Chapter 25: śikṣāparivartaḥ pañcaviṃśatitamaḥ
+## Chapter 25: Training
 
 The Twenty-Fifth Chapter, on Training
 
@@ -2011,7 +2011,7 @@ Subhūti said: "Is even the accomplishment of a śrāvaka, then, Bhagavān, trai
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-fifth chapter, by name the Chapter on Training.
 
-## Chapter 26: māyopamaparivartaḥ ṣaḍviṃśatitamaḥ
+## Chapter 26: Like an Illusion
 
 The Twenty-Sixth Chapter, Like an Illusion
 
@@ -2059,7 +2059,7 @@ Subhūti said: "As I understand the meaning of what has been spoken by the Bhaga
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, this is the twenty-sixth chapter, by name "Like an Illusion".
 
-## Chapter 27: sāraparivartaḥ saptaviṃśatitamaḥ
+## Chapter 27: The Essence
 
 The Twenty-Seventh Chapter, on the Essence
 
@@ -2117,7 +2117,7 @@ This, Kauśika, is called the foremost of all those dwellings; it is called the 
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-seventh chapter, by name the Chapter on the Essence.
 
-## Chapter 28: avakīrṇakusumaparivarto 'ṣṭāviṃśatitamaḥ
+## Chapter 28: Scattered Flowers
 
 The Twenty-Eighth Chapter: Scattered Flowers
 
@@ -2209,7 +2209,7 @@ Subhūti said: "Is it only one wicked Māra, Bhagavān, who is pierced by the da
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-eighth chapter, named Scattered Flowers.
 
-## Chapter 29: anugamaparivarta ekonatriṃśattamaḥ
+## Chapter 29: Following
 
 The Twenty-Ninth Chapter, on Following
 
@@ -2241,7 +2241,7 @@ When, Subhūti, this bodhisattva, this mahāsattva, follows, investigates, enter
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the twenty-ninth chapter is entitled Following.
 
-## Chapter 30: sadāpraruditaparivartastriṃśattamaḥ
+## Chapter 30: Sadāprarudita
 
 The Thirtieth Chapter: Sadāprarudita
 
@@ -2391,7 +2391,7 @@ Therefore I ask you, kulaputra: from where did those Tathāgatas come, and where
 
 In the ārya prajñāpāramitā in Eight Thousand Lines, the thirtieth chapter, named the Chapter on Sadāprarudita.
 
-## Chapter 31: dharmodgataparivarta ekatriṃśattamaḥ
+## Chapter 31: Dharmodgata
 
 The Thirty-First Chapter, on Dharmodgata
 
@@ -2469,7 +2469,7 @@ And there arose the samādhi named Vajropama, and the samādhi named Indivisibil
 
 The thirty-first chapter, named Dharmodgata, in the ārya prajñāpāramitā in Eight Thousand Lines.
 
-## Chapter 32: parīndanāparivarto dvātriṃśattamaḥ
+## Chapter 32: Entrustment
 
 The Thirty-Second Chapter on Entrustment
 
