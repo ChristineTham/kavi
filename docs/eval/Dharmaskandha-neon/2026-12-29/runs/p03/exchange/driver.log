@@ -1,0 +1,48 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/sections/p03.md
+stage 1: 85 block(s) [0.1…78.9]
+   call 001 stage1: answered after 324 s, 36027 characters
+stage 2: 73 unit(s) [0.1…17.2]
+   call 002 stage2: answered after 320 s, 73681 characters
+stage 2: 57 unit(s) [17.3…25.6]
+   call 003 stage2: answered after 506 s, 68744 characters
+stage 2: 66 unit(s) [26.1…44.2]
+   call 004 stage2: answered after 413 s, 70344 characters
+stage 2: 63 unit(s) [45.1…69.7]
+   call 005 stage2: answered after 347 s, 73155 characters
+stage 2: 58 unit(s) [69.8…78.9]
+   call 006 stage2: answered after 233 s, 56623 characters
+stage 2: 3 compound gloss(es) asked again
+   call 007 stage2 (compound glosses): answered after 54 s, 164 characters
+stage 3: the free translation's own words for 91 sentence(s) [0.1…19.10]
+   call 008 stage3.copy: answered after 111 s, 10408 characters
+stage 3: the free translation's own words for 96 sentence(s) [20.1…0.6]
+   call 009 stage3.copy: answered after 84 s, 11131 characters
+stage 3: the free translation's own words for 75 sentence(s) [39.1…69.10]
+   call 010 stage3.copy: answered after 116 s, 10153 characters
+stage 3: the free translation's own words for 55 sentence(s) [70.1…78.9]
+   call 011 stage3.copy: answered after 56 s, 5780 characters
+stage 3: edit pass 1, 88 sentence(s) [0.1…19.10]
+   call 012 stage3: answered after 173 s, 289 characters
+stage 3: edit pass 1, 93 sentence(s) [20.1…0.6]
+   call 013 stage3: answered after 150 s, 1294 characters
+stage 3: edit pass 1, 75 sentence(s) [39.1…69.10]
+   call 014 stage3: answered after 225 s, 780 characters
+stage 3: edit pass 1, 55 sentence(s) [70.1…78.9]
+   call 015 stage3: answered after 125 s, 14 characters
+   call 016 stage3.judge: answered after 82 s, 188 characters
+stage 3: edit pass 2, 9 sentence(s) [0.1…19.10]
+   call 017 stage3: answered after 67 s, 14 characters
+stage 3: edit pass 2, 5 sentence(s) [20.1…0.6]
+   call 018 stage3: answered after 69 s, 14 characters
+stage 3: edit pass 2, 15 sentence(s) [39.1…69.10]
+   call 019 stage3: answered after 130 s, 328 characters
+stage 3: edit pass 2, 3 sentence(s) [70.1…78.9]
+   call 020 stage3: answered after 83 s, 14 characters
+   call 021 stage3.judge: answered after 39 s, 27 characters
+stage 3: edit pass 3, 9 sentence(s) [0.1…19.10]
+stage 3: edit pass 3, 5 sentence(s) [20.1…0.6]
+stage 3: edit pass 3, 15 sentence(s) [39.1…69.10]
+   call 022 stage3: answered after 139 s, 14 characters
+stage 3: edit pass 3, 3 sentence(s) [70.1…78.9]
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/runs/p03/run/out.md
+   318 segments, 22 model calls, 3858s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/runs/p03/run

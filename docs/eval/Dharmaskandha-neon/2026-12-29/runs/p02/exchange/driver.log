@@ -1,0 +1,37 @@
+== /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/sections/p02.md
+stage 1: 100 block(s) [0.1…95.6]
+   call 001 stage1: answered after 363 s, 30579 characters
+stage 2: 99 unit(s) [0.1…29.3]
+   call 002 stage2: answered after 449 s, 72710 characters
+stage 2: 70 unit(s) [29.4…52.3]
+   call 003 stage2: answered after 324 s, 70464 characters
+stage 2: 74 unit(s) [53.1…73.1]
+   call 004 stage2: answered after 399 s, 71983 characters
+stage 2: 115 unit(s) [73.2…95.1]
+   call 005 stage2: answered after 385 s, 76658 characters
+stage 2: 5 unit(s) [95.2…95.6]
+   call 006 stage2: answered after 100 s, 4539 characters
+stage 2: 8 compound gloss(es) asked again
+   call 007 stage2 (compound glosses): answered after 65 s, 450 characters
+stage 3: the free translation's own words for 169 sentence(s) [0.1…52.3]
+   call 008 stage3.copy: answered after 113 s, 15684 characters
+stage 3: the free translation's own words for 173 sentence(s) [53.1…88.3]
+   call 009 stage3.copy: answered after 106 s, 14720 characters
+stage 3: the free translation's own words for 21 sentence(s) [89.1…95.6]
+   call 010 stage3.copy: answered after 68 s, 1878 characters
+stage 3: edit pass 1, 159 sentence(s) [0.1…52.3]
+   call 011 stage3: answered after 235 s, 4933 characters
+stage 3: edit pass 1, 172 sentence(s) [53.1…88.3]
+   call 012 stage3: answered after 230 s, 1132 characters
+stage 3: edit pass 1, 21 sentence(s) [89.1…95.6]
+   call 013 stage3: answered after 124 s, 280 characters
+   call 014 stage3.judge: answered after 157 s, 374 characters
+stage 3: edit pass 2, 11 sentence(s) [0.1…52.3]
+   call 015 stage3: answered after 166 s, 242 characters
+stage 3: edit pass 2, 4 sentence(s) [53.1…88.3]
+   call 016 stage3: answered after 112 s, 14 characters
+stage 3: edit pass 2, 3 sentence(s) [89.1…95.6]
+   call 017 stage3: answered after 78 s, 14 characters
+   call 018 stage3.judge: answered after 119 s, 26 characters
+   -> /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/runs/p02/run/out.md
+   363 segments, 18 model calls, 3605s; the run's files: /Users/christie/Repositories/Pali/kavi/docs/eval/Dharmaskandha-neon/2026-12-29/runs/p02/run

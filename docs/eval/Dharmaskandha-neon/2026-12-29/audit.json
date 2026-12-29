@@ -1,0 +1,227 @@
+{
+  "totals": {
+    "parts": 4,
+    "expected_paragraphs": 356,
+    "merged_english_paragraphs": 356,
+    "merged_interlinear_paragraphs": 356,
+    "merged_interlinear_sentences": 1295,
+    "merged_interlinear_tokens": 10201,
+    "l2_unknown_tokens": 106,
+    "calls": 87,
+    "seconds": 15559.3,
+    "prompt_tokens": 3349697,
+    "output_tokens": 391969,
+    "total_tokens": 3741666,
+    "stage_calls": {
+      "stage1": 4,
+      "stage2": 24,
+      "stage3.copy": 15,
+      "stage3": 36,
+      "stage3.judge": 8
+    },
+    "stage2_summary": {
+      "units": 1317,
+      "words_unanswered": 0,
+      "compound_reasked": 26,
+      "compound_changed": 4,
+      "parse_overrides": 1670
+    },
+    "stage3_summary": {
+      "units": 1317,
+      "unchanged": 1277,
+      "edited": 35,
+      "written_new": 5,
+      "glosses_stood_in": 0,
+      "edit_passes": 11,
+      "edits_proposed": 71,
+      "edits_applied": 71,
+      "grounded_grammar": 7,
+      "grounded_meaning": 59,
+      "edits_refused": 0,
+      "judge_calls": 8,
+      "kept": 40,
+      "put_back": 24,
+      "problems_start": 126,
+      "problems_end": 98,
+      "converged_parts": 4,
+      "warnings": 429
+    }
+  },
+  "parity": [
+    {
+      "id": "p01",
+      "expected_paras": 93,
+      "eng_paras": 93,
+      "inter_paras": 93,
+      "inter_sents": 363
+    },
+    {
+      "id": "p02",
+      "expected_paras": 95,
+      "eng_paras": 95,
+      "inter_paras": 95,
+      "inter_sents": 358
+    },
+    {
+      "id": "p03",
+      "expected_paras": 78,
+      "eng_paras": 78,
+      "inter_paras": 78,
+      "inter_sents": 311
+    },
+    {
+      "id": "p04",
+      "expected_paras": 90,
+      "eng_paras": 90,
+      "inter_paras": 90,
+      "inter_sents": 263
+    }
+  ],
+  "grouped_interlinear_paragraphs": [],
+  "eng_finding_counts": {
+    "outflows": 2,
+    "becoming_rebirth": 2,
+    "vocative_in_nom": 1,
+    "lower_after_punct": 6
+  },
+  "eng_findings_sample": {
+    "outflows": [
+      [
+        351,
+        "outflows",
+        "or the exhaustion of the outflows. When teachings have thus bee"
+      ],
+      [
+        353,
+        "outflows",
+        "or the exhaustion of the outflows. When teachings have thus bee"
+      ]
+    ],
+    "becoming_rebirth": [
+      [
+        573,
+        "becoming",
+        "e who holds false dṛṣṭi, becoming delighted. Endowed with these"
+      ],
+      [
+        581,
+        "becoming",
+        "ne who holds right view, becoming delighted. Endowed with these"
+      ]
+    ],
+    "vocative_in_nom": [
+      [
+        29,
+        "A bhikṣavo",
+        "ess and lack of scruple. A bhikṣavo, bhikṣus, who is shameless an"
+      ]
+    ],
+    "lower_after_punct": [
+      [
+        35,
+        ". for",
+        "and originate from avidyā. for, bhikṣus, one who has fallen "
+      ],
+      [
+        355,
+        "? tṛṣṇā",
+        "nd what is its provenance? tṛṣṇā, bhikṣus, has vedanā as its s"
+      ],
+      [
+        355,
+        "? vedanā",
+        "nd what is its provenance? vedanā, bhikṣus, has sparśa as its s"
+      ],
+      [
+        355,
+        "? sparśa",
+        "nd what is its provenance? sparśa, bhikṣus, has ṣaḍāyatana as i"
+      ],
+      [
+        415,
+        ". \"upādāna",
+        " of upādāna, namely tṛṣṇā. \"upādāna has tṛṣṇā as pratyaya\" thus, "
+      ],
+      [
+        745,
+        ". saṃskāras",
+        "... saṃskāras dissociated from the mind — t"
+      ]
+    ]
+  },
+  "first_use_total": 184,
+  "first_use_unique": 83,
+  "first_use_duplicates": 56,
+  "interlinear": {
+    "l2_l3_mismatch": 0,
+    "l2_l3_samples": [],
+    "bhaga_yusmad": 1,
+    "l3_leaks": 6,
+    "l3_leak_samples": [
+      [
+        "110.1",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ],
+      [
+        "110.2",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ],
+      [
+        "110.6",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ],
+      [
+        "110.10",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ],
+      [
+        "111.1",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ],
+      [
+        "111.2",
+        "˚",
+        "i), lit. householder, in ˚tiratna, as one of the 7 "
+      ]
+    ],
+    "l3_avoid": {
+      "clinging": 10,
+      "outflows": 2
+    }
+  },
+  "parts": [
+    {
+      "id": "p01",
+      "words": 2406,
+      "paras": 93,
+      "calls": 21,
+      "seconds": 3704.1
+    },
+    {
+      "id": "p02",
+      "words": 2307,
+      "paras": 95,
+      "calls": 18,
+      "seconds": 3605.3
+    },
+    {
+      "id": "p03",
+      "words": 2486,
+      "paras": 78,
+      "calls": 25,
+      "seconds": 3858.3
+    },
+    {
+      "id": "p04",
+      "words": 2359,
+      "paras": 90,
+      "calls": 23,
+      "seconds": 4391.6
+    }
+  ]
+}

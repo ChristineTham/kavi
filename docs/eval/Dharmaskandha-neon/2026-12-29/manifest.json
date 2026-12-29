@@ -1,0 +1,92 @@
+{
+  "text": "Dharmaskandha",
+  "source": "/Users/christie/Repositories/Sanskrit/gretil/texts/religious-literature/buddhist/d/Dharmaskandha.md",
+  "gretil_id": "sa_dharmaskandha",
+  "edition": "Siglinde Dietz (1984) + Kazunobu Matsuda (1986), via gretil:sa_dharmaskandha",
+  "date": "2026-12-29",
+  "cleanup": {
+    "stripped_editorial_restoration_asterisks": true,
+    "stripped_escaped_virama_asterisks": true,
+    "converted_dandas_slash_to_pipe": true,
+    "converted_lacuna_markers_to_ellipsis": true,
+    "converted_leading_fragment_hyphens_to_ellipsis": true,
+    "stripped_stray_line_number_5": true,
+    "converted_numbered_section_headers_to_h2": true
+  },
+  "total_parts": 4,
+  "total_paragraphs": 356,
+  "total_words": 9558,
+  "parts": [
+    {
+      "id": "p01",
+      "title": "Part 1: Sections 1–6 (avidyāpratyayāḥ saṃskārāḥ – nāmarūpapratyayaḥ sparśaḥ)",
+      "sections": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "paragraphs": 93,
+      "words": 2406,
+      "input": "docs/eval/Dharmaskandha-neon/2026-12-29/sections/p01.md",
+      "run_dir": "docs/eval/Dharmaskandha-neon/2026-12-29/runs/p01",
+      "status": "done",
+      "calls": 20,
+      "seconds": 3704.1
+    },
+    {
+      "id": "p02",
+      "title": "Part 2: Sections 7–10 (ṣaḍāyatanapratyayaḥ sparśaḥ – tṛṣṇāpratyayam upādānam)",
+      "sections": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "paragraphs": 95,
+      "words": 2307,
+      "input": "docs/eval/Dharmaskandha-neon/2026-12-29/sections/p02.md",
+      "run_dir": "docs/eval/Dharmaskandha-neon/2026-12-29/runs/p02",
+      "status": "done",
+      "calls": 18,
+      "seconds": 3605.3
+    },
+    {
+      "id": "p03",
+      "title": "Part 3: Sections 11–16 (upādānapratyayo bhavaḥ – upāsakaḥ)",
+      "sections": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "paragraphs": 78,
+      "words": 2486,
+      "input": "docs/eval/Dharmaskandha-neon/2026-12-29/sections/p03.md",
+      "run_dir": "docs/eval/Dharmaskandha-neon/2026-12-29/runs/p03",
+      "status": "done",
+      "calls": 22,
+      "seconds": 3858.3
+    },
+    {
+      "id": "p04",
+      "title": "Part 4: Sections 17–19+ (pañcopāsakasya śikṣāpadāni – maitrī, karuṇā, muditā, upekṣā)",
+      "sections": [
+        17,
+        18,
+        19
+      ],
+      "paragraphs": 90,
+      "words": 2359,
+      "input": "docs/eval/Dharmaskandha-neon/2026-12-29/sections/p04.md",
+      "run_dir": "docs/eval/Dharmaskandha-neon/2026-12-29/runs/p04",
+      "status": "done",
+      "calls": 22,
+      "seconds": 4391.6
+    }
+  ]
+}
