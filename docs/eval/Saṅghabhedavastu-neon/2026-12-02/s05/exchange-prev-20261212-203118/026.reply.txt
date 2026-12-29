@@ -1,0 +1,25 @@
+{
+  "edits": [
+    {
+      "n": "42.3",
+      "word": "bhāṣe",
+      "issue": "grammar",
+      "fault": "present tense 1st person singular ('I speak'): the translation uses past tense 'did not speak'",
+      "sentence": "Foreseeing vexation, I do not speak widely"
+    },
+    {
+      "n": "48.1",
+      "word": "mārge",
+      "issue": "meaning",
+      "fault": "glossary rule (mārga -> path) and analysis ('on the path'): the translation renders mārge as 'road' in both occurrences",
+      "sentence": "At that time indeed, Upagu the Ājīvika was travelling along that very path. Upagu the Ājīvika saw Bhagavān travelling on the path. And having seen him, he spoke thus: \"Bright are your faculties, āyuṣman Gautama; thoroughly pure is the colour of your face, and clear is the colour of your complexion. Who is your Śāstṛ, āyuṣman Gautama? Or in whose name have you gone forth? Or whose Dharma do you approve?\" Then Bhagavān at that time speaks verses."
+    },
+    {
+      "n": "53.1",
+      "word": "vadasi",
+      "issue": "meaning",
+      "fault": "placeholder %%0%% before 'vadasi' was dropped; Rule 7 requires reproducing every placeholder marker in the same position",
+      "sentence": "\"Jina, āyuṣman Gautama, %%0%% you say?\" \"Those like me are indeed to be known as Jinas, who have attained the destruction of defilements"
+    }
+  ]
+}

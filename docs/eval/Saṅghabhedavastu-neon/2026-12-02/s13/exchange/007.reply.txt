@@ -1,0 +1,587 @@
+{
+  "units": [
+    {
+      "n": "48.1",
+      "words": [
+        {"n": 1, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "says"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "bho", "form": "indeclinable", "parse": 1, "gloss": "bho"},
+        {"n": 4, "word": "mahātmann", "form": "masculine, vocative, singular, compound of mahā + tman", "parse": 1, "gloss": "one of great spirit"},
+        {"n": 5, "word": "ete", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "these"},
+        {"n": 6, "word": "manuṣyāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "humans"},
+        {"n": 7, "word": "kṛṣṇaśirasaḥ", "form": "masculine, nominative, plural, compound of kṛṣṇa + śiras", "parse": 0, "gloss": "having black heads"},
+        {"n": 8, "word": "akṛtajñāḥ", "form": "masculine, nominative, plural, compound of na + kṛta + jña", "parse": 1, "gloss": "not knowing favours done"},
+        {"n": 9, "word": "bhavanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "are"},
+        {"n": 10, "word": "pātayā", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "throw down"},
+        {"n": 11, "word": "enaṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "him"},
+        {"n": 12, "word": "bhakṣayitvā", "form": "absolutive", "parse": 1, "gloss": "having eaten"},
+        {"n": 13, "word": "gacchāmi", "form": "singular, present, 1st person", "parse": 1, "gloss": "I go"},
+        {"n": 14, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 15, "word": "prāyaḥ", "form": "indeclinable", "parse": 5, "gloss": "for the most part"},
+        {"n": 16, "word": "śaraṇāgatavatsalā", "form": "masculine, nominative, plural, compound of śaraṇāgata + vatsala", "parse": 2, "gloss": "affectionate to those come for refuge"},
+        {"n": 17, "word": "anya", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 0, "gloss": "other"},
+        {"n": 18, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 19, "word": "manuṣyāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "humans"},
+        {"n": 20, "word": "prāgeva", "form": "indeclinable", "parse": 0, "gloss": "how much more"},
+        {"n": 21, "word": "bodhisatvāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "bodhisattvas"},
+        {"n": 22, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 23, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "says"},
+        {"n": 24, "word": "mamāyaṃ", "form": "sandhi of mama (pronoun, 1st person, genitive, singular) + ayam (pronoun, 3rd person, masculine, nominative, singular)", "parse": 0, "gloss": "this one to me"},
+        {"n": 25, "word": "śaraṇāgataḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "come for refuge"},
+        {"n": 26, "word": "nāham", "form": "sandhi of na (indeclinable) + aham (pronoun, 1st person, masculine, nominative, singular)", "parse": 0, "gloss": "not I"},
+        {"n": 27, "word": "etaṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "him"},
+        {"n": 28, "word": "pātayāmi", "form": "singular, present, 1st person", "parse": 1, "gloss": "I throw down"},
+        {"n": 29, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 30, "word": "tathāpy", "form": "indeclinable", "parse": 0, "gloss": "even so"},
+        {"n": 31, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 32, "word": "vyāghraḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "tiger"},
+        {"n": 33, "word": "māṃsaśoṇitā", "form": "compound stem of māṃsa + śoṇita", "parse": 0, "gloss": "of flesh and blood"},
+        {"n": 34, "word": "abhilāṣī", "form": "masculine, nominative, singular", "parse": 1, "gloss": "desirous"},
+        {"n": 35, "word": "tiṣṭhaty", "form": "singular, present, 3rd person", "parse": 1, "gloss": "stays"},
+        {"n": 36, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 37, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 38, "word": "tasmād", "form": "indeclinable", "parse": 1, "gloss": "from there"},
+        {"n": 39, "word": "viprakrāmati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "departs"},
+        {"n": 40, "word": "atha", "form": "indeclinable", "parse": 1, "gloss": "then"},
+        {"n": 41, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 42, "word": "ṛkṣas", "form": "masculine, nominative, singular", "parse": 1, "gloss": "bear"},
+        {"n": 43, "word": "taṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "that"},
+        {"n": 44, "word": "puruṣam", "form": "masculine, accusative, singular", "parse": 1, "gloss": "man"},
+        {"n": 45, "word": "āha", "form": "singular, perfect, 3rd person", "parse": 1, "gloss": "said"},
+        {"n": 46, "word": "śrānto", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "tired"},
+        {"n": 47, "word": "ahaṃ", "form": "pronoun, 1st person, masculine, nominative, singular", "parse": 1, "gloss": "I"},
+        {"n": 48, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 49, "word": "tāvat", "form": "indeclinable", "parse": 1, "gloss": "meanwhile"},
+        {"n": 50, "word": "tiṣṭha", "form": "singular, imperative, 2nd person", "parse": 1, "gloss": "stay"},
+        {"n": 51, "word": "ahaṃ", "form": "pronoun, 1st person, masculine, nominative, singular", "parse": 1, "gloss": "I"},
+        {"n": 52, "word": "viśramāmi", "form": "singular, present, 1st person", "parse": 0, "gloss": "I rest"},
+        {"n": 53, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 54, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 55, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of him"},
+        {"n": 56, "word": "utsaṅganiṣaṇṇaḥ", "form": "masculine, nominative, singular, past participle, compound of utsaṅga + niṣaṇṇa", "parse": 1, "gloss": "seated in the lap"},
+        {"n": 57, "word": "śramakheditapariṣrāntaś", "form": "masculine, nominative, singular, past participle, compound of śrama + khedita + pariśrānta", "parse": 0, "gloss": "wearied by exertion and exhausted"},
+        {"n": 58, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 59, "word": "middham", "form": "neuter, accusative, singular", "parse": 2, "gloss": "sleep"},
+        {"n": 60, "word": "avakrāntaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "entered"},
+        {"n": 61, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 62, "word": "vyāhgraḥ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "tiger"},
+        {"n": 63, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "says"},
+        {"n": 64, "word": "bhoḥ", "form": "indeclinable", "parse": 1, "gloss": "bhoḥ"},
+        {"n": 65, "word": "puruṣa", "form": "masculine, vocative, singular", "parse": 2, "gloss": "puruṣa"},
+        {"n": 66, "word": "kiyantaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "how much"},
+        {"n": 67, "word": "kālaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "time"},
+        {"n": 68, "word": "tvayātra", "form": "sandhi of tvayā (pronoun, 2nd person, masculine, instrumental, singular) + atra (indeclinable)", "parse": 0, "gloss": "by you here"},
+        {"n": 69, "word": "sthātavyaṃ", "form": "neuter, nominative, singular, affix tavya", "parse": 1, "gloss": "to be stayed"}
+      ]
+    },
+    {
+      "n": "48.2",
+      "words": [
+        {"n": 1, "word": "pātayā", "form": "singular, imperative, 2nd person", "parse": 0, "gloss": "throw down"},
+        {"n": 2, "word": "enaṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "him"},
+        {"n": 3, "word": "bhakṣayitvā", "form": "absolutive", "parse": 1, "gloss": "having eaten"},
+        {"n": 4, "word": "gamiṣyāmi", "form": "singular, future, 1st person", "parse": 1, "gloss": "I will go"},
+        {"n": 5, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 6, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 7, "word": "nirghṛṇahṛdayaḥ", "form": "masculine, nominative, singular, compound of nirghṛṇa + hṛdaya", "parse": 1, "gloss": "having a merciless heart"},
+        {"n": 8, "word": "pāpakarmā", "form": "masculine, nominative, singular, compound of pāpa + karman", "parse": 1, "gloss": "doer of evil action"},
+        {"n": 9, "word": "tyaktaparalokaḥ", "form": "masculine, nominative, singular, compound of tyakta + para + loka", "parse": 1, "gloss": "having abandoned the next world"},
+        {"n": 10, "word": "saṃlakṣayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "reflects"},
+        {"n": 11, "word": "śobhanam", "form": "neuter, accusative, singular", "parse": 3, "gloss": "well"},
+        {"n": 12, "word": "eṣa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this one"},
+        {"n": 13, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "says"}
+      ]
+    },
+    {
+      "n": "49.1",
+      "words": [
+        {"n": 1, "word": "kiyantaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "how much"},
+        {"n": 2, "word": "kālaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "time"},
+        {"n": 3, "word": "mayā", "form": "pronoun, 1st person, masculine, instrumental, singular", "parse": 1, "gloss": "by me"},
+        {"n": 4, "word": "atra", "form": "indeclinable", "parse": 1, "gloss": "here"},
+        {"n": 5, "word": "sthātavyaṃ", "form": "neuter, nominative, singular, affix tavya", "parse": 1, "gloss": "to be stayed"}
+      ]
+    },
+    {
+      "n": "49.2",
+      "words": [
+        {"n": 1, "word": "pātayāmi", "form": "singular, present, 1st person", "parse": 1, "gloss": "I throw down"},
+        {"n": 2, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 3, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 4, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by him"},
+        {"n": 5, "word": "pātitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "thrown down"},
+        {"n": 6, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by that"},
+        {"n": 7, "word": "mahātmanā", "form": "masculine, instrumental, singular, compound of mahā + tman", "parse": 1, "gloss": "by the one of great spirit"},
+        {"n": 8, "word": "patatā", "form": "masculine, instrumental, singular, affix at", "parse": 1, "gloss": "falling"},
+        {"n": 9, "word": "abhihitaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "uttered"},
+        {"n": 10, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 11, "word": "nai", "form": "syllable", "parse": 0, "gloss": "nai"},
+        {"n": 12, "word": "vā", "form": "syllable", "parse": 0, "gloss": "vā"},
+        {"n": 13, "word": "te", "form": "syllable", "parse": 0, "gloss": "te"},
+        {"n": 14, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 15, "word": "kiṃ", "form": "syllable", "parse": 0, "gloss": "kiṃ"},
+        {"n": 16, "word": "cit", "form": "syllable", "parse": 0, "gloss": "cit"},
+        {"n": 17, "word": "dus", "form": "syllable", "parse": 0, "gloss": "dus"},
+        {"n": 18, "word": "se", "form": "syllable", "parse": 0, "gloss": "se"},
+        {"n": 19, "word": "mi", "form": "syllable", "parse": 0, "gloss": "mi"},
+        {"n": 20, "word": "ity", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 21, "word": "uktvā", "form": "absolutive", "parse": 2, "gloss": "having spoken"},
+        {"n": 22, "word": "patitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "fell"},
+        {"n": 23, "word": "vyāghreṇa", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the tiger"},
+        {"n": 24, "word": "anayena", "form": "masculine, instrumental, singular, compound of na + naya", "parse": 1, "gloss": "through ill fortune"},
+        {"n": 25, "word": "vyasanam", "form": "neuter, accusative, singular", "parse": 2, "gloss": "calamity"},
+        {"n": 26, "word": "āpāditaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "made to undergo"},
+        {"n": 27, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 28, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of him"},
+        {"n": 29, "word": "saṃdhāya", "form": "absolutive", "parse": 1, "gloss": "cryptically"},
+        {"n": 30, "word": "bhāṣitaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "utterance"},
+        {"n": 31, "word": "śrutvā", "form": "absolutive", "parse": 1, "gloss": "having heard"},
+        {"n": 32, "word": "saṃlakṣayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "reflects"},
+        {"n": 33, "word": "mamāyaṃ", "form": "sandhi of mama (pronoun, 1st person, genitive, singular) + ayam (pronoun, 3rd person, masculine, nominative, singular)", "parse": 0, "gloss": "this one with me"},
+        {"n": 34, "word": "kenacit", "form": "pronoun, 3rd person, neuter, instrumental, singular", "parse": 2, "gloss": "with something"},
+        {"n": 35, "word": "saṃvibhāgaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "sharing"},
+        {"n": 36, "word": "kartukāmaḥ", "form": "masculine, nominative, singular, compound of kartu + kāma", "parse": 1, "gloss": "desirous to make"},
+        {"n": 37, "word": "yenaivaṃ", "form": "sandhi of yena (indeclinable) + evam (indeclinable)", "parse": 0, "gloss": "whereby thus"},
+        {"n": 38, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "speaks"},
+        {"n": 39, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 40, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of him"},
+        {"n": 41, "word": "tṛṣṇāndhasya", "form": "masculine, genitive, singular, compound of tṛṣṇā + andha", "parse": 2, "gloss": "of the one blind with craving"},
+        {"n": 42, "word": "pralāpo", "form": "masculine, nominative, singular", "parse": 1, "gloss": "raving"},
+        {"n": 43, "word": "lagnaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "took hold"},
+        {"n": 44, "word": "kṣiptacittas", "form": "masculine, nominative, singular, compound of kṣipta + citta", "parse": 1, "gloss": "distracted in mind"},
+        {"n": 45, "word": "tena", "form": "indeclinable", "parse": 7, "gloss": "here"},
+        {"n": 46, "word": "tenānvāhiṇḍann", "form": "sandhi of tena (indeclinable) + anvāhiṇḍat (masculine, nominative, singular, present participle)", "parse": 0, "gloss": "there wandering about"},
+        {"n": 47, "word": "evam", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 48, "word": "āha", "form": "singular, perfect, 3rd person", "parse": 1, "gloss": "said"},
+        {"n": 49, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 50, "word": "nai", "form": "syllable", "parse": 0, "gloss": "nai"},
+        {"n": 51, "word": "vā", "form": "syllable", "parse": 0, "gloss": "vā"},
+        {"n": 52, "word": "te", "form": "syllable", "parse": 0, "gloss": "te"},
+        {"n": 53, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 54, "word": "kiṃ", "form": "syllable", "parse": 0, "gloss": "kiṃ"},
+        {"n": 55, "word": "cit", "form": "syllable", "parse": 0, "gloss": "cit"},
+        {"n": 56, "word": "dus", "form": "syllable", "parse": 0, "gloss": "dus"},
+        {"n": 57, "word": "se", "form": "syllable", "parse": 0, "gloss": "se"},
+        {"n": 58, "word": "mi", "form": "syllable", "parse": 0, "gloss": "mi"},
+        {"n": 59, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 60, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 61, "word": "jñātibhir", "form": "masculine, instrumental, plural", "parse": 1, "gloss": "by kinsmen"},
+        {"n": 62, "word": "gṛhaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "home"},
+        {"n": 63, "word": "nītaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "brought"},
+        {"n": 64, "word": "pralapaty", "form": "singular, present, 3rd person", "parse": 1, "gloss": "raves"},
+        {"n": 65, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 66, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 67, "word": "santiṣṭhate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "ceases"},
+        {"n": 68, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 69, "word": "vidyāmantradhāriṇo", "form": "masculine, accusative, plural, compound of vidyā + mantra + dhārin", "parse": 4, "gloss": "bearers of knowledge and incantation"},
+        {"n": 70, "word": "bhūtacikitsakān", "form": "masculine, accusative, plural, compound of bhūta + cikitsaka", "parse": 1, "gloss": "physicians of spirits"},
+        {"n": 71, "word": "anyāṃś", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "other"},
+        {"n": 72, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 73, "word": "śramaṇabrāhmaṇān", "form": "masculine, accusative, plural, compound of śramaṇa + brāhmaṇa", "parse": 1, "gloss": "religious practitioners"},
+        {"n": 74, "word": "suhṛtsambandhibāndhavān", "form": "masculine, accusative, plural, compound of suhṛd + sambandhi + bāndhava", "parse": 1, "gloss": "friends, relations, and kinsmen"},
+        {"n": 75, "word": "pṛcchati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "asks"},
+        {"n": 76, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "they"},
+        {"n": 77, "word": "bahudhā", "form": "indeclinable", "parse": 1, "gloss": "in many ways"},
+        {"n": 78, "word": "kathayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "speak"},
+        {"n": 79, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 80, "word": "kaścit", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "anyone"},
+        {"n": 81, "word": "cikitsāṃ", "form": "feminine, accusative, singular", "parse": 1, "gloss": "treatment"},
+        {"n": 82, "word": "karoti", "form": "singular, present, 3rd person", "parse": 1, "gloss": "performs"}
+      ]
+    },
+    {
+      "n": "50.1",
+      "words": [
+        {"n": 1, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "at that"},
+        {"n": 2, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "samayena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "at the time"},
+        {"n": 4, "word": "vārāṇasyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in Vārāṇasī"},
+        {"n": 5, "word": "nātidūre", "form": "neuter, locative, singular", "parse": 2, "gloss": "not far"},
+        {"n": 6, "word": "āśramapade", "form": "neuter, locative, singular, compound of āśrama + pada", "parse": 1, "gloss": "in a hermitage site"},
+        {"n": 7, "word": "vividhataruṣaṇḍamaṇḍite", "form": "neuter, locative, singular, past participle, compound of vividha + taru + ṣaṇḍa + maṇḍita", "parse": 2, "gloss": "adorned with groves of various trees"},
+        {"n": 8, "word": "puṣpaphalasalilasaṃpanne", "form": "neuter, locative, singular, past participle, compound of puṣpa + phala + salila + saṃpanna", "parse": 2, "gloss": "endowed with flowers, fruit, and water"},
+        {"n": 9, "word": "anekavihaganikūjite", "form": "neuter, locative, singular, past participle, compound of na + eka + vihaga + nikūjita", "parse": 2, "gloss": "resounding with many birds"},
+        {"n": 10, "word": "ṛṣiḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "seer"},
+        {"n": 11, "word": "paṃcā", "form": "compound stem (numeral)", "parse": 0, "gloss": "five"},
+        {"n": 12, "word": "abhijñaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "possessing higher knowledges"},
+        {"n": 13, "word": "prativasati", "form": "singular, present, 3rd person", "parse": 2, "gloss": "dwells"},
+        {"n": 14, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of that"},
+        {"n": 15, "word": "puruṣasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the man"},
+        {"n": 16, "word": "jñātayas", "form": "masculine, nominative, plural", "parse": 1, "gloss": "kinsmen"},
+        {"n": 17, "word": "taṃ", "form": "pronoun, 3rd person, masculine, accusative, singular", "parse": 1, "gloss": "that"},
+        {"n": 18, "word": "puruṣan", "form": "masculine, accusative, singular", "parse": 0, "gloss": "man"},
+        {"n": 19, "word": "ādāya", "form": "absolutive", "parse": 1, "gloss": "having taken"},
+        {"n": 20, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of that"},
+        {"n": 21, "word": "ṛṣeḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the seer"},
+        {"n": 22, "word": "sakāśaṃ", "form": "masculine, accusative, singular, compound of sa + kāśa", "parse": 1, "gloss": "presence"},
+        {"n": 23, "word": "gatāḥ", "form": "masculine, nominative, plural, past participle", "parse": 1, "gloss": "gone"},
+        {"n": 24, "word": "pādayor", "form": "masculine, locative, dual", "parse": 2, "gloss": "at the two feet"},
+        {"n": 25, "word": "nipatya", "form": "absolutive", "parse": 1, "gloss": "having fallen"},
+        {"n": 26, "word": "kathayanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "say"},
+        {"n": 27, "word": "maharṣe", "form": "masculine, vocative, singular", "parse": 1, "gloss": "maharṣe"},
+        {"n": 28, "word": "ayam", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 29, "word": "asmākaṃ", "form": "pronoun, 1st person, masculine, genitive, plural", "parse": 1, "gloss": "of us"},
+        {"n": 30, "word": "jñātiḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "kinsman"},
+        {"n": 31, "word": "muhur", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 32, "word": "muhur", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 33, "word": "evaṃ", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 34, "word": "pralapati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "raves"},
+        {"n": 35, "word": "kim", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "what"},
+        {"n": 36, "word": "asya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "for him"},
+        {"n": 37, "word": "kartavyam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "to be done"},
+        {"n": 38, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 39, "word": "pāpakārī", "form": "masculine, nominative, singular, compound of pāpa + kārin", "parse": 1, "gloss": "doer of evil"},
+        {"n": 40, "word": "ayaṃ", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 41, "word": "satvaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "being"},
+        {"n": 42, "word": "anena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by this"},
+        {"n": 43, "word": "durātmanā", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "by the one of evil nature"},
+        {"n": 44, "word": "kṛtopakārī", "form": "masculine, nominative, singular, compound of kṛta + upakārin", "parse": 1, "gloss": "who did favours"},
+        {"n": 45, "word": "bodhisatvo", "form": "masculine, nominative, singular", "parse": 1, "gloss": "bodhisattva"},
+        {"n": 46, "word": "vyāghrasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of a tiger"},
+        {"n": 47, "word": "purastāt", "form": "indeclinable", "parse": 1, "gloss": "in front"},
+        {"n": 48, "word": "pātitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "thrown down"},
+        {"n": 49, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by that"},
+        {"n": 50, "word": "mahātmanā", "form": "masculine, instrumental, singular, compound of mahā + tman", "parse": 1, "gloss": "by the one of great spirit"},
+        {"n": 51, "word": "cintitam", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "thought"},
+        {"n": 52, "word": "asmai", "form": "pronoun, 3rd person, masculine, dative, singular", "parse": 1, "gloss": "to him"},
+        {"n": 53, "word": "dharmaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "teaching"},
+        {"n": 54, "word": "deśayāmi", "form": "singular, present, 1st person", "parse": 1, "gloss": "I teach"},
+        {"n": 55, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 56, "word": "so", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 57, "word": "anena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "by this one"},
+        {"n": 58, "word": "pātitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "thrown down"},
+        {"n": 59, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "to him"},
+        {"n": 60, "word": "patato", "form": "masculine, genitive, singular, affix at", "parse": 3, "gloss": "of the falling one"},
+        {"n": 61, "word": "bhrāntasya", "form": "masculine, genitive, singular, past participle", "parse": 1, "gloss": "of the bewildered one"},
+        {"n": 62, "word": "daśānāṃ", "form": "masculine, genitive, plural", "parse": 2, "gloss": "of ten"},
+        {"n": 63, "word": "ślokānām", "form": "masculine, genitive, plural", "parse": 1, "gloss": "of verses"},
+        {"n": 64, "word": "ekaikam", "form": "neuter, nominative, singular", "parse": 1, "gloss": "each single"},
+        {"n": 65, "word": "akṣaraṃ", "form": "neuter, nominative, singular, compound of na + kṣara", "parse": 1, "gloss": "syllable"},
+        {"n": 66, "word": "pratibhātaṃ", "form": "neuter, nominative, singular, past participle", "parse": 4, "gloss": "occurred"},
+        {"n": 67, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 68, "word": "nai", "form": "syllable", "parse": 0, "gloss": "nai"},
+        {"n": 69, "word": "vā", "form": "syllable", "parse": 0, "gloss": "vā"},
+        {"n": 70, "word": "te", "form": "syllable", "parse": 0, "gloss": "te"},
+        {"n": 71, "word": "hā", "form": "syllable", "parse": 0, "gloss": "hā"},
+        {"n": 72, "word": "kiṃ", "form": "syllable", "parse": 0, "gloss": "kiṃ"},
+        {"n": 73, "word": "cit", "form": "syllable", "parse": 0, "gloss": "cit"},
+        {"n": 74, "word": "dus", "form": "syllable", "parse": 0, "gloss": "dus"},
+        {"n": 75, "word": "se", "form": "syllable", "parse": 0, "gloss": "se"},
+        {"n": 76, "word": "mi", "form": "syllable", "parse": 0, "gloss": "mi"},
+        {"n": 77, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 78, "word": "tasya", "form": "pronoun, 3rd person, masculine, genitive, singular", "parse": 1, "gloss": "of that"},
+        {"n": 79, "word": "ṛṣeḥ", "form": "masculine, genitive, singular", "parse": 2, "gloss": "of the seer"},
+        {"n": 80, "word": "śiṣyaḥ", "form": "masculine, nominative, singular", "parse": 2, "gloss": "pupil"},
+        {"n": 81, "word": "kathayati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "says"},
+        {"n": 82, "word": "upādhyāya", "form": "masculine, vocative, singular", "parse": 1, "gloss": "upādhyāya"},
+        {"n": 83, "word": "kathayasva", "form": "singular, imperative, 2nd person, reflexive", "parse": 1, "gloss": "tell"},
+        {"n": 84, "word": "tāvat", "form": "indeclinable", "parse": 1, "gloss": "please"},
+        {"n": 85, "word": "kīdṛśas", "form": "masculine, nominative, plural", "parse": 8, "gloss": "of what kind"},
+        {"n": 86, "word": "te", "form": "pronoun, 3rd person, masculine, nominative, plural", "parse": 1, "gloss": "those"},
+        {"n": 87, "word": "ślokāḥ", "form": "masculine, nominative, plural", "parse": 1, "gloss": "verses"},
+        {"n": 88, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"}
+      ]
+    },
+    {
+      "n": "51.1",
+      "words": [
+        {"n": 1, "word": "sa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 2, "word": "ṛṣir", "form": "masculine, nominative, singular", "parse": 1, "gloss": "seer"},
+        {"n": 3, "word": "anupūrveṇa", "form": "indeclinable", "parse": 1, "gloss": "in order"},
+        {"n": 4, "word": "tān", "form": "pronoun, 3rd person, masculine, accusative, plural", "parse": 1, "gloss": "those"},
+        {"n": 5, "word": "ślokān", "form": "masculine, accusative, plural", "parse": 1, "gloss": "verses"},
+        {"n": 6, "word": "kathayitum", "form": "infinitive", "parse": 1, "gloss": "to recite"},
+        {"n": 7, "word": "ārabdhaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "began"}
+      ]
+    },
+    {
+      "n": "52.1",
+      "words": [
+        {"n": 1, "word": "hā", "form": "indeclinable", "parse": 1, "gloss": "ah"},
+        {"n": 2, "word": "kā", "form": "part of kaṣṭam (neuter, nominative, singular)", "parse": 0, "gloss": "woe"},
+        {"n": 3, "word": "aṣṭaṃ", "form": "part of kaṣṭam (neuter, nominative, singular)", "parse": 0, "gloss": "misery"},
+        {"n": 4, "word": "bata", "form": "indeclinable", "parse": 1, "gloss": "alas"},
+        {"n": 5, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 6, "word": "asmin", "form": "pronoun, 3rd person, masculine, locative, singular", "parse": 1, "gloss": "in this"},
+        {"n": 7, "word": "adharmaḥ", "form": "masculine, nominative, singular, compound of na + dharma", "parse": 1, "gloss": "unrighteousness"},
+        {"n": 8, "word": "khalu", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 9, "word": "dāruṇaḥ", "form": "masculine, nominative, singular", "parse": 3, "gloss": "dreadful"}
+      ]
+    },
+    {
+      "n": "52.2",
+      "words": [
+        {"n": 1, "word": "asaty", "form": "part of asatyeṣu (masculine, locative, plural, compound of na + satya)", "parse": 0, "gloss": "without truth"},
+        {"n": 2, "word": "eṣu", "form": "pronoun, 3rd person, masculine, locative, plural", "parse": 1, "gloss": "among these"},
+        {"n": 3, "word": "manuṣyeṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "among humans"},
+        {"n": 4, "word": "hiṃsā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "harm"},
+        {"n": 5, "word": "mitreṣu", "form": "neuter, locative, plural", "parse": 1, "gloss": "towards friends"},
+        {"n": 6, "word": "vidyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "exists"}
+      ]
+    },
+    {
+      "n": "53.1",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "āsane", "form": "neuter, locative, singular", "parse": 1, "gloss": "in sitting"},
+        {"n": 4, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 5, "word": "śayane", "form": "neuter, locative, singular", "parse": 1, "gloss": "in lying down"},
+        {"n": 6, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 7, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 8, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 9, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 10, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 11, "word": "caṅkrame", "form": "masculine, locative, singular", "parse": 1, "gloss": "in walking"}
+      ]
+    },
+    {
+      "n": "53.2",
+      "words": [
+        {"n": 1, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 2, "word": "kasyāṃcid", "form": "pronoun, 3rd person, feminine, locative, singular", "parse": 1, "gloss": "in any"},
+        {"n": 3, "word": "avasthāyāṃ", "form": "feminine, locative, singular", "parse": 1, "gloss": "in a state"},
+        {"n": 4, "word": "mitradruk", "form": "masculine, nominative, singular, compound of mitra + druh", "parse": 0, "gloss": "betrayer of friends"},
+        {"n": 5, "word": "sukham", "form": "indeclinable", "parse": 4, "gloss": "in happiness"},
+        {"n": 6, "word": "edhate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "prospers"}
+      ]
+    },
+    {
+      "n": "54.1",
+      "words": [
+        {"n": 1, "word": "vāṇī", "form": "feminine, nominative, singular", "parse": 1, "gloss": "speech"},
+        {"n": 2, "word": "te", "form": "pronoun, 2nd person, masculine, dative, singular", "parse": 9, "gloss": "to you"},
+        {"n": 3, "word": "karuṇārttena", "form": "masculine, instrumental, singular, compound of karuṇā + ārta", "parse": 1, "gloss": "by one afflicted with compassion"},
+        {"n": 4, "word": "tatā", "form": "feminine, nominative, singular, past participle", "parse": 3, "gloss": "poured forth"},
+        {"n": 5, "word": "yā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "which"},
+        {"n": 6, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 7, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 8, "word": "bhāṣitā", "form": "feminine, nominative, singular, past participle", "parse": 2, "gloss": "spoken"}
+      ]
+    },
+    {
+      "n": "54.2",
+      "words": [
+        {"n": 1, "word": "sā", "form": "pronoun, 3rd person, feminine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 2, "word": "tvāṃ", "form": "pronoun, 2nd person, masculine, accusative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "dahati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "burns"},
+        {"n": 4, "word": "durbuddhe", "form": "masculine, vocative, singular", "parse": 1, "gloss": "foolish one"},
+        {"n": 5, "word": "khāṇḍavaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "Khāṇḍava"},
+        {"n": 6, "word": "jvalitaṃ", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "blazing"},
+        {"n": 7, "word": "yathā", "form": "indeclinable", "parse": 1, "gloss": "like"}
+      ]
+    },
+    {
+      "n": "55.1",
+      "words": [
+        {"n": 1, "word": "tena", "form": "pronoun, 3rd person, neuter, instrumental, singular", "parse": 2, "gloss": "therefore"},
+        {"n": 2, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 3, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 4, "word": "pare", "form": "pronoun, 3rd person, masculine, locative, singular", "parse": 1, "gloss": "in the next"},
+        {"n": 5, "word": "loke", "form": "masculine, locative, singular", "parse": 1, "gloss": "in the world"},
+        {"n": 6, "word": "anubhaviṣyasi", "form": "singular, future, 2nd person", "parse": 1, "gloss": "will experience"},
+        {"n": 7, "word": "vedanām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "feeling"}
+      ]
+    },
+    {
+      "n": "56.1",
+      "words": [
+        {"n": 1, "word": "asātāṃ", "form": "feminine, accusative, singular", "parse": 0, "gloss": "unpleasant"},
+        {"n": 2, "word": "duḥkhasaṃsparśāṃ", "form": "feminine, accusative, singular, compound of duḥkha + saṃsparśa", "parse": 1, "gloss": "having contact of dissatisfaction"},
+        {"n": 3, "word": "karma", "form": "neuter, accusative, singular", "parse": 2, "gloss": "action"},
+        {"n": 4, "word": "kṛtvā", "form": "absolutive", "parse": 1, "gloss": "having done"},
+        {"n": 5, "word": "sudāruṇām", "form": "feminine, accusative, singular", "parse": 1, "gloss": "very dreadful"}
+      ]
+    },
+    {
+      "n": "57.1",
+      "words": [
+        {"n": 1, "word": "hā", "form": "indeclinable", "parse": 1, "gloss": "alas"},
+        {"n": 2, "word": "heti", "form": "sandhi of hā (indeclinable) + iti (indeclinable)", "parse": 0, "gloss": "alas thus"},
+        {"n": 3, "word": "krandamānas", "form": "masculine, nominative, singular, present participle", "parse": 1, "gloss": "crying out"},
+        {"n": 4, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 5, "word": "raurave", "form": "masculine, locative, singular", "parse": 1, "gloss": "in Raurava"},
+        {"n": 6, "word": "bhṛśadāruṇe", "form": "masculine, locative, singular, compound of bhṛśa + dāruṇa", "parse": 1, "gloss": "in the exceedingly dreadful"}
+      ]
+    },
+    {
+      "n": "57.2",
+      "words": [
+        {"n": 1, "word": "saṃprāpsi", "form": "singular, future, 2nd person (part of saṃprāpsyasi)", "parse": 0, "gloss": "will attain"},
+        {"n": 2, "word": "asi", "form": "ending of saṃprāpsyasi (singular, future, 2nd person)", "parse": 0, "gloss": "you"},
+        {"n": 3, "word": "mahad", "form": "neuter, accusative, singular, affix at", "parse": 2, "gloss": "great"},
+        {"n": 4, "word": "duḥkhaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "dissatisfaction"},
+        {"n": 5, "word": "nihīnam", "form": "neuter, accusative, singular, past participle", "parse": 3, "gloss": "vile"},
+        {"n": 6, "word": "adhamādhama", "form": "masculine, vocative, singular", "parse": 2, "gloss": "lowest of the low"}
+      ]
+    },
+    {
+      "n": "58.1",
+      "words": [
+        {"n": 1, "word": "kiṃ", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "what"},
+        {"n": 2, "word": "te", "form": "pronoun, 2nd person, masculine, genitive, singular", "parse": 0, "gloss": "by you"},
+        {"n": 3, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 4, "word": "prakṛtaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "committed"},
+        {"n": 5, "word": "karma", "form": "neuter, nominative, singular", "parse": 1, "gloss": "action"},
+        {"n": 6, "word": "raudrasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the fierce one"},
+        {"n": 7, "word": "aśubhakarmaṇaḥ", "form": "masculine, genitive, singular, compound of na + śubha + karman", "parse": 4, "gloss": "of one of unwholesome action"}
+      ]
+    },
+    {
+      "n": "58.2",
+      "words": [
+        {"n": 1, "word": "asatyeṣu", "form": "masculine, locative, plural, compound of na + satya", "parse": 1, "gloss": "among those without truth"},
+        {"n": 2, "word": "manuṣyeṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "among humans"},
+        {"n": 3, "word": "hiṃsā", "form": "feminine, nominative, singular", "parse": 1, "gloss": "harm"},
+        {"n": 4, "word": "mitreṣu", "form": "neuter, locative, plural", "parse": 1, "gloss": "towards friends"},
+        {"n": 5, "word": "vidyate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "exists"}
+      ]
+    },
+    {
+      "n": "59.1",
+      "words": [
+        {"n": 1, "word": "cittaṃ", "form": "neuter, accusative, singular", "parse": 2, "gloss": "mind"},
+        {"n": 2, "word": "pāpaṃ", "form": "neuter, accusative, singular", "parse": 3, "gloss": "evil"},
+        {"n": 3, "word": "vyavasyanti", "form": "plural, present, 3rd person", "parse": 1, "gloss": "they determine"},
+        {"n": 4, "word": "dharmalopo", "form": "masculine, nominative, singular, compound of dharma + lopa", "parse": 1, "gloss": "violation of duty"},
+        {"n": 5, "word": "hi", "form": "indeclinable", "parse": 1, "gloss": "for"},
+        {"n": 6, "word": "dhāruṇaḥ", "form": "masculine, nominative, singular", "parse": 0, "gloss": "dreadful"}
+      ]
+    },
+    {
+      "n": "59.2",
+      "words": [
+        {"n": 1, "word": "smara", "form": "singular, imperative, 2nd person", "parse": 3, "gloss": "remember"},
+        {"n": 2, "word": "ṛkṣaṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "bear"},
+        {"n": 3, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 4, "word": "vyāghraṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "tiger"},
+        {"n": 5, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 6, "word": "yat", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "what"},
+        {"n": 7, "word": "pāpaṃ", "form": "neuter, nominative, singular", "parse": 2, "gloss": "evil"},
+        {"n": 8, "word": "prakṛtaṃ", "form": "neuter, nominative, singular, past participle", "parse": 1, "gloss": "committed"},
+        {"n": 9, "word": "tvayā", "form": "pronoun, 2nd person, masculine, instrumental, singular", "parse": 1, "gloss": "by you"}
+      ]
+    },
+    {
+      "n": "60.1",
+      "words": [
+        {"n": 1, "word": "durbuddhe", "form": "masculine, vocative, singular", "parse": 1, "gloss": "foolish one"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 4, "word": "jānīṣe", "form": "singular, present, 2nd person", "parse": 1, "gloss": "know"},
+        {"n": 5, "word": "yathā", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 6, "word": "mitreṣu", "form": "neuter, locative, plural", "parse": 1, "gloss": "towards friends"},
+        {"n": 7, "word": "vartitum", "form": "infinitive", "parse": 1, "gloss": "to behave"}
+      ]
+    },
+    {
+      "n": "60.2",
+      "words": [
+        {"n": 1, "word": "hantāraṃ", "form": "masculine, accusative, singular", "parse": 1, "gloss": "killer"},
+        {"n": 2, "word": "labhate", "form": "singular, present, 3rd person, reflexive", "parse": 1, "gloss": "gets"},
+        {"n": 3, "word": "hantā", "form": "masculine, nominative, singular", "parse": 3, "gloss": "killer"},
+        {"n": 4, "word": "vairī", "form": "masculine, nominative, singular", "parse": 1, "gloss": "hostile one"},
+        {"n": 5, "word": "vairāṇi", "form": "neuter, accusative, plural", "parse": 2, "gloss": "enmities"},
+        {"n": 6, "word": "paśyati", "form": "singular, present, 3rd person", "parse": 1, "gloss": "sees"}
+      ]
+    },
+    {
+      "n": "61.1",
+      "words": [
+        {"n": 1, "word": "sevitas", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "served"},
+        {"n": 2, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 3, "word": "ciraṃ", "form": "masculine, accusative, singular", "parse": 2, "gloss": "long"},
+        {"n": 4, "word": "kālaṃ", "form": "masculine, accusative, singular", "parse": 3, "gloss": "time"},
+        {"n": 5, "word": "prāpte", "form": "neuter, locative, singular, past participle", "parse": 2, "gloss": "having arrived"},
+        {"n": 6, "word": "vyāghramahābhaye", "form": "neuter, locative, singular, compound of vyāghra + mahā + bhaya", "parse": 2, "gloss": "in the great fear of a tiger"}
+      ]
+    },
+    {
+      "n": "61.2",
+      "words": [
+        {"n": 1, "word": "rakṣitaś", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "protected"},
+        {"n": 2, "word": "ca", "form": "indeclinable", "parse": 1, "gloss": "and"},
+        {"n": 3, "word": "śayānas", "form": "masculine, nominative, singular, present participle", "parse": 1, "gloss": "sleeping"},
+        {"n": 4, "word": "tvaṃ", "form": "pronoun, 2nd person, masculine, nominative, singular", "parse": 1, "gloss": "you"},
+        {"n": 5, "word": "tu", "form": "part of tvayā (pronoun, 2nd person, masculine, instrumental, singular)", "parse": 0, "gloss": "by you"},
+        {"n": 6, "word": "ayāsau", "form": "part of tvayā + asau (pronoun, 3rd person, masculine, nominative, singular)", "parse": 0, "gloss": "that one"},
+        {"n": 7, "word": "kiṃ", "form": "indeclinable", "parse": 4, "gloss": "why"},
+        {"n": 8, "word": "na", "form": "indeclinable", "parse": 1, "gloss": "not"},
+        {"n": 9, "word": "rakṣitaḥ", "form": "masculine, nominative, singular, past participle", "parse": 1, "gloss": "protected"}
+      ]
+    },
+    {
+      "n": "62.1",
+      "words": [
+        {"n": 1, "word": "mitrabhedaṃ", "form": "masculine, accusative, singular, compound of mitra + bheda", "parse": 1, "gloss": "breach of friendship"},
+        {"n": 2, "word": "paraṃ", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 3, "gloss": "supremely"},
+        {"n": 3, "word": "garhyaṃ", "form": "masculine, accusative, singular, affix ya", "parse": 2, "gloss": "blameworthy"},
+        {"n": 4, "word": "bruvate", "form": "plural, present, 3rd person, reflexive", "parse": 1, "gloss": "declare"},
+        {"n": 5, "word": "dharmavādinaḥ", "form": "masculine, nominative, plural, compound of dharma + vādin", "parse": 5, "gloss": "speakers of righteousness"}
+      ]
+    },
+    {
+      "n": "62.2",
+      "words": [
+        {"n": 1, "word": "kāyasya", "form": "masculine, genitive, singular", "parse": 1, "gloss": "of the body"},
+        {"n": 2, "word": "bhedād", "form": "masculine, ablative, singular", "parse": 1, "gloss": "from the breaking up"},
+        {"n": 3, "word": "durbuddhe", "form": "masculine, vocative, singular", "parse": 1, "gloss": "foolish one"},
+        {"n": 4, "word": "narakeṣu", "form": "masculine, locative, plural", "parse": 1, "gloss": "in hells"},
+        {"n": 5, "word": "upapatsyate", "form": "singular, future, 3rd person, reflexive", "parse": 1, "gloss": "will be reborn"}
+      ]
+    },
+    {
+      "n": "62.3",
+      "words": [
+        {"n": 1, "word": "iti", "form": "indeclinable", "parse": 1, "gloss": "thus"},
+        {"n": 2, "word": "kiṃ", "form": "pronoun, 3rd person, neuter, accusative, singular", "parse": 2, "gloss": "what"},
+        {"n": 3, "word": "manyadhve", "form": "plural, present, 2nd person, reflexive", "parse": 1, "gloss": "you think"},
+        {"n": 4, "word": "bhikṣavo", "form": "masculine, vocative, plural", "parse": 2, "gloss": "bhikṣavo"}
+      ]
+    },
+    {
+      "n": "62.4",
+      "words": [
+        {"n": 1, "word": "yo", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "who"},
+        {"n": 2, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 3, "word": "ṛkṣaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "bear"},
+        {"n": 4, "word": "aham", "form": "pronoun, 1st person, masculine, nominative, singular", "parse": 1, "gloss": "I"},
+        {"n": 5, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 6, "word": "saḥ", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "he"},
+        {"n": 7, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "at that"},
+        {"n": 8, "word": "kālena", "form": "masculine, instrumental, singular", "parse": 3, "gloss": "at the time"},
+        {"n": 9, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "on that"},
+        {"n": 10, "word": "samayena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "on the occasion"},
+        {"n": 11, "word": "yo", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "who"},
+        {"n": 12, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 13, "word": "kṛtaghnaḥ", "form": "masculine, nominative, singular, compound of kṛta + ghna", "parse": 1, "gloss": "destroying favours done"},
+        {"n": 14, "word": "satvaḥ", "form": "masculine, nominative, singular", "parse": 1, "gloss": "being"},
+        {"n": 15, "word": "eṣa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this"},
+        {"n": 16, "word": "eva", "form": "indeclinable", "parse": 1, "gloss": "indeed"},
+        {"n": 17, "word": "asau", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 18, "word": "devadattaḥ", "form": "masculine, nominative, singular, compound of deva + datta", "parse": 1, "gloss": "Devadatta"},
+        {"n": 19, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "at that"},
+        {"n": 20, "word": "kālena", "form": "masculine, instrumental, singular", "parse": 3, "gloss": "at the time"},
+        {"n": 21, "word": "tena", "form": "pronoun, 3rd person, masculine, instrumental, singular", "parse": 1, "gloss": "on that"},
+        {"n": 22, "word": "samayena", "form": "masculine, instrumental, singular", "parse": 1, "gloss": "on the occasion"},
+        {"n": 23, "word": "tadāpy", "form": "indeclinable", "parse": 0, "gloss": "even then"},
+        {"n": 24, "word": "eṣa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this one"},
+        {"n": 25, "word": "akṛtajñaḥ", "form": "masculine, nominative, singular, compound of na + kṛta + jña", "parse": 1, "gloss": "not knowing favours done"},
+        {"n": 26, "word": "akṛtavedī", "form": "masculine, nominative, singular, compound of na + kṛta + vedin", "parse": 1, "gloss": "not recognising favours done"},
+        {"n": 27, "word": "etarhy", "form": "indeclinable", "parse": 4, "gloss": "now"},
+        {"n": 28, "word": "apy", "form": "indeclinable", "parse": 1, "gloss": "even"},
+        {"n": 29, "word": "eṣa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this one"},
+        {"n": 30, "word": "akṛtajña", "form": "masculine, nominative, singular, compound of na + kṛta + jña", "parse": 1, "gloss": "not knowing favours done"},
+        {"n": 31, "word": "akṛtavedī", "form": "masculine, nominative, singular, compound of na + kṛta + vedin", "parse": 1, "gloss": "not recognising favours done"},
+        {"n": 32, "word": "punar", "form": "indeclinable", "parse": 1, "gloss": "again"},
+        {"n": 33, "word": "api", "form": "indeclinable", "parse": 1, "gloss": "also"},
+        {"n": 34, "word": "yathā", "form": "indeclinable", "parse": 1, "gloss": "how"},
+        {"n": 35, "word": "eṣa", "form": "pronoun, 3rd person, masculine, nominative, singular", "parse": 1, "gloss": "this one"},
+        {"n": 36, "word": "akṛtajña", "form": "masculine, nominative, singular, compound of na + kṛta + jña", "parse": 1, "gloss": "not knowing favours done"},
+        {"n": 37, "word": "akṛtavedī", "form": "masculine, nominative, singular, compound of na + kṛta + vedin", "parse": 1, "gloss": "not recognising favours done"},
+        {"n": 38, "word": "tac", "form": "pronoun, 3rd person, neuter, nominative, singular", "parse": 1, "gloss": "that"},
+        {"n": 39, "word": "chrūyatāṃ", "form": "singular, imperative, 3rd person, passive", "parse": 1, "gloss": "let be heard"}
+      ]
+    }
+  ]
+}

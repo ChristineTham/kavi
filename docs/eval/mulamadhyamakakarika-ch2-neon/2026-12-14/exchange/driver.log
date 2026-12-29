@@ -1,0 +1,11 @@
+== docs/eval/mulamadhyamakakarika-ch2-neon/2026-12-14/source.md
+stage 1: 27 block(s) [0.1…25.2]
+   call 001 stage1: answered after 166 s, 3519 characters
+stage 2: 52 unit(s) [0.1…25.2]
+   call 002 stage2: answered after 195 s, 41569 characters
+stage 3: the free translation's own words for 52 sentence(s) [0.1…25.2]
+   call 003 stage3.copy: answered after 61 s, 3733 characters
+stage 3: edit pass 1, 50 sentence(s) [0.1…25.2]
+   call 004 stage3: answered after 125 s, 14 characters
+   -> docs/eval/mulamadhyamakakarika-ch2-neon/2026-12-14/run/out.md
+   52 segments, 4 model calls, 549s; the run's files: docs/eval/mulamadhyamakakarika-ch2-neon/2026-12-14/run

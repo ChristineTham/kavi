@@ -1,0 +1,44 @@
+[
+  {
+    "n": "3.1",
+    "word": "nāma",
+    "issue": "meaning",
+    "fault": "the analysis gives 'indeed' for the particle nāma in kathaṃ nāma, whereas the sentence translates it as 'by name'",
+    "sentence": "How indeed will going along the path of what is in progress along the path be possible,",
+    "pass": 1,
+    "ground": "`nāma` (nāma (indeclinable) — indeed)",
+    "status": "applied",
+    "find": "How, by name,",
+    "replace": "How indeed",
+    "words_replaced": 2,
+    "judged": "kept"
+  },
+  {
+    "n": "21.1",
+    "word": "siddhir",
+    "issue": "grammar",
+    "fault": "the sentence includes 'is not found', which renders na vidyate of [21.2] rather than any word in [21.1]; moving it to the start of [21.2] keeps both as one sentence while aligning each with its own line",
+    "sentence": "Those two of which the establishment either through oneness or through distinctness",
+    "pass": 1,
+    "ground": "`siddhir` (siddhi (feminine, nominative, singular) — establishment)",
+    "status": "applied",
+    "find": "is not found either through oneness or through distinctness—",
+    "replace": "either through oneness or through distinctness",
+    "words_replaced": 3,
+    "judged": "kept"
+  },
+  {
+    "n": "21.2",
+    "word": "na",
+    "issue": "grammar",
+    "fault": "the negation na (with vidyate, 'is not found') is in the analysis of [21.2] and marked missing by Problem, having been placed in [21.1]",
+    "sentence": "is not found—how then indeed is the establishment of those two found?",
+    "pass": 1,
+    "ground": "`na` (na (indeclinable) — not)",
+    "status": "applied",
+    "find": "how",
+    "replace": "is not found—how",
+    "words_replaced": 0,
+    "judged": "kept"
+  }
+]

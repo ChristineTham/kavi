@@ -1,0 +1,25 @@
+{
+  "edits": [
+    {
+      "n": "3.1",
+      "word": "nāma",
+      "issue": "meaning",
+      "fault": "the analysis gives 'indeed' for the particle nāma in kathaṃ nāma, whereas the sentence translates it as 'by name'",
+      "sentence": "How indeed will going along the path of what is in progress along the path be possible,"
+    },
+    {
+      "n": "21.1",
+      "word": "siddhir",
+      "issue": "grammar",
+      "fault": "the sentence includes 'is not found', which renders na vidyate of [21.2] rather than any word in [21.1]; moving it to the start of [21.2] keeps both as one sentence while aligning each with its own line",
+      "sentence": "Those two of which the establishment either through oneness or through distinctness"
+    },
+    {
+      "n": "21.2",
+      "word": "na",
+      "issue": "grammar",
+      "fault": "the negation na (with vidyate, 'is not found') is in the analysis of [21.2] and marked missing by Problem, having been placed in [21.1]",
+      "sentence": "is not found—how then indeed is the establishment of those two found?"
+    }
+  ]
+}
