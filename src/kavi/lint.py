@@ -22,6 +22,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from .cologne import nasal_variants
 from .dpd import VERB_POS, Analysis, Headword
 from .glossary import honorific_form, term_form
 from .language import LANGUAGE
@@ -210,6 +211,52 @@ def _clean_dict_gloss(raw: str) -> str:
     return s
 
 
+# What only a dictionary entry writes: its brackets, root sign, sigla and cross-references.
+DICT_LEAK_RE = re.compile(r"[〔〕√]|\bSkt\.|\bPTSD\b|\bBHSD\b|\bq\.\s?v\.|\bs\.\s?v\.|&c\.|\bPāṇ\.|\b[Ss]ee \d+\.")
+LONG_GLOSS = 120          # a word gloss longer than this (and than four times its word) reads as a dictionary column
+
+
+def dictionary_leak(text: str, source: str = "", gloss: bool = False) -> str:
+    """The sign that dictionary-entry text has leaked into a word gloss or a translation: its mark (one the source does not itself write), or,
+    for a word gloss (``source`` is then the word), a length no gloss has. Empty when there is none."""
+    for m in DICT_LEAK_RE.finditer(text or ""):
+        if m.group(0) not in (source or ""):
+            return m.group(0)
+    if gloss and len(text or "") > max(LONG_GLOSS, 4 * len(source or "")):
+        return f"{len(text)} characters"
+    return ""
+
+
+def trim_leak(gloss: str) -> str:
+    """A word gloss cut before the first dictionary mark, "?" when nothing is left (a gloss that is only long is left for the reader)."""
+    m = DICT_LEAK_RE.search(gloss)
+    if not m:
+        return gloss
+    kept = _clean_dict_gloss(gloss[:m.start()])
+    if kept.count("(") > kept.count(")"):
+        kept = kept[:kept.rindex("(")]
+    return kept.strip(" ,;:.-—([") or "?"
+
+
+def undouble(after: str, before: str, rendered: list[str] | tuple) -> str:
+    """A ruled rendering put into a text that already had part of it must not say a word twice ('primary primary cause', 'system system'):
+    the first word of a longer rendering is never repeated before the rest of it, and a word of a rendering that a substitution has doubled
+    (it was not doubled ``before``) is written once. Applying it again changes nothing."""
+    for r in rendered:
+        words = r.split()
+        if len(words) > 1:
+            first, rest = re.escape(words[0]), r"\s+".join(map(re.escape, words[1:]))
+            after = re.sub(rf"(?<![\w-])({first})(?:\s+{first})+(?=\s+{rest})", r"\1", after, flags=re.I)
+        for w in words:
+            if not w.isalpha():
+                continue
+            form = rf"{re.escape(w)}(?:e?s)?"
+            twice = re.compile(rf"(?<![\w-])(?:{form}\s+)+({form})(?![\w-])", re.I)
+            if len(twice.findall(after)) > len(twice.findall(before)):
+                after = twice.sub(r"\1", after)
+    return after
+
+
 def _variants_of(h: Headword) -> list[str]:
     out = []
     for m in re.split(r"[;,]", h.meaning or ""):
@@ -244,7 +291,8 @@ TERM_SPAN_RE = re.compile(r"`([^`]+)` \(([^()]*)\)")
 
 def term_key(term: str) -> str:
     """The key under which a `term` (gloss) span counts as one term across its inflected forms."""
-    return re.sub(r"[ṃṁḥoāaeīiūs]+$", "", term.lower())
+    norm = re.sub(r"[ṅñṇnm](?=[kgcjṭḍtdpb])", "ṃ", term.lower().replace("ṁ", "ṃ"))
+    return re.sub(r"[ṃṁḥoāaeīiūs]+$", "", norm)
 
 
 def _protected(text: str) -> list[tuple[int, int]]:
@@ -263,6 +311,7 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
     of the describing words of address, which keep their `word` (English) form wherever they stand. ``term_counts`` says how many words of
     the sentence stand for each ruled term (the caller counts them from the sentence's words): with it, a term that already stands as
     ruled as often as the sentence has it is rendered, and an alternative or a dictionary meaning found beside it renders another word."""
+    original = translation
     text = translation
     findings: list[Finding] = []
     seen: set[str] = set()
@@ -554,7 +603,7 @@ def lint(analyses: list[Analysis], translation: str, glossary: dict[str, str] | 
             hit_rest = _replace_english(text, phrases, h_form, apply=True, every=True, keep_article=True, plural_aware=True)
             if hit_rest:
                 text, _ = hit_rest
-    return normalise_terms(text, exempt), findings
+    return undouble(normalise_terms(text, exempt), original, [g for g in (glossary or {}).values() if g]), findings
 
 
 OF_BASE_RE = re.compile(r"\b(?:of|from) ([a-zāīūṃṅñṭḍṇḷ]+)")
@@ -577,13 +626,18 @@ def _headword_terms(h: Headword, glossary: dict[str, str]) -> set[str]:
     """The stems a word stands for: its own and its compound members. A word that is itself a ruled term stands for that term alone, and members
     that together spell a ruled term are that term (sva + bhāva: svabhāva): the ruling for bhāva is not forced on 'intrinsic nature', nor on the
     'non-existent' of abhāva."""
-    if glossary.get(h.stem):
-        return {h.stem}
-    out = {h.stem}
+    gstem = _glossary_stem(h, glossary)
+    if glossary.get(gstem):
+        return {gstem}
+    out = {gstem}
+    def _match(s: str) -> str | None:
+        if glossary.get(s):
+            return s
+        return next((v for v in nasal_variants(s) if glossary.get(v)), None)
     for cons in (h.compound_construction, h.construction):
         run = [m.strip() for m in (cons or "").split(" + ") if m.strip()]
         out.update(run)
-        fold_runs(out, run, lambda s: s if glossary.get(s) else None)
+        fold_runs(out, run, _match)
     return out
 
 
@@ -609,10 +663,14 @@ def _rendered(text: str, stem: str, gloss: str, beside: list[str] | tuple = ()) 
 
 
 def _glossary_stem(h: Headword, glossary: dict[str, str]) -> str:
-    """The stem form that this headword matches in the glossary: its own, or the base lemma of an irregular-form entry
-    ("masc, nom pl of khandha" for khandhā) when that is the glossary's term."""
+    """The stem form that this headword matches in the glossary: its own, a class-nasal/anusvāra variant
+    (samyaksambodhi -> samyaksaṃbodhi), or the base lemma of an irregular-form entry ("masc, nom pl of khandha"
+    for khandhā) when that is the glossary's term."""
     if h.stem in glossary:
         return h.stem
+    for v in nasal_variants(h.stem):
+        if v in glossary:
+            return v
     candidates = []
     m = OF_BASE_RE.search(h.grammar or "")
     if m:
@@ -621,6 +679,9 @@ def _glossary_stem(h: Headword, glossary: dict[str, str]) -> str:
     for c in candidates:
         if c in glossary:
             return c
+        for v in nasal_variants(c):
+            if v in glossary:
+                return v
     return h.stem
 
 
@@ -766,7 +827,13 @@ def _replace_english(text: str, phrases: list[str], replacement: str | None, app
                                 art = ("An" if art[0].isupper() else "an") + art[1:]
                             elif not want_an and art_word == "an":
                                 art = ("A" if art[0].isupper() else "a") + art[2:]
-                    return (art if keep_article else "") + rep
+                    prefix = art if keep_article else ""
+                    if not prefix and core[:1].isupper() and rep and bool(re.search(r"[.!?][\"'”’)\]]*\s+$", text[:mm.start()])):
+                        if rep.startswith("`") and len(rep) > 1:
+                            rep = "`" + rep[1].upper() + rep[2:]
+                        else:
+                            rep = rep[0].upper() + rep[1:]
+                    return prefix + rep
                 if gloss_for is not None:
                     pref_m = PREFIX_ONLY_RE.match(m.group(0))
                     core = m.group(0)[len(pref_m.group(1)) if pref_m else 0:]

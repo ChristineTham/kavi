@@ -309,3 +309,57 @@ def test_junction_marks():
     assert lx.analyse("subhūte").headwords[0].kind == "name" and lx.analyse("ānanda").headwords[0].kind == "name"   # a name's vocative stays where no well-known nominative competes
     assert lx.analyse("nâpi").splits[0].parts == ["na", "api"]                  # nāpi, by the table of pairs
 
+
+@pytest.mark.skipif(not HAVE_DATA, reason="Sanskrit data not installed (kavi setup --sanskrit)")
+def test_heart_sutra_compounds():
+    from kavi.sanskrit import SanskritLexicon
+    lx = SanskritLexicon(DATA)
+    a1 = lx.analyse("cittāvaraṇanāstitvād")
+    assert a1.headwords and a1.headwords[0].stem == "cittāvaraṇanāstitva"
+    assert a1.headwords[0].compound_construction == "citta + āvaraṇa + nāstitva"
+    a2 = lx.analyse("prajñāpāramitāhṛdayaṃ")
+    assert a2.headwords and a2.headwords[0].stem == "prajñāpāramitāhṛdaya"
+    assert a2.headwords[0].compound_construction == "prajñā + pāramitā + hṛdaya"
+
+
+@pytest.mark.skipif(not HAVE_DATA, reason="Sanskrit data not installed (kavi setup --sanskrit)")
+def test_diamond_sutra_lexicon_sandhi_and_bhs():
+    from kavi.sanskrit import SanskritLexicon
+    lx = SanskritLexicon(DATA)
+    # Cologne fixes: decimal Lbody, homonym without space, BHS Skt. gender, L.-only gloss
+    assert "kṣānti-vādin" in lx.analyse("kṣāntivādin").headwords[0].meaning
+    bhag = lx.analyse("bhagavat").headwords[0]
+    assert bhag.pos == "masc" and "possessing fortune" in bhag.meaning
+    assert "in comp. for mahat" in lx.analyse("mahā").headwords[0].meaning
+    assert "masc nom sg" in lx.analyse("ucchedaḥ").headwords[0].parses
+    assert "to be completely" in lx.analyse("parinirvāpayitavyāḥ").headwords[0].meaning
+    # Sandhi pairs, enclitic ena, and tor li (-l -> -n)
+    for word, parts in [("cāpy", ["ca", "api"]), ("nedaṃ", ["na", "idam"]), ("nāmāyaṃ", ["nāma", "ayaṃ"]),
+                        ("cainaṃ", ["ca", "enaṃ"]), ("vāgacchati", ["vā", "āgacchati"]),
+                        ("saivāpāramitā", ["sa", "eva", "apāramitā"]),
+                        ("dvātṛṃśanmahāpuruṣalakṣaṇānīti", ["dvātṛṃśat", "mahāpuruṣalakṣaṇāni", "iti"])]:
+        a = lx.analyse(word)
+        assert not a.headwords and a.splits and a.splits[0].parts == parts, (word, a.headwords[:1], [s.parts for s in a.splits[:2]])
+    assert lx.analyse("bhagaval").headwords[0].lemma == "bhagavat"
+    assert lx.analyse("gaṃgānadīvālukopamāl").headwords[0].compound_construction == "gaṅgā + nadī + vāluka + upama"
+    # Compounds & single words preserved against false splits
+    assert lx.analyse("tāvaṃtya").headwords[0].stem == "tāvat"
+    assert lx.analyse("rūpakāyapariniṣpattyā").headwords[0].compound_construction == "rūpa + kāya + pariniṣpatti"
+    assert lx.analyse("vināśaḥ").headwords[0].stem == "vināśa"
+    assert lx.analyse("sarvasaṃjñā").headwords[0].compound_construction == "sarva + saṃjñā"
+    assert lx.analyse("paścimikāyaṃ").headwords[0].stem == "paścimika"
+    assert lx.analyse("paramapāramitā").headwords[0].compound_construction == "parama + pāramitā"
+    assert lx.analyse("pūrvāhṇakālasamaye").headwords[0].compound_construction == "pūrva + āhna + kāla + samaya"
+    assert lx.analyse("agrayānasaṃprasthitānāṃ").headwords[0].compound_construction == "agra + yāna + saṃprasthita"
+    assert lx.analyse("śreṣṭhayānasaṃprasthitānāṃ").headwords[0].compound_construction == "śreṣṭha + yāna + saṃprasthita"
+    assert lx.analyse("bodhisatvayānasaṃprasthitair").headwords[0].compound_construction == "bodhi + sattva + yāna + saṃprasthita"
+    assert lx.analyse("gaṃgānadyāṃ").headwords[0].compound_construction == "gaṅgā + nadī"
+    # BHS verb and vocative morphology
+    assert lx.analyse("bhāṣeyaṃ").headwords[0].lemma == "bhāṣate" and lx.analyse("bhāṣeyaṃ").headwords[0].pos == "opt"
+    assert lx.analyse("acchetsīn").headwords[0].lemma == "chinatti" and lx.analyse("acchetsīn").headwords[0].pos == "aor"
+    assert lx.analyse("abhū").headwords[0].lemma == "bhavati" and lx.analyse("abhū").headwords[0].pos == "aor"
+    assert lx.analyse("jānituṃ").headwords[0].lemma == "jānāti" and lx.analyse("jānituṃ").headwords[0].pos == "inf"
+    assert lx.analyse("deśetvā").headwords[0].lemma == "deśayati" and lx.analyse("deśetvā").headwords[0].pos == "abs"
+    assert lx.analyse("bhagavaṃ").headwords[0].lemma == "bhagavat" and lx.analyse("bhagavaṃ").headwords[0].parses == ["masc voc sg"]
+
+

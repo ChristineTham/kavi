@@ -111,7 +111,8 @@ INDECLINABLES = {"tasmāt": "therefore", "yasmāt": "because", "tadyathā": "as 
                  "prāk": "before", "jātu": "ever", "kvacit": "anywhere", "kvacana": "anywhere", "kuha": "where",
                  "uta": "and, or", "svayam": "oneself", "antar": "within, inside", "antaḥ": "within, inside"}   # not anyathā, mithyā: members of anyathābhāva, mithyādṛṣṭi
 # words run together whose whole the kosha reads as a chance stem (nāpi a noun): the two words they are
-SANDHI_PAIRS = {"nāpi": ["na", "api"], "cāpi": ["ca", "api"], "vāpi": ["vā", "api"], "naiva": ["na", "eva"], "caiva": ["ca", "eva"],
+SANDHI_PAIRS = {"nāpi": ["na", "api"], "nāpy": ["na", "api"], "cāpi": ["ca", "api"], "cāpy": ["ca", "api"], "vāpi": ["vā", "api"], "vāpy": ["vā", "api"],
+                "naiva": ["na", "eva"], "caiva": ["ca", "eva"], "nedaṃ": ["na", "idam"], "nedam": ["na", "idam"], "nāmāyaṃ": ["nāma", "ayaṃ"], "nāmāyam": ["nāma", "ayam"],
                 "tathaiva": ["tathā", "eva"], "yathaiva": ["yathā", "eva"], "saiva": ["sā", "eva"], "naitat": ["na", "etat"], "naitad": ["na", "etad"],
                 "tadaiva": ["tadā", "eva"], "yadaiva": ["yadā", "eva"], "tathāpi": ["tathā", "api"], "tadāpi": ["tadā", "api"], "yadāpi": ["yadā", "api"],
                 "nāsau": ["na", "asau"], "kiṃcāpi": ["kiṃ", "ca", "api"], "yatrāpi": ["yatra", "api"], "tatrāpi": ["tatra", "api"],
@@ -136,7 +137,13 @@ IRREGULAR_NOMINALS = {
     "nava": ("navan", "card", ["nt nom pl", "nt acc pl", "masc nom pl", "masc acc pl"]), "daśa": ("daśan", "card", ["nt nom pl", "nt acc pl", "masc nom pl", "masc acc pl"]),
     "mahān": ("mahat", "adj", ["masc nom sg"]), "mahāntaḥ": ("mahat", "adj", ["masc nom pl", "masc voc pl"]),
                       "mahāntau": ("mahat", "adj", ["masc nom dual", "masc acc dual"]), "mahāntam": ("mahat", "adj", ["masc acc sg"]),
-    "ap": ("ap", "fem", ["fem nom pl", "fem acc pl"]), "āpaḥ": ("ap", "fem", ["fem nom pl", "fem voc pl"])}
+    "ap": ("ap", "fem", ["fem nom pl", "fem acc pl"]), "āpaḥ": ("ap", "fem", ["fem nom pl", "fem voc pl"]),
+    "enam": ("ena", "pron", ["masc acc sg"]), "enaṃ": ("ena", "pron", ["masc acc sg"]), "enām": ("ena", "pron", ["fem acc sg"]), "enāṃ": ("ena", "pron", ["fem acc sg"]),
+    "enad": ("ena", "pron", ["nt acc sg"]), "enat": ("ena", "pron", ["nt acc sg"]),
+    "enau": ("ena", "pron", ["masc acc dual"]), "ene": ("ena", "pron", ["fem acc dual", "nt acc dual"]),
+    "enān": ("ena", "pron", ["masc acc pl"]), "enāḥ": ("ena", "pron", ["fem acc pl"]), "enāni": ("ena", "pron", ["nt acc pl"]),
+    "enena": ("ena", "pron", ["masc instr sg", "nt instr sg"]), "enayā": ("ena", "pron", ["fem instr sg"]),
+    "enayoḥ": ("ena", "pron", ["masc gen dual", "fem gen dual", "nt gen dual", "masc loc dual", "fem loc dual", "nt loc dual"])}
 # the pronoun forms that end in -e and drop it to -a before a vowel (ta eva = te eva): looked up as the -e form too
 E_BEFORE_VOWEL = {"ta": "te", "ya": "ye", "ka": "ke", "ma": "me"}
 # a verb's final -e written -a before a vowel (utpadyata ime = utpadyate ime): the endings that can be it, and the note
@@ -315,6 +322,8 @@ def key_variants(iast: str) -> list[str]:
         add(base[:-1] + "m")
     if base.endswith(("Ms", "MS", "Ml", "nn", "ns")):
         add(base[:-2] + "n")
+    if base.endswith("l"):
+        add(base[:-1] + "n")
     if base.endswith("Y") and len(base) > 2:
         add(base[:-1] + "n")
     if base.endswith("Av"):
@@ -702,6 +711,8 @@ class SanskritLexicon:
             stem, lingas = base, ["masc", "fem"]                     # avimalā: the feminine of the adjective avimala
         lemma = LEMMA_SHOWN.get(stem, stem)
         if is_avyaya:
+            if stem in HONORIFICS or stem in GENDER_OVERRIDE:
+                return
             pos = "ind"
         elif lemma in PRONOUNS or stem in PRONOUNS:
             pos = "pron"
@@ -776,8 +787,12 @@ class SanskritLexicon:
                     stem_meaning, _ = self._meaning(stem)
                     verb_meaning, _ = self._meaning(verb, self._root_keys(dhatu, getattr(pe.dhatu_entry, "clean_text", "") or ""))
                     verb_meaning = verb_meaning or getattr(pe.dhatu_entry, "artha_en", "") or ""
+                    if stem_meaning and self.cologne is not None and self.cologne.known(stem) and not self.cologne.known(verb):
+                        primary_m, secondary_m = stem_meaning, verb_meaning
+                    else:
+                        primary_m, secondary_m = verb_meaning or stem_meaning, (stem_meaning if verb_meaning else "")
                     out[hk] = Headword(id=self._new_id(), lemma=stem, stem=stem, pos=pos, grammar=f"{pos} of {verb}" + (f"; {note}" if note else ""),
-                                       meaning=verb_meaning or stem_meaning, meaning_lit="", meaning_2=stem_meaning if verb_meaning else "", construction=f"{verb} + {affix}", root="", root_meaning="",
+                                       meaning=primary_m, meaning_lit="", meaning_2=secondary_m, construction=f"{verb} + {affix}", root="", root_meaning="",
                                        family_set="", plus_case="", parses=[parse], kind=_classify(stem, stem_meaning or verb_meaning))
                     if earlier is not None:
                         out[hk].parses = earlier.parses + [x for x in out[hk].parses if x not in earlier.parses]
@@ -823,6 +838,9 @@ class SanskritLexicon:
                     and any((h.stem[:-1] + "a", p) in stems for p in ("adj", "pp", "ptp", "prp")) and not self._edgerton_word(h.stem)}
         # mahān: the stems the form reaches as written, before those it reaches through a sandhi variant (maha, read with -t)
         exact_stems = {to_iast(e.pratipadika_entry.lemma) for e in self.kosha.get(to_slp1(key)) if hasattr(e, "pratipadika_entry")}
+        if key.endswith("ā") and self.cologne is not None and exact_stems:
+            if any(h.stem.endswith("a") and self.cologne.weight(h.stem) >= 10 for h in hws):
+                exact_stems = {s for s in exact_stems if self.cologne.weight(s) >= 10}
         hws.sort(key=lambda h: self._rank(h, key, h.stem in prons, h.stem in shadowed, not exact_stems or h.stem in exact_stems))
         # pakṣo: the thesis (pakṣaḥ before a voiced sound), not an address to the nāga king Pakṣu. A name read only as a vocative gives way to a common
         # word that the same letters spell in the nominative (not one with its visarga lost: Ānanda stays) and that the dictionaries know far better.
@@ -1304,9 +1322,10 @@ class SanskritLexicon:
                 negated = ""                                         # anirodha, anirgama: na + a stem the dictionaries know
                 if not nominal and not adj_fem and not adj_fem_i and not abstract and stem[:1] == "a" and len(stem) >= 6:
                     negated = next((r for r in self._negation_rests(stem) if len(r) >= 4 and self._nominal(r)
+                                    and not (r.endswith(("ti", "te")) and any(h.pos in VERB_POS for h in self._direct(r)))
                                     and ((self.cologne.weight(r) if self.cologne is not None else self._weight(r)) >= 4 or r in CORE_TERMS)
                                     and not any(b.compound_type == "negation" or (b.construction or "").startswith("na + ")
-                                                for b in self._direct_stem(r))), "")   # not amiti, not an + asādhya
+                                                for b in self._direct_stem(r))), "")   # not amiti, not an + asādhya, not a + verb
                 taddhita = ""
                 if not nominal and not adj_fem and not adj_fem_i and final in ("a", "ā", "ī"):
                     s_a = stem[:-1] + "a" if final in ("a", "ā") else stem[:-1]   # pratyayavatī: the feminine of pratyayavat
@@ -1363,7 +1382,7 @@ class SanskritLexicon:
                 parses = sorted((p for p in parses if self._gender_ok(stem, [], pos, p.split()[0], loose or bahu)), key=lambda p: _parse_order(p, pos))
                 if (negated or abstract) and pos in ("masc", "fem", "nt"):
                     parses = [p for p in parses if p.startswith(pos)]   # amithyātvāt: the neuter, as mithyātva is
-                if not parses:
+                if not parses or (taddhita and all("voc" in p for p in parses)):
                     continue
                 h = self._make_noun(stem, pos, parses, f"{pos}; regular inflection of {stem} (as {model})", name_ok=self._name_form(stem, parses))
                 if taddhita and not h.construction:
@@ -1703,7 +1722,7 @@ class SanskritLexicon:
             elif hws:
                 members = [m for m in (hws[0].construction or "").split(" + ") if m and m not in ("na", "tva", "tā", "ya", "ika", "ka", "vat", "mat")]
                 if members:
-                    w = max(w, min(self._weight(m) for m in members))   # anyatvam, śauṣiryam: as well known as its base
+                    w = max(w, min(self.cologne.weight(m) for m in members))   # anyatvam, śauṣiryam: as well known as its base (same scale as _compound_quality)
                 if base and (hws[0].pos in ("abs", "pp", "prp", "ptp") or hws[0].pos in VERB_POS):
                     w = max(w, 5 if self._real_word(base) else 0)      # abhūtvā: as real as bhūtvā
             if not hws and self._good_compound(p):
@@ -1719,9 +1738,12 @@ class SanskritLexicon:
         members = [m for m in (h.compound_construction or "").split(" + ") if m]
         too_many = len(members) > 4 and not (len(members) <= 9 and min((self._weight(m) for m in members if m != "na"), default=0) >= 6
                                              and all(self.cologne is None or self.cologne.known(m) for m in members if m != "na"))
-        return too_many or any(((len(m) <= 3 and not self._short_member(m))
-                                or (self._weight(m) < 5 and m not in CORE_TERMS)
-                                or (self.cologne is not None and ((self.cologne.weight(m) < 3 and m not in DCS_COMMON_LEMMAS and m not in DCS_COMP_MEMBERS)
+        return too_many or any((m in ("eva", "ca", "vā", "iti", "hi", "tu", "iva", "khalu")
+                                or (len(m) <= 3 and not self._short_member(m))
+                                or (self._weight(m) < 5 and m not in CORE_TERMS
+                                    and not (len(m) >= 5 and self.cologne is not None and self.cologne.known(m) and any(x.pos in ("pp", "prp", "ptp") for x in self._direct(m))))
+                                or (self.cologne is not None and ((self.cologne.weight(m) < 3 and m not in DCS_COMMON_LEMMAS and m not in DCS_COMP_MEMBERS
+                                                                   and not (len(m) >= 5 and self.cologne.known(m) and any(x.pos in ("pp", "prp", "ptp") for x in self._direct(m))))
                                                                   or self.cologne.is_root(m) or self.cologne.is_letter(m)) and m not in CORE_TERMS))
                                and m not in NUMERALS and m not in PREFIXES and m not in SHORT_MEMBERS and m not in ("na", "sva") for m in members)   # pratyaya + ādi is sound
 
@@ -1738,6 +1760,8 @@ class SanskritLexicon:
         if (not chosen and a.key in SHORT_MEMBERS and a.key[-1:] not in VOWELS and self.cologne is not None
                 and self.cologne.genders(a.key) & {"masc", "fem", "nt"}):
             chosen = a.key                                           # vāc, diś, hṛd: a noun stem in a consonant is no form the kosha returns (vāg- is not vā)
+        if not chosen and a.key[-1:] in VOWELS and self._nominal(a.key) and self.cologne is not None and self.cologne.known(a.key):
+            chosen = a.key
         if not chosen:
             for h in a.headwords[:3]:
                 if h.pos in NOMINAL_POS and h.stem[:2] == a.key[:2]:
@@ -2127,17 +2151,22 @@ class SanskritLexicon:
         if ck in self._sandhi_cache:
             return self._sandhi_cache[ck]
         out: list[list[str]] = []
-        for i in range(1, min(len(key) - 1, 26)):
+        positions = list(range(1, min(len(key) - 1, 26)))
+        if depth == 0 and len(key) > 26:
+            positions += list(range(max(26, len(key) - 5), len(key) - 1))
+        for i in positions:
             ch = key[i]
             cands = external_sandhi_cands(key, i)
             consonant = ch not in "aāiīuūeo"                        # parān + ugrāhakaṃ: a junction that is also what a compound looks like
             for left, right in cands:
+                if i >= 26 and right not in PARTICLE_RIGHT:
+                    continue
                 if not (self._word_part(left) and self._word_part(right)):
                     continue
                 lh, _ = self._resolve(left)
                 lh_nonvoc = [x for x in lh if "visarga lost" not in (x.grammar or "")
                              and (not x.parses or x.kind in ("name", "honorific") or not all("voc" in y for y in x.parses))]
-                left_ok = (bool(lh_nonvoc) or (depth == 0 and right in PARTICLE_RIGHT and len(left) >= 5 and bool(self.analyse(left, 0).headwords))
+                left_ok = (bool(lh_nonvoc) or (depth == 0 and right in PARTICLE_RIGHT and len(left) >= 5 and bool(self.analyse(left, 0).found))
                            or self._negated_word(left) or self._good_compound(left))
                 if not left_ok:
                     continue
@@ -2276,7 +2305,10 @@ class SanskritLexicon:
         if hws:
             res.found = True
             res.headwords = hws
-        names_only = bool(hws) and not res.note and all(h.kind == "name" or (h.pos == "adj" and not self.real_stem(h.stem) and not h.construction) for h in hws)
+        high_num = (bool(hws) and not res.note and len(key) >= 7
+                    and all(re.search(r"\b(?:a|partic\.)\s+high number\b", h.meaning or "") for h in hws)
+                    and self._good_info(key, resolved_too=True) is not None)
+        names_only = (bool(hws) and not res.note and all(h.kind == "name" or (h.pos == "adj" and not self.real_stem(h.stem) and not h.construction) for h in hws)) or high_num
         weak_hits = (bool(hws) and not res.note and self.cologne is not None
                      and all(h.pos in NOMINAL_POS and h.pos != "pron" and not h.compound_construction   # kācit: the indefinite is a reading, not a chance form
                              and h.pos not in ("pp", "prp", "ptp")                 # abhirūḍhaḥ: a participle is no chance form of a stem
@@ -2284,12 +2316,17 @@ class SanskritLexicon:
                              and self.cologne.weight(h.stem) < 3 for h in hws))
         # a reading that only a hybrid rule could give, of a stem the dictionaries lack (śrutvābhiśraddadhāsyat), is no better
         # than nothing when the word splits into words that stand on their own (śrutvā + abhiśraddadhāsyanti)
-        read_scraps = bool(hws) and bool(res.note) and self.cologne is not None and all(self.cologne.weight(h.stem) < 4 for h in hws)
+        read_scraps = (bool(hws) and bool(res.note) and self.cologne is not None
+                       and all(h.pos in NOMINAL_POS and self.cologne.weight(h.stem) < 4
+                               and not (h.construction and " + " in h.construction
+                                        and h.construction.rsplit(" + ", 1)[1] in ("ika", "tva", "tā", "vat", "mat")
+                                        and self._weight(h.construction.rsplit(" + ", 1)[0]) >= 4)
+                               for h in hws))
         # a form read only as a chance verb in the first or second person or the dual (anuyātāsi as a periphrastic future of
         # anuyāti, ceha as a perfect of cahati) is no better than nothing when the word splits into words that stand on their
         # own (anuyātā + asi, ca + iha); a third person stays (avagamyatām)
         chance_only = bool(hws) and not res.note and all(self._chance_verb(h) and not any("3rd" in x and "dual" not in x for x in h.parses) for h in hws)
-        weak_hits = weak_hits or read_scraps or chance_only
+        weak_hits = weak_hits or read_scraps or chance_only or high_num
         if depth == 0 and hws and not res.note and hws[0].compound_construction and hws[0].compound_type != "negation":
             members = [m for m in hws[0].compound_construction.split(" + ") if m and m != "na"]
             if self._weight(hws[0].stem) < 4 and members and all(self._weight(m) < 4 for m in members):
@@ -2312,12 +2349,12 @@ class SanskritLexicon:
                     sandhi_all.append(s)
             # a chain of three or more words (acintyenātulyenāmāpyena, na + api + ahetutaḥ) only when every part is a
             # particle, pronoun or verb, or a word the dictionaries know
-            sandhi = [s for s in sandhi_all if len(s) == 2 or all(self._solid(p) == "strong" or self._pair_quality([p]) >= 3 or self._real_word(p) for p in s)]
+            sandhi = [s for s in sandhi_all if len(s) == 2 or all(self._solid(p) == "strong" or self._pair_quality([p]) >= 3 or self._real_word(p) for p in s) or (s[-1] in PARTICLE_RIGHT and all(self.analyse(p, 0).found for p in s[:-1]))]
             # two words joined by sandhi, when the first stands alone as a particle, pronoun or verb (na + avidyā)
             # or the second is a particle (śūnyatā + eva): not a compound
             sure = [s for s in sandhi if (self._solid(s[0]) == "strong" and (len(s) == 2 or all(self._solid(p) == "strong" for p in s[1:])))
                     or (len(s) == 2 and self._solid(s[0]) and self._solid(s[1]) == "strong" and 2 <= len(s[1]) <= 4)   # not ṛddhisaṃpat + ā
-                    or (len(s) == 2 and s[1] in PARTICLE_RIGHT and not self._resolve(s[0])[0] and bool(self.analyse(s[0], 0).headwords))]   # a compound + iti
+                    or (len(s) >= 2 and s[-1] in PARTICLE_RIGHT and (len(s) > 2 or not self._resolve(s[0])[0]) and all(self.analyse(p, 0).found for p in s[:-1]))]   # a compound + iti
             pair = [s for s in sandhi if all(self._solid(p) for p in s)]   # two words, or a chain of them (hetur + ārambaṇam + anantaram)
             if os.environ.get("KAVI_DEBUG_SPLITS"):
                 print(f"  analyse({key}): hws={[h.stem for h in hws[:2]]} weak={weak_hits} names={names_only} sandhi={sandhi} sure={sure} pair={pair}", file=sys.stderr)
@@ -2329,15 +2366,22 @@ class SanskritLexicon:
                     sure = []
             if sure and sandhi and sandhi[0] not in sure:
                 sure = []                                            # tāvat + na + apratyayāḥ ranks above the sure tau + annāpratyayāḥ
-            if sure and not hws and len(sure[0]) == 2 and self._good_info(key) is not None:
+            if sure and not hws and self._good_info(key) is not None:
                 # sarvānavadyāṅgi: sarvā + the rest only cuts a sound compound at its first member, a pronominal adjective
-                # (sarva-, anya-, eka-, sva-), which heads compounds as readily as it stands alone
+                # (sarva-, anya-, eka-, sva-, pūrva-), which heads compounds as readily as it stands alone;
+                # paramapāramitā: param + apāramitā splits parama- into param + a- across a sound compound
                 first = self._resolve(sure[0][0])[0]
                 comp_first, _, comp_note, _ = self._compound_readings(key)
                 head = (comp_first[0].compound_construction or "").split(" + ")[0] if comp_first and not comp_note else ""
-                if (first and first[0].pos == "pron" and head == first[0].stem and head in PRONOMINAL_ADJECTIVES
-                        and not self._resolve(sure[0][1])[0] and not self._poor_compound(comp_first[0])):
+                if (comp_first and not comp_note and not self._poor_compound(comp_first[0])
+                        and ((first and first[0].pos == "pron" and head == first[0].stem and head in PRONOMINAL_ADJECTIVES
+                              and (len(sure[0]) > 2 or not self._resolve(sure[0][1])[0]))
+                             or (len(sure[0]) == 2 and sure[0][0].endswith("m") and sure[0][1][:1] == "a" and head == sure[0][0] + "a"))):
                     sure = []
+            if (sure and hws and weak_hits and not read_scraps and not chance_only and not high_num
+                    and hws[0].meaning and not self.cologne.senseless(hws[0].meaning)
+                    and all(self._pair_quality(s) < 4 for s in sure)):
+                sure = []
             if sure and (not hws or weak_hits):
                 if weak_hits:
                     res.headwords = []                                 # yāsāv: yā + asau, not the dual of a rare yāsa
@@ -2359,10 +2403,13 @@ class SanskritLexicon:
                 m_pair = bool(pair) and len(pair[0]) == 2 and pair[0][0].endswith(("m", "ṃ")) and pair[0][1][:1] in "aāiīuūṛeo"   # satyam + amithyatvāt: the -m written on to a vowel changes nothing
                 simple = (bool(pair) and (all(self._plain_word(p) or (m_pair and self._real_word(p)) for p in pair[0]) or oblique_split)   # a real word, however rare, is a word there
                           and not self._negated_word(key)
-                          and not any(pair[0][k].endswith("aḥ") and pair[0][k + 1][:1] == "a" for k in range(len(pair[0]) - 1)))   # sādhano'pāyāḥ would be written
+                          and not any(pair[0][k].endswith("aḥ") and pair[0][k + 1][:1] == "a" for k in range(len(pair[0]) - 1))   # sādhano'pāyāḥ would be written
+                          and (poor or not any(pair[0][k].endswith("n") and pair[0][k + 1][:1] == "a" for k in range(len(pair[0]) - 1))))
                 if os.environ.get("KAVI_DEBUG_SPLITS"):
                     print(f"  pair-vs-compound({key}): comp={[(h.stem, h.compound_construction, h.kind) for h in comp_hws[:1]]} poor={poor} simple={simple} pq={pq} cq={cq} size={comp_size}", file=sys.stderr)
-                if pair and not hws and comp_hws and (comp_hws[0].kind != "name" or poor) and (poor or (simple and (pq > cq or (pq == cq and len(pair[0]) < comp_size)))):   # a name made of scraps (cakṣurdhāturyāvannā) gives way to the words
+                comp_known = bool(comp_hws) and all(m not in PARTICLES and (self.cologne is None or self.cologne.known(m)) for m in (comp_hws[0].compound_construction or "").split(" + ") if m and m != "na")
+                poor_loses = poor and not (comp_known and bool(pair) and len(pair[0]) >= 3 and pq < 4)
+                if pair and not hws and comp_hws and (comp_hws[0].kind != "name" or poor) and (poor_loses or (simple and (pq > cq or (pq == cq and len(pair[0]) < comp_size)))):   # a name made of scraps (cakṣurdhāturyāvannā) gives way to the words
                     for parts in pair:
                         res.splits.append(self._sandhi_split(parts))
                     res.splits += comp_splits
@@ -2427,7 +2474,7 @@ CORE_TERMS = {"dharma", "saṃgha", "saṅgha", "nirvāṇa", "karman", "karma",
               "samyagājīva", "samyagvyāyāma", "samyaksmṛti", "samyaksamādhi", "samyaksaṃkalpa", "rūpa", "mantra", "vidyā", "sattva", "ātman",
               "pudgala", "jīva", "lakṣaṇa", "nimitta", "dharmaparyāya", "lokadhātu", "kṣetra", "vyūha", "tathatā", "dharmakāya", "rūpakāya",
               "samyaksaṃbodhi", "samyaksambodhi", "prajñāpāramitā", "bodhicitta", "upāya", "kalpa", "yāna", "mahāyāna", "hīnayāna", "śrāvakayāna", "bodhisattvayāna",
-              "jarāmaraṇa", "jāti", "upādātṛ", "pratītyasamutpanna", "svabhāva", "parabhāva", "abhāva", "bhāva", "pratyaya", "hetu", "kārya", "kāraṇa",
+              "jarāmaraṇa", "jāti", "upādātṛ", "pratītyasamutpanna", "svabhāva", "parabhāva", "abhāva", "bhāva", "astitva", "nāsti", "nāstitva", "pratyaya", "hetu", "kārya", "kāraṇa",
               "kartṛ", "kāraka", "tathāgata", "viparyāsa", "lakṣya", "utpāda", "sthiti", "bhaṅga", "nirodha", "uccheda", "śāśvata", "ekatva", "anyatva",
               "gati", "gamana", "gantṛ", "indhana", "agni", "bandhana", "mokṣa", "saṃyoga", "saṃsarga", "anta", "madhya", "saṃtāna", "santāna", "ātmabhāva",
               "ādhipateya", "ārambaṇa", "ālambana", "samanantara", "adhipati", "hetupratyaya", "anekatva", "nānātva", "kārakatva", "upāyāsa",

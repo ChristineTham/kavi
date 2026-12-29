@@ -1289,3 +1289,23 @@ def test_the_conventions_leave_a_sentence_that_follows_the_glossary_sound(sa, tm
     out = finished("hetuś ca pratyayaś ca", "The primary cause and the condition.")       # the 'cause' of 'primary cause' is no rendering of pratyaya
     assert "condition" not in out and "pratyaya" in out and "hetu" in out
 
+
+@needs_sanskrit
+def test_cardinal_pronoun_and_visarga_lost_not_marked_as_describing_vocative(sa, tmp_path):
+    from kavi.dpd import Headword
+    from kavi.interlinear import Parse, Token
+    hw = lambda i, lem, pos, gram, m, p: Headword(id=i, lemma=lem, stem=lem, pos=pos, grammar=gram, meaning=m,
+                                                  meaning_lit="", meaning_2="", construction="", root="", root_meaning="", family_set="", plus_case="", parses=p)
+    tr, _ = build(sa, tmp_path)
+    u = _unit(sa, "bhagavān āha")
+    t_card = Token(surface="dvātriṃśat", key="dvātriṃśat")
+    t_card.candidates = [Parse(kind="noun", lemma="dvātriṃśat", case="voc", number="sg", headword=hw(1, "dvātriṃśat", "card", "card", "32", ["fem voc sg"]))]
+    t_pron = Token(surface="etad", key="etad")
+    t_pron.candidates = [Parse(kind="pron", lemma="etad", case="voc", number="sg", headword=hw(2, "etad", "pron", "pron", "this", ["nt voc sg"]))]
+    t_vis = Token(surface="dharma", key="dharma")
+    t_vis.candidates = [Parse(kind="noun", lemma="dharma", case="voc", number="sg", headword=hw(3, "dharma", "masc", "masc; nom with the visarga lost before a vowel", "teaching", ["masc voc sg"]))]
+    u.tokens = [t_card, t_pron, t_vis]
+    tr._apply_tokens(u, {1: 1, 2: 1, 3: 1}, {1: "thirty-two", 2: "this", 3: "teaching"})
+    assert not t_card.describing and not t_pron.describing and not t_vis.describing
+
+

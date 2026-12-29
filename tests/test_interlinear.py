@@ -205,3 +205,38 @@ def test_turfan_slash_dandas_inline_italics_and_colophon_svaha():
 
     tr = "May there be protection. ... Hail."
     assert format_mantra("9 rakṣaṃ bhavatu // + + + syasya svāhā //", tr) == tr
+
+
+def test_punctuation_omitted_from_interlinear_and_sma_skipped():
+    from kavi.dpd import Headword
+    from kavi.interlinear import Token
+    from kavi.language import set_language
+    from kavi.pipeline import Unit, unrendered
+    from kavi.segment import Block
+
+    p_na = Parse("ind", "na")
+    p_vij = Parse("noun", "vijñāna", gender="nt", case="nom", number="sg")
+    p_cak = Parse("noun", "cakṣus", gender="nt", case="nom", number="sg")
+    u = Unit(
+        block=Block(kind="para", lines=["na vijñānaṃ, na cakṣuḥ"]),
+        number="4.1",
+        source="na vijñānaṃ, na cakṣuḥ",
+        tokens=[
+            Token(surface="na", key="na", candidates=[p_na], chosen=p_na, gloss="no"),
+            Token(surface="vijñānaṃ", key="vijñāna", candidates=[p_vij], chosen=p_vij, gloss="consciousness"),
+            Token(surface=",", key=",", punct=True),
+            Token(surface="na", key="na", candidates=[p_na], chosen=p_na, gloss="no"),
+            Token(surface="cakṣuḥ", key="cakṣus", candidates=[p_cak], chosen=p_cak, gloss="eye"),
+        ],
+    )
+    assert u.analysis_line() == "⏏️(na) 🚻⨀①(vijñāna) ⏏️(na) 🚻⨀①(cakṣus)"
+    assert u.gloss_line() == "no | consciousness | no | eye"
+
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        h_sma = Headword(1, "sma", "sma", "ind", "", "past", "", "", "", "", "", "", "")
+        p_sma = Parse("ind", "sma", headword=h_sma)
+        sma_tok = Token(surface="sma", key="sma", candidates=[p_sma], chosen=p_sma, gloss="(past)")
+        assert unrendered("beheld", [sma_tok]) == []
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())

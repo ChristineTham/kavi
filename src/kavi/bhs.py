@@ -87,6 +87,14 @@ RULES: list[tuple[str, str, str, str]] = [
     (r"āhi$", "a", "§ 30.2", "imperative second singular in -āhi"),
     (r"ati$", "anti", "§ 28.3", "third singular -ati for third plural -anti"),
     (r"et$", "eta", "§ 37.10", "active for middle ending (bhāṣet for bhāṣeta)"),
+    (r"ati$", "ate", "§ 37.10", "active for middle ending (bhāṣati for bhāṣate)"),
+    (r"anti$", "ante", "§ 37.10", "active for middle ending (bhāṣanti for bhāṣante)"),
+    (r"eyam$", "eya", "§ 37.10", "active for middle optative first singular (bhāṣeyam for bhāṣeya)"),
+    (r"etvā$", "ayitvā", "§ 35.25", "gerund in -etvā for -ayitvā (deśetvā for deśayitvā)"),
+    (r"etvā$", "itvā", "§ 35.25", "gerund in -etvā for -itvā (ārāgayetvā)"),
+    (r"jānitu[ṃm]$", "jñātum", "§ 36.2", "infinitive in -itum on present stem jān- (vijānitum for vijñātum)"),
+    (r"^abhū$", "abhūt", "§ 32.106", "aorist third singular abhū for abhūt"),
+    (r"([a-z])etsī[tn]$", r"\1aitsīt", "§ 3.67", "e written for ai in s-aorist (acchetsīn for acchaitsīt)"),
     (r"ate$", "ati", "§ 37.24", "middle for active ending (janayate for janayati)"),
     (r"ante$", "anti", "§ 37.24", "middle for active ending (bhavante for bhavanti)"),
     (r"se$", "si", "§ 37.25", "middle for active ending (pravadase for pravadasi)"),
@@ -97,6 +105,7 @@ RULES: list[tuple[str, str, str, str]] = [
     # stems in -ant (chapter 18)
     (r"^([yt]āva)ṃt(?=[yī])", r"\1t", "§ 18.1", "the feminine yāvantī for yāvatī"),
     (r"^([yt]āva)nt(?=[yī])", r"\1t", "§ 18.1", "the feminine yāvantī for yāvatī"),
+    (r"(va|ma)ṃ$", r"\1n", "§ 18.42", "anusvāra for final -n in vocative (bhagavaṃ for bhagavan)"),
 ]
 
 

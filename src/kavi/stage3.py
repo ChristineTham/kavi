@@ -46,6 +46,7 @@ from dataclasses import dataclass, field
 from .chunks import CannotHalve, output_budget, pass_cost, plan, run_pass
 from .interlinear import _json_objects, modern
 from .language import LANGUAGE
+from .lint import dictionary_leak
 from .models import strip_wrapper
 from .segment import placeholders_ok
 from .stage1 import SECTIONS, block_groups, hints_for, marked_line, plain_line, plain_text, sections_text
@@ -145,13 +146,21 @@ def unit_checks(u, hints, tr=None) -> list[Check]:
                     out.append(Check("nominative", name, f"`{name}` is nominative and cannot be the object of the verb: it is a sentence by itself ('there are …'), and `{modern(t.surface)}` "
                                                          f"after it is the object.", other=modern(t.surface)))
                 break
-    same: dict[str, list[str]] = {}
+    same: dict[str, list[tuple[str, str]]] = {}
     for t in u.tokens:
         gloss = "" if t.punct else t.gloss.strip().lower()
         if len(gloss.split()) >= 2:
-            same.setdefault(gloss, []).append(modern(t.surface))
-    for gloss, words in same.items():
-        distinct = list({w.lower(): w for w in reversed(words)}.values())[::-1]            # each different word once, in order
+            lemma = modern((t.parse.lemma if t.parse else "") or t.surface).lower()
+            same.setdefault(gloss, []).append((lemma, modern(t.surface)))
+    for gloss, pairs in same.items():
+        seen_lem: set[str] = set()
+        seen_surf: set[str] = set()
+        distinct: list[str] = []
+        for lem, surf in pairs:
+            if lem not in seen_lem and surf.lower() not in seen_surf:
+                seen_lem.add(lem)
+                seen_surf.add(surf.lower())
+                distinct.append(surf)
         if len(distinct) >= 2:
             out.append(Check("same", distinct[0], "the analysis gives " + " and ".join(f"`{w}`" for w in distinct) + f" the same English ('{gloss}'), but they are different words: "
                                                   "look at them in the original and show how they differ."))
@@ -159,13 +168,15 @@ def unit_checks(u, hints, tr=None) -> list[Check]:
 
 
 THERE_RE = re.compile(r"\bthere\s+(?:is|are|was|were)\b", re.I)
-PREPOSITIONS = {"of", "to", "for", "by", "from", "with", "in", "on", "at", "among", "upon", "towards", "toward", "through", "under", "over", "about", "against", "into", "onto", "than"}
+PREPOSITIONS = {"of", "to", "for", "by", "from", "with", "in", "on", "at", "among", "upon", "towards", "toward", "through", "under", "over", "about", "against", "into", "onto", "than",
+                "beyond", "within", "without", "above", "below", "before", "after", "between", "concerning", "regarding", "throughout", "across", "beside", "near"}
 
 
 def genitive_as_subject(text: str, english: str) -> bool:
-    """Whether the English of a genitive word stands in a sentence as if it were the subject: it is there, and nowhere with a preposition within the three words before
-    it or a possessive ending on it. The English is the last word of the analysis's meaning for the word ('of the bodhisattva': bodhisattva). False when the sentence
-    does not have that word: nothing can be told then. (D6 iteration 1: the genitive Check line was read and passed over; a problem line is acted on.)"""
+    """Whether the English of a genitive word stands in a sentence as if it were the subject: it is there, and nowhere with a preposition within the six words before
+    it (in the same clause), a possessive ending on it, or a 'has/have/possesses' construction after it. The English is the last word of the analysis's meaning for the word
+    ('of the bodhisattva': bodhisattva). False when the sentence does not have that word: nothing can be told then. (D6 iteration 1: the genitive Check line was read and
+    passed over; a problem line is acted on.)"""
     named = [w for w in words_of(re.sub(r"['’]s\b", "", english)) if w not in GLOSS_STOP]
     if not named:
         return False
@@ -176,7 +187,11 @@ def genitive_as_subject(text: str, english: str) -> bool:
         if stem(bare) != head:
             continue
         found = True
-        if bare != token or any(w in PREPOSITIONS for w in words_of(text[:m.start()])[-3:]):
+        before_clause = re.split(r"[,;:.!?—–]", text[:m.start()])[-1]
+        after_clause = re.split(r"[,;:.!?—–]", text[m.end():])[0]
+        if (bare != token
+                or any(w in PREPOSITIONS for w in words_of(before_clause)[-6:])
+                or any(w in ("has", "have", "had", "possesses", "possess") for w in words_of(after_clause)[:3])):
             return False
     return found
 
@@ -376,7 +391,7 @@ def problems_of(tr, u, text: str, hints, baseline: str | None = None) -> list[st
     out += copied_glosses(tr, u, text, baseline)
     out += lost_renderings(u, text, baseline)
     out += added_renderings(u, text, baseline)
-    out += [w for w in warnings_for(tr, u, text) if not w.startswith("particle not rendered")]
+    out += [w for w in warnings_for(tr, u, text) if not w.startswith(("particle not rendered", GLOSS_LEAK))]       # a word gloss is not the sentence's to mend
     return out
 
 
@@ -562,16 +577,16 @@ def own_words(copy: str, stage1_text: str, start: int = 0) -> str | None:
         return None
 
     def find(pattern: str) -> str | None:                # with the stop that ends the sentence there, when the copy left it off
-        rx = re.compile(r"(?<!\w)" + pattern + r"[.!?]*(?!\w)", re.I)
+        rx = re.compile(r"(?<!\w)" + pattern + r"[.!?—–]*(?!\w)", re.I)
         m = (rx.search(stage1_text, start) if start else None) or rx.search(stage1_text)
         return stage1_text[m.start():m.end()] if m else None
 
     got = find(r"\s+".join(map(re.escape, tokens)))
     if got is None:                                     # the same words without their backticks, and whatever stop ends them
         bare = [t for t in (tok.replace("`", "") for tok in tokens) if t]
-        last = re.sub(r"[.;:,!?]+$", "", bare[-1]) if bare else ""
+        last = re.sub(r"[.;:,!?—–]+$", "", bare[-1]) if bare else ""
         if last:
-            parts = [r"`?" + re.escape(t) + r"`?" for t in bare[:-1]] + [r"`?" + re.escape(last) + r"`?[.;:,!?]*"]
+            parts = [r"`?" + re.escape(t) + r"`?" for t in bare[:-1]] + [r"`?" + re.escape(last) + r"`?[.;:,!?—–]*"]
             got = find(r"\s+".join(parts))
     return got
 
@@ -1057,14 +1072,22 @@ def parse_judgements(text: str, numbers: list[str]) -> dict[str, tuple[str, str]
 # --------------------------------------------------------------------------------------
 
 
+GLOSS_LEAK = "dictionary-entry text in a word gloss"
+
+
 def warnings_for(tr, u, text: str) -> list[str]:
     """What is wrong or doubtful in a unit's final English, in words, for ``report.md``: a source word left in it, a lost negation, a
     particle not rendered, a copy of the source, grammatical tags, a lost placeholder, a describing word of address not written as
     one, an empty line."""
     from .pipeline import GRAMMAR_TAG_RE, NEGATION_RE, NEGATIVE_WORD_RE, _untranslated_words, echo_of, unrendered
     out = []
+    if u.leaks:
+        out.append(f"{GLOSS_LEAK}: " + "; ".join(x if len(x) <= 160 else x[:159] + "…" for x in u.leaks))
     if not text.strip():
-        return ["no English line"]
+        return out + ["no English line"]
+    mark = dictionary_leak(text, u.source)
+    if mark:
+        out.append(f"dictionary-entry text in the English ({mark}): write the sentence without it")
     left = _untranslated_words(text, u.analyses, tr.s.glossary_map)
     if left:
         out.append("source word left in the English: " + ", ".join(sorted(left)))

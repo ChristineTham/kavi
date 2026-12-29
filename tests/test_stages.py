@@ -1101,3 +1101,23 @@ def test_a_copy_that_ends_early_takes_the_words_that_follow_it_and_nothing_is_wr
     tr, units = staged(dpd, tmp_path, model)
     result = stage3.run(tr, units, FREE)
     assert result.stats["placed"] == 1 and result.passes[0]["placed"] == {"3.1": "said this to the Bhagavā."} and result.model_lines == BASE and result.stats["written"] == 0
+
+
+def test_stage3_genitive_prepositions_emdash_and_same_lemma(dpd, tmp_path):
+    # Prepositions beyond/within, 6-word clause lookback, and possessive 'has/have'
+    assert not stage3.genitive_as_subject("It is beyond the reach of any ordinary person.", "of a person")
+    assert not stage3.genitive_as_subject("He spoke about the very great and noble bodhisattva.", "of the bodhisattva")
+    assert not stage3.genitive_as_subject("The bodhisattva has no perception of a self.", "of the bodhisattva")
+    assert stage3.genitive_as_subject("The bodhisattva walked into the city.", "of the bodhisattva")
+    # Em-dash at clause boundary in own_words
+    stage1_text = "Then the Bhagavān spoke— and the assembly listened."
+    assert stage3.own_words("Then the Bhagavān spoke", stage1_text) == "Then the Bhagavān spoke—"
+    assert stage3.own_words("Then the Bhagavān spoke—", "Then the Bhagavān spoke.") == "Then the Bhagavān spoke."
+    # Same lemma in two sandhi allomorphs is not flagged as two different words
+    tr, units = make(dpd, FakeModel(lambda p, n: ""), tmp_path, texts=["Evaṃ me sutaṃ."])
+    u = units[0]
+    words = [t for t in u.tokens if not t.punct]
+    words[0].gloss = words[1].gloss = "in this way"
+    words[1].chosen = words[0].parse
+    assert stage3.unit_checks(u, _hints_for_checks(u)) == []
+

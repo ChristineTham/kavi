@@ -288,3 +288,21 @@ def test_kulaputra_translated_when_not_vocative():
         assert "kulaputrāḥ" in fixed_voc and "noble sons" not in fixed_voc
     finally:
         set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())
+
+
+def test_mid_sentence_capitalisation_and_nasal_variant_glossary():
+    set_language(type("L", (), {"language": "Sanskrit", "code": "sa", "pronouns": None})())
+    try:
+        h_s = Headword(1, "śūnyatā", "śūnyatā", "fem", "", "emptiness", "", "", "", "", "", "", "", parses=["fem nom sg"])
+        an_s = [Analysis(surface="śūnyatā", key="śūnyatā", headwords=[h_s])]
+        fixed_s, _ = lint(an_s, "Emptiness is indeed rūpa. Emptiness is not separate from rūpa.",
+                          {"śūnyatā": "emptiness"}, glossed={"śūnyatā"})
+        assert fixed_s == "śūnyatā is indeed rūpa. Śūnyatā is not separate from rūpa."
+
+        h_b = Headword(2, "samyaksambodhi", "samyaksambodhi", "fem", "", "complete awakening", "", "", "", "", "", "", "", parses=["fem acc sg"])
+        an_b = [Analysis(surface="samyaksambodhim", key="samyaksambodhim", headwords=[h_b])]
+        fixed_b, _ = lint(an_b, "They attained complete awakening.",
+                          {"samyaksaṃbodhi": "complete awakening"}, glossed=set())
+        assert "`samyaksaṃbodhi` (complete awakening)" in fixed_b
+    finally:
+        set_language(type("L", (), {"language": "Pāli", "code": "pi", "pronouns": None})())

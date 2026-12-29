@@ -137,7 +137,7 @@ def build(data_dir: Path, sources: tuple[str, ...] = SOURCES, progress=None) -> 
     return out
 
 
-_REF = re.compile(r"^\{\{Lbody=(\d+)\}\}$")
+_REF = re.compile(r"^\{\{Lbody=(\d+(?:\.\d+)?)\}\}$")
 _CLASS_NASAL = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ",
                 "t": "n", "th": "n", "d": "n", "dh": "n", "p": "m", "ph": "m", "b": "m", "bh": "m"}
 
@@ -185,8 +185,8 @@ def _line_number(L) -> float:
 # "amba See ambā.", "kṛpā (ā), f., see s.v. below.", "buddha buddhi. See cols. 2 and 3.", "vi-śaya &c. See under vi-√ śī."
 _SEE_ONLY = re.compile(r"^(?:\d\. )?\S+?,?(?: (?:\([^)]*\),?|(?:m|f|n|nt|mfn|adj|ind|indecl)\.,?|&c\.,?|-\S+|[^\s.,;]+\.))*,? [Ss]ee .{0,60}$")
 _ETYMOLOGY = re.compile(r"^\S+ \[(?:cf\. )?(?:Zend|Zd|Gk|Lat|Goth|Germ|Old|Lith|Angl|Mod|Slav|Eng|Hib|Armen|Russ|Cambro)\b")   # "manas [cf. Gk. μένος; Lat. Miner-va.]"
-_HOMONYM = re.compile(r"^\d\. \S")
-_GENDER_MW = re.compile(r"^(?:\d\. )?\S+ (?:\([^)]*\),? )?(?:\d\. )?(mfn|mf\([^)]{1,12}\)n|m\. n|m\. f|f\. n|m|f|n|ind\.p|ind)\.(?= |$)")
+_HOMONYM = re.compile(r"^\d\.\s*\S")
+_GENDER_MW = re.compile(r"^(?:\d\.\s*)?\S+ (?:\([^)]*\),? )?(?:\d\.\s*)?(mfn|mf\([^)]{1,12}\)n|m\. n|m\. f|f\. n|m|f|n|ind\.p|ind)\.(?= |$)")
 
 
 def _g(label: str) -> str:
@@ -225,6 +225,20 @@ class Cologne:
                     rows = self.con.execute("SELECT * FROM entries WHERE iast = ?", (alt,)).fetchall()
                     if rows:
                         break
+            if any(_REF.match(r["body"].strip()) for r in rows):
+                resolved = []
+                for r in rows:
+                    body = r["body"]
+                    for _ in range(4):
+                        m = _REF.match(body.strip())
+                        if not m:
+                            break
+                        ref = self.con.execute("SELECT body FROM entries WHERE source = ? AND L = ?", (r["source"], m.group(1))).fetchone()
+                        if ref is None:
+                            break
+                        body = ref["body"]
+                    resolved.append({**dict(r), "body": body} if body != r["body"] else r)
+                rows = resolved
             rows.sort(key=lambda r: (2 if r["body"].startswith("?") else (1 if self.is_name_body(r["body"]) else 0),
                                      self.ORDER.get(r["source"], 9), _line_number(r["L"])))
             self._cache[iast] = rows
@@ -294,11 +308,18 @@ class Cologne:
         bhs = [r for r in rows if r["source"] == "bhs" and not self.is_name_body(r["body"])
                and not r["body"].startswith("[")]                   # [niravadya, nt. …]: a reading Edgerton rejects gives no gender
         if bhs:                                                     # Edgerton's first (primary) entry only
-            m = _GENDER_BHS.match(bhs[0]["body"])
+            body0 = bhs[0]["body"]
+            m = _GENDER_BHS.match(body0)
             if m:
-                if m.group(1) == "f" and bhs[0]["body"][m.end():].lstrip().startswith("˚"):
+                if m.group(1) == "f" and body0[m.end():].lstrip().startswith("˚"):
                     return {"masc"} | (mw & {"adj"})                 # "anāgāmin, f. ˚nī": the feminine form of a masculine headword
-                return set(_g(m.group(1)).split()) | (mw & {"adj"})
+                genders = set(_g(m.group(1)).split()) | (mw & {"adj"})
+                skt = re.search(r"\(((?:m|f|nt|n)(?:\.\s*(?:or|and)\s*(?:m|f|nt|n))*)\.\s*in Skt\.\)", body0)
+                if skt:
+                    for part in re.split(r"\.\s*(?:or|and)\s*", skt.group(1)):
+                        if part in _GENDER:
+                            genders.update(_GENDER[part].split())
+                return genders
         if not mw and not bhs:
             return self.name_genders(iast)
         return mw
@@ -393,8 +414,12 @@ class Cologne:
                 groups[-1].append(r)
             own = next(g for g in groups if first in g)              # first is a Monier-Williams row of kin: in a group
             best = max(groups, key=len)                              # the first of the largest
-            if len(own) == 1 and len(first["body"]) < 120 and len(best) > 1:
+            own_n = sum(1 for r in own if not self.senseless(r["body"]))
+            best_n = sum(1 for r in best if not self.senseless(r["body"]))
+            if own_n == 1 and len(first["body"]) < 120 and best_n > 1:
                 first = next((r for r in best if not self.senseless(r["body"])), first)
+        if re.search(r",\s*L\.?$", first["body"]) and len(first["body"]) < 60:
+            first = next((r for r in kin if r is not first and not self.senseless(r["body"]) and not re.search(r",\s*L\.?$", r["body"])), first)
         return self.shorten(first["body"], limit)
 
     @staticmethod

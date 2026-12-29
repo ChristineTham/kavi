@@ -19,11 +19,38 @@ from dataclasses import dataclass, field
 # Inline protection
 # --------------------------------------------------------------------------------------
 
+HTML_TAG_NAMES = (
+    r"a|abbr|b|blockquote|br|caption|cite|code|col|colgroup|dd|del|details|dfn|div|dl|dt|em|"
+    r"figcaption|figure|footer|h[1-6]|header|hr|i|iframe|img|ins|kbd|li|main|mark|nav|ol|p|pre|"
+    r"q|rp|rt|ruby|s|samp|section|small|span|strong|sub|summary|sup|table|tbody|td|tfoot|th|thead|"
+    r"time|tr|u|ul|var|wbr"
+)
+_HTML_ATTR_VAL = r'(?:"[^"\n]*"|\'[^\'\n]*\'|\{[^}\n]*\})'
+_HTML_ATTR = rf"\s+[a-zA-Z_:][-a-zA-Z0-9_:.]*(?:\s*=\s*{_HTML_ATTR_VAL})?"
+_HTML_REQ_ATTR = rf"\s+[a-zA-Z_:][-a-zA-Z0-9_:.]*\s*=\s*{_HTML_ATTR_VAL}"
+_HTML_TAG_NAME = rf"(?:{HTML_TAG_NAMES}|[A-Z][A-Za-z0-9]*)"
+_HTML_VOID_TAGS = r"br|hr|img|wbr|col"
+
+HTML_CLOSE_RE = re.compile(rf"</({_HTML_TAG_NAME})\s*>")
+# Unambiguously genuine HTML/JSX tags (void, self-closing, closing, or with at least one attr=val),
+# HTML comments, or Markdown autolinks. Bare opening tags like <a> or <Upako> are only treated as
+# HTML/JSX when a matching closing tag appears in the same text/document.
+HTML_OR_AUTOLINK_RE = re.compile(
+    rf"<(?:{_HTML_VOID_TAGS})(?:{_HTML_ATTR})*\s*/?>"
+    rf"|<{_HTML_TAG_NAME}(?:{_HTML_ATTR})*\s*/>"
+    rf"|<{_HTML_TAG_NAME}(?:{_HTML_ATTR})*{_HTML_REQ_ATTR}(?:{_HTML_ATTR})*\s*>"
+    rf"|</{_HTML_TAG_NAME}\s*>"
+    r"|<!--[^-\n]*(?:-(?!->)[^-\n]*)*-->"
+    r"|<https?://[^>\s]+>"
+    r"|<mailto:[^>\s]+>"
+)
+_HTML_BARE_OPEN_RE = re.compile(rf"<({_HTML_TAG_NAME})\s*>")
+
 PH_RE = re.compile(r"%%\s*(\d+)\s*%%")
 PROTECT_PATTERNS = [
     re.compile(r":badge\[[^\]\n]*\]\{[^}\n]*\}"),      # starlight-heading-badges
     re.compile(r"`[^`\n]+`"),                           # inline code
-    re.compile(r"<[^<>\n]+>"),                          # HTML / JSX tags
+    HTML_OR_AUTOLINK_RE,                                # HTML / JSX tags, comments, autolinks
     re.compile(r"!?\[[^\]\n]*\]\([^)\n]*\)"),           # links / images
     re.compile(r"\[\^[^\]\n]+\]"),                      # footnote references
     re.compile(r"https?://\S+"),                        # bare URLs
@@ -33,6 +60,7 @@ PROTECT_PATTERNS = [
 
 def protect(text: str) -> tuple[str, list[str]]:
     kept: list[str] = []
+    closed = {m.group(1) for m in HTML_CLOSE_RE.finditer(text)}
 
     def sub(m: re.Match) -> str:
         kept.append(m.group(0))
@@ -40,6 +68,8 @@ def protect(text: str) -> tuple[str, list[str]]:
 
     for pat in PROTECT_PATTERNS:
         text = pat.sub(sub, text)
+        if pat is HTML_OR_AUTOLINK_RE and closed:
+            text = _HTML_BARE_OPEN_RE.sub(lambda m: sub(m) if m.group(1) in closed else m.group(0), text)
     return text, kept
 
 
@@ -267,3 +297,83 @@ def split_sentences(text: str) -> list[str]:
 
 def word_count(text: str) -> int:
     return len(re.findall(r"[^\W\d_]+", PH_RE.sub(" ", text)))
+
+
+_KEEP_ANGLES_RE = re.compile(
+    r"`[^`\n]+`"
+    r"|\]\(<[^>\s]+>\)"
+    rf"|{HTML_OR_AUTOLINK_RE.pattern}"
+    rf"|{_HTML_BARE_OPEN_RE.pattern}"
+)
+
+_ARROW_SUBS = (
+    (re.compile(r"(?<=[\s(])<->(?=\s)"), "↔"),
+    (re.compile(r"(?<=[\s(])->(?=[\s\w])"), "→"),
+    (re.compile(r"(?<=[\s(])<-(?=\s)"), "←"),
+    (re.compile(r"(?<=[\s(;])=>(?=\s)"), "⇒"),
+)
+
+
+def _replace_prose_angles(seg: str) -> str:
+    for pat, repl in _ARROW_SUBS:
+        seg = pat.sub(repl, seg)
+    seg = seg.replace(r"\\<", "⟨").replace(r"\\>", "⟩").replace(r"\<", "⟨").replace(r"\>", "⟩")
+    return seg.replace("<", "⟨").replace(">", "⟩")
+
+
+def _sanitise_angles_line(line: str, closed_tags: set[str] | None = None) -> str:
+    """Replace non-HTML '<' and '>' on one Markdown line with Unicode arrows or '⟨'/'⟩'."""
+    quote, rest = split_quote(line)
+    if "<" not in rest and ">" not in rest:
+        return line
+    parts: list[str] = []
+    pos = 0
+    for m in _KEEP_ANGLES_RE.finditer(rest):
+        if m.group(1) is not None and (not closed_tags or m.group(1) not in closed_tags):
+            continue
+        if m.start() > pos:
+            parts.append(_replace_prose_angles(rest[pos:m.start()]))
+        parts.append(m.group(0))
+        pos = m.end()
+    if pos < len(rest):
+        parts.append(_replace_prose_angles(rest[pos:]))
+    return quote + "".join(parts)
+
+
+def sanitise_markdown_angles(text: str) -> str:
+    """Convert non-HTML '<' and '>' in Markdown prose to Unicode arrows or '⟨'/'⟩'.
+
+    Preserves YAML front matter, fenced code blocks, inline code spans, Markdown blockquote prefixes,
+    genuine HTML/JSX tags, HTML comments, autolinks, and CommonMark angle-bracket link destinations.
+    """
+    closed_tags = {m.group(1) for m in HTML_CLOSE_RE.finditer(text)}
+    lines = text.splitlines(keepends=True)
+    out: list[str] = []
+    i = 0
+    if lines and lines[0].strip() == "---":
+        out.append(lines[0])
+        i = 1
+        while i < len(lines):
+            out.append(lines[i])
+            if lines[i].strip() == "---":
+                i += 1
+                break
+            i += 1
+    fence_char = ""
+    fence_len = 0
+    while i < len(lines):
+        raw = lines[i]
+        nl = "\r\n" if raw.endswith("\r\n") else ("\n" if raw.endswith("\n") else "")
+        body = raw[:-len(nl)] if nl else raw
+        m = FENCE_RE.match(body)
+        if not fence_char and m:
+            fence_char, fence_len = m.group(2)[0], len(m.group(2))
+            out.append(raw)
+        elif fence_char:
+            out.append(raw)
+            if m and m.group(2)[0] == fence_char and len(m.group(2)) >= fence_len and not m.group(3).strip():
+                fence_char, fence_len = "", 0
+        else:
+            out.append(_sanitise_angles_line(body, closed_tags) + nl)
+        i += 1
+    return "".join(out)

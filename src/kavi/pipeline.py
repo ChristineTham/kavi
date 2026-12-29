@@ -29,6 +29,7 @@ from pathlib import Path
 from typing import Callable
 
 from .chunks import CannotHalve, TokenEstimator, output_budget, pass_cost, plan, run_pass
+from .cologne import nasal_variants
 from .config import Settings
 from .dpd import DPD, VERB_POS, Analysis, Headword, analyse_text, analysis_table
 from .glossary import honorific_form
@@ -39,7 +40,7 @@ from .interlinear import (
     _clean_quotes, _conventional, _shown_meaning, mend_spelling,
 )
 from .language import ENCLITICS, LANGUAGE, PRONOUNS, SANDHI_MARKS, junction_marked, particles, pronoun_english, senses, set_language
-from .lint import PARTICLE_ENGLISH, Finding, lint, HONORIFICS, HONORIFIC_MEANINGS, _clean_dict_gloss, _inside, _protected, gloss_once, renderings, term_key
+from .lint import PARTICLE_ENGLISH, Finding, lint, HONORIFICS, HONORIFIC_MEANINGS, _clean_dict_gloss, _glossary_stem, _inside, _protected, dictionary_leak, gloss_once, renderings, term_key, trim_leak, undouble
 from .models import ModelPool, Reply, clear_metal_cache
 from .ollama import thinking_sampling
 from . import stage1, stage3
@@ -47,7 +48,7 @@ from .runlog import RunLog
 from .spelling import australian
 from .segment import (
     Block, HAS_LETTERS_RE, PH_RE, parse_markdown, placeholders_ok, protect,
-    render, restore, word_count,
+    render, restore, sanitise_markdown_angles, word_count,
 )
 
 Progress = Callable[[str], None]
@@ -80,6 +81,7 @@ class Unit:
     core: set[str] = field(default_factory=set)                  # of those, the stems of its own words (not a member of a compound)
     rests: set[str] = field(default_factory=set)                 # and the terms that a word with the privative nis-/nir- stands on (niṣprapañca: prapañca)
     members: set[str] = field(default_factory=set)               # and the terms that are members of its compounds (rāgadveṣa: rāga, dveṣa), when it is no name or honorific
+    leaks: list[str] = field(default_factory=list)               # Stage 2: the word glosses into which dictionary-entry text had leaked, as they came
     unanswered: set[int] = field(default_factory=set)            # Stage 2: the words the model left unanswered (the lexicon's first reading and dictionary meaning stand)
     s2_cached: bool = False                                      # Stage 2: its answer came from the cache
     title: bool = False                                          # Stage 3: a heading, or a line that only repeats it: its English is the free translation's, and it is not analysed
@@ -134,10 +136,10 @@ class Unit:
         self.analyses_override = val
 
     def analysis_line(self) -> str:
-        return " ".join(t.parse.symbols() for t in self.tokens)
+        return " ".join(t.parse.symbols() for t in self.tokens if not t.punct)
 
     def gloss_line(self) -> str:
-        return " | ".join(t.gloss or t.surface for t in self.tokens)
+        return " | ".join(t.gloss or t.surface for t in self.tokens if not t.punct)
 
 
 @dataclass
@@ -326,8 +328,9 @@ def term_spans(members: list[str], glossary: dict[str, str]) -> list[tuple[int, 
     while i < len(members):
         for j in range(len(members), i, -1):
             joined = "".join(members[i:j])
-            if glossary.get(joined):
-                spans.append((i, j, joined))
+            key = joined if glossary.get(joined) else next((v for v in nasal_variants(joined) if glossary.get(v)), "")
+            if key:
+                spans.append((i, j, key))
                 i = j
                 break
         else:
@@ -378,8 +381,9 @@ NEGATIVE_WORD_RE = re.compile(r"\bnon-?\w+|\w{3,}less\b|\bun(?!der|it\b|ion|ique
 
 
 def _keys(word: str) -> set[str]:
-    """address_keys with the niggahīta in either spelling."""
-    return {k.replace("ṁ", "ṃ") for k in address_keys(word)}
+    """address_keys with the niggahīta and class nasals in either spelling."""
+    base = {k.replace("ṁ", "ṃ") for k in address_keys(word)}
+    return base | {v for k in base for v in nasal_variants(k)}
 
 
 def give_way(text: str, alternative: str, rendering: str, beside: list[str] | tuple = ()) -> str:
@@ -464,8 +468,11 @@ def finish_line(text: str, opens: bool, closes: bool, para: bool, keep_brackets:
     text = re.sub(r"\s+([,;.!?])", r"\1", re.sub(r"\s{2,}", " ", text)).strip()
     text = re.sub(r"\b(the|a|an|of|to|in|by|with|from|for)\s+\1\b", r"\1", text, flags=re.I)     # "the the greatness": a gloss that brings its own article
     text = re.sub(r"\b([Aa])(?= `?[AEIOUaeiouĀĪŪāīūṛ])(?= `?\w*[āīūṃṁṅñṭḍṇḷṛṝśṣḥ])", r"\1n", text)       # "an `āryasatya`", not "a `āryasatya`"
-    if opens:
-        text = text[:1].upper() + text[1:]
+    if opens and text:
+        if text.startswith("`") and len(text) > 1:
+            text = "`" + text[1].upper() + text[2:]
+        else:
+            text = text[:1].upper() + text[1:]
     return close_sentence(text) if closes and para else text
 
 
@@ -495,7 +502,7 @@ def unrendered(text: str, tokens: list[Token]) -> list[tuple[str, str]]:
         if t.punct or first is None or first.headword is None or not any(p.kind == "ind" for p in t.candidates):
             continue
         stem = first.headword.stem.replace("ṁ", "ṃ")
-        if stem not in table:
+        if stem not in table or stem == "sma":
             continue
         options = set(table[stem].split(" / ")) | set(PARTICLE_ENGLISH.get(stem, ()))
         alpha = [o for o in options if o[:1].isalpha()]
@@ -644,7 +651,7 @@ class Translator:
             #    - Subsequent occurrences (Sanskrit): harmonise any bare English gloss for that stem in a unit
             #      whose source carries it (including compound members like kāmopādānaṃ -> upādāna of sensuality)
             #      so standalone and compound uses stay consistently in Sanskrit.
-            stems = [h.stem for h in (a.governing(glossary) for a in u.analyses) if h and h.stem in u.core]
+            stems = [_glossary_stem(h, glossary) for h in (a.governing(glossary) for a in u.analyses) if h and _glossary_stem(h, glossary) in u.core]
             stems += [s for s in u.terms if (s in u.rests or s in u.members) and s not in stems]
             # Longest English gloss first so e.g. "primary cause" (hetu) is harmonised before "cause" (pratyaya)
             stems.sort(key=lambda s: len(glossary.get(s, "")), reverse=True)
@@ -777,12 +784,14 @@ class Translator:
             elif t.candidates:
                 t.chosen = t.candidates[0]
             t.gloss = gloss.get(n, "")
+            said = t.gloss                               # as the model wrote it, before the house conventions
             if not given:                                # the model's own parse stands: a gloss's preposition decides only where it gave none
                 t.chosen = reconcile_case(t.chosen, t.candidates, t.gloss)
             if self._names_capitalised:                  # a name is told from an ordinary word by its capital only where the text writes one
                 t.chosen = self._unname(t, t.chosen)
             terms = token_terms(t, glossary) if t.gloss else set()
             ruled = {s: glossary[s] for s in terms if glossary.get(s)}        # the ruled terms this word stands for (its own, a compound's members)
+            ruled_here = list(ruled.values())
             for stem, alts in alternatives.items():
                 render = ruled.get(stem)
                 if not render:
@@ -805,13 +814,13 @@ class Translator:
             if own and re.fullmatch(r"(?i)\s*(?:is|are|was|were|am|be|been|being)\s*", t.gloss):
                 t.gloss = own.split(";")[0].strip()      # an indeclinable is glossed by its own meaning, never by a verb: the particle's table sense (eva "indeed")
             h = t.chosen.headword if t.chosen else None
-            is_voc = (h is None or (h.pos != "ind" and h.kind != "name")) and (
+            is_voc = (h is None or (h.pos not in ("ind", "card", "pron") and h.kind != "name")) and (
                 (t.chosen and t.chosen.case == "voc") or (not t.chosen and h and bool(h.parses) and all("voc" in p for p in h.parses))
             )
             name_like = bool(h and h.kind != "name" and (h.kind == "honorific" or h.stem.lower() in HONORIFICS or h.stem.lower() in HONORIFIC_MEANINGS))
             name_meaning = bool(h and re.match(r"(?i)\s*(?:n\. of\b|of an? |of the )", h.meaning or h.meaning_2 or ""))   # the dictionary says it names someone
             describing = bool(is_voc and h is not None and h.kind != "name" and not name_like and unit.block.kind != "heading"
-                              and not t.surface[:1].isupper() and not name_meaning)        # a vocative that says what the one addressed is like
+                              and not t.surface[:1].isupper() and not name_meaning and "visarga lost" not in (h.grammar or ""))        # a vocative that says what the one addressed is like
             t.describing = describing
             is_hon = name_like or (bool(is_voc) and not describing)
             ruled = h is not None and not is_voc and LANGUAGE.get("code") != "sa" and bool(glossary.get(h.stem))
@@ -826,8 +835,9 @@ class Translator:
                     form = honorific_form(h.stem, h.stem, [], getattr(h, "family_set", "")) + "s"
                 t.gloss = _conventional(t.gloss, modern(form))
             elif h is not None:
-                if glossary.get(h.stem):
-                    t.gloss = _conventional(t.gloss, glossary[h.stem])
+                gstem = _glossary_stem(h, glossary)
+                if glossary.get(gstem):
+                    t.gloss = _conventional(t.gloss, glossary[gstem])
                 elif h.kind == "name":
                     t.gloss = _conventional(t.gloss, modern(h.stem).capitalize())
                 if not t.gloss:
@@ -837,6 +847,12 @@ class Translator:
             t.gloss = australian(clean_ticks(t.gloss, unit.allowed).strip())     # a word gloss is English: the source word is not in backticks in it, and Australian spelling
             if is_voc:
                 t.gloss = re.sub(r"^(?:O|Oh),?\s+", "", t.gloss).strip()   # and the "O" of address is not part of a word's gloss
+            t.gloss = undouble(t.gloss, said, [g for g in ruled_here if g])
+            if dictionary_leak(t.gloss, t.surface):      # a dictionary entry in the model's gloss or in the lexicon's fallback: cut at its mark
+                unit.leaks.append(f"{t.surface}: {t.gloss}")
+                t.gloss = trim_leak(t.gloss)
+            elif dictionary_leak(t.gloss, t.surface, gloss=True):
+                unit.leaks.append(f"{t.surface}: {t.gloss}")
 
 
     # -- translation & revision --------------------------------------------------------
@@ -893,18 +909,18 @@ class Translator:
                 stems = {s for s in terms_of(u.tokens, glossary) if glossary.get(s) and s not in HONORIFICS and not adverb_only(s, u.tokens, glossary)}
                 u.terms = {s: glossary[s] for s in stems}
                 words = [(tok, tok.parse.headword) for tok in u.tokens]      # each word with its headword by the reading in force (none for punctuation or an unread word)
-                heads = [head.stem for _, head in words if head is not None]
+                heads = [_glossary_stem(head, glossary) for _, head in words if head is not None]
                 u.core = set(heads) & stems
                 u.rests = {privative_rest(h) for h in heads} & stems
                 u.members = set()
                 for tok, head in words:
                     if head is not None and head.kind not in ("name", "honorific") and head.stem.lower() not in HONORIFICS and head.pos not in VERB_POS:
-                        u.members |= (token_terms(tok, glossary) - {head.stem}) & stems
+                        u.members |= (token_terms(tok, glossary) - {_glossary_stem(head, glossary)}) & stems
                 u.members -= u.core | u.rests
                 forms: set[str] = set()
                 left: set[str] = set()                           # a term the glossary leaves to the context (dharma:): where the translation keeps the word, it stands
                 for tok, head in words:
-                    own = head.stem if head is not None else None
+                    own = _glossary_stem(head, glossary) if head is not None else None
                     for s in token_terms(tok, glossary) & stems:
                         forms |= _keys(s)                        # the term itself, wherever it stands as a member of a compound
                         if s == own:
@@ -1471,7 +1487,7 @@ class Translator:
             if t.punct:
                 continue
             head = t.parse.headword
-            own = head.stem.replace("ṁ", "ṃ") if head is not None else ""
+            own = _glossary_stem(head, glossary).replace("ṁ", "ṃ") if head is not None else ""
             for s in ([own] if glossary.get(own) else [s for s in token_terms(t, glossary) if glossary.get(s)]):
                 counts[s] = counts.get(s, 0) + 1
         return counts
@@ -1488,7 +1504,7 @@ class Translator:
                                    glossed=self._glossed, exempt={term_key(k) for k in unit.address}, term_counts=self._term_counts(unit, glossary))
             fixed = format_mantra(unit.source, fixed)
         fixed = self._fit_placeholders(unit, self._gloss_once(fixed, {term_key(k) for k in unit.address}))
-        unit.current = unit.translation = australian(modern(self._clean_forms(unit, fixed)))
+        unit.current = unit.translation = undouble(australian(modern(self._clean_forms(unit, fixed))), text, list(unit.terms.values()))
         unit.draft = unit.translation
         unit.lint = findings
         unit.open_findings = [f for f in findings if f.severity == "ask"]
@@ -1665,4 +1681,8 @@ class Translator:
         en_md, inter_md, fp_md = render(blocks_en), render(blocks_inter), render(blocks_fp)
         if stage1_text and not matched:
             fp_md = stage1_text.strip() + "\n"           # the counts do not agree: the free text, as it is
-        return en_md, inter_md, fp_md
+        return (
+            sanitise_markdown_angles(en_md),
+            sanitise_markdown_angles(inter_md),
+            sanitise_markdown_angles(fp_md),
+        )

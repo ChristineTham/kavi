@@ -24,6 +24,7 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .cologne import nasal_variants
 from .dpd import DPD, Analysis, Headword, VERB_POS, normalise, parse_words
 from .grammar import to_symbol
 from .language import LANGUAGE, PRONOUNS, SANDHI_MARKS, particles, plain_sandhi, senses
@@ -346,9 +347,15 @@ def token_terms(t: "Token", keys=None) -> set[str]:
                 out.update(members)
                 if len(members) > 1:
                     runs.append(members)
+    def _key_of(s: str) -> str | None:
+        k = s.replace("ṁ", "ṃ")
+        if k in keys:
+            return k
+        return next((v for v in nasal_variants(k) if v in keys), None)
     if keys:
         for run in runs:
-            fold_runs(out, run, lambda s: k if (k := s.replace("ṁ", "ṃ")) in keys else None)
+            fold_runs(out, run, _key_of)
+        return {_key_of(x) or x.replace("ṁ", "ṃ") for x in out}
     return {x.replace("ṁ", "ṃ") for x in out}
 
 

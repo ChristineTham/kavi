@@ -1,4 +1,4 @@
-from kavi.segment import parse_markdown, render, split_sentences, protect, restore, placeholders_ok
+from kavi.segment import parse_markdown, render, split_sentences, protect, restore, placeholders_ok, sanitise_markdown_angles
 
 
 def test_roundtrip_without_translation():
@@ -35,3 +35,30 @@ def test_a_sentence_end_inside_a_bracket_that_closes_later_is_not_a_sentence_end
     assert split_sentences(one) == ["bodhisattvasya(śca ?) prajñāpāramitāmāśritya viharati cittāvaraṇaḥ|", "cittāvaraṇanāstitvādatrasto"]
     assert split_sentences("Is it so (he asked. It is). Yes.") == ["Is it so (he asked. It is).", "Yes."]
     assert split_sentences("One (never closed. Two. Three") == ["One (never closed.", "Two.", "Three"]          # a bracket that never closes splits nothing
+
+
+def test_protect_ignores_philological_angle_brackets_but_keeps_html():
+    text = 'see <na>, <a>, <Upako>, <Speyer 7>, <sup>1</sup>, <i lang="sa-Latn">Ārya</i> and <Component />'
+    masked, kept = protect(text)
+    assert "<na>" in masked and "<a>" in masked and "<Upako>" in masked and "<Speyer 7>" in masked
+    assert "<sup>" not in masked and "<i lang" not in masked and "<Component" not in masked
+    assert restore(masked, kept) == text
+
+
+def test_sanitise_markdown_angles():
+    md = (
+        "---\n"
+        "note: >-\n"
+        "  kept in front matter\n"
+        "---\n\n"
+        "> blockquote with <na>, <a>, <Upako>, <Speyer 7>, \\<iti>, `<code>`, <sup>1</sup> and <i lang=\"sa\">Ārya</i>\n\n"
+        "Arrows: A -> B, C <-> D, E => F, if(->since), but <āhara mama-> and <= 24.45>.\n\n"
+        "See [link](<https://example.com>) and <https://example.com> and <br> and <!-- ok -->.\n\n"
+        "```\n<raw code block>\n```\n"
+    )
+    out = sanitise_markdown_angles(md)
+    assert "note: >-\n" in out
+    assert "> blockquote with ⟨na⟩, ⟨a⟩, ⟨Upako⟩, ⟨Speyer 7⟩, ⟨iti⟩, `<code>`, <sup>1</sup> and <i lang=\"sa\">Ārya</i>\n" in out
+    assert "Arrows: A → B, C ↔ D, E ⇒ F, if(→since), but ⟨āhara mama-⟩ and ⟨= 24.45⟩.\n" in out
+    assert "[link](<https://example.com>) and <https://example.com> and <br> and <!-- ok -->." in out
+    assert "```\n<raw code block>\n```" in out
